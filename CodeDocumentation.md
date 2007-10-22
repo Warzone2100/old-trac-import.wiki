@@ -8,7 +8,7 @@ Code Related Documentation, new and old
 
 [Movement ](https://github.com/Warzone2100/old-trac-import/wiki/Movement#)
 
-[Scripting ](https://github.com/Warzone2100/old-trac-import/wiki/Scripting#) Documentation on SVN
+[Scripting ](https://github.com/Warzone2100/old-trac-import/wiki/Scripting#) Documentation in SVN
 
 [Physics Engine ](https://github.com/Warzone2100/old-trac-import/wiki/Physics_Engine#)
 
@@ -20,6 +20,6 @@ Code Related Documentation, new and old
 
 [Visibility ](https://github.com/Warzone2100/old-trac-import/wiki/Visibility#)
 
-[New Savegame Format ](https://github.com/Warzone2100/old-trac-import/wiki/New_Savegame_Format#)
+[New Savegame Format ](https://github.com/Warzone2100/old-trac-import/wiki/Savegame_Format#)
 
 [Audit tasks ](https://github.com/Warzone2100/old-trac-import/wiki/Audit_tasks#)
