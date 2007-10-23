@@ -1,0 +1,81 @@
+# Releases
+
+## Version 2.0.6
+
+We sorted out several bugs since the release of 2.0.5. Besides that there were not many big changes:
+Warzone should save a diagnostic file when crashing. Cutscenes progress faster and should be more readable. You can now see the sky. For details read the [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.6/ChangeLog?view=markup).
+
+ * [       Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.6.exe) (Created with [NSIS](http://nsis.sourceforge.net/))
+ * [Windows Updater](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.6.update.exe) (Created with [NSIS](http://nsis.sourceforge.net/))
+ * [   Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.6.package) (Created with [AutoPackage](http://autopackage.org/))
+ * [   Source Code](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.6.tar.bz2) (tar.bz2)
+
+
+## Version 2.0.5
+
+Version 2.0.5 is the latest stable release. This release was launched because of the heavily bugged 2.0.4, but we also have some new features: Basic map editing ingame, beacons in multiplayer mode and some UI enhancements. A full list of changes can be read in our [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.5/ChangeLog?view=markup).
+
+ * [    Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5.exe) (Created with [NSIS](http://nsis.sourceforge.net/))
+ * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5.package) (Created with [AutoPackage](http://autopackage.org/))
+ * [    MacOSX diskimage](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5.dmg) (dmg)
+ * [Source Code](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5.tar.bz2) (tar.bz2)
+
+
+## Version 2.0.4
+
+includes support for MacOS, fixes several security bugs, contains an improved AI and major improvements to the scripting engine. As allways it fixed a lot of bugs and also came with some new features. For details read the [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.4/ChangeLog?view=markup).
+
+ * [Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.4.exe) (Created with [NSIS](http://nsis.sourceforge.net/))
+ * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.4.package) (Created with [AutoPackage](http://autopackage.org/))
+ * [MacOSX diskimage](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.4.dmg) (dmg)
+ * [Sourcecode](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.4.tar.bz2) (tar.bz2)
+
+
+## Version 2.0.3
+
+Version 2.0.3 fixed a lot of bugs and also came with a bunch of new features. For details read the [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.3/CHANGELOG?view=markup).
+
+ * [Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone-2.0.3.exe) ([NSIS](http://nsis.sourceforge.net/))
+ * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone-2.0.3.package) ([Autopackage](http://autopackage.org/))
+ * [Sourcecode](http://download.gna.org/warzone/releases/2.0/warzone-2.0.3.tar.bz2) (tar.bz2)
+
+
+# Release Candidates
+
+**These are release candidates, __not__ final versions! They may still contain serious bugs!**
+
+It means that this is close to what the final release will be, but we want our users to test and give comments before releasing a final version, so we can fix critical bugs.
+
+
+## Version 2.0.5 RC1
+
+Version 2.0.5 RC1 was launched because of the heavily bugged 2.0.4, but we also have some new features: Basic map editing ingame, beacons in multiplayer mode and some UI enhancements. A full list of changes can be read in our [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.5_rc1/ChangeLog?view=markup).
+
+ * [    Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5_rc1.exe) (Created with [NSIS](http://nsis.sourceforge.net/))
+ * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5_rc1.package) (Created with [AutoPackage](http://autopackage.org/))
+ * [    MacOSX diskimage](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5_rc1.dmg) (dmg)
+ * [Sourcecode](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5_rc1.tar.bz2) (tar.bz2)
+
+
+## Version 2.0.4 RC2
+
+Version 2.0.4 RC2 included MacOS support, fixed for several critical bugs and contained an improved AI and scripting engine improvements. For details read the [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.4_rc2/CHANGELOG?view=markup).
+
+ * [    Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone-2.0.4_rc2.exe) ([NSIS](http://nsis.sourceforge.net/))
+ * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone-2.0.4_rc2.package) ([Autopackage](http://autopackage.org/))
+ * [Sourcecode](http://download.gna.org/warzone/releases/2.0/warzone-2.0.4_rc2.tar.bz2) (tar.bz2)
+
+
+## Version 2.0.4 RC1
+
+For details read the [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.4_rc1/CHANGELOG?view=markup).
+
+ * [    Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone-2.0.4_rc1.exe) ([NSIS](http://nsis.sourceforge.net/))
+ * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone-2.0.4_rc1.package) ([Autopackage](http://autopackage.org/))
+ * [Sourcecode](http://download.gna.org/warzone/releases/2.0/warzone-2.0.4_rc1.tar.bz2) (tar.bz2)
+
+
+# Development Snapshots
+
+Development snapshots are usually more up to date than the official release and may contain new features or bugfixes. But they may also be unstable and contain more bugs than the release.
+Snapshots will usually work with data of lower revision.
