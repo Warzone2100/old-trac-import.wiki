@@ -20,3 +20,5 @@ Value representations:
  * Floating point 16 bits array = 8
  * Unsigned 8 bits array = 9 (also used for strings)
  * Group = 10
+
+[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
