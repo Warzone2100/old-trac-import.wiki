@@ -16,6 +16,7 @@ The source code can be built in several ways. You can use the standard GNU Compi
 
 [Code Documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Code_Documentation#)
 
+[Fun quotes ](https://github.com/Warzone2100/old-trac-import/wiki/Fun_quotes#)
 
 ## Directory structure
 
