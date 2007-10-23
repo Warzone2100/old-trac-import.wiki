@@ -22,3 +22,5 @@ First you should look if your bug has been reported previously in our [bug track
  * Information about the game options you chose and the drivers (video/audio) you use and your hardware is very useful to us.
  * Additionally you could provide backtraces or any other information you can get.
  * If you can, please attach the crash mini dump file to your bug report. If you are using a executable you compiled yourself, please attach the executable as well, so that the developers can use it to extract information from the dump file.
+
+[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
