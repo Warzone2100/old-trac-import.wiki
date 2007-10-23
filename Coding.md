@@ -1,6 +1,6 @@
 Warzone Resurrection is written in C and uses the SDL (input and graphics context), OpenGL (graphics), OpenAL (sound) and PhysicsFS (filesystem) libraries.
 
-All development activity goes through our gna.org project page. If you want to contribute, then first add yourself to our mailing lists. You can find us on the freenode irc network, channel #warzone as well.
+All development activity goes through our [Gna! project page](https://gna.org/projects/warzone). If you want to contribute, then first add yourself to our mailing lists. You can find us on the [freenode irc network](http://freenode.org/), channel [irc://irc.freenode.org/warzone #warzone] as well.
 
 The source code can be built in several ways. You can use the standard GNU Compiler toolchain with ”./autogen.sh && ./configure && make” (you can skip the ./autogen.sh part if you download a snapshot or release tarball). You can also use static makefiles with “make -f Makefile.raw”. Finally there are build projects for MSVC, Code::Blocks and Xcode.
 
@@ -18,9 +18,7 @@ The source code can be built in several ways. You can use the standard GNU Compi
 
 [Fun quotes ](https://github.com/Warzone2100/old-trac-import/wiki/Fun_quotes#)
 
-## Directory structure
-
-
+# Directory structure
 The source is structure as follows:
 Directory 	What is in it
 / 	The root directory, containing build scripts mostly
@@ -43,7 +41,7 @@ Directory 	What is in it
 /makerules 	Support files for the Makefile.raw build
 /debian 	Support files for building Debian packages
 
-If you want to get a feel of how Warzone works, you may want to start looking at src/main.c. Command line parsing is done in src/clparse.c, and key mappings are in src/keymap.c. Enjoy!
+If you want to get a feel of how Warzone works, you may want to start looking at [src/main.c](http://trac.mortis.eu/warzone/browser/trunk/src/main.c). Command line parsing is done in [src/clparse.c](http://trac.mortis.eu/warzone/browser/trunk/src/clparse.c), and key mappings are in [src/keymap.c](http://trac.mortis.eu/warzone/browser/trunk/src/keymap.c). Enjoy!
 Network
 
 The network code needs a major overhaul. Details in the [Netcode ](https://github.com/Warzone2100/old-trac-import/wiki/Netcode#) page.
@@ -51,14 +49,13 @@ Music
 
 Not a game without an audible theme, to solve this, some community members have made [Music ](https://github.com/Warzone2100/old-trac-import/wiki/Music#) proposals
 
-## Todo
+# Todo
+See the [TODO](http://trac.mortis.eu/warzone/browser/trunk/TODO) file, and the task list on the gna.org project site. Warzone is a complete and mature game, but it still has great potential for improvement. The source code also needs cleaning. A good place to start is by writing some patches to eliminate compiler warnings.
 
+# Release check list
+[Release check list ](https://github.com/Warzone2100/old-trac-import/wiki/Release_check_list#)
 
-See the TODO file, and the task list on the gna.org project site. Warzone is a complete and mature game, but it still has great potential for improvement. The source code also needs cleaning. A good place to start is by writing some patches to eliminate compiler warnings.
-Release Checklist
-
-Release Checklist
-Naming Conventions
+# Naming Conventions
 
  *Project: Warzone Resurrection Project
  *Title case
@@ -67,9 +64,7 @@ Naming Conventions
  *Binary executable: warzone2100
  *All lowercase and no whitespaces
 
-## Trunks and Branches
-
-
+# Trunks and Branches
 Code which is or is going to be released, resides in /branches/.
 
 Eg. 2.0.6 is in /branches/2.0/. This is for bugfixes and tiny features.
@@ -93,12 +88,12 @@ This number is not updated by us, but by SVN when we “upload” code into the 
 
 Revision numbers in combination with the respective branch (or trunk) can be used as a means of identification, but are nothing more than that: a means of identification.
 
-You may want to look into the SVN-book for the basics. (the how)
+You may want to look into the [SVN-book](http://svnbook.red-bean.com/nightly/en/index.html) for the basics. (the how)
 
 Some info about branching: (the why)
 
- *the Wikipedia article about branching
- *a paper on branching and its reasons: Streamed Lines: Branching Patterns for Parallel Software
+ *the [Wikipedia article about branching](http://en.wikipedia.org/wiki/Branching_%28software%29)
+ *a paper on branching and its reasons: [Streamed Lines: Branching Patterns for Parallel Software](http://www.cmcrossroads.com/bradapp/acme/branching/)
 
 The /trunk/ is already extremely different from /branches/2.0/(and thus 2.0.6) when it comes to the code. That's also what makes backports more difficult. Not all of those changes are visible to the user.
 
