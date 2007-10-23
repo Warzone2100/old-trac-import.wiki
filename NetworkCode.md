@@ -17,3 +17,5 @@ There are many things that need to be improved in the network code:
  * The dumping of structs on the network must either be audited carefully (making sure structures are padded the same on all platforms, and that fixed size types are used), or we should put fields one by one instead.
 
  * There should be a way for players to reconnect if they are dropped during the game.
+
+[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
