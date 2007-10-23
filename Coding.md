@@ -60,19 +60,12 @@ Release Checklist
 Release Checklist
 Naming Conventions
 
-    *
-      Project: Warzone Resurrection Project
-          o
-            Title case
-    *
-      Product: Warzone 2100
-          o
-            With a capital 'W'
-    *
-      Binary executable: warzone2100
-          o
-            All lowercase and no whitespaces
-
+ *Project: Warzone Resurrection Project
+ *Title case
+ *Product: Warzone 2100
+ *With a capital 'W'
+ *Binary executable: warzone2100
+ *All lowercase and no whitespaces
 
 ## Trunks and Branches
 
