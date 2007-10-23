@@ -80,10 +80,8 @@ Main development will take place in the trunk (/trunk/). Main development here m
 
 As for branches, we should really distinguish between two distinct kinds of branches:
 
-    *
-      release branches;
-    *
-      development branches
+ *release branches;
+ *development branches
 
 Release branches are branches meant to stabilize the codebase, so these should only receive bug fixes, and at rare occasions small feature expansions. (E.g. the 2.0.x branch is a release branch in this respect, /branches/2.0/)
 
@@ -99,8 +97,8 @@ You may want to look into the SVN-book for the basics. (the how)
 
 Some info about branching: (the why)
 
-    *  the Wikipedia article about branching
-    *  a paper on branching and its reasons: Streamed Lines: Branching Patterns for Parallel Software
+ *the Wikipedia article about branching
+ *a paper on branching and its reasons: Streamed Lines: Branching Patterns for Parallel Software
 
 The /trunk/ is already extremely different from /branches/2.0/(and thus 2.0.6) when it comes to the code. That's also what makes backports more difficult. Not all of those changes are visible to the user.
 
