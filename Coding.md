@@ -114,3 +114,5 @@ The /trunk/ is already extremely different from /branches/2.0/(and thus 2.0.6) w
 What will go into 2.0(.x)? Bugfixes. Tiny features which are strongly requested and possible without breaking anything. The Changelog contains the current changes.
 
 What should wait until 2.1? What currently is in /trunk/ will not appear before 2.1. What will go into the /trunk/? Anything that involves bigger changes (measured in lines of code) or might break something (including backwards compatibility). This includes any new features.
+
+[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
