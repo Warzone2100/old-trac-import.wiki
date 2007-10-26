@@ -1,6 +1,21 @@
 # Releases
 
+## Version 2.0.7
+**- Released: 22 June 2007 -**
+
+We sorted out several bugs since the release of 2.0.6. In addition to that there were some small changes: Lobbyserver to search for MP games, screenshots as PNG, more config options etc.... A full list of changes can be found in our [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.7/ChangeLog?view=markup).
+
+ * [Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.7.exe) (~22 MiB, Created with [NSIS](http://nsis.sourceforge.net/))
+ * [Windows Updater](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.7.update.exe) (~2,2 MiB, Created with [NSIS](http://nsis.sourceforge.net/))
+ * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.7.package)(~17,2 MiB, Created with [AutoPackage](http://autopackage.org/))
+ * [Ubuntu Package](http://download.gna.org/warzone/releases/2.0/warzone2100_2.0.7-0_i386.deb) (~18,3 MiB, for Ubuntu 6.10 "Edgy Eft" and 7.04 "Feisty Fawn")
+ * [Debian Package](http://download.gna.org/warzone/releases/2.0/warzone2100_2.0.7-0.1_i386.deb) (~18,3 MiB, for Debian 4.0 "Etch")
+ * [MacOSX Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.7.dmg) (~24,7 MiB, for 10.4 "Tiger")
+ * [Source Code](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.7.tar.bz2) (~18,7 MiB, tar.bz2)
+
+
 ## Version 2.0.6
+**- Released: 1 April 2007 -**
 
 We sorted out several bugs since the release of 2.0.5. Besides that there were not many big changes:
 Warzone should save a diagnostic file when crashing. Cutscenes progress faster and should be more readable. You can now see the sky. For details read the [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.6/ChangeLog?view=markup).
@@ -12,6 +27,7 @@ Warzone should save a diagnostic file when crashing. Cutscenes progress faster a
 
 
 ## Version 2.0.5
+**- Released: 24 December 2006 -**
 
 Version 2.0.5 is the latest stable release. This release was launched because of the heavily bugged 2.0.4, but we also have some new features: Basic map editing ingame, beacons in multiplayer mode and some UI enhancements. A full list of changes can be read in our [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.5/ChangeLog?view=markup).
 
@@ -22,6 +38,7 @@ Version 2.0.5 is the latest stable release. This release was launched because of
 
 
 ## Version 2.0.4
+**- Released: 26 August 2006 -**
 
 includes support for MacOS, fixes several security bugs, contains an improved AI and major improvements to the scripting engine. As allways it fixed a lot of bugs and also came with some new features. For details read the [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.4/ChangeLog?view=markup).
 
@@ -32,6 +49,7 @@ includes support for MacOS, fixes several security bugs, contains an improved AI
 
 
 ## Version 2.0.3
+**- Released: 13 July 2006 -**
 
 Version 2.0.3 fixed a lot of bugs and also came with a bunch of new features. For details read the [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.3/CHANGELOG?view=markup).
 
@@ -48,6 +66,7 @@ It means that this is close to what the final release will be, but we want our u
 
 
 ## Version 2.0.5 RC1
+**- Released: 7 December 2006 -**
 
 Version 2.0.5 RC1 was launched because of the heavily bugged 2.0.4, but we also have some new features: Basic map editing ingame, beacons in multiplayer mode and some UI enhancements. A full list of changes can be read in our [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.5_rc1/ChangeLog?view=markup).
 
@@ -58,6 +77,7 @@ Version 2.0.5 RC1 was launched because of the heavily bugged 2.0.4, but we also 
 
 
 ## Version 2.0.4 RC2
+**- Released: 18 August 2006 -**
 
 Version 2.0.4 RC2 included MacOS support, fixed for several critical bugs and contained an improved AI and scripting engine improvements. For details read the [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.4_rc2/CHANGELOG?view=markup).
 
@@ -67,6 +87,7 @@ Version 2.0.4 RC2 included MacOS support, fixed for several critical bugs and co
 
 
 ## Version 2.0.4 RC1
+**- Released: 7 August 2006 -**
 
 For details read the [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.4_rc1/CHANGELOG?view=markup).
 
