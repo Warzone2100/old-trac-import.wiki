@@ -6,7 +6,7 @@
 
 # Developer priorities
 
- * [Per ](https://github.com/Warzone2100/old-trac-import/wiki/User:Per#) - Fix bugs, [2.1 release ](https://github.com/Warzone2100/old-trac-import/wiki/roadmap:2.1#), new savegame format, [ECM/cloaking ](https://github.com/Warzone2100/old-trac-import/wiki/development:visibility#)
+ * [Per ](https://github.com/Warzone2100/old-trac-import/wiki/User:Per#) - Fix bugs, [2.1 release ](https://github.com/Warzone2100/old-trac-import/wiki/Roadmap_2.1#), new savegame format, [ECM/cloaking ](https://github.com/Warzone2100/old-trac-import/wiki/development:visibility#)
  *  [EvilGuru ](https://github.com/Warzone2100/old-trac-import/wiki/User:EvilGuru#) - Implement the new netcode ready for  [2.1 release ](https://github.com/Warzone2100/old-trac-import/wiki/roadmap:2.1#)
  *  [krushia ](https://github.com/Warzone2100/old-trac-import/wiki/User:Krushia#) - Clean up UI code, develop new scriptable UI model (finish for [2.2 ](https://github.com/Warzone2100/old-trac-import/wiki/roadmap:2.2#)?)
  * [DevUrandom ](https://github.com/Warzone2100/old-trac-import/wiki/User:DevUrandom#)
