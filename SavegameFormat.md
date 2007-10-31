@@ -21,4 +21,8 @@ Value representations:
  * Unsigned 8 bits array = 9 (also used for strings)
  * Group = 10
 
+**Extensibility**
+
+You can always increase the length of an array later on. The code may easily be made to support casts between formats, so that you can change value representations without breaking compatibility, but this is by and large not yet done. Tags with default values can be retired without causing compatibility issues, while you may want to consider writing retired tags for a while if you want to keep compatibility with older versions of the software.
+
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
