@@ -5,14 +5,14 @@ This means your code should look like this (note spaces, braces and line endings
 <code>
   void functionName(const char *variableName, int *anotherVar, STRUCTURE * psStruct)
   {
-    if (variableName == NULL)
-    {
-        *anotherVar = 1 + 2 * (5 / 2);
-    }
-    else
-    {
-        *anotherVar = 1 + 2 * (atoi(variable) / 2);
-    }
+      if (variableName == NULL)
+      {
+          *anotherVar = 1 + 2 * (5 / 2);
+      }
+      else
+      {
+          *anotherVar = 1 + 2 * (atoi(variable) / 2);
+      }
   }
 </code>
 
