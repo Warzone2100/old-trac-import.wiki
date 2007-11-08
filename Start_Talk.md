@@ -5,3 +5,4 @@ How can I change the menu here? --[gypakk ](https://github.com/Warzone2100/old-t
 ## Rebal....
 
 The menu can only changed by an admin, and i think adding a link there, to a specific page would break up the sense behind the main menu. But adding another item at "Development" with further links to special pages like "Rebalance Suggestions" or "Review tasks" would be good. Any suggestions for a page-/linkname?
+--[Kamaze ](https://github.com/Warzone2100/old-trac-import/wiki/User:Kamaze#) 20:52, 7 November 2007 (CET)
