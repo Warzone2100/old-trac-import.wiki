@@ -5,3 +5,5 @@ The menu can only changed by an admin, and i think adding a link there, to a spe
 --[Kamaze ](https://github.com/Warzone2100/old-trac-import/wiki/User:Kamaze#) 20:52, 7 November 2007 (CET)
 
  Good idea! Maybe a link to a page named [Suggestions ](https://github.com/Warzone2100/old-trac-import/wiki/Suggestions#). That page could lead to further pages containig specific types of suggestions. Sorry, my englisch is not good enough to name this page; I'm a foreigner. :-) --[gypakk ](https://github.com/Warzone2100/old-trac-import/wiki/User:gypakk#) 10:52, 8 November 2007 (CET)
+
+It has been added as "Proposals". --[Kamaze ](https://github.com/Warzone2100/old-trac-import/wiki/User:Kamaze#) 19:34, 8 November 2007 (CET)
