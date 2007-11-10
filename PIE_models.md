@@ -10,6 +10,8 @@ Blender plugin is located here: http://svn.gna.org/svn/warzone/trunk/tools/blend
 
 PIE version 5 supports floating point texture and vertex coordinates.
 
+[Category:Modding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Modding#)
+
 [stub]# Attachments
 
 - [page-24-fx.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/PIE_models/page-24-fx.png)
