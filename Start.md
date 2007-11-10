@@ -7,17 +7,8 @@ In late 2004 Warzone was released by its copyright holders, Eidos-Interactive™
 ## Report a Bug
 Please read the page on [BugReporting](https://github.com/Warzone2100/old-trac-import/wiki/BugReporting).
 
-
-# [WikiStyleGuide](https://github.com/Warzone2100/old-trac-import/wiki/WikiStyleGuide)
-## Creating new pages
-<to be done>
-
-## Editing existing pages
-Never leave the "Summary" box empty, please fill it out, even if you only fix some mistakes for example. "fixed some grammar"
-
-## The discussion tab
-Use it if you're unsure about some changes! If you have questions about an articles, think about if it would make more sense to discuss in our forums about it.
-
+## [WikiStyleGuide](https://github.com/Warzone2100/old-trac-import/wiki/WikiStyleGuide)
+Moved to a new page [WikiStyleGuide](https://github.com/Warzone2100/old-trac-import/wiki/WikiStyleGuide).
 
 # Short Wiki FAQ
 ## How can i add/edit pages on this wiki?
