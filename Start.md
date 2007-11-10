@@ -4,6 +4,17 @@ Warzone 2100 is a real-time strategy game, developed by Pumpkin Studios ([Archiv
 
 In late 2004 Warzone was released by its copyright holders, Eidos-Interactive™, to the public under the GNU General Public License (GPL), and the [Warzone 2100 Resurrection Project](http://wz2100.net/) was born.
 
+# Wiki Style Guide
+## Creating new pages
+If you create a new page, the first letter of all words have to be capitalized. Example: "This_Is_A_Wiki_Page"
+
+## Editing existing pages
+Never leave the "Summary" box empty, please fill it out, even if you only fix some mistakes for example. "fixed some grammar"
+
+## The Discussion Tab
+Use it if you're unsure about some changes! If you have questions about an articles, think about if it would make more sense to discuss in our forums about it.
+
+
 # Short Wiki FAQ
 ## How can i add/edit pages on this wiki?
 
@@ -14,5 +25,4 @@ In late 2004 Warzone was released by its copyright holders, Eidos-Interactive™
  * For wiki editing please look into [Wikipedia's Editing Help](http://en.wikipedia.org/wiki/Help:Editing) page (this wiki uses the same syntax).
 
 ## I can't login into the wiki, wtf?
-
  * You need to accept and have cookies enabled for this wiki.
