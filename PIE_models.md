@@ -4,6 +4,12 @@ You can download PIEslicer here: http://www.angelfire.com/falcon/stratadrake/uti
 
 Here are a number of old but useful tutorials on how to use PIEslicer: http://docs.wz2100.net/utilities/notyet.html
 
-You can find the Blender plugin in the SVN repository at trunk/tools/blender# Attachments
+You can find the Blender plugin in the SVN repository at trunk/tools/blender
+
+Blender plugin is located here: http://svn.gna.org/svn/warzone/trunk/tools/blender/
+
+PIE version 5 supports floating point texture and vertex coordinates.
+
+[stub]# Attachments
 
 - [page-24-fx.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/PIE_models/page-24-fx.png)
