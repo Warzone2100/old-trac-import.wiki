@@ -4,11 +4,10 @@ Warzone 2100 is a real-time strategy game, developed by Pumpkin Studios ([Archiv
 
 In late 2004 Warzone was released by its copyright holders, Eidos-Interactive™, to the public under the GNU General Public License (GPL), and the [Warzone 2100 Resurrection Project](http://wz2100.net/) was born.
 
-## Report a Bug
-Please read the page on [BugReporting](https://github.com/Warzone2100/old-trac-import/wiki/BugReporting).
-
-## [WikiStyleGuide](https://github.com/Warzone2100/old-trac-import/wiki/WikiStyleGuide)
-Moved to a new page [WikiStyleGuide](https://github.com/Warzone2100/old-trac-import/wiki/WikiStyleGuide).
+# Useful Pages
+ *[Report A Bug](https://github.com/Warzone2100/old-trac-import/wiki/BugReporting#)
+ *WikiStyleGuide
+ *[Command line options ](https://github.com/Warzone2100/old-trac-import/wiki/Command_line_options#)
 
 
 # Short Wiki FAQ
