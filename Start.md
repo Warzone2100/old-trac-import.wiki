@@ -7,7 +7,7 @@ In late 2004 Warzone was released by its copyright holders, Eidos-Interactive™
 # Useful Pages
  *[Report A Bug](https://github.com/Warzone2100/old-trac-import/wiki/BugReporting#)
  *WikiStyleGuide
- *[Command line options ](https://github.com/Warzone2100/old-trac-import/wiki/Command_line_options#)
+ *[Command Line Options](https://github.com/Warzone2100/old-trac-import/wiki/Command_Line_Options#)
 
 
 # Short Wiki FAQ
