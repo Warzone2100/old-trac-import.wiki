@@ -72,7 +72,7 @@ The network code needs a major overhaul. Details in the [Netcode ](https://githu
 
 ==Music==
 
-Not a game without an audible theme, to solve this, some community members have made [Music ](https://github.com/Warzone2100/old-trac-import/wiki/Music#) proposals.
+Not a game without an audible theme, to solve this, some community members have made [Music proposals ](https://github.com/Warzone2100/old-trac-import/wiki/Music_proposals#).
 
 # Todo
 See the [TODO](http://trac.mortis.eu/warzone/browser/trunk/TODO) file, and the task list on the gna.org project site. Warzone is a complete and mature game, but it still has great potential for improvement. The source code also needs cleaning. A good place to start is by writing some patches to eliminate compiler warnings, specialy 64bit pointer<->int casting warnings.
