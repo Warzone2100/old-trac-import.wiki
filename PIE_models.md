@@ -2,6 +2,8 @@ You can currently contribute PIE models by either using the PIEslicer tool (only
 
 You can download PIEslicer here: http://www.angelfire.com/falcon/stratadrake/utils/
 
-Here are a number of old but useful tutorials on how to use PIEslicer: http://docs.wz2100.net/utilities/notyet.html# Attachments
+Here are a number of old but useful tutorials on how to use PIEslicer: http://docs.wz2100.net/utilities/notyet.html
+
+You can find the Blender plugin in the SVN repository at trunk/tools/blender# Attachments
 
 - [page-24-fx.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/PIE_models/page-24-fx.png)
