@@ -4,6 +4,20 @@ Warzone 2100 is a real-time strategy game, developed by Pumpkin Studios ([Archiv
 
 In late 2004 Warzone was released by its copyright holders, Eidos-Interactive™, to the public under the GNU General Public License (GPL), and the [Warzone 2100 Resurrection Project](http://wz2100.net/) was born.
 
+# Sections
+
+    
+ *[Playing ](https://github.com/Warzone2100/old-trac-import/wiki/Playing#) General help for playing Warzone.
+ *[Roadmap ](https://github.com/Warzone2100/old-trac-import/wiki/Roadmap#) The roadmap for the Warzone Resurrection project.
+ *[Bugreports ](https://github.com/Warzone2100/old-trac-import/wiki/Bugreports#) Tips / Tutorial for testers and other people reporting bugs.
+ *[Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) Some usefull informations for developers.
+ *[Modding / Mapping ](https://github.com/Warzone2100/old-trac-import/wiki/Modding_/_Mapping#) Some usefull informations for modders and mappers.
+ *[Mods ](https://github.com/Warzone2100/old-trac-import/wiki/Mods#) List of all known MODs supported by current version of Warzone.
+ *[FAQ ](https://github.com/Warzone2100/old-trac-import/wiki/FAQ#) Frequently Asked Questions
+ *[Cheats ](https://github.com/Warzone2100/old-trac-import/wiki/Cheats#) How to enter cheat mode, and the available cheats.
+
+
+
 # Wiki Style Guide
 ## Creating new pages
 If you create a new page, the first letter of all words have to be capitalized. Example: "This_Is_A_Wiki_Page"
