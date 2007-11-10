@@ -16,7 +16,7 @@ The directories with eg a '-64' suffix behind them contain a set of tiles in equ
 
 The tile must be rotationally seamless. This means that the texture will tile perfectly even if flipped and rotated in any direction. This may be quite challenging to accomplish, but one way to do it is to generate a texture one forth of the real size, put it in a corner, then copy it, rotate and flip it to mirror the original texture, then paste it into the other corners. You can see how in Grim's [tutorial](http://docs.wz2100.net/tile%20tutorial/Tile_Tutorial/index.htm|tile).
 
-To add to the difficulty, the tile must be rotationally seamless without the above-mentioned one-pixel border. You can achieve this by first making a 126x126 size tile, then copying the outermost pixels to generate a border that is practically identical to the outermost pixels of your 126x126 tile, then combining the two, like this:
+To add to the difficulty, the tile must be rotationally seamless without the above-mentioned one-pixel border. You can achieve this by first making a 126x126 size tile, then copying the outermost pixels to generate a border that is practically identical to the outermost pixels of your 126x126 tile, then combining the two to make a 128x128 tile, like this:
 
 ![Tile-interior.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Tile-interior.png/Tile-interior.png) ->
 ![Tile-border.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Tile-border.png/Tile-border.png) ->
