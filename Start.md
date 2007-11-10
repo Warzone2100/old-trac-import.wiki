@@ -10,6 +10,7 @@ Please read the page on [BugReporting](https://github.com/Warzone2100/old-trac-i
 ## [WikiStyleGuide](https://github.com/Warzone2100/old-trac-import/wiki/WikiStyleGuide)
 Moved to a new page [WikiStyleGuide](https://github.com/Warzone2100/old-trac-import/wiki/WikiStyleGuide).
 
+
 # Short Wiki FAQ
 ## How can i add/edit pages on this wiki?
 
