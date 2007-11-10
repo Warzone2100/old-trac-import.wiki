@@ -6,7 +6,7 @@ In late 2004 Warzone was released by its copyright holders, Eidos-Interactive™
 
 # Wiki Style Guide
 ## Creating new pages
-If you create a new page, the first letter of all words have to be capitalized. Example: "This_Is_A_Wiki_Page"
+<to be done>
 
 ## Editing existing pages
 Never leave the "Summary" box empty, please fill it out, even if you only fix some mistakes for example. "fixed some grammar"
