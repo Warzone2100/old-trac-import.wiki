@@ -11,7 +11,7 @@ If you create a new page, the first letter of all words have to be capitalized. 
 ## Editing existing pages
 Never leave the "Summary" box empty, please fill it out, even if you only fix some mistakes for example. "fixed some grammar"
 
-## The Discussion Tab
+## The discussion tab
 Use it if you're unsure about some changes! If you have questions about an articles, think about if it would make more sense to discuss in our forums about it.
 
 
