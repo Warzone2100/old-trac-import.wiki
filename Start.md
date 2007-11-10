@@ -8,7 +8,7 @@ In late 2004 Warzone was released by its copyright holders, Eidos-Interactive™
 Please read the page on [BugReporting](https://github.com/Warzone2100/old-trac-import/wiki/BugReporting).
 
 
-# Wiki Style Guide
+# [WikiStyleGuide](https://github.com/Warzone2100/old-trac-import/wiki/WikiStyleGuide)
 ## Creating new pages
 <to be done>
 
