@@ -12,7 +12,7 @@ The source code can be built in several ways. You can use the standard GNU Compi
 
 [FreeBSD Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/FreeBSD_Compile_Guide#)
 
-[The ".wz" files ](https://github.com/Warzone2100/old-trac-import/wiki/The_".wz"_files#)
+[The ".wz" files ](https://github.com/Warzone2100/old-trac-import/wiki/.WZ_Files#)
 
 [Code Documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Code_Documentation#)
 
