@@ -9,3 +9,7 @@ The menu can only changed by an admin, and i think adding a link there, to a spe
 It has been added as "Proposals". --[Kamaze ](https://github.com/Warzone2100/old-trac-import/wiki/User:Kamaze#) 19:34, 8 November 2007 (CET)
 
  Thanks!! I will try a Start... --[gypakk ](https://github.com/Warzone2100/old-trac-import/wiki/User:gypakk#) 20:51, 8 November 2007 (CET)
+
+## Sections...
+
+I don't think that we need the sections on the Start page again, since they are fully listed in the Navigation on the left. --[Kamaze ](https://github.com/Warzone2100/old-trac-import/wiki/User:Kamaze#) 18:32, 9 November 2007 (CET)
