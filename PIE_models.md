@@ -1,5 +1,7 @@
-You can currently contribute PIE models by either using the PIEslicer tool (only available on Windows), or Blender using the Blender PIE plugin.
+You can currently contribute PIE models by either using the PIEslicer tool (only available on Windows), or Blender using the Blender PIE plugin. It may still be possible to use 3DSMax with the 3DSMax plugin from the original source release. Let us know if you get this working.
 
-Add more info here...# Attachments
+You can download PIEslicer here: http://www.angelfire.com/falcon/stratadrake/utils/
+
+Here are a number of old but useful tutorials on how to use PIEslicer: http://docs.wz2100.net/utilities/notyet.html# Attachments
 
 - [page-24-fx.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/PIE_models/page-24-fx.png)
