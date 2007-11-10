@@ -1,8 +1,12 @@
 # Introduction
 
-Warzone 2100 is a real-time strategy game, developed by Pumpkin Studios ([Archived website](http://www.pivotalgames.com/pumpkin/)) and published by [Eidos-Interactive™](http://www.eidosinteractive.com/). Although comparable to [Earth2150™](http://en.wikipedia.org/wiki/Earth_2150) in many significant aspects, it does contain some that are unique. These include various radar technologies, a greater focus on artillery and counter-battery technologies, more frequent in-game cinematic updates as gameplay progress, as well as a different vehicle design method. It was released in 1999 for both PC and Playstation®.
+Warzone 2100 is a real-time strategy game, developed by Pumpkin Studios ([Archived website](http://www.pivotalgames.com/pumpkin/)) and published by [Eidos-Interactive™](http://www.eidosinteractive.com/). Although comparable to [WikiPedia:Earth_2150 Earth2150™] in many significant aspects, it does contain some that are unique. These include various radar technologies, a greater focus on artillery and counter-battery technologies, more frequent in-game cinematic updates as gameplay progress, as well as a different vehicle design method. It was released in 1999 for both PC and Playstation®.
 
 In late 2004 Warzone was released by its copyright holders, Eidos-Interactive™, to the public under the GNU General Public License (GPL), and the [Warzone 2100 Resurrection Project](http://wz2100.net/) was born.
+
+## Report a Bug
+Please read the page on [BugReporting](https://github.com/Warzone2100/old-trac-import/wiki/BugReporting).
+
 
 # Wiki Style Guide
 ## Creating new pages
@@ -22,7 +26,7 @@ Use it if you're unsure about some changes! If you have questions about an artic
  * If not, you need to [register](http://forums.wz2100.net/index.php?action=register) in our forum first.
 
 ## Where can I find a syntax overview?
- * For wiki editing please look into [Wikipedia's Editing Help](http://en.wikipedia.org/wiki/Help:Editing) page (this wiki uses the same syntax).
+ * For wiki editing please look into [WikiPedia:Help:Editing Wikipedia's Editing Help] page (this wiki uses the same syntax).
 
 ## I can't login into the wiki, wtf?
  * You need to accept and have cookies enabled for this wiki.
