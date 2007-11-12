@@ -1,4 +1,5 @@
-This side contains suggestons which want to improve the game handling, especially the user interface.
+This page contains suggestions which want to improve the game handling, especially the user interface.
+Pleas discuss these proposals at [discussion:Handling Proposals ](https://github.com/Warzone2100/old-trac-import/wiki/discussion:Handling_Proposals#).
 
 ## Vehicle upgrade feature
 
@@ -16,4 +17,4 @@ The benefits of this new upgrade feature:
  * Once you have developed a new body, traction or weapon, you can upgrade all attack vehicles using only a few clicks.
  * The rank of a vehicle will be transferred to the new design and not be given to a simultaneously produced cyborg by mistake.
 
-This idea comes from some other games, e.g. SSI's Panzer General, Peoples General, Sid Meyer's Civilization.
+This idea comes from some other games, e.g. SSI's Panzer General, Peoples General, Sid Meyer's Civilization
