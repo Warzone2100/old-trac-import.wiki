@@ -18,3 +18,7 @@ The benefits of this new upgrade feature:
  * The rank of a vehicle will be transferred to the new design and not be given to a simultaneously produced cyborg by mistake.
 
 This idea comes from some other games, e.g. SSI's Panzer General, Peoples General, Sid Meyer's Civilization
+
+## Zoom Range
+
+To gain better overview, the zoom range should be widened.
