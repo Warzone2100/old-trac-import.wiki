@@ -3,7 +3,7 @@ A **rebalance proposal** is a [suggestion ](https://github.com/Warzone2100/old-t
 
 ## Gain Experience
 
-In WZ, experience points are earned for every kill. Some changes of the experience system could be usefull.
+In WZ, experience points are earned with every kill. Some changes of the experience system could be usefull.
 
 ### Speed
 Experience should rise faster. Now it's nearly impossible to get elite ranks in a multiplayer game. In single player mode it's very hard too. In the beginning you can make many kills with the nomerous and weak adversaries. Later you have fewer and heavily armoured enemy units while the rank steps require much more kills.
@@ -15,3 +15,11 @@ The effect of the experience should be increased. Well experienced units should 
 
 ### Visibility
 You should be able to see the rank of your enemy units. So you are warned, when a group of enemy elite tanks appears at your base.
+
+### Damage instead of Kill
+To damage an enemy unit should resault in experience points also. In present WZ game only the kill decides. That means, if you attack an enemy hardpoint with a group of your tanks, only that tank which made the last hit gets the experience point. The other tanks end up with nothing, although having worked as hard as that one lucky tank.
+
+### Enemy only
+Now you can gain experience by killing your own buildings. For instance, you build a couple of walls and let them be destroyed by your own tanks. These tanks will get experience.
+
+Getting experience should be possible in regular enemy battles only.
