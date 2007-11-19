@@ -1,7 +1,7 @@
 A **rebalance proposal** is a [suggestion ](https://github.com/Warzone2100/old-trac-import/wiki/Proposals#) which leads to an improved game balance. Please discuss these proposals at Talk:Rebalance Proposals.
 
 
-## Gain Experience
+## Experience System
 
 In WZ, experience points are earned with every kill. Some changes of the experience system could be usefull.
 
