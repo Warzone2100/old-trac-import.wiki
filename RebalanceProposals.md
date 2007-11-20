@@ -26,5 +26,13 @@ That should change. The power-of-two based promotion system should be replaced b
 ### Effect
 The effect of the experience should be increased. Well experienced units should attack with doubled or tripled effectiveness and withstand an attack at least twice as long as unexperienced units do.
 
+### Fewer Experience Levels
+In present version of Warzone there are *nine* different experience levels. That's too confusing. Four levels should suffice.
+ * **Novice**
+ * **Experienced**: Attack and defence values should be incresed by 30%.
+ * **Veteran**: The increase should be 60%.
+ * **Elite** (should be very hard to achieve): Increase 120%.
+Other values should not be changed due to actual experience level. E.g. an increased speed normally doesn't make sense since the units often move in convoys. The only exception could be the range of sight. Here an increase of 10, 20, 30 percent may be conceivable.
+
 ### Visibility
 You should be able to see the rank of your enemy units. So you are warned, when a group of enemy elite tanks appears at your base.
