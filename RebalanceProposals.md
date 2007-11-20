@@ -8,10 +8,12 @@ In WZ, experience points are earned with every kill. Some changes of the experie
 ### Damage instead of Kill
 To damage an enemy unit should resault in experience points also. In present WZ game only the kill decides. That means, if you attack an enemy hardpoint with a group of your tanks, only that tank which made the last hit gets the experience point. The other tanks end up with nothing, although having worked as hard as that one lucky tank.
 
-### Quality Factor
+### Quality Factor (disputed)
 Killing a weak viper wheel truck needs not necessarily be rewarded whereas the destruction of a big single building like missile bastion should result in more than one experience point.
 
 The attack value (or the production cost) of the destroyed resp. damaged unit should determine the gained experience.
+
+*This idea is discussed controversial because it would be too hard to gain experience in early stages of the game when only cheep enemy units can be attacked.*
 
 ### Enemy only
 Now you can gain experience by killing your own buildings. For instance, you build a couple of walls and let them be destroyed by your own tanks. These tanks will get experience.
