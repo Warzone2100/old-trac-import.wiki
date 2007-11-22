@@ -1,3 +1,5 @@
+[stub]
+
 You can currently contribute PIE models by either using the PIEslicer tool (only available on Windows), or Blender using the Blender PIE plugin. It may still be possible to use 3DSMax with the 3DSMax plugin from the original source release. Let us know if you get this working.
 
 You can download PIEslicer here: http://www.angelfire.com/falcon/stratadrake/utils/
@@ -11,8 +13,6 @@ Blender plugin is located here: http://svn.gna.org/svn/warzone/trunk/tools/blend
 PIE version 5 supports floating point texture and vertex coordinates.
 Maximum number of vertices is 768 and maximum polygons supported is 512. There should be exactly 3 vertices per polygon (polygons can share vertices).
 
-[Category:Modding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Modding#)
-
-[stub]# Attachments
+[Category:Modding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Modding#)# Attachments
 
 - [page-24-fx.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/PIE_models/page-24-fx.png)
