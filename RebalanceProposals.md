@@ -38,3 +38,11 @@ Other values should not be changed due to actual experience level. E.g. an incre
 
 ### Visibility
 You should be able to see the rank of your enemy units. So you are warned, when a group of enemy elite tanks appears at your base.
+
+## Hide last produced Vehicle in Multiplayer Menu
+
+### Present Situation
+Now, every produced unit is displayed in multi player menu and therfore visible to everybody. That means, it's impossible to surprise the enemy with some VTOLs or a group of Cyborgs, as averybody knows what units I will use because they have been visible in advance.
+
+### Sugesstion
+Replace the symbol of the latest produced unit with one of the coloured flags.
