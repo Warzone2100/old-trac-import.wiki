@@ -42,3 +42,5 @@ More things to do:
  * Use C99 fixed size types only where necessary. Otherwise use usual C types.
 
 Make sure your patch does not add any new compiler warnings.
+
+[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
