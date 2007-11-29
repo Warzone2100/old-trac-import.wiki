@@ -22,3 +22,5 @@ This feature could be used in single player skirmishes to guarantee a save perio
 
 ### Sugesstion
 Every map should be devided in secure start zones for the players. These zones should be saparated by no-man's-land strips. After a predefined time period, the whole map should be accessable by all players.
+
+[Category:Proposals ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Proposals#)
