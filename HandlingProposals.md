@@ -26,3 +26,5 @@ Upgrades must not be for free. You have to pay the energy of the new design for 
 ## Zoom Range
 
 To gain better overview, the zoom range should be widened.
+
+[Category:Proposals ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Proposals#)
