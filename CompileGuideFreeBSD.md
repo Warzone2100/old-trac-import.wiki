@@ -31,3 +31,5 @@ export CPPFLAGS='-I/usr/local/include -I/usr/X11R6/include'
 gmake
 src/warzone2100
 </pre>
+
+[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
