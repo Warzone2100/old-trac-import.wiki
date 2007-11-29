@@ -23,3 +23,5 @@ Code Related Documentation, new and old
 [New Savegame Format ](https://github.com/Warzone2100/old-trac-import/wiki/Savegame_Format#)
 
 [Audit tasks ](https://github.com/Warzone2100/old-trac-import/wiki/Audit_tasks#)
+
+[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
