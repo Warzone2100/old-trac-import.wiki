@@ -20,3 +20,5 @@ Or it says the same but for -lGLU, this will work around the problem:
 <pre>
 LDFLAGS=-L/usr/X11R6/lib ./configure && make
 </pre>
+
+[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
