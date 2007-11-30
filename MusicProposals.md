@@ -1,4 +1,4 @@
-This page contains links to audio files, music tracks and themes, listed by artist (community alias).
+[proposal|with links to audio files, music tracks and themes, listed by artist (community alias)]
 
 **chojun**
 
@@ -21,5 +21,3 @@ Creative Commons Attribution-ShareAlike 2.5 License, Michael B. aka. “Tonal Di
  * http://michaelb.org/misc/tonaldiscrepancy-grindstone.ogg
  * http://michaelb.org/misc/tonaldiscrepancy-bufferzone.ogg
  * http://michaelb.org/music/music/warzone/tonaldiscrepancy-reconn.ogg
-
-[Category:Proposals ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Proposals#)
