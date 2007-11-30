@@ -1,5 +1,4 @@
-This page contains suggestions which want to improve the game handling, especially the user interface.
-Pleas discuss these proposals at [Talk:Handling Proposals ](https://github.com/Warzone2100/old-trac-import/wiki/Talk:Handling_Proposals#).
+[proposal|which want to improve the game handling, especially the user interface]
 
 ## Vehicle upgrade feature
 
