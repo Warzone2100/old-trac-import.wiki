@@ -1,4 +1,4 @@
-This page contains suggestions which could not be assinged to another proposal page in Warzone wiki. Please discuss these proposals at [Talk:Other Proposals ](https://github.com/Warzone2100/old-trac-import/wiki/Talk:Other_Proposals#).
+[proposal|which could not be assigned to another proposal page in Warzone Wiki]
 
 
 ## Multiplayer behind NAT
