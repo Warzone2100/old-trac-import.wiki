@@ -6,6 +6,8 @@
 #** MD3 support
 #** MD5 support
 #* Terrain renderer (proper redundancy elimination and effective chunking)
-#* FreeType Font support
 #* Shaders
+#* Maybe:
+#** Textrendering (FreeType, Pango, ...?)
+#** GUI (Cairo?)
 # Mod metadata (.wrf/.lev replacement)
