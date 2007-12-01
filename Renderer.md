@@ -4,17 +4,22 @@ We should change the renderer to draw from static arrays of data that are kept i
 
 The current problems with making terrain into VBOs:
  * Water tiles are drawn separately
+  * Keep that, render a 2nd pass.
  * Water edges are drawn separately
  * Fog of war is implemented by changing vertex colours
+  * Lightmaps?
  * Effects change vertex colours to dynamically light up terrain
+  * Lightmaps?
  * Water animation is implemented by incrementing one of the texture coordinates
   * Could perhaps be solved by modifying the texture matrix for the water-rendering pass.
  * Water shadows are implemented by changing vertex colours
+  * Not a problem, just save that in the water-VA.
  * Highlighting tiles is implemented by changing vertex colours. This can easily be fixed by using a lightmap texture which is blended on top of the terrain, where applicable. This also allows modders to easily change how highlighting looks.
  * Building structures on the map may flatten the terrain under them. We have to make sure such changes are synchronized with the VBO.
 
 The current problems with making structures into VBOs:
  * Defensive structures are 'fitted' to the terrain by manipulating the vertex coordinates. We have to make sure that if the terrain changes, the structure's vertex coordinates are recalculated.
+  * This **is** a problem...
 
 The current problems with making droids into VBOs:
  * EMP is implemented by manipulating the vertices (more...)
