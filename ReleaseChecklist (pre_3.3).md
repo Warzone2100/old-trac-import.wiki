@@ -45,5 +45,10 @@ Make sure to create a new tag for this release in the Subversion repository.
 # Create a source tarball
 # Create an AutoPackage / MojoSetup
 # Create an NSIS installer and updater
+Installer is easiest created using the __BUILD_SCRIPT (adapt __BUILD_CONFIG before)
+For the updater you need to create the necessary patchfiles with GenPat
+This works as follows:
+GenPat /some/where/old_version /some/where/else/new_version file.vpatch
+
 # Announce the release
 In the forums and in the dev mailinglist. And on http://linuxgames.com, http://linux-gamers.net and [freshmeat](http://freshmeat.net/projects/warzone2100/), [ModDB](http://games.moddb.com/275/warzone-2100/), [softonic](http://warzone-2100.en.softonic.com/), [gamershell](http://www.gamershell.com/news/), [GameDev.net forums](http://www.gamedev.net/community/forums/forum.asp?forum_id=6)
