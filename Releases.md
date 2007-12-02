@@ -64,6 +64,16 @@ Version 2.0.3 fixed a lot of bugs and also came with a bunch of new features. Fo
 
 It means that this is close to what the final release will be, but we want our users to test and give comments before releasing a final version, so we can fix critical bugs.
 
+## Version 2.0.8 RC1
+**- Released: 22 October 2007 -**
+Version 2.0.8 RC1 was primarily released to iron out some bugs before releasing 2.0.8. A full list of changes can be read in our [ChangeLog](http://svn.gna.org/svn/warzone/tags/2.0.8/ChangeLog).
+
+ * [Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8_rc1.exe) (~24.4 MiB, Created with [NSIS](http://nsis.sourceforge.net/))
+ * [Windows Updater](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8_rc1.update.exe) (~2.2 MiB, Created with [NSIS](http://nsis.sourceforge.net/))
+ * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8_rc1.mojo) (~22.5 MiB, Created with [MojoSetup](http://icculus.org/mojosetup/))
+ * [Debian Package](http://download.gna.org/warzone/releases/2.0/warzone2100_2.0.8-rc1-0_i386.deb) (~18.3 MiB, for Debian 4.0 "Etch")
+ * [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8-rc1.dmg) (~21.5 MiB, for 10.4 "Tiger")
+ * [Source Code](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8_rc1.tar.bz2) (~18.6 MiB, tar.bz2) 
 
 ## Version 2.0.5 RC1
 **- Released: 7 December 2006 -**
