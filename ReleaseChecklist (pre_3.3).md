@@ -43,6 +43,8 @@ Copy the newly created changelog section over to trunk's Debian changelog. Make 
 Make sure to create a new tag for this release in the Subversion repository.
 
 # Create a source tarball
+Don't forget to run ./autogen.sh
+
 # Create an AutoPackage / MojoSetup
 # Create an NSIS installer and updater
 Installer is easiest created using the __BUILD_SCRIPT (adapt __BUILD_CONFIG before)
