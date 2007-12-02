@@ -7,8 +7,6 @@ The current problems with making terrain into VBOs:
  * Fog of war is implemented by changing vertex colours. A soft exploration effect is achieved by slowly changing the colours to non-black.
   * Lightmaps?
  * Effects change vertex colours to dynamically light up terrain. This can be solved by lightmaps, but we would need a series of them to get the same dynamically changing effect.
- * Water animation is implemented by incrementing one of the texture coordinates
-  * Could perhaps be solved by modifying the texture matrix for the water-rendering pass.
  * Highlighting tiles is implemented by changing vertex colours. This can easily be fixed by using a lightmap texture which is blended on top of the terrain, where applicable. This also allows modders to easily change how highlighting looks.
  * Building structures on the map may flatten the terrain under them. We have to make sure such changes are synchronized with the VBO.
 
