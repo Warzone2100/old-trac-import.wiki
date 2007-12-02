@@ -18,4 +18,9 @@ The current problems with making droids into VBOs:
  * EMP is implemented by manipulating the vertices (more...)
  * (more...)
 
+Common problems for droids and structures:
+ * Team colours implemented using texture coordinates
+ * Animation implemented using texture coordinates
+ * Models made out of primitives other than triangles
+
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
