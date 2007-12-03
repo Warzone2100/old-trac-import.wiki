@@ -20,7 +20,7 @@ Then secondly in the version table modify the "FileVersion" and "ProductVersion"
 ## debian/changelog
 You will need to add a new entry to the changelog (at the top of the file). This probably is the easiest to do by using the "dch" command line tool; use it like this:
  dch -v <version>-<revision>
-Make sure *not* to use underscores ('_'), use a mark/minus ('-') instead.
+Make sure *not* to use underscores ('_') for suffixes like '_p1' or '_rc1', use a tilde ('~') instead.
 
 In almost all cases you would want the <revision> to be 0 (zero) as this represents the package revision. Which in Debian starts at zero for packages released by upstream itself.
 
