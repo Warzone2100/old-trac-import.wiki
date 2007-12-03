@@ -37,7 +37,7 @@ Modify the PACKAGE_STRING macro to "Warzone 2100 <version>", the PACKAGE_VERSION
 Copy the newly created ChangeLog entry over to the trunk's ChangeLog (other branches don't matter, but trunk does). (svn merge helps)
 
 ## Update trunk debian/changelog
-Copy the newly created changelog section over to trunk's Debian changelog. Make sure to keep the correct order of versions though (i.e. the "highest" version number needs to be on top).
+Copy the newly created changelog section over to trunk's Debian changelog. Make sure to keep the correct order of versions though (i.e. the "highest" version number needs to be on top). (svn merge helps)
 
 # Tag the release in SVN
 Make sure to create a new tag for this release in the Subversion repository.
