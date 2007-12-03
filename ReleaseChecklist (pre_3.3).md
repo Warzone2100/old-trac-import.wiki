@@ -34,7 +34,7 @@ Modify the PACKAGE_STRING macro to "Warzone 2100 <version>", the PACKAGE_VERSION
 
 # Update trunk change logs
 ## Update trunk ChangeLog
-Copy the newly created ChangeLog entry over to the trunk's ChangeLog (other branches don't matter, but trunk does).
+Copy the newly created ChangeLog entry over to the trunk's ChangeLog (other branches don't matter, but trunk does). (svn merge helps)
 
 ## Update trunk debian/changelog
 Copy the newly created changelog section over to trunk's Debian changelog. Make sure to keep the correct order of versions though (i.e. the "highest" version number needs to be on top).
