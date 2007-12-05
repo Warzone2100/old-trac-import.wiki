@@ -15,3 +15,5 @@ However, using [http://sourceforge.net/forum/forum.php?forum_id=465578](http://s
 <nowiki># `dpkg -i libglc-*` (if the above fails due to a libc6 version dependency error, and libc6 is at least 2.7-x, run `dpkg --force-depends-version -i libglc-*`)</nowiki>
 
 Now you should be able to build Warzone.
+
+[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
