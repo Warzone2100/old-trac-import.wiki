@@ -44,5 +44,5 @@ You should be able to see the rank of your enemy units. So you are warned, when 
 ### Present Situation
 Now, every produced unit is displayed in multi player menu and therfore visible to everybody. That means, it's impossible to surprise the enemy with some VTOLs or a group of Cyborgs, as averybody knows what units I will use because they have been visible in advance.
 
-### Sugesstion
+### Suggestion
 Replace the symbol of the latest produced unit with one of the coloured flags.
