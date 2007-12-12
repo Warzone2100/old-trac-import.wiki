@@ -15,12 +15,12 @@ Possible solutions:
  * The Lobby server operates as a switchboard
  * NAT traversal, for example using UDP hole punching
 
-## Save Period
+## Safe Period
 
 ### Present Situation
 In regular WZ missions, you often can't access the whole map at the beginning. Later on, when you have accomplished a specific goal, the reminding map area becomes visible and accessible.
 
-This feature could be used in single player skirmishes to guarantee a save period.
+This feature could be used in single player skirmishes to guarantee a safe period.
 
 ### Suggestions
 Every map should be divided in secure start zones for the players. These zones should be separated by no-man's-land strips. After a predefined time period, the whole map should be accessible by all players.
