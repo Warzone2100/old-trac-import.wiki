@@ -11,7 +11,9 @@ Users behind a NAT can join a WZ game but never host one, because they can't acc
 
 Of course, that's not a special Warzone related problem, several other games cannot fully communicate through NATs too, but we should not give up the hope that WZ would make this possible some day.
 
-Maybe, that could work, if the Lobby server would operate as a switchboard...
+Possible solutions:
+ * The Lobby server operates as a switchboard
+ * NAT traversal, for example using UDP hole punching
 
 ## Save Period
 
