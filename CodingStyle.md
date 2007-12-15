@@ -43,4 +43,38 @@ More things to do:
 
 Make sure your patch does not add any new compiler warnings.
 
+## GNU Indent
+
+For gnu indent, you can use the following switches:
+
+<code>
+  indent --dont-break-procedure-type --no-space-after-function-call-names --use-tabs --tab-size4 -i4 --brace-indent0 --line-length120 <files>
+</code>
+
+## Artistic Style
+
+For astyle, save the following as "astyle":
+
+<code>
+  suffix=none
+  indent=tab
+  brackets=break
+  indent-switches
+  pad=oper
+  unpad=paren
+  min-conditional-indent=0
+  mode=c
+  indent-preprocessor
+  one-line=keep-statements
+  max-instatement-indent=8
+  one-line=keep-statements
+</code>
+
+and call astyle like:
+
+<code>
+  astyle --options=astyle <files>
+</code>
+
+
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
