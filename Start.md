@@ -1,14 +1,10 @@
 # Introduction
 
-Warzone 2100 is a real-time strategy game, developed by Pumpkin Studios ([Archived website](http://www.pivotalgames.com/pumpkin/)) and published by [Eidos-Interactive™](http://www.eidosinteractive.com/). Although comparable to [WikiPedia:Earth_2150 Earth2150™] in many significant aspects, it does contain some that are unique. These include various radar technologies, a greater focus on artillery and counter-battery technologies, more frequent in-game cinematic updates as gameplay progress, as well as a different vehicle design method. It was released in 1999 for both PC and Playstation®.
+This is the Wiki for the Warzone 2100 Resurrection Project. If some information you need is not in here, try to search the forums or the mailing list. Please consider adding the results of your search to the wiki, as other people will find them useful too.
 
-In late 2004 Warzone was released by its copyright holders, Eidos-Interactive™, to the public under the GNU General Public License (GPL), and the [Warzone 2100 Resurrection Project](http://wz2100.net/) was born.
-
-# Useful Pages
- *[Report A Bug](https://github.com/Warzone2100/old-trac-import/wiki/BugReporting#)
- *WikiStyleGuide
- *[Command Line Options](https://github.com/Warzone2100/old-trac-import/wiki/Command_Line_Options#)
-
+ * [Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Manual#) - Information on running and playing Warzone
+ * [Resources ](https://github.com/Warzone2100/old-trac-import/wiki/Resources#) - Maps, Mods and Tools
+ * [Development ](https://github.com/Warzone2100/old-trac-import/wiki/Development#) - Improving Warzone
 
 # Short Wiki FAQ
 ## How can i add/edit pages on this wiki?
@@ -17,7 +13,7 @@ In late 2004 Warzone was released by its copyright holders, Eidos-Interactive™
  * If not, you need to [register](http://forums.wz2100.net/index.php?action=register) in our forum first.
 
 ## Where can I find a syntax overview?
- * For wiki editing please look into [WikiPedia:Help:Editing Wikipedia's Editing Help] page (this wiki uses the same syntax).
+ * For wiki editing please look into [Wikipedia's Editing Help](http://en.wikipedia.org/wiki/Help:Editing) page (this wiki uses the same syntax).
 
 ## I can't login into the wiki, wtf?
  * You need to accept and have cookies enabled for this wiki.
