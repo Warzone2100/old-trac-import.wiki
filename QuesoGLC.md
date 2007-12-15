@@ -28,5 +28,6 @@ This worked fine for me, but some people might run into dependency problems. con
  * ./configure
  * make
  * sudo checkinstall make install
+ * ldconfig
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
