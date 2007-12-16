@@ -10,4 +10,4 @@ All projectiles in Warzone are 'real' projectiles with bounding box,though the c
 
  * trunk: All projectiles use bounding box to test collision and the hit DICE only affects the missed vector x,y length and whether to use target-prediction when firing projectile.Also extended the lifespan of projectiles a bit,so the projectiles can travel a bit further if it misses its target.
 
-[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
+[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#) [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
