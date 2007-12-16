@@ -6,3 +6,5 @@ Mods can change *a lot* of the game. A short list:
  * Buildings
 
 Mods can be activated using the [Command Line Options ](https://github.com/Warzone2100/old-trac-import/wiki/Command_Line_Options#)
+
+[Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
