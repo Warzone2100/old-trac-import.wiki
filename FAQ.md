@@ -77,3 +77,5 @@ A patch will only contain the files that are explicitly added to the SVN reposit
 ## You should port Warzone to language XYZ (or 3D engine ABC)!!11
 
 You should realize that Warzone is a huge code base, and porting to some other language or engine will be a enormous job. We wish to improve the existing code and engine piecemeal, since we believe that is the only realistic way of going about it. We hear requests to port the game to some other language or engine very often, and it can quickly get tiring.
+
+[Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
