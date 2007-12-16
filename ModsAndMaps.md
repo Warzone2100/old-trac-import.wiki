@@ -1,4 +1,4 @@
-You can download maps to play online. They need to be placed in the appropriate directory.
+You can download maps to play online. Normally you get two files: a .wz-file and an .addon.lev. Put them into ~/.warzone2100/maps and you should be able to select them from within Warzone.
 
 Mods can change *a lot* of the game. A short list:
  * Graphics (Textures)
