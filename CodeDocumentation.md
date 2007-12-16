@@ -9,6 +9,6 @@ Code Related Documentation, new and old
  * [Memory management ](https://github.com/Warzone2100/old-trac-import/wiki/Memory_management#)
  * [Visibility ](https://github.com/Warzone2100/old-trac-import/wiki/Visibility#)
  * [Renderer ](https://github.com/Warzone2100/old-trac-import/wiki/Renderer#)
- * [Fun Quotes ](https://github.com/Warzone2100/old-trac-import/wiki/Fun_Quotes#)
+ * [Fun quotes ](https://github.com/Warzone2100/old-trac-import/wiki/Fun_quotes#)
 
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
