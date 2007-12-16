@@ -54,6 +54,8 @@ The target could look like
  --datadir DIR   Set default datadir to DIR
  --mod MOD       Enable global mod MOD
  --mod_ca MOD    Enable campaign only mod MOD
- --mod_mp MOD    Enable multiplay only mod MOD# Attachments
+ --mod_mp MOD    Enable multiplay only mod MOD
+
+[Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)# Attachments
 
 - [Help.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/CommandLineOptions/Help.jpg)
