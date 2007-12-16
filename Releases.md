@@ -111,3 +111,5 @@ For details read the [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.4_r
 
 Development snapshots are usually more up to date than the official release and may contain new features or bugfixes. But they may also be unstable and contain more bugs than the release.
 Snapshots will usually work with data of lower revision.
+
+[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
