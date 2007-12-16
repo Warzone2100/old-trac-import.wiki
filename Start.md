@@ -1,8 +1,8 @@
 This is the Wiki for the Warzone 2100 Resurrection Project. If some information you need is not in here, try to search the forums or the mailing list. Please consider adding the results of your search to the wiki, as other people will find them useful too.
 
  * [Manual ](https://github.com/Warzone2100/old-trac-import/wiki/:Category:Manual#) - Information on running and playing Warzone
- * [Resources ](https://github.com/Warzone2100/old-trac-import/wiki/Resources#) - Maps, Mods and Tools
- * [Development ](https://github.com/Warzone2100/old-trac-import/wiki/Development#) - Improving Warzone
+ * [Resources ](https://github.com/Warzone2100/old-trac-import/wiki/:Category:Resources#) - Maps, Mods and Tools
+ * [Development ](https://github.com/Warzone2100/old-trac-import/wiki/:Category:Development#) - Improving Warzone
 
 # Short Wiki FAQ
 ## How can i add/edit pages on this wiki?
