@@ -4,21 +4,10 @@ All development activity goes through our [Gna! project page](https://gna.org/pr
 
 The source code can be built in several ways. You can use the standard GNU Compiler toolchain with ”./autogen.sh && ./configure && make” (you can skip the ./autogen.sh part if you download a snapshot or release tarball). You can also use static makefiles with “make -f Makefile.raw”. Finally there are build projects for MSVC, Code::Blocks and Xcode.
 
-[Coding Style ](https://github.com/Warzone2100/old-trac-import/wiki/Coding_Style#)
-
-[Windows Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/Windows_Compile_Guide#)
-
-[Linux Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/Linux_Compile_Guide#)
-
-[FreeBSD Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/FreeBSD_Compile_Guide#)
-
-[The ".wz" files ](https://github.com/Warzone2100/old-trac-import/wiki/.WZ_Files#)
-
-[Code Documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Code_Documentation#)
-
-[Renderer ](https://github.com/Warzone2100/old-trac-import/wiki/Renderer#)
-
-[Fun quotes ](https://github.com/Warzone2100/old-trac-import/wiki/Fun_quotes#)
+ * [Coding Style ](https://github.com/Warzone2100/old-trac-import/wiki/Coding_Style#)
+ * [Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/Compile_Guide#)
+ * [The ".wz" files ](https://github.com/Warzone2100/old-trac-import/wiki/.WZ_Files#)
+ * [Code Documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Code_Documentation#)
 
 # Directory structure
 The source is structure as follows:
