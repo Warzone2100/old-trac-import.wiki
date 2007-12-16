@@ -43,10 +43,11 @@ The target could look like
  --shadows/noshadows        Toggle shadows
  --sound/nosound            Toggle sound
 
- ## Debugging
+## Debugging
 
  --cheat            Run in cheat mode
- --debug FLAGS      Show debug for FLAGS (Valid flags are: "all", "main", "sound", "video", "wz", "3d", "texture", "net", "memory", "error", "script")
+ --debug FLAGS      Show debug for FLAGS (Valid flags are: "all", "main", "sound", 
+                    "video", "wz", "3d", "texture", "net", "memory", "error", "script")
  --debugfile FILE   Log debug output in FILE
 
 ## Data
