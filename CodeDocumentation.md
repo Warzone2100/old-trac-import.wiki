@@ -11,4 +11,4 @@ Code Related Documentation, new and old
  * [Renderer ](https://github.com/Warzone2100/old-trac-import/wiki/Renderer#)
  * [Fun quotes ](https://github.com/Warzone2100/old-trac-import/wiki/Fun_quotes#)
 
-[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
+[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#) [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
