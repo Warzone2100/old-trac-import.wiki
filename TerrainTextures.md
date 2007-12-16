@@ -22,4 +22,4 @@ To add to the difficulty, the tile must be rotationally seamless without the abo
 ![Tile-border.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Tile-border.png/Tile-border.png) ->
 ![Tile-whole.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Tile-whole.png/Tile-whole.png)
 
-[Category:Mapping ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Mapping#)
+[Category:Mapping ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Mapping#) [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
