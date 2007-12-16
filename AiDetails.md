@@ -26,3 +26,5 @@ Secondary States is a Uint32 flag to store the secondary state of a droid/factor
 The commander and firesupport AI is fairly simple and straightforward,basically all units linked to a the commander/sensor unit will follow the commander/sensor,and combat-units will use commander/sensor unit's ActionTarget,rather than acquiring their own targets.Non-combat ones like repair unit will still acquire their own targets,since commander/sensor unit's target is usually hostile and invalid for them.
 
 There are traces of plans to add advanced 'brain AI' to command turret in source,unfortunately it seems pumpkin didnt have the time to finish it.
+
+[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#) [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
