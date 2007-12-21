@@ -4,15 +4,19 @@ We should change the renderer to draw from static arrays of data that are kept i
 
 The current problems with making terrain into VBOs:
  * Water tiles and water edges are both drawn in separate passes, and putting them in their own arrays the size of the map would waste a ton of memory. And do we want to draw empty indices of the water and water edge arrays over the entire visible view?
+  * We can put all overlay elements into a second set of arrays. Eventually we will want to combine basic terrain and visual elements on those tiles during runtime rather than have a very large set of combined tiles. The current method of doing water animation by texture matrix manipulation would have to be changed in this case, though.
  * Fog of war is implemented by changing vertex colours. A soft exploration effect is achieved by slowly changing the colours to non-black.
-  * Lightmaps?
- * Effects change vertex colours to dynamically light up terrain. This can be solved by lightmaps, but we would need a series of them to get the same dynamically changing effect.
- * Highlighting tiles is implemented by changing vertex colours. This can easily be fixed by using a lightmap texture which is blended on top of the terrain, where applicable. This also allows modders to easily change how highlighting looks.
+  * We can draw non-textured tiles with alpha and black over the terrain once it has been drawn.
+ * Effects change vertex colours to dynamically light up terrain. 
+  * This can be solved by lightmaps, but we would need a series of them to get a dynamically changing effect.
+ * Highlighting tiles is implemented by changing vertex colours.
+  * This can easily be fixed by using a lightmap texture which is blended on top of the terrain, where applicable. This also allows modders to easily change how highlighting looks.
  * Building structures on the map may flatten the terrain under them. We have to make sure such changes are synchronized with the VBO.
+  * We can draw a special foundation object between the building base plate and the terrain on which it sits.
 
 The current problems with making structures into VBOs:
  * Defensive structures are 'fitted' to the terrain by manipulating the vertex coordinates. We have to make sure that if the terrain changes, the structure's vertex coordinates are recalculated.
-  * This **is** a problem...
+  * Again, we can draw a special foundation object between the building and the terrain, and stop manipulating the vertex coordinates.
 
 The current problems with making droids into VBOs:
  * EMP is implemented by manipulating the vertices (more...)
@@ -22,5 +26,6 @@ Common problems for droids and structures:
  * Team colours implemented using texture coordinates
  * Animation implemented using texture coordinates
  * Models made out of primitives other than triangles
+  * Can be tessellated.
 
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
