@@ -21,12 +21,12 @@ A quotient of the attack value (or the production cost *total power required*) o
 | 56/56 # 100% || 163/56 200%* || 258/56 = 200%*
 |-
 ! Light Canon Cobra Half-tracks (163)
-| 56/163 # 34% || 163/163 100% || 258/163 = 158%
+| 56/163 # 50%* || 163/163 100% || 258/163 = 158%
 |-
 ! Lancer Python Tracks (258)
-| 56/258 # 33%* || 163/258 63% || 258/258 = 100%
+| 56/258 # 50%* || 163/258 63% || 258/258 = 100%
 |}
-**The factor has a minimum of 33%, and a maximum of 200%*
+**The factor has a minimum of 50%, and a maximum of 200%*
 
 ### Enemy only
 Now you can gain experience by killing your own buildings. For instance, you build a couple of walls and let them be destroyed by your own tanks. These tanks will get experience.
