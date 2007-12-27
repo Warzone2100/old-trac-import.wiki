@@ -74,8 +74,24 @@ How to send it? You can send it to warzone-dev at gna org. This is a moderated (
 
 A patch will only contain the files that are explicitly added to the SVN repository. Means: Only changes to those files will be included, which (the files) are already on the server or you requested SVN explicitly to add them to the repository.
 
-## You should port Warzone to language XYZ (or 3D engine ABC)!!11
+## The Warzone developers suck!
+
+Oh my, you should be glad we are in fact working on the project. If you don't like the way we do it, feel free to take the source and do it yourself. Really, don't start bitching about it.
+
+### Windows is neglected!
+
+Yep, that's true, many of us don't like Windows. Feel free to use it and improve Windows support for Warzone yourself however.
+
+### The Warzone developers suck! Why don't you implement these features, use my cool stuff...
+
+We are very busy like the rest of you and like to spend our free time doing interesting things. The stuff you are suggesting might not be interesting at this moment, or it might be a feature which is not liked by all of us. There are enough things we all agree about, so we do that first.
+
+### You should port Warzone to language XYZ (or 3D engine ABC)!!11
 
 You should realize that Warzone is a huge code base, and porting to some other language or engine will be a enormous job. We wish to improve the existing code and engine piecemeal, since we believe that is the only realistic way of going about it. We hear requests to port the game to some other language or engine very often, and it can quickly get tiring.
+
+### You still suck!
+
+There is a different Warzone project at http://warzone2100.strategyplanet.gamespy.com/, maybe they suck less.
 
 [Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
