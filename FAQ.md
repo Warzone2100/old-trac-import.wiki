@@ -76,22 +76,6 @@ A patch will only contain the files that are explicitly added to the SVN reposit
 
 ## The Warzone developers suck!
 
-Oh my, you should be glad we are in fact working on the project. If you don't like the way we do it, feel free to take the source and do it yourself. Really, don't start bitching about it.
-
-### Windows is neglected!
-
-We currently have more developers that use Linux than those who use Windows. Most people playing the game use Windows however. We understand that this might be considered a little strange. However, those of us not using Windows are definitely not going to switch because of this! There are some complaints that we are not implementing Windows specific improvements, but we are not adding any Linux specific ones either. We believe in cross-platform software.
-
-### The Warzone developers suck! Why don't you implement these features, use my cool stuff...
-
-We are very busy like the rest of you and like to spend our free time doing interesting things. The stuff you are suggesting might not be interesting at this moment, or it might be a feature which is not liked by all of us. There are enough things we all agree about, so we do that first.
-
-### You should port Warzone to language XYZ (or 3D engine ABC)!!11
-
-You should realize that Warzone is a huge code base, and porting to some other language or engine will be a enormous job. We wish to improve the existing code and engine piecemeal, since we believe that is the only realistic way of going about it. We hear requests to port the game to some other language or engine very often, and it can quickly get tiring.
-
-### You still suck!
-
-There is a different Warzone project at http://warzone2100.strategyplanet.gamespy.com/, maybe they suck less.
+While some of us do not mind some negative criticism, others surely do. We could as well have spent our time on different things than developing Warzone. Keep that in mind please. Suggestions on how things could be done better are always welcome.
 
 [Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
