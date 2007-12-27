@@ -80,7 +80,7 @@ Oh my, you should be glad we are in fact working on the project. If you don't li
 
 ### Windows is neglected!
 
-Yep, that's true, many of us don't like Windows. Feel free to use it and improve Windows support for Warzone yourself however.
+We currently have more developers that use Linux than those who use Windows. Most people playing the game use Windows however. We understand that this might be considered a little strange. However, those of us not using Windows are definitely not going to switch because of this! There are some complaints that we are not implementing Windows specific improvements, but we are not adding any Linux specific ones either. We believe in cross-platform software.
 
 ### The Warzone developers suck! Why don't you implement these features, use my cool stuff...
 
