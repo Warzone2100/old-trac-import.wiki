@@ -8,13 +8,11 @@ In the lower layers of the network code, C structs are dumped as they are on the
 
 There are many things that need to be improved in the network code:
 
- * The TCP hub connections model is not very efficient, and means that if the host goes down, everyone else go down with it, too. Instead, everyone should connect to everyone else, and continue if the “hub” goes down (if we need a hub).
+ * The TCP hub connections model is not very efficient, and means that if the host goes down, everyone else go down with it, too. Instead, everyone should try to connect to everyone else, and continue with anoter hub if the old “hub” goes down.
 
  * The use of TCP instead of UDP makes the implementation a lot easier, but most games that use a peer-to-peer distributed decision making system also use UDP for the lower overhead and faster transmission times.
 
  * The checking code only checks and corrects data about droids, structures, power and scores. It does not check and correct other states like research, visibility, the map and templates.
-
- * The dumping of structs on the network must either be audited carefully (making sure structures are padded the same on all platforms, and that fixed size types are used), or we should put fields one by one instead.
 
  * There should be a way for players to reconnect if they are dropped during the game.
 
