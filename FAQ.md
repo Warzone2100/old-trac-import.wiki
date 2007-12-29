@@ -5,7 +5,10 @@ Several things could be wrong:
 # You are running with shadows turned on, and your computer can't handle it.
 #: Press alt+s in-game or start warzone with the '--noshadows' flag to turn off shadows.
 # OpenGL is running with software fall-back (if the main-menu is slow too).
-#: Get the latest and greatest driver for your video card. On Linux, you might have to install the non-free driver for your card.
+#:* I have an AMD or ATI video card and am using Warzone 2100 2.0.8 or 2.0.9
+#:: Upgrade to 2.0.10 (or newer)
+#:* Otherwise:
+#:: Get the latest and greatest driver for your video card. On Linux, you might have to install the non-free driver for your card.
 
 ## How do I change the screen resolution?
 
