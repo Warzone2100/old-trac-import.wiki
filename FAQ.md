@@ -1,14 +1,11 @@
 ## My Warzone is running very slowly, why? How can I fix it?
 
-Two things could be wrong:
+Several things could be wrong:
 
-1. You are running with shadows turned on, and your computer can't handle it.
-
-A: Press alt+s in-game or start warzone with the '--noshadows' flag to turn off shadows.
-
-2. OpenGL is running with software fall-back (if the main-menu is slow too).
-
-A: Get the latest and greatest driver for your video card. On Linux, you might have to install the non-free driver for your card.
+# You are running with shadows turned on, and your computer can't handle it.
+#: Press alt+s in-game or start warzone with the '--noshadows' flag to turn off shadows.
+# OpenGL is running with software fall-back (if the main-menu is slow too).
+#: Get the latest and greatest driver for your video card. On Linux, you might have to install the non-free driver for your card.
 
 ## How do I change the screen resolution?
 
