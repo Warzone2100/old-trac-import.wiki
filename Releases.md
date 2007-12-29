@@ -1,5 +1,28 @@
 # Releases
 
+## Version 2.0.9
+**- Released: 3rd December 2007 -**
+
+**Linux only** fix for sound related lockups. See the [ChangeLog](http://svn.gna.org/viewcvs/*checkout*/warzone/tags/2.0.9/ChangeLog) for details.
+
+ * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.9.mojo) (~16.2 MiB, Created with [MojoSetup](http://icculus.org/mojosetup/))
+ * [Source Code](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.9.tar.bz2) (~12.6 MiB, tar.bz2)
+
+
+## Version 2.0.8
+**- Released: 1st December 2007 -**
+
+2.0.8 is, like 2.0.7 was, a bugfix only release. There are no new features, just a bunch of old bugs fixed.
+A full list of changes can be found in the [ChangeLog](http://svn.gna.org/viewcvs/*checkout*/warzone/tags/2.0.8/ChangeLog).
+
+ * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8.mojo) (~16.2 MiB, Created with [MojoSetup](http://icculus.org/mojosetup/))
+ * [Debian Package](http://download.gna.org/warzone/releases/2.0/warzone2100_2.0.8-0_i386.deb) (~13.4 MiB, for Debian 4.0 "Etch")
+ * [Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8.exe) (~15.7 MiB, Created with [NSIS](http://nsis.sourceforge.net/))
+ * [Windows Updater from 2.0.7](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8.update-2.0.7.exe) (~6.8 MiB, Created with [NSIS](http://nsis.sourceforge.net/))
+ * [Windows Updater from 2.0.8_rc1](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8.update-2.0.8_rc1.exe) (~6.4 MiB, Created with [NSIS](http://nsis.sourceforge.net/))
+ * [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8.dmg) (~15.3 MiB, for 10.4 "Tiger")
+
+
 ## Version 2.0.7
 **- Released: 22 June 2007 -**
 
@@ -56,7 +79,6 @@ Version 2.0.3 fixed a lot of bugs and also came with a bunch of new features. Fo
  * [Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone-2.0.3.exe) ([NSIS](http://nsis.sourceforge.net/))
  * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone-2.0.3.package) ([Autopackage](http://autopackage.org/))
  * [Sourcecode](http://download.gna.org/warzone/releases/2.0/warzone-2.0.3.tar.bz2) (tar.bz2)
-
 
 # Release Candidates
 
