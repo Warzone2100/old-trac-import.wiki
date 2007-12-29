@@ -50,6 +50,8 @@ Make sure to create a new tag for this release in the Subversion repository.
 Don't forget to run ./autogen.sh
 
 # Create an AutoPackage / MojoSetup
+Do it on a Debian system, so the deps are correct!
+
 # Create an NSIS installer and updater
 Installer is easiest created using the __BUILD_SCRIPT (adapt __BUILD_CONFIG before)
 For the updater you need to create the necessary patchfiles with GenPat
