@@ -15,6 +15,22 @@ Blender plugin is located here: http://svn.gna.org/svn/warzone/trunk/tools/blend
 PIE version 5 supports floating point texture and vertex coordinates.
 Maximum number of vertices is 768 and maximum polygons supported is 512. There should be exactly 3 vertices per polygon (polygons can share vertices).
 
+## Textures
+
+You can add support for one of two kinds of dynamic content in your model: Animation or team colours. Both are specified the same way in the texture itself - by horizontally duplicating the image. For animation, each duplication represents one frame of animation. For team colours, there should be eight versions of the image in total, each in a player colour.
+
+Here is an example of animation frames (cyborg feet):
+
+![animation-example.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/animation-example.png/animation-example.png)
+
+Here is an example of team colours (cyborg upper bodies):
+
+![Teamcolour-example.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Teamcolour-example.png/Teamcolour-example.png)
+
+Team colours should always ben coloured in the colours and order shown below (and above):
+
+![Team-colours.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Team-colours.png/Team-colours.png)
+
 [Category:Modding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Modding#) [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)# Attachments
 
 - [page-24-fx.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/PIE_models/page-24-fx.png)
