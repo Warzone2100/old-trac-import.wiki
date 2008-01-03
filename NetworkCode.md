@@ -2,9 +2,7 @@ The network code in Warzone uses TCP to implement a peer-to-peer decision making
 
 Projectiles are not sent on the network. Instead, each player processes each game object and figures out on its own where it would fire and sends a projectile in that direction. Since they have the same code and, hopefully, the same data, they will fire at the same targets. The player who owns the object being targetted checks for hit and damage, and if damaged, sends an object update packet over the network to the other players.
 
-Warzone is designed to be very relaxed about getting things right on the first try, and does absolutely no data locking or permission queries before sending decisions to other hosts. Errors are expected and corrected during the checking phase. This is good for lag and ease of implementation. It is probably not so good for bandwidth, since the checking will not scale well.
-
-In the lower layers of the network code, C structs are dumped as they are on the network, with fields converted to little-endian first on big-endian hosts. If struct padding is different between two hosts, things will not work. The code needs to be audited for types that may change size between hosts, as well.
+Warzone is designed to be very relaxed about getting things right on the first try, and does absolutely no data locking or permission queries before sending decisions to other hosts. Errors are expected and corrected during the checking phase.
 
 There are many things that need to be improved in the network code:
 
