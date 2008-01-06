@@ -16,4 +16,12 @@ Notice how the scavengers have reused an old gas station as a workshop. Their co
 
 ## The Collective
 
+The Collective are dull gray.
+
+![Collective.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Collective.png/Collective.png)
+
 ## Nexus
+
+Nexus are black, stylish and no-nonsense.
+
+![Nexus.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Nexus.png/Nexus.png)
