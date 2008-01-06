@@ -14,6 +14,10 @@ Notice how the scavengers have reused an old gas station as a workshop. Their co
 
 ## Player
 
+The player's units and buildings are futuristic but also primarily created with a military "good enough and practical" mindset. Keep in mind that many textures need to be in team colours to keep apart units and buildings belonging to different players. The following colours should therefore be used with care:
+
+![Team-colours.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Team-colours.png/Team-colours.png)
+
 ## The Collective
 
 The Collective are dull gray.
