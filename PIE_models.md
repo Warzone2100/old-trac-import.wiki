@@ -15,6 +15,8 @@ Blender plugin is located here: http://svn.gna.org/svn/warzone/trunk/tools/blend
 PIE version 5 supports floating point texture and vertex coordinates.
 Maximum number of vertices is 768 and maximum polygons supported is 512. There should be exactly 3 vertices per polygon (polygons can share vertices).
 
+You can also take a look at a detailed explanation of the [PIE format ](https://github.com/Warzone2100/old-trac-import/wiki/PIE_format#).
+
 ## Textures
 
 You can add support for one of two kinds of dynamic content in your model: Animation or team colours. Both are specified the same way in the texture itself - by horizontally duplicating the image. For animation, each duplication represents one frame of animation. For team colours, there should be eight versions of the image in total, each in a player colour.
