@@ -25,7 +25,7 @@ This starts a list of vertex coordinates (points) that is *n* lines long. On eac
 
   POLYGONS n
 
-This starts a list of polygon faces. As above, each line should be indented with a tab. Each line contains the following information (flags) (points) (animation data) (texture coordinates). Let's go through them.
+This starts a list of polygon faces. As above, each line should be indented with a tab. Each line contains the following information (flags) (points) (texture animation) (texture coordinates). Let's go through them.
 
 Flags:
  * +200 means the polygon is textured. You will want to set this.
@@ -35,11 +35,11 @@ Points:
  * First add the number of points for this polygon. For all new models, this should be a triangle, so 3.
  * Then follows a list of indexes to the points list above.
 
-Animation data:
+Texture animation:
  * If the +4000 flag is set, provide the following sequence of information.
- * First add the number of animation or team colour frames. For team colour, it is always 8.
+ * First add the number of texture animation or team colour images provided. For team colour, it is always 8.
  * Second add a '1' for reasons unknown.
- * Third add the x and y size of the animation or team colour frame.
+ * Third add the x and y size of each texture animation or team colour image.
 
 Texture coordinates:
  * Give texture coordinates for each point. There are two texture coordinates for each point, hence this list should be twice as long as the number of points. The coordinate is given in a 0...255 range, for legacy reasons.
