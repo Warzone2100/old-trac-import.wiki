@@ -58,6 +58,9 @@
  *Copy the “OpenAL32.dll”, “SDL.dll” and “wrap_oal.dll” files to the folder containing the exe.
  *You may have to point Warzone to the correct data files by adding the --datadir commandline option
 
+# See also
+For compiling with MinGW, the [Windows Compile Guide (MinGW) ](https://github.com/Warzone2100/old-trac-import/wiki/Windows_Compile_Guide_(MinGW)#).
+
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)# Attachments
 
 - [windows10_environment_variable_setting_0.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/CompileGuideWindows/MSVC/windows10_environment_variable_setting_0.png)
