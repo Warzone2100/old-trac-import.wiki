@@ -52,3 +52,6 @@ You could now try to update to the latest version of warzone by right clicking o
 
 Sometimes you need to execute this command to make sure that the source tree is cleaned up properly before rebuilding/recompiling:
  mingw32-make -f Makefile.raw clean
+
+[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
+[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
