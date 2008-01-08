@@ -70,5 +70,5 @@ WikiPedia        http://en.wikipedia.org/wiki/
 #
 # Warzone specific [InterWiki](https://github.com/Warzone2100/old-trac-import/wiki/InterWiki) prefixes
 #
-WarzoneWiki      http://wiki.wz2100.net/                         # Warzone 2100 Wiki page
+WarzoneWiki      http://wiki.wz2100.net/                         # Warzone 2100 Wiki
 ```
