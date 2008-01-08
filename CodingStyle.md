@@ -67,7 +67,6 @@ For astyle, save the following as "astyle":
   indent-preprocessor
   one-line=keep-statements
   max-instatement-indent=8
-  one-line=keep-statements
 </code>
 
 and call astyle like:
