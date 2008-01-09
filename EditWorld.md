@@ -25,3 +25,5 @@ You can check out the source code for [EditWorld](https://github.com/Warzone2100
 [[TicketQuery(status=!closed&component=Tools: [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)&type=defect)]]
 ### Wishes
 [[TicketQuery(status=!closed&component=Tools: [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)&type=enhancement)]]
+### Outstanding Tasks
+[[TicketQuery(status=!closed&component=Tools: [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)&type=task)]]
