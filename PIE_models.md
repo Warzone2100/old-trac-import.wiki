@@ -33,6 +33,10 @@ Team colours should always ben coloured in the colours and order shown below (an
 
 ![Team-colours.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Team-colours.png/Team-colours.png)
 
+## Animation
+
+PIE files support animation. There are two kinds of animation - texture animation as described above, and model animation. The only model at the moment that uses model animation is the oil derrick. Model animation defines multiple meshes (levels, as defined in the PIE format) that may interact with each other. Exactly how texture animation and model animation work is specified in animation files with the extension ".ani", and these are interpreted with a flex and bison script. The .ani file describes changes to position, rotation and scale for each mesh for each defined key frame, although scale is not used. There is no support for joints or bones.
+
 [Category:Modding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Modding#) [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)# Attachments
 
 - [page-24-fx.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/PIE_models/page-24-fx.png)
