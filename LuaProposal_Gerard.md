@@ -19,6 +19,7 @@ Scripts will have to be enhanced to provide the following line of code to filter
     if droid.player != me then return end
 
 ### Init Events
+This event is called at the start of the game, to allow scripts to set up.
 
     initEvent(eventHandler)
 
