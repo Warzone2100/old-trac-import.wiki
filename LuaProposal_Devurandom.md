@@ -63,12 +63,57 @@ Implemented for example like this:
   end
 
 
-Additional proposal:
+### Alternative proposal
 
-  id = event.link(event, handler)
+  id = event.link(event, handler, condition)
+
+  function link(event, handler, condition)
+    id = find_free_id() -- Get a free id
+  
+    if isnumber event then
+      event += now -- Times are relative to 'now'
+    end
+  
+    event_table[id] = { event, handler, condition } -- Store it using the id as an index
+  
+    return id -- return the id, so it eventhandler can be unlinked
+  end
+
+
+The associated internal function would have to look like this (only necessary for time-based events, since the others are called immediately):
+
+  for id, blob in pairs(event_table) do
+    if isnumber blob[1] and blob[1] <= now then -- check whether 'event' is a time and lies in the past
+      if blob[3] == nil or blob[3]() then -- check whether 'condition' is true
+        nextTime = blob[2]()
+        if nextTime != nil then -- Reschedule if we got a new time
+          event_table[id] = { now + nextTime, handler, condition }
+        else
+          event_table[id] = nil -- Don't schedule it again if it returned nil
+        end
+      end
+    end
+  end
+
 
 Use the returned *id* to unlink events again:
 
+  event.unlink(id)
+
+Proposed implementation:
+
+  function unlink(id)
+    make_free_id(id) -- Put the id back into the pool
+  
+    event_table[id] = nil -- Remove it from the table
+  end
+
+
+Example:
+
+  id = event.link( 10,
+                   function() nexus.destroy() end,
+                   function() return now > 1000 end ) -- Destroy nexus after 1000 ticks
   event.unlink(id)
 
 ## Examples
