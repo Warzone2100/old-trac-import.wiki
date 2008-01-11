@@ -19,6 +19,7 @@ Callback-style events use an Event-userdata as index, I'll write it like this: *
 Under a given index in table, there is another, unordered table: *event_table[idx] = {}*. That is so you can assign more than one eventhandler to an event.
 For simplicities sake I will ignore this fact below!
 
+
 ## Internal functions
 
 A ticker function, which will do 2 things:
@@ -39,28 +40,39 @@ Alternatively to (2), you can of course immediately execute an event at the time
 Note: Currently (svn/trunk) droid deletion is delayed for one frame to prevent such situations.
 
 
-Actually, step (1) has to look a bit more complicated, so that the return-value of the function is used to reschedule it:
+Actually, step (1) has to look a bit more complicated, so that the return-value of the function is used to reschedule it (relative time):
 
   for (i = lastTick ; i < currentTick ; i++ )
-    event_table[ event_table[i]() ] = event_table[i]
+    event_table[ now + event_table[i]() ] = event_table[i]
 
 ## External functions
 
   event.link(event, handler)
 
-Links the handler to be executed when the specified event happens. (Remember: If *event* is a number, it specifies a time)
+Links the handler to be executed when the specified event happens. (Remember: If *event* is a number, it specifies a **relative time**, counted in ticks from *now*)
+
+
+Implemented for example like this:
+
+  function link(event, handler)
+    if isnumber event then
+      event_table[now + event] = handler
+    else
+      event_table[event] = handler
+    end
+  end
 
 
 ## Examples
 
 Assuming *now* contains the current time/tick.
 
-  event.link( now + 10, function() print "hello" end ) -- Will print "hello" 10 ticks from now, just once.
+  event.link( 10, function() print "hello" end ) -- Will print "hello" 10 ticks from now, just once.
 
-  event.link( now + 10, function()
-                          print "hello again"
-                          return now + 10
-                        end ) -- Will print "hello again" 10 ticks from now and continue doing that every 10 ticks
+  event.link( 10, function()
+                    print "hello again"
+                    return now + 10
+                  end ) -- Will print "hello again" 10 ticks from now and continue doing that every 10 ticks
 
   event.link( event.callback.droidkilled, function() print "ouch" end ) -- Will print "ouch" whenever a droid gets killed
 
@@ -83,10 +95,10 @@ A wrapper, which returns 2 values which shall be passed to event.link().
 1st value is the time of first execution, 2nd value is a function to repeatedly schedule the execution
 
   function every(time, handler) -- every 'time' ticks call 'handler'
-    return now+time, function() -- return 2 values, initial execution time + eventhandler
-                       handler() -- execute the eventhandler
-                       return now+time -- fire again in 'time' ticks
-                     end
+    return time, function() -- return 2 values, initial execution time + eventhandler
+                   handler() -- execute the eventhandler
+                   return time -- fire again in 'time' ticks
+                 end
   end
 
 
@@ -95,7 +107,7 @@ A wrapper, which returns 2 values which shall be passed to event.link().
 A very simple wrapper to schedule *handler* to execute in *time* ticks:
 
   function wait(time, handler)
-    return now+time, handler
+    return time, handler
 
 
 ## Convenience functions, Gerard-style
