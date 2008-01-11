@@ -5,6 +5,8 @@
 
 You should know how tables work in Lua and what userdata is.
 
+Knowing how SDL timers work is also helpful.
+
 
 ## Data structures
 
