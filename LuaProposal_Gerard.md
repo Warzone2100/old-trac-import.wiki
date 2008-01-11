@@ -1,6 +1,8 @@
 The goal of this proposal is to support as clearly and intuitively what warzone calls triggers and events (but which are in fact events and event handlers)
 There are different types of events and all will be described:
 
+<code>[langlist]</code>
+
 ### Boolean Events
 These events execute their event handler when the expression evaluates to true.
 Proposed syntax:
