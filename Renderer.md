@@ -12,7 +12,7 @@ The current problems with making terrain into VBOs:
  * Highlighting tiles is implemented by changing vertex colours.
   * This can easily be fixed by using a lightmap texture which is blended on top of the terrain, where applicable. This also allows modders to easily change how highlighting looks.
  * Building structures on the map may flatten the terrain under them. We have to make sure such changes are synchronized with the VBO.
-  * We can draw a special foundation object between the building base plate and the terrain on which it sits. It does not look as pretty, though.
+  * We can draw a special foundation object between the building base plate and the terrain on which it sits. [It does not look as pretty, though.](http://img.rootzilla.de/img/d1mX.png) Another alternative is to modify the models to be have far deeper bases, and just drive them through the terrain.
 
 The current problems with making structures into VBOs:
  * Defensive structures are 'fitted' to the terrain by manipulating the vertex coordinates. We have to make sure that if the terrain changes, the structure's vertex coordinates are recalculated.
