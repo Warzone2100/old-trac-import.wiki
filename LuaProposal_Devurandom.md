@@ -63,6 +63,14 @@ Implemented for example like this:
   end
 
 
+Additional proposal:
+
+  id = event.link(event, handler)
+
+Use the returned *id* to unlink events again:
+
+  event.unlink(id)
+
 ## Examples
 
 Assuming *now* contains the current time/tick.
