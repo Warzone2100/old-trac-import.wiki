@@ -1,0 +1,55 @@
+The goal of this proposal is to support as clearly and intuitively what warzone calls triggers and events (but which are in fact events and event handlers)
+There are different types of events and all will be described:
+
+### Boolean Events
+These events execute their event handler when the expression evaluates to true.
+Proposed syntax:
+
+    booleanEvent( eventHandler, "a > b", 1.0)
+
+This will cause the eventHandler to be executed when a > b. This will be first checked after one second, and the checks will repeat every second.
+
+### Callback Events
+These events happen when for example a droid is built. Proposed syntax:
+
+    callbackEvent( eventHandler, CALL_DROIDBUILT )
+
+Scripts will have to be enhanced to provide the following line of code to filter out events they are not interested in, as the trigger no longer does this:
+
+    if droid.player != me then return end
+
+### Init Events
+
+    initEvent(eventHandler)
+
+### Repeating Events
+
+    repeatingEvent(eventHandler, 1.0)
+
+### Delayed Events
+
+    delayedEvent(eventHandler, 1.0)
+
+## Special Topics
+### Repeating with variable period
+An event which repeats with a dynamic period can be implemented like:
+
+    function eventHandler()
+        ....
+        delayedEvent( eventHandler, time_to_wait)
+    end
+
+### The powerful booleanEvent
+
+The <code>booleanEvent</code> is actually quite powerful, as it allows a fourth parameter, <code>repeating</code>, which is by default set to true.
+This way an init event is equivalent to:
+
+    booleanEvent( eventHandler, "true", 0 , false)
+
+and a repeatingEvent:
+
+    booleanEvent( eventHandler, "true", 1.0 , true)
+
+and a delayedEvent:
+
+    booleanEvent( eventHandler, "true", 1.0 , false)
