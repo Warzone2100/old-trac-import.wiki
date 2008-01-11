@@ -65,7 +65,7 @@ Implemented for example like this:
 
 ### Alternative proposal
 
-  id = event.link(event, handler, condition)
+  id = event.link(event, handler, condition) -- parameters like above, except condition which can be a function to determine whether or not to exectute event
 
   function link(event, handler, condition)
     id = find_free_id() -- Get a free id
@@ -84,7 +84,7 @@ The associated internal function would have to look like this (only necessary fo
 
   for id, blob in pairs(event_table) do
     if isnumber blob[1] and blob[1] <= now then -- check whether 'event' is a time and lies in the past
-      if blob[3] == nil or blob[3]() then -- check whether 'condition' is true
+      if blob[3] == nil or blob[3]() then -- if there was no 'condition' given or it is true
         nextTime = blob[2]()
         if nextTime != nil then -- Reschedule if we got a new time
           event_table[id] = { now + nextTime, handler, condition }
@@ -113,6 +113,9 @@ Example:
                    function() nexus.destroy() end,
                    function() return now > 1000 end ) -- Destroy nexus after 1000 ticks
   event.unlink(id)
+
+
+NOTE: Further think about this: If we are given a conditional, but it is not yet true, we need to reschedule till it is!
 
 ## Examples
 
