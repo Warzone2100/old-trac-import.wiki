@@ -16,9 +16,8 @@ Timer like events index as a number into it, like this: *event_table[12]*. These
 
 Callback style events use an Event-userdata as index, I'll write it like this: *event_table[CALL_DROIDKILLED]*.
 
-Under a given index in table, there is another, unordered table: *event_table[idx] = {}*. That is so you can assign more than one event to an event.
+Under a given index in table, there is another, unordered table: *event_table[idx] = {}*. That is so you can assign more than one eventhandler to an event.
 For simplicities sake I will ignore this fact below!
-
 
 ## Internal functions
 
