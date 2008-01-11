@@ -38,6 +38,12 @@ Alternatively to (2), you can of course immediately execute an event at the time
 
 Note: Currently (svn/trunk) droid deletion is delayed for one frame to prevent such situations.
 
+
+Actually, step (1) has to look a bit more complicated, so that the return-value of the function is used to reschedule it:
+
+  for (i = lastTick ; i < currentTick ; i++ )
+    event_table[ event_table[i]() ] = event_table[i]
+
 ## External functions
 
   event.link(event, handler)
