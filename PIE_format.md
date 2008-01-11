@@ -9,8 +9,12 @@ The version used by Warzone 2100 1.x.
 PIE version 5 supports floating point texture and vertex coordinates.
 Maximum number of vertices is 768 and maximum polygons supported is 512.
 There should be exactly 3 vertices per polygon (polygons can share vertices).
-(Those are the currently only differences compared to PIE 4.)
 
+PIE 5 texture coords are supposed to be read from the bottom left of the texture
+(designed to be completely OpenGL compatible), whereas PIE 2 texture coords
+calculated from the top left of the texture.
+
+(Those are the currently only differences compared to PIE 4.)
 
 # Specification
 
