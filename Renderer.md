@@ -12,20 +12,18 @@ The current problems with making terrain into VBOs:
  * Highlighting tiles is implemented by changing vertex colours.
   * This can easily be fixed by using a lightmap texture which is blended on top of the terrain, where applicable. This also allows modders to easily change how highlighting looks.
  * Building structures on the map may flatten the terrain under them. We have to make sure such changes are synchronized with the VBO.
-  * We can draw a special foundation object between the building base plate and the terrain on which it sits.
+  * We can draw a special foundation object between the building base plate and the terrain on which it sits. It does not look as pretty, though.
 
 The current problems with making structures into VBOs:
  * Defensive structures are 'fitted' to the terrain by manipulating the vertex coordinates. We have to make sure that if the terrain changes, the structure's vertex coordinates are recalculated.
-  * Again, we can draw a special foundation object between the building and the terrain, and stop manipulating the vertex coordinates.
+  * Again, we can draw a special foundation object between the building and the terrain, and stop manipulating the vertex coordinates. However, foundations are not pretty.
+ * Texture animation and team colour are implemented by manipulating texture coordinates.
+ * Models are composed of triangle fans instead of triangles.
+  * We can solve this be tessellating the triangle fans.
 
 The current problems with making droids into VBOs:
- * EMP is implemented by manipulating the vertices (more...)
- * (more...)
-
-Common problems for droids and structures:
- * Team colours implemented using texture coordinates
- * Animation implemented using texture coordinates
- * Models made out of primitives other than triangles
-  * Can be tessellated.
+ * Texture animation and team colour are implemented by manipulating texture coordinates.
+ * Models are composed of triangle fans instead of triangles.
+  * As above,we can tessellate the fans.
 
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
