@@ -34,6 +34,10 @@ A ticker function, which will do 2 things:
     event_table[event]()
 
 
+Alternatively to (2), you can of course immediately execute an event at the time it happens. For example where delaying is not possible, eg. for "died" events, where the droid might already be deleted when we come to the eventhandling.
+
+Note: Currently (svn/trunk) droid deletion is delayed for one frame to prevent such situations.
+
 ## External functions
 
   event.link(event, handler)
