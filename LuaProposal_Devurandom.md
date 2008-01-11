@@ -100,8 +100,6 @@ Use the returned *id* to unlink events again:
 
   event.unlink(id)
 
-Proposed implementation:
-
   function unlink(id)
     make_free_id(id) -- Put the id back into the pool
   
