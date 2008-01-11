@@ -65,16 +65,16 @@ Implemented for example like this:
 
 ### Alternative proposal
 
-  id = event.link(event, handler, condition) -- parameters like above, except condition which can be a function to determine whether or not to exectute event
+  id = event.link(event, handler) -- parameters like above
 
-  function link(event, handler, condition)
+  function link(event, handler)
     id = find_free_id() -- Get a free id
   
     if isnumber event then
       event += now -- Times are relative to 'now'
     end
   
-    event_table[id] = { event, handler, condition } -- Store it using the id as an index
+    event_table[id] = { event, handler } -- Store it using the id as an index
   
     return id -- return the id, so it eventhandler can be unlinked
   end
@@ -84,13 +84,11 @@ The associated internal function would have to look like this (only necessary fo
 
   for id, blob in pairs(event_table) do
     if isnumber blob[1] and blob[1] <= now then -- check whether 'event' is a time and lies in the past
-      if blob[3] == nil or blob[3]() then -- if there was no 'condition' given or it is true
-        nextTime = blob[2]()
-        if nextTime != nil then -- Reschedule if we got a new time
-          event_table[id] = { now + nextTime, handler, condition }
-        else
-          event_table[id] = nil -- Don't schedule it again if it returned nil
-        end
+      nextTime = blob[2]()
+      if nextTime != nil then -- Reschedule if we got a new time
+        event_table[id] = { now + nextTime, handler, condition }
+      else
+        event_table[id] = nil -- Don't schedule it again if it returned nil
       end
     end
   end
@@ -109,13 +107,9 @@ Use the returned *id* to unlink events again:
 
 Example:
 
-  id = event.link( 10,
-                   function() nexus.destroy() end,
-                   function() return now > 1000 end ) -- Destroy nexus after 1000 ticks
+  -- Destroy nexus after 1000 ticks:
+  id = event.link( 10, function() if now > 1000 then nexus.destroy() end end )
   event.unlink(id)
-
-
-NOTE: Further think about this: If we are given a conditional, but it is not yet true, we need to reschedule till it is!
 
 ## Examples
 
