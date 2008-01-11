@@ -60,6 +60,8 @@ and a delayedEvent:
     booleanEvent( eventHandler, "true", 1.0 , false)
 
 ## Implementation
-Init, repeating and delayed events will be created as booleanEvents. A function <code>tick()</code> is called every frame. And when it is time, it will evaluate the expression and if is evalates to true, the eventHandler will be called. If the event was not repeating it will be removed from the list before calling the eventHandler.
+Init, repeating and delayed events will be created as booleanEvents. A function <code>tick()</code> is called every frame. 
+This function iterates over all events, and checks whether it is time to check.
+Then, it will evaluate the expression and if it evaluates to true, the eventHandler will be called. If the event was not repeating it will be removed from the list before calling the eventHandler.
 
-Callback triggers are invoked from <code>C</code>. There for each separate script, all functions registered for that event will be called with arguments. No distinction is made for what player and what group, as currently happens. The scripts will have to check for this themselves. It might also be an option to let the script set globally for what players it is interested in for events.
+Callback triggers are invoked from <code>C</code>. There for each separate script running, all functions registered for that event will be called with arguments specific to the event. No distinction is made for what player and what group, as currently happens. The scripts will have to check for this themselves.
