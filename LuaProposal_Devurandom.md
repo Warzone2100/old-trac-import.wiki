@@ -1,0 +1,113 @@
+# Events
+
+
+## Prerequisites
+
+You should know how tables work in Lua and what userdata is.
+
+
+## Data structures
+
+Only one needed: A big table, I'll call it *event_table*.
+
+Timer like events index as a number into it, like this: *event_table[12]*. These will be the events that need to be executeted at the 12th game-tick (absolute value).
+
+Callback style events use an Event-userdata as index, I'll write it like this: *event_table[CALL_DROIDKILLED]*.
+
+Under a given index in table, there is another, unordered table: *event_table[idx] = {}*. That is so you can assign more than one event to an event.
+For simplicities sake I will ignore this fact below!
+
+
+## Internal functions
+
+A ticker function, which will do 2 things:
+
+1. Iterate through the indexes from lastTick to currentTick and execute the eventhandler associated with the time *i*, if any.
+
+  for (i = lastTick ; i < currentTick ; i++ )
+    event_table[i]()
+
+2. Walk through the event stack (since the last frame), executing any associated eventhandler, if any:
+
+  while( event = event_stack.pop() )
+    event_table[event]()
+
+
+## External functions
+
+  event.link(event, handler)
+
+Links the handler to be executed when the specified event happens. (Remember: If *event* is a number, it specifies a time)
+
+
+## Examples
+
+Assuming *now* contains the current time/tick.
+
+  event.link( now + 10, function() print "hello" end ) -- Will print "hello" 10 ticks from now, just once.
+
+  event.link( now + 10, function()
+                          print "hello again"
+                          return now + 10
+                        end ) -- Will print "hello again" 10 ticks from now and continue doing that every 10 ticks
+
+  event.link( event.callback.droidkilled, function() print "ouch" end ) -- Will print "ouch" whenever a droid gets killed
+
+  event.link( event.callback.droidkilled, function(player)
+                                            if player == game.player.green then
+                                              print "dont hurt me"
+                                            end
+                                          end ) -- Will print "dont hurt me" whenever a droid of player "green" gets killed
+
+
+## Convenience functions, WZS style
+
+*handler* is always a function!
+
+
+  every(time, handler)
+
+A wrapper, which returns 2 values which shall be passed to event.link().
+1st value is the time of first execution, 2nd value is a function to repeatedly schedule the execution
+
+  function every(time, handler) -- every 'time' ticks call 'handler'
+    return now+time, function() -- return 2 values, initial execution time + eventhandler
+                       handler() -- execute the eventhandler
+                       return now+time -- fire again in 'time' ticks
+                     end
+  end
+
+
+  wait(time, handler)
+
+A very simple wrapper to schedule *handler* to execute in *time* ticks:
+
+  function wait(time, handler)
+    return now+time, handler
+
+
+## Convenience functions, Gerard-style
+
+*handler* is always a function!
+
+
+  repeatedEvent(time, handler)
+
+Will register handler to execute every *time* ticks.
+Could look like this:
+
+  function repeatedEvent(time, handler)
+    event.link( every( time, handler ) )
+
+
+  booleanEvent(condition, handler)
+
+Run *handler*, when *condition* evaluates to *not nil*. *condition* is a function!
+Could look like this:
+
+  function booleanEvent(condition, handler) 
+    event.link( every( 1, function()
+                            if condition() then
+                              handler()
+                            end
+                           end )
