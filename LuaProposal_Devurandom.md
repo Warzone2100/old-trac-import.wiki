@@ -12,9 +12,9 @@ Knowing how SDL timers work is also helpful.
 
 Only one needed: A big table, I'll call it *event_table*.
 
-Timer like events index as a number into it, like this: *event_table[12]*. These will be the events that need to be executeted at the 12th game-tick (absolute value).
+Timer-like events index with number ("timestamp") into it, like this: *event_table[12]*. These will be the events that need to be executed at the 12th game-tick (absolute value).
 
-Callback style events use an Event-userdata as index, I'll write it like this: *event_table[CALL_DROIDKILLED]*.
+Callback-style events use an Event-userdata as index, I'll write it like this: *event_table[CALL_DROIDKILLED]*.
 
 Under a given index in table, there is another, unordered table: *event_table[idx] = {}*. That is so you can assign more than one eventhandler to an event.
 For simplicities sake I will ignore this fact below!
