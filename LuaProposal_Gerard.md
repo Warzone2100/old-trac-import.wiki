@@ -3,11 +3,11 @@ There are different types of events and all will be described.
 
 ## Interface
 
-### Boolean Events
+### Conditional Events
 These events execute their event handler when the expression evaluates to true.
 Proposed syntax:
 
-    booleanEvent( eventHandler, "a > b", 1.0)
+    conditionalEvent( eventHandler, "a > b", 1.0)
 
 This will cause the eventHandler to be executed when a > b. This will be first checked after one second, and the checks will repeat every second.
 
@@ -44,23 +44,23 @@ An event which repeats with a dynamic period can be implemented like:
     end
 </code>
 
-### The powerful booleanEvent
+### The powerful conditionalEvent
 
-The <code>booleanEvent</code> is actually quite powerful, as it allows a fourth parameter, <code>repeating</code>, which is by default set to true.
+The <code>conditionalEvent</code> is actually quite powerful, as it allows a fourth parameter, <code>repeating</code>, which is by default set to true.
 This way an init event is equivalent to:
 
-    booleanEvent( eventHandler, "true", 0 , false)
+    conditionalEvent( eventHandler, "true", 0 , false)
 
 and a repeatingEvent:
 
-    booleanEvent( eventHandler, "true", 1.0 , true)
+    conditionalEvent( eventHandler, "true", 1.0 , true)
 
 and a delayedEvent:
 
-    booleanEvent( eventHandler, "true", 1.0 , false)
+    conditionalEvent( eventHandler, "true", 1.0 , false)
 
 ## Implementation
-Init, repeating and delayed events will be created as booleanEvents. A function <code>tick()</code> is called every frame. 
+Init, repeating and delayed events will be created as conditionalEvent. A function <code>tick()</code> is called every frame. 
 This function iterates over all events, and checks whether it is time to check.
 Then, it will evaluate the expression and if it evaluates to true, the eventHandler will be called. If the event was not repeating it will be removed from the list before calling the eventHandler.
 
