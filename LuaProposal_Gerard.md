@@ -35,10 +35,12 @@ This event is called at the start of the game, to allow scripts to set up.
 ### Repeating with variable period
 An event which repeats with a dynamic period can be implemented like:
 
+<code>[lua]
     function eventHandler()
         ....
         delayedEvent( eventHandler, time_to_wait)
     end
+</code>
 
 ### The powerful booleanEvent
 
