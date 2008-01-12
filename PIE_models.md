@@ -1,6 +1,6 @@
 [stub]
 
-When creating models, keep in mind that each tile is 128x128 units, and scale the model accordingly.
+When creating models, keep in mind that each tile is 128x128 units, and scale the model accordingly. All new models should only use triangle faces.
 
 You can currently contribute PIE models by either using the PIEslicer tool (only available on Windows), [PieToaster](http://svn.gna.org/svn/warzone/trunk/tools/pietoaster/), or Blender using the Blender PIE plugin. It may still be possible to use 3DSMax with the 3DSMax plugin from the original source release. Let us know if you get this working. (There also exists a pre-alpha version of a [3DS to PIE converter](http://svn.gna.org/svn/warzone/trunk/tools/conversion_tools/3ds2pie.c).)
 
