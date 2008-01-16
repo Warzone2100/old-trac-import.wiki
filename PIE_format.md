@@ -64,6 +64,8 @@ The exact purpose of each connector is hard-coded for each model type. TODO: Lis
 
 ## Description
 
+This describes the version which will be used in Warzone 2100 2.1.
+
 PIE version 5 supports floating point texture and vertex coordinates.
 Maximum number of vertices is 768 and maximum polygons supported is 512.
 There should be exactly 3 vertices per polygon (polygons can share vertices).
