@@ -80,44 +80,56 @@ It is generally incompatible to PIE 2.
 
 ## Specification (draft)
 
+### PIE
+
   PIE 5
 
 The first line specifies the version number (5) and MUST read like that.
 Tools MUST interprete it, since PIE formats may be incompatible.
 
+### TYPE
 
   TYPE 200
 
 This indicates the type (200) of the file. Currently serves no purpose, but may in future versions of this specification.
 
+### TEXTURE
 
   TEXTURE page-7-barbarians-arizona.png
 
 This sets the texture page for the model. The second gives you the filename of the texture page, which must end with ".png". The PIE file MUST contain exactly one TEXTURE line. The filename MUST only contain [a-zA-Z0-9._\-]. The file name SHOULD start with "page-NN-" for correct handling of dynamic texture replacement.
 
+### LEVELS
 
   LEVELS 1
 
 This gives the number of animation frames that are contained in this model.
 
+### LEVEL
 
   LEVEL 1
 
 This starts the model description for animation frame level 1. Repeat the below as necessary while incrementing the value above as needed.
 
+### POINTS
 
   POINTS n
 
 This starts a list of vertex coordinates (points) that is *n* lines long. *n* MUST be less than or equal to 768. This is followed by the list of points.
 
+### Point
+
   	-4.0 4.0 8.0
 
 Each point MUST be on a seperate line and MUST be indented with a tab. It MUST contain exactly 3 floating-point values in the order *x y z*. Y denotes "up".
 
+### POLYGONS
 
   POLYGONS n
 
 This starts a list of polygon faces. *n* MUST be less than or equal to 512. 
+
+### Polygon
 
   	200 3 3 2 1 0.82 0.78 0.186 0.78 0.199 0.82
 
@@ -127,23 +139,24 @@ It is made out of following sections:
 
   Flags Points [Texture Animation] Texture_coordinates
 
-### Flags
+#### Flags
  * +200 means the polygon is textured. Each entry in POLYGONS MUST have this flag.
  * +4000 means the polygon has a team colour or is animated. You MAY set this flag, but if you do, you MUST fill out the animation data block. Otherwise this block is empty.
  * Other flags shall be ignored.
 
-### Points
+#### Points
  * First number is the number of points for this polygon. Each entry in POLYGONS MUST have exactly 3 points.
  * Then follows a list of indexes to the points list.
 
-### Texture animation (OPTIONAL)
+#### Texture animation (OPTIONAL)
  * If the +4000 flag is set, provide the following sequence of information.
  * First add the number of texture animation or team colour images provided. For team colour, it is always 8.
  * Third add the x and y size of each texture animation or team colour image.
 
-### Texture coordinates
+#### Texture coordinates
  * Give texture coordinates for each point. There MUST be two texture coordinates for each point, hence this list should be twice as long as the number of points. Texture coordinates MUST be floating point numbers in the range 0.0 to 1.0.
 
+### CONNECTORS
 
   CONNECTORS n
 
