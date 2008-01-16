@@ -139,21 +139,21 @@ It is made out of following sections:
 
   Flags Points [Texture Animation] Texture_coordinates
 
-#### Flags
+##### Flags
  * +200 means the polygon is textured. Each entry in POLYGONS MUST have this flag.
  * +4000 means the polygon has a team colour or is animated. You MAY set this flag, but if you do, you MUST fill out the animation data block. Otherwise this block is empty.
  * Other flags shall be ignored.
 
-#### Points
+##### Points
  * First number is the number of points for this polygon. Each entry in POLYGONS MUST have exactly 3 points.
  * Then follows a list of indexes to the points list.
 
-#### Texture animation (OPTIONAL)
+##### Texture animation (OPTIONAL)
  * If the +4000 flag is set, provide the following sequence of information.
  * First add the number of texture animation or team colour images provided. For team colour, it is always 8.
  * Third add the x and y size of each texture animation or team colour image.
 
-#### Texture coordinates
+##### Texture coordinates
  * Give texture coordinates for each point. There MUST be two texture coordinates for each point, hence this list should be twice as long as the number of points. Texture coordinates MUST be floating point numbers in the range 0.0 to 1.0.
 
 ### CONNECTORS
