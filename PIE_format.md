@@ -3,7 +3,8 @@
 ## Description
 
 The PIE format is a custom model format created by Pumpkin.
-The version used by Warzone 2100 1.x.
+
+This specification of PIE2 describes the parts used in Warzone 2100 2.0.
 
 ## Specification (incomplete)
 
