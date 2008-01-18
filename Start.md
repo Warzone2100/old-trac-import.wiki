@@ -13,5 +13,5 @@ This is the Wiki for the Warzone 2100 Resurrection Project. If some information 
 ## Where can I find a syntax overview?
  * For wiki editing please look into [Wikipedia's Editing Help](http://en.wikipedia.org/wiki/Help:Editing) page (this wiki uses the same syntax).
 
-## I can't login into the wiki, wtf?
+## The login doesn't work!
  * You need to accept and have cookies enabled for this wiki.
