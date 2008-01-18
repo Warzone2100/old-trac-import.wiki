@@ -7,7 +7,9 @@ This is the Wiki for the Warzone 2100 Resurrection Project. If some information 
 # Short Wiki FAQ
 ## How can i add/edit pages on this wiki?
 
- * You need to have a [forums](http://forums.wz2100.net/) account. If you are logged in at our forums, you should be automatically logged in at this wiki as well. If not, try to enable cookies for wz2100.net. If you don't have an forums account yet, you are able to [create an account](http://forums.wz2100.net/index.php?action=register) at our forums.
+ * You need to have a [forums](http://forums.wz2100.net/) account. If you are logged in at our forums, you should be automatically logged in at this wiki as well. If not, try to enable cookies for wz2100.net. 
+ * If you don't have an forums account yet, you can [create an account](http://forums.wz2100.net/index.php?action=register) at our forums.
+
 ## Where can I find a syntax overview?
  * For wiki editing please look into [Wikipedia's Editing Help](http://en.wikipedia.org/wiki/Help:Editing) page (this wiki uses the same syntax).
 
