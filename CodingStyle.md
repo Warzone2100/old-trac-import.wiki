@@ -3,7 +3,7 @@ We are trying to follow the coding style that is predominant in the old Warzone 
 This means your code should look like this (note spaces, braces and line endings):
 
 <code>
-  void functionName(const char *variableName, int *anotherVar, STRUCTURE * psStruct)
+  void functionName(const char *variableName, int *anotherVar, STRUCTURE *psStruct)
   {
       if (variableName == NULL)
       {
@@ -11,7 +11,7 @@ This means your code should look like this (note spaces, braces and line endings
       }
       else
       {
-          *anotherVar = 1 + 2 * (atoi(variable) / 2);
+          *anotherVar = 1 + 2 * (atoi(variableName) / 2);
       }
   }
 </code>
@@ -19,7 +19,7 @@ This means your code should look like this (note spaces, braces and line endings
 Indentation for scope should use tabs, while indentation for lining up wrapped lines should use tabs to align with the start of previous line, then spaces. This way the code will look readable with any tab size. For example, when a line with a two-line printf begins, use tab to indent it, then use tab then spaces to indent the following line, like this (\t for tabs):
 
 <code>
-  \t\tprintf("some text on this line that got long,"
+  \t\tprintf("some text on this line that got long, "
   \t\t       "some more text on the next line");
 </code>
 
@@ -33,7 +33,7 @@ We follow the C89 standard since we want the code to be compilable with C++ comp
 
 More things to do:
 
- * avoid reserved C++ keywords (try, catch, throw, template, class, etc.).
+ * Avoid reserved C++ keywords (try, catch, throw, template, class, etc.).
  * Put variables at the beginning of declarations.
  * Comment always why you do something if this is not obvious.
  * Comment how you do it if it may be difficult to follow.
