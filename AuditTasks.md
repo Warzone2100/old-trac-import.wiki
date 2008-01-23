@@ -16,7 +16,6 @@ Bugs that have been confirmed and need to be FIXED for 2.1:
 
  * https://gna.org/bugs/?10838 Camera drop down on level start is broken
  * https://gna.org/bugs/?9842 tank traps produce strange graphics glitch
- * https://gna.org/bugs/?10172 Fast play tutorial does not work
  * https://gna.org/bugs/?9252 Multiple droid turrents look bad in some cases (if no fix is forthcoming, we will just disable them for the release)
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
