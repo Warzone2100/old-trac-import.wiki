@@ -6,6 +6,11 @@ Bugs that need to be CONFIRMED for 2.1:
  * https://gna.org/bugs/?9860 Vtol circles landing pad infinitely
  * https://gna.org/bugs/?10125 Gamma - Mission 3: No Nexus Transport
  * https://gna.org/bugs/?10204 Graphic glitch with landing lights
+ * https://gna.org/bugs/?10606 AL_INVALID_NAME when Warzone loses focus
+ * https://gna.org/bugs/?10610 Heliports "H" not shown at a distance
+ * https://gna.org/bugs/?10611 The mission don't end - too many units at LZ
+ * https://gna.org/bugs/?10769 Crash in gridRemoveObject
+ * https://gna.org/bugs/?10813 Tutorial broken
 
 Bugs that have been confirmed and need to be FIXED for 2.1:
 
