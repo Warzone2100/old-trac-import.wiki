@@ -9,7 +9,6 @@ Bugs that need to be CONFIRMED for 2.1:
  * https://gna.org/bugs/?10610 Heliports "H" not shown at a distance
  * https://gna.org/bugs/?10611 The mission don't end - too many units at LZ
  * https://gna.org/bugs/?10769 Crash in gridRemoveObject
- * https://gna.org/bugs/?10813 Tutorial broken
 
 Bugs that have been confirmed and need to be FIXED for 2.1:
 
