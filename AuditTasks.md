@@ -1,4 +1,6 @@
-Bugs that need to be CONFIRMED for 2.1:
+## UNCONFIRMED
+
+Please try to confirm these bugs:
 
  * https://gna.org/bugs/?8879 Gamma 9 is unplayable because transporter loops
  * https://gna.org/bugs/?8930 Savegame names with blank spaces and/or apostrophes lead to errors
@@ -10,7 +12,10 @@ Bugs that need to be CONFIRMED for 2.1:
  * https://gna.org/bugs/?10611 The mission don't end - too many units at LZ
  * https://gna.org/bugs/?10769 Crash in gridRemoveObject
 
-Bugs that have been confirmed and need to be FIXED for 2.1:
+
+## CONFIRMED
+
+These bugs have been confirmed and now need someone to fix them:
 
  * https://gna.org/bugs/?10838 Camera drop down on level start is broken
  * https://gna.org/bugs/?9842 tank traps produce strange graphics glitch
