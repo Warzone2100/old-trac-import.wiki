@@ -17,7 +17,6 @@ Please try to confirm these bugs:
 
 These bugs have been confirmed and now need someone to fix them:
 
- * https://gna.org/bugs/?10838 Camera drop down on level start is broken
  * https://gna.org/bugs/?9842 tank traps produce strange graphics glitch
  * https://gna.org/bugs/?9252 Multiple droid turrents look bad in some cases (if no fix is forthcoming, we will just disable them for the release)
  * https://gna.org/bugs/?10204 Graphic glitch with landing lights
