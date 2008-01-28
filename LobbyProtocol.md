@@ -107,7 +107,7 @@ To have more flexibility to the Lobbyserver-protocol and avoid the tag-overkill 
 **Adding a game**
  {
      "lobbyquery": {
-         "version": 1,
+         "version": 1,  // Protocol version, not game-version.
          "query": {
              "command": "add",
              "name": "MyGameName",
