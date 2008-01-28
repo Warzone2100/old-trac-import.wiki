@@ -102,6 +102,8 @@ Perhaps there can be a "machine" mode with one byte commands and everything else
 
 To have more flexibility to the Lobbyserver-protocol and avoid the tag-overkill from XML here a JSON (http://www.json.org/) proposal.
 
+(Just the raw idea, the data organizing still needs the final touch)
+
 **Adding a game**
  {
      "lobbyquery": {
