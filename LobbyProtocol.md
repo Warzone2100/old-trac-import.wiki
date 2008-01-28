@@ -97,3 +97,80 @@ Perhaps there can be a "machine" mode with one byte commands and everything else
  - 1 byte : payload 2 size
  - size bytes : payload 2
  ...
+
+### Text (JSON) Protocol
+
+To have more flexibility to the Lobbyserver-protocol and avoid the tag-overkill from XML here a JSON (http://www.json.org/) proposal.
+
+**Adding a game**
+ {
+     "lobbyquery": {
+         "version": 1,
+         "query": {
+             "command": "add",
+             "name": "MyGameName",
+             "map": "SK-Rush",
+             "players": 4,
+             "tech": "T1"
+         }
+     }
+ }
+
+**Response on successful entry**
+ {
+     "lobbyquery": {
+         "version": 1,
+         "query": {
+             "command": "add-ack",
+             "id": "kjsdNdi28asjdnck"
+         }
+     }
+ }
+
+**Keep-alive signal** (To tell the lobbyserver that the game is still open)
+ {
+     "lobbyquery": {
+         "version": 1,
+         "query": {
+             "command": "heartbeat",
+             "id": "kjsdNdi28asjdnck"
+         }
+     }
+ }
+
+**Close signal** (If the host cancels the game or the game starts)
+ {
+     "lobbyquery": {
+         "version": 1,
+         "query": {
+             "command": "goodbye",
+             "id": "kjsdNdi28asjdnck"
+         }
+     }
+ }
+
+**Update signal** (If the host changes the settings)
+ {
+     "lobbyquery": {
+         "version": 1,
+         "query": {
+             "command": "update",
+             "id": "kjsdNdi28asjdnck"
+             "map": "SomethingOther"
+         }
+     }
+ }
+
+**Request list**
+ {
+     "lobbyquery": {
+         "version": 1,
+         "query": {
+             "command": "list",
+             "filter": [
+                 {"map": "SK-Rush"}
+                 {"tech": "T3"}
+             ]
+         }
+     }
+ }
