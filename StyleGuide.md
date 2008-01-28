@@ -4,6 +4,10 @@ This page should give hints and tips on how to capture the look and feel of Warz
 
 The game is set in a post-apocalyptic atmosphere. This means things are generally run-down, worn, massively reused and patched up, rather than polished and stylish. The landscape around bases has seen the destruction of massive nuclear warfare, and should in general be war-torn, destroyed, in disrepair, cratered, and started to be reclaimed by the wild.
 
+## Inspiration
+
+The original Warzone was probably highly inspired by the movies Mad Max 2, Terminator and Terminator 2. So if you are looking for inspiration - go watch them! They are good movies :-)
+
 ## Scavenger
 
 Scavengers reuse and recycle left-overs from the old world, they do not create much new.
@@ -20,7 +24,7 @@ The player's units and buildings are futuristic but also primarily created with 
 
 ## The Collective
 
-The Collective are dull gray.
+The Collective are dull gray, in addition to their blue team colour.
 
 ![Collective.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Collective.png/Collective.png)
 
