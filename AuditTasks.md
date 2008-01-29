@@ -11,7 +11,9 @@ Please try to confirm these bugs:
  * https://gna.org/bugs/?10610 Heliports "H" not shown at a distance
  * https://gna.org/bugs/?10611 The mission don't end - too many units at LZ
  * https://gna.org/bugs/?10769 Crash in gridRemoveObject
-
+ * https://gna.org/bugs/?10912 Does not restore camera position when loading a savegame
+ * https://gna.org/bugs/?10913 issues with i18n or German l10n
+ * https://gna.org/bugs/?10914 tanks get trapped against wall in campaign
 
 ## CONFIRMED
 
