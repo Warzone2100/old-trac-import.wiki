@@ -26,4 +26,7 @@ Upgrades must not be for free. You have to pay the energy of the new design for 
 
 To gain better overview, the zoom range should be widened.
 
+## Load/Save Unit Designs
+The ability to store unit your favorite unit designs in order to speed up the game for more experienced players.
+
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
