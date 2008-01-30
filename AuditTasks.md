@@ -14,6 +14,7 @@ Please try to confirm these bugs:
  * https://gna.org/bugs/?10912 Does not restore camera position when loading a savegame
  * https://gna.org/bugs/?10913 issues with i18n or German l10n
  * https://gna.org/bugs/?10914 tanks get trapped against wall in campaign
+ * https://gna.org/bugs/?9226 unit direction out of range: 360.000000
 
 ## CONFIRMED
 
