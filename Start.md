@@ -1,5 +1,21 @@
 __NOTOC__
 
+{|class="wikitable"
+
+ |style="width:56%;color:#000"|
+
+**Welcome to the Warzone 2100 Resurrection Wiki**
+<div>The current version is **[2.0.10](http://wz2100.net/downloads)**</div>
+<div>This wiki actually has [[NUMBEROFARTICLES] ](https://github.com/Warzone2100/old-trac-import/wiki/Special:Statistics#) articles.</div>
+
+ |style="width:15%;font-size:95%"|
+
+ *[Editing guidelines ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Editing_guidelines#)
+ *[Common problems ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Common_problems#)
+ *[Things todo ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Things_todo#)
+
+|}
+
 This is the Wiki for the Warzone 2100 Resurrection Project. If some information you need is not in here, try to search the forums or the mailing list. Please consider adding the results of your search to the wiki, as other people will find them useful too.
 
  * [Manual ](https://github.com/Warzone2100/old-trac-import/wiki/:Category:Manual#) - Information on running and playing Warzone
