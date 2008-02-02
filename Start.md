@@ -1,4 +1,5 @@
-__NOTOC__{|class="wikitable"
+__NOTOC__
+{|class="wikitable"
 
  |style="width:56%;color:#000"|
 
