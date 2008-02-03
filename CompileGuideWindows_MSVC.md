@@ -38,8 +38,8 @@ This will guide you through the steps necessary to compile Warzone on Windows. A
 #*A common problem is that mingw, bison, and flex installers doesnt seem to setup the Path variable, in this case, type “set PATH=%PATH%;<mingw-bin-path>;<bison-and-flex-path>” in the console prompt.
 
 ## MSVC
+# Extract the Developer's Package into the directory where you have the Warzone 2100 sourcecode, right where the src/ and data/ directories are.
 #Open the Solution (Warzone2100.sln, MSVC 2005 or higher required) or the Project (Warzone2100.vcproj)
-#Choose “Project / Properties” from the menu and change the “Additional Include directories” in “C/C++ / General” and “Additional Library directories” in “Linker / General” according to your setup. For MSVC 2005 Express Edition, also add user32.lib and advapi32.lib to the “Additional Dependencies” in “Linker / Input”
 #Set your environment PATH variable to include:
 #*The ”../GnuWin32/bin” directory. This should be where your bison.exe, flex.exe and gettext files were installed.
 #*The Windows SDK /bin/ directory.
