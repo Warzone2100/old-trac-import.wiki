@@ -17,13 +17,32 @@ Types of detectors:
 | Visual
 |-
 | Sonic
-| Sonar
+| Sonar (*)
 | Motion sensor
 |}
 
-We should happily ignore the possibility of using active sound wave detection against ground based targets. Although bats do it, it is not efficient unless it is pitch dark (which would be dull to play in), and there is no need for this as a game play mechanic. 
+(*)We should happily ignore the possibility of using active sound wave detection against ground based targets. Although bats do it, it is not efficient unless it is pitch dark (which would be dull to play in), and there is no need for this as a game play mechanic. 
 
-To this corresponds the following anti-detector technology keywords:
+All game objects should have a innate detectability value for each kind of detector. These are called:
+
+{| class="wikitable"
+|-
+! 
+! Active
+! Passive
+|-
+| EM
+| Reflective Emission
+| Visibility
+|-
+| Sonic
+| Bulk size
+| Noise
+|}
+
+Any source of EM emissions, like radar sensors and ECM turrets, would of course add the power of their sensor or jammer to their Reflective Emission value. It is hard to hide in the electromagnetic spectrum when you are broadcasting in it!
+
+To this corresponds the following innate anti-detector technology keywords:
 
 {| class="wikitable"
 |-
@@ -36,10 +55,20 @@ To this corresponds the following anti-detector technology keywords:
 | Camouflage
 |-
 | Sonic
-| N/A
+| N/A(*)
 | Silent
 |}
 
-Again, there may be ways to hide against sonar, but it is unlikely that we want that complication added.
+(*)There may be ways to hide against sonar, but it is unlikely that we want that complication added in the foreseeable future.
+
+In addition, there are two area-of-effect anti-detector technologies:
+ * ECM - Electronic Counter Measures. Disrupts radar detection over a large area by adding stealth to friendly objects, but the effect has a rapid drop off rate, which means it gets weaker with distance from the jammer.
+ * EM Tracker (tentative name - ideas wanted) - A listening post or turret for electromagnetic sources. Can detect active radar sensors and ECM jammers over a very large area and display them on the map and minimap as radar blips. Such radar blips can be targeted by ranged fire, although with poor accuracy. It can give away attacking of defensive force concentrations, if these employ radars or ECMs.
+
+When we get support for playing a scavenger faction, these might be able to build motion sensor towers that give away the noisy, rumbling droids of Project vehicles when they move, showing them as radar blips.
+
+Cyborgs should have low radar detectability, and the player should be able to research both stealth and camouflage technologies for cyborgs. VTOL droids should have low visual detectability, making radar important to counter them. Ordinary droids or game objects should not have radar - this should be reserved for HQ and sensors droids and towers.
+
+One issue is that the HQ of a player will be easily detected by enemy players with a EM tracker, since it has a radar. We may want to allow the player to customize the HQ with several choices of turret.
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
