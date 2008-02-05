@@ -1,10 +1,10 @@
 ==.plan:==
-# RenderZone:
-#* Renderobjects / meshfile loading
+# Zone3:
+#* Renderobjects / meshfile loading (connectors will become bones)
 #* Implement at least one of:
-#** OGRE .mesh/.material/.skeleton support (skeleton for connectors which would now become bones)
 #** MD3 support
 #** MD5 support
+#** OGRE .mesh/.material/.skeleton support
 #* Terrain renderer (proper redundancy elimination and effective chunking)
 #* Shaders
 #* Maybe:
