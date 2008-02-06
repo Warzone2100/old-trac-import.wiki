@@ -21,11 +21,11 @@ This sets the texture page for the model. The first parameter (the zero) is igno
 
   LEVELS 1
 
-This gives the number of animation frames that are contained in this model.
+This gives the number of meshes that are contained in this model. Each mesh can be animated separately in ANI files.
 
   LEVEL 1
 
-This starts the model description for animation frame level 1. Repeat the below as necessary while incrementing the value above as needed.
+This starts the model description for mesh 1. Repeat the below as necessary while incrementing the value above as needed.
 
   POINTS n
 
@@ -103,13 +103,13 @@ This sets the texture page for the model. The second gives you the filename of t
 
   LEVELS 1
 
-This gives the number of animation frames that are contained in this model.
+This gives the number of meshes that are contained in this model. Each mesh can be animated separately in ANI files.
 
 ### LEVEL
 
   LEVEL 1
 
-This starts the model description for animation frame level 1. Repeat the below as necessary while incrementing the value above as needed.
+This starts the model description for mesh 1. Repeat the below as necessary while incrementing the value above as needed.
 
 ### POINTS
 
