@@ -20,11 +20,11 @@ This begins the first mesh. All the data below belongs to this first mesh until 
 
         VERTICES 4
 
-The number of unique vertices in the model. A vertex is unique if it shares position and texture coordinates with no other vertex.
+The number of unique vertices in the mesh. A vertex is unique if it shares position and texture coordinates with no other vertex.
 
         FACES 2
 
-The number of triangular faces in this model.
+The number of triangular faces in this mesh.
 
         VERTEXARRAY
                   0 0 0
@@ -44,15 +44,13 @@ The number of texture arrays contained within this mesh. If TEAMCOLOURS is 1, th
                   100 0
                   150 0
 
-An array of texture coordinates for each vertex position. Each line has a tab then two space delimited floating point numbers, which are U and V positions into the texture, respectively. The number of lines following this directive shall be equal to the number of unique vertices in the model, as given above.
-
-The number following the directive shall be the number of unique vertices in the model. A vertex is unique if it shares position and texture coordinates with no other vertex.
+An array of texture coordinates for each vertex position. Each line has a tab then two space delimited floating point numbers, which are U and V positions into the texture, respectively. The number of lines following this directive shall be equal to the number of unique vertices in the mesh, as given above.
 
         INDEXARRAY
                   0 1 2
                   0 2 3
 
-An array of triangle faces given by indexes into the current vertex array and the current texture coordinate array. Each line has a tab then three space delimited fixed point numbers, which are the vertices used in constructing a triangle. The number of lines is equal to the number of triangular faces in the model, as specified above.
+An array of triangle faces given by indexes into the current vertex array and the current texture coordinate array. Each line has a tab then three space delimited fixed point numbers, which are the vertices used in constructing a triangle. The number of lines is equal to the number of triangular faces in the mesh, as specified above.
 
         FRAMES 1 0
                   0 0 0 0 0 0 0
