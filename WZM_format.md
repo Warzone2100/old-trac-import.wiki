@@ -4,9 +4,9 @@ WZM is a text based model format with multiple meshes, and supports both texture
 
 The format version. Shall be 1.
 
-        TEXTURE 0 nonexisting.png
+        TEXTURE nonexisting.png
 
-Texture used for this model. Shall be png format and with only the characters [azAZ_-] allowed. The number immediately following the directive shall be zero, and is reserved for future use.
+Texture used for this model. Shall be png format and with only the characters [azAZ_-] allowed.
 
         MESHES 1
 
@@ -54,10 +54,10 @@ An array of texture coordinates for each vertex position. Each line has a tab th
 
 An array of triangle faces given by indexes into the current vertex array and the current texture coordinate array. Each line has a tab then three space delimited fixed point numbers, which are the vertices used in constructing a triangle. The number of lines is equal to the number of triangular faces in the mesh, as specified above.
 
-        FRAMES 1 0
-                  0 0 0 0 0 0 0
+        FRAMES 1
+                  0.0 0 0 0 0 0 0 0
 
-Describes the animation frames for this mesh. Following the directive is the number of frames, then the frame rate. Each following line begins with a tab, then the following numbers: An index into the texture array list for this frame. X, Y, and Z translation of the mesh in world space. X, Y, and Z rotation of the mesh. There must be a FRAMES directive, even if the mesh has no animation - just set both numbers following the directive to zero.
+Describes the animation frames for this mesh. Following the directive is the number of frames, then the frame rate. Each following line begins with a tab, then the following numbers: Time spent transforming into the next frame in floating point seconds. An index into the texture array list for this frame. X, Y, and Z translation of the mesh in world space. X, Y, and Z rotation of the mesh. There must be a FRAMES directive, even if the mesh has no animation - just set both numbers following the directive to zero.
 
         CONNECTORS 1
                   0 0 0
