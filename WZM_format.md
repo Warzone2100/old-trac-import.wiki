@@ -46,7 +46,7 @@ The number of texture arrays contained within this mesh. If TEAMCOLOURS is 1, th
                   100 0
                   150 0
 
-An array of texture coordinates for each vertex position. Each line has a tab then two space delimited floating point numbers, which are U and V positions into the texture, respectively. The number of lines following this directive shall be equal to the number of unique vertices in the mesh, as given above.
+An array of texture coordinates for each vertex position. Each line has a tab then two space delimited floating point numbers, which are U and V positions into the texture, respectively. The number of lines following this directive shall be equal to the number of unique vertices in the mesh, as given above. The number following the directive is the index number of this texture array, counting from zero.
 
         INDEXARRAY
                   0 1 2
