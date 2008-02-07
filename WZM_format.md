@@ -8,10 +8,6 @@ The format version. Shall be 1.
 
 Texture used for this model. Shall be png format and with only the characters [azAZ_-] allowed. The number immediately following the directive shall be zero, and is reserved for future use.
 
-        TEAMCOLOURS 1
-
-If this directive is followed by a one, instead of a zero, team colours are enabled for this model. It must then have exactly eight texture arrays, and the model will be rendered with the texture array given by the player id of the player controlling the model.
-
         MESHES 1
 
 The number of separate meshes contained within this model.
@@ -19,6 +15,10 @@ The number of separate meshes contained within this model.
         MESH 0
 
 This begins the first mesh. All the data below belongs to this first mesh until another MESH directive following a CONNECTORS list.
+
+        TEAMCOLOURS 1
+
+If this directive is followed by a one, instead of a zero, team colours are enabled for this mesh. It must then have exactly eight texture arrays, and the mesh will be rendered with the texture array given by the player id of the player controlling the model.
 
         VERTICES 4
 
