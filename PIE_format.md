@@ -47,7 +47,7 @@ Points:
 Texture animation:
  * If the +4000 flag is set, provide the following sequence of information.
  * First add the number of texture animation or team colour images provided. For team colour, it is always 8.
- * Second add a '1' for reasons unknown.
+ * Second add the playback rate. Measurement unit not known - use '1' unless you want to experiment.
  * Third add the x and y size of each texture animation or team colour image.
 
 Texture coordinates:
@@ -151,6 +151,7 @@ It is made out of following sections:
 ##### Texture animation (OPTIONAL)
  * If the +4000 flag is set, provide the following sequence of information.
  * First add the number of texture animation or team colour images provided. For team colour, it is always 8.
+ * Second add the playback rate. Measurement unit is seconds. Use of the value '1' is recommended.
  * Third add the x and y size of each texture animation or team colour image.
 
 ##### Texture coordinates
