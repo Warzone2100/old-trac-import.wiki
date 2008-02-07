@@ -1,3 +1,5 @@
+WZM is a text based model format with multiple meshes, and supports both texture animation and "joint-less" bone animation ("bone heap" animation). All the following directives must be present in a WZM file.
+
         WZM 1
 
 The format version. Shall be 1.
@@ -55,11 +57,11 @@ An array of triangle faces given by indexes into the current vertex array and th
         FRAMES 1 0
                   0 0 0 0 0 0 0
 
-Describes the animation frames for this mesh. Following the directive is the number of frames, then the frame rate. Each following line begins with a tab, then the following numbers: An index into the texture array list for this frame. X, Y, and Z translation of the mesh in world space. X, Y, and Z rotation of the mesh.
+Describes the animation frames for this mesh. Following the directive is the number of frames, then the frame rate. Each following line begins with a tab, then the following numbers: An index into the texture array list for this frame. X, Y, and Z translation of the mesh in world space. X, Y, and Z rotation of the mesh. There must be a FRAMES directive, even if the mesh has no animation - just set both numbers following the directive to zero.
 
         CONNECTORS 1
                   0 0 0
 
-Specifies connection points on the mesh in a list of world space X, Y, Z coordinates. The number following the directive specifies the number of connectors in the list.
+Specifies connection points on the mesh in a list of world space X, Y, Z coordinates. The number following the directive specifies the number of connectors in the list. There must be CONNECTORS directive, even if the mesh has no connectors - just set the number following the directive to zero.
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
