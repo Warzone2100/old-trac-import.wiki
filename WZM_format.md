@@ -63,3 +63,5 @@ Describes the animation frames for this mesh. Following the directive is the num
                   0 0 0
 
 Specifies connection points on the mesh in a list of world space X, Y, Z coordinates. The number following the directive specifies the number of connectors in the list.
+
+[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
