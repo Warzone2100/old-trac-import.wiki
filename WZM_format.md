@@ -6,6 +6,10 @@ The format version. Shall be 1.
 
 Texture used for this model. Shall be png format and with only the characters [azAZ_-] allowed. The number immediately following the directive shall be zero, and is reserved for future use.
 
+        TEAMCOLOURS 1
+
+If this directive is followed by a one, instead of a zero, team colours are enabled for this model. It must then have exactly eight texture arrays, and the model will be rendered with the texture array given by the player id of the player controlling the model.
+
         VERTICES 4
 
 The number of unique vertices in the model. A vertex is unique if it shares position and texture coordinates with no other vertex.
@@ -27,10 +31,6 @@ Number of animation frames contained within this model. The frames are interpola
 An array of floating point vertex positions. Each line has a tab then three space delimited numbers, which are X, Y, and Z positions, respectively. Y is "up". The number of lines following this directive shall be equal to the number of unique vertices in the model, as given above.
 
 The number immmediately following the directive shall be the index of this vertex array.
-
-        TEAMCOLOURS 1
-
-If this directive is followed by a one, instead of a zero, team colours are enabled for this model. It must then have exactly eight texture arrays, and the model will be rendered with the texture array given by the player id of the player controlling the model.
 
         TEXTUREARRAYS 1
 
