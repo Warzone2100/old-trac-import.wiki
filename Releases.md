@@ -95,8 +95,7 @@ Version 2.0.8 RC1 was primarily released to iron out some bugs before releasing 
  * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8_rc1.mojo) (~22.5 MiB, Created with [MojoSetup](http://icculus.org/mojosetup/))
  * [Debian Package](http://download.gna.org/warzone/releases/2.0/warzone2100_2.0.8-rc1-0_i386.deb) (~18.3 MiB, for Debian 4.0 "Etch")
  * [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8-rc1.dmg) (~21.5 MiB, for 10.4 "Tiger")
- * [http://fabportnawak.free.fr/misc/warzone2100-2.0.8_rc1.lha
- MorphOS Binary] (~20.9 MiB, for 1.4.5)
+ * [MorphOS Binary](http://fabportnawak.free.fr/misc/warzone2100-2.0.8_rc1.lha) (~20.9 MiB, for 1.4.5)
  * [Source Code](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8_rc1.tar.bz2) (~18.6 MiB, tar.bz2)
 
 ## Version 2.0.5 RC1
