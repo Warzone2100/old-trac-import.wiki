@@ -13,6 +13,7 @@ Please try to confirm these bugs:
  * https://gna.org/bugs/?10914 tanks get trapped against wall in campaign
  * https://gna.org/bugs/?9226 unit direction out of range: 360.000000
  * Smearing (some stuff from the previous frame is still on screen when moving the camera). This can be seen underground, which is not too much of an issue, but it has been reported for map edges and other places. Please attach a screenshot.
+ * [All bugs planned for 2.1](https://gna.org/bugs/?group=warzone&func=browse&set=custom&report_id=137&status_id=1&plan_release_id=102)
 
 ## CONFIRMED
 
