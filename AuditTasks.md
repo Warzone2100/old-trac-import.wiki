@@ -10,7 +10,6 @@ Please try to confirm these bugs:
  * https://gna.org/bugs/?10610 Heliports "H" not shown at a distance
  * https://gna.org/bugs/?10611 The mission don't end - too many units at LZ
  * https://gna.org/bugs/?10769 Crash in gridRemoveObject
- * https://gna.org/bugs/?10913 issues with i18n or German l10n
  * https://gna.org/bugs/?10914 tanks get trapped against wall in campaign
  * https://gna.org/bugs/?9226 unit direction out of range: 360.000000
  * Smearing (some stuff from the previous frame is still on screen when moving the camera). This can be seen underground, which is not too much of an issue, but it has been reported for map edges and other places. Please attach a screenshot.
