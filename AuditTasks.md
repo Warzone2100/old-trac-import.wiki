@@ -3,7 +3,6 @@
 Please try to confirm these bugs:
 
  * https://gna.org/bugs/?8879 Gamma 9 is unplayable because transporter loops
- * https://gna.org/bugs/?8930 Savegame names with blank spaces and/or apostrophes lead to errors
  * https://gna.org/bugs/?9613 Skirmish settings can become unset
  * https://gna.org/bugs/?9860 Vtol circles landing pad infinitely
  * https://gna.org/bugs/?10125 Gamma - Mission 3: No Nexus Transport
