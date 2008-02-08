@@ -46,8 +46,8 @@ Warzone should save a diagnostic file when crashing. Cutscenes progress faster a
  * [       Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.6.exe) (Created with [NSIS](http://nsis.sourceforge.net/))
  * [Windows Updater](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.6.update.exe) (Created with [NSIS](http://nsis.sourceforge.net/))
  * [   Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.6.package) (Created with [AutoPackage](http://autopackage.org/))
+ * [   MorphOS Binary](http://fabportnawak.free.fr/misc/warzone2100-2.0.6.lha)
  * [   Source Code](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.6.tar.bz2) (tar.bz2)
-
 
 ## Version 2.0.5
 **- Released: 24 December 2006 -**
