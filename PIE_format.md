@@ -165,4 +165,7 @@ This starts a list of connectors for the model. These are used to place other co
 
 The exact purpose of each connector is hard-coded for each model type. TODO: List these purposes here.
 
+# See also
+[WZM format ](https://github.com/Warzone2100/old-trac-import/wiki/WZM_format#)
+
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
