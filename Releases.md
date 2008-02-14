@@ -46,7 +46,6 @@ Warzone should save a diagnostic file when crashing. Cutscenes progress faster a
  * [       Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.6.exe) (Created with [NSIS](http://nsis.sourceforge.net/))
  * [Windows Updater](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.6.update.exe) (Created with [NSIS](http://nsis.sourceforge.net/))
  * [   Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.6.package) (Created with [AutoPackage](http://autopackage.org/))
- * [   MorphOS Binary](http://fabportnawak.free.fr/misc/warzone2100-2.0.6.lha)
  * [   Source Code](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.6.tar.bz2) (tar.bz2)
 
 ## Version 2.0.5
@@ -95,7 +94,6 @@ Version 2.0.8 RC1 was primarily released to iron out some bugs before releasing 
  * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8_rc1.mojo) (~22.5 MiB, Created with [MojoSetup](http://icculus.org/mojosetup/))
  * [Debian Package](http://download.gna.org/warzone/releases/2.0/warzone2100_2.0.8-rc1-0_i386.deb) (~18.3 MiB, for Debian 4.0 "Etch")
  * [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8-rc1.dmg) (~21.5 MiB, for 10.4 "Tiger")
- * [MorphOS Binary](http://fabportnawak.free.fr/misc/warzone2100-2.0.8_rc1.lha) (~20.9 MiB, for 1.4.5)
  * [Source Code](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8_rc1.tar.bz2) (~18.6 MiB, tar.bz2)
 
 ## Version 2.0.5 RC1
@@ -133,5 +131,7 @@ For details read the [ChangeLog](http://svn.gna.org/viewcvs/warzone/tags/2.0.4_r
 
 Development snapshots are usually more up to date than the official release and may contain new features or bugfixes. But they may also be unstable and contain more bugs than the release.
 Snapshots will often **not** work with data of lower revision.
+
+# [3rd Party Packages ](https://github.com/Warzone2100/old-trac-import/wiki/3rdPartyPackages#)
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
