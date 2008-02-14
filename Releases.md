@@ -134,4 +134,6 @@ Snapshots will often **not** work with data of lower revision.
 
 # [3rd Party Packages ](https://github.com/Warzone2100/old-trac-import/wiki/3rdPartyPackages#)
 
+Look here for other operating systems or distributions, not directly supported by the Warzone 2100 Resurrection Project.
+
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
