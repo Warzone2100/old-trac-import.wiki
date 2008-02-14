@@ -1,6 +1,6 @@
 # Disclaimer
 
-The binary packages linked on this page are under no control of the Warzone 2100 Resurrection Project.
+The unofficial binary packages linked on this page are under no control of the Warzone 2100 Resurrection Project.
 
 We have not checked them for operability or security.
 
