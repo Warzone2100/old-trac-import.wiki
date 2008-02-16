@@ -3,8 +3,6 @@
 Please try to confirm these bugs:
 
  * https://gna.org/bugs/?9613 Skirmish settings can become unset
- * https://gna.org/bugs/?9860 Vtol circles landing pad infinitely
- * https://gna.org/bugs/?10125 Gamma - Mission 3: No Nexus Transport
  * https://gna.org/bugs/?10606 AL_INVALID_NAME when Warzone loses focus
  * https://gna.org/bugs/?10610 Heliports "H" not shown at a distance
  * https://gna.org/bugs/?10611 The mission don't end - too many units at LZ
