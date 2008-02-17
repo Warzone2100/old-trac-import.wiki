@@ -275,11 +275,11 @@ StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dumm
 ; struct name : ?
 ; comp name : ?
 ; Research points : Points cost to research it
-; keyTopic : ??
+; keyTopic : Is it a key topic? Visual effect only.
 ; PR required : Number of prerequisites required
 ; Functions : Number of functions associated with it
-; Structures : Number of structures 
-; Redundant structures : Number of structures that are made redundant
-; Struct results?
-; Redundant artefacts : Numbber of artefacts that are made redundant
-; arte results?
+; Structures : Number of structures ??
+; Redundant structures : Number of structures that are made redundant as a result
+; Structure results : Number of structures that are made available to build as a result
+; Redundant components : Numbber of components that are made redundant as a result
+; Components results : Number of components that are made available for design as a result
