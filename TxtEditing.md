@@ -279,7 +279,7 @@ StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dumm
 ; PR required : Number of prerequisites required
 ; Functions : Number of functions associated with it
 ; Structures : Number of structures 
-; Red structures?
+; Redundant structures : Number of structures that are made redundant
 ; Struct results?
-; red artefacts?
+; Redundant artefacts : Numbber of artefacts that are made redundant
 ; arte results?
