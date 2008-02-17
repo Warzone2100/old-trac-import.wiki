@@ -261,3 +261,25 @@ StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dumm
 
 (*)SVN data only Note:To make 2.0.x mod compatible with SVN, you need to add 'ZNULLWEAPON, ZNULLWEAPON, ZNULLWEAPON,' after the first and the only weapon internal name in 2.0.x. 
 [Category:Modding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Modding#)
+
+## research.txt
+
+; Name : The name of the researcht topic (looked up in string list)
+; Tech level : Tech level of research topic
+; Tech Code : Zero if major tech, one if minor tech.
+; Subgroup icon ID : ??
+; Icon ID : Which icon to display for tech.
+; IMD name : First IMD to display for tech
+; IMD2 name : Second IMD to display for tech ?
+; msgName : Message for tech; must be zero for minor techs
+; struct name : ?
+; comp name : ?
+; Research points : Points cost to research it
+; keyTopic : ??
+; PR required : Number of prerequisites required
+; Functions : Number of functions associated with it
+; Structures : Number of structures 
+; Red structures?
+; Struct results?
+; red artefacts?
+; arte results?
