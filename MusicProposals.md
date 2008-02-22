@@ -22,4 +22,8 @@ Creative Commons Attribution-ShareAlike 2.5 License, Michael B. aka. “Tonal Di
  * http://michaelb.org/misc/tonaldiscrepancy-bufferzone.ogg
  * http://michaelb.org/music/music/warzone/tonaldiscrepancy-reconn.ogg
 
+**neos**
+
+Some music is in this RPM: http://sophie.zarb.org/rpm/community,x86_64/warzone2100-data
+
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
