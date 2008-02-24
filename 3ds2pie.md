@@ -18,9 +18,9 @@ You need to have the following packages installed:
 
 After that, as an unprivledged user, run the follwing in 3ds2pie source directory:
 
-<nowiki>
+<pre>
 qmake
 make
-</nowiki>
+</pre>
 
 In that directory, you now should have a binary named 3ds2pie_gui
