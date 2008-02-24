@@ -24,3 +24,6 @@ make
 </pre>
 
 In that directory, you now should have a binary named 3ds2pie_gui
+
+[Category:Resources ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Resources#) 
+[Category:Tools ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Tools#)
