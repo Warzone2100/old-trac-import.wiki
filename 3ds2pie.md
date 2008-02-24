@@ -4,7 +4,7 @@
 
 ## Status
 
-There exists a pre-alpha Window's release at [http://svn.gna.org/svn/warzone/trunk/tools/conversion_tools/3ds2pie.c](http://svn.gna.org/svn/warzone/trunk/tools/conversion_tools/3ds2pie.c)
+There exists a pre-alpha Window's release at http://svn.gna.org/svn/warzone/trunk/tools/conversion_tools/3ds2pie.c
 
 ## Compiling
 
