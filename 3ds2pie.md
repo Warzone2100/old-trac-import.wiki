@@ -1,4 +1,14 @@
-## Compiling on Debian Linux
+# 3ds2pie
+
+3ds2pie can be used to convert Autodesk 3DS files (which are quite well supported in the industry) to PIE, the model format used internally by Warzone 2100
+
+## Status
+
+There exists a pre-alpha Window's release at [http://svn.gna.org/svn/warzone/trunk/tools/conversion_tools/3ds2pie.c](http://svn.gna.org/svn/warzone/trunk/tools/conversion_tools/3ds2pie.c)
+
+## Compiling
+
+### Debian Linux
 
 You need to have the following packages installed:
 
