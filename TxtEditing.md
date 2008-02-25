@@ -1,3 +1,13 @@
+==Location of Txt Files==
+**Windows**
+Unknown
+Update Me
+
+**Linux:**
+/usr/share/games/warzone2100/mp.wz
+
+In the folder named stats in mp.wz
+
 ## Body.txt
 Fields( From Left To Right in comma separated file ):-
 ```
@@ -283,10 +293,3 @@ StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dumm
 ; Structure results : Number of structures that are made available to build as a result
 ; Redundant components : Numbber of components that are made redundant as a result
 ; Components results : Number of components that are made available for design as a result
-
-==Location==
-
-**Linux:**
-/usr/share/games/warzone2100/mp.wz
-
-In the folder named stats in mp.wz
