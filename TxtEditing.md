@@ -34,7 +34,7 @@ BodyName, buildPower, buildPoints, weight, bodyPoints, systemPoints, weaponSlots
 
 (*) SVN data only in 2.0.x there is only one kinetic armor field and one thermal armor field Note:To make 2.0.x body.txt compatible with SVN, you need to duplicate the kinetic armor and the thermal armor fields 5 times to cope with SVN's 6 hit sides(front, rear, left, right, top, bottom) changes.
 
-==Internal Body Names==
+#### Internal Body Names
 
 ; Viper: BODY1REC
 ; Cobra: BODY5REC
