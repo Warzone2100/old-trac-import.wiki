@@ -29,7 +29,6 @@ We also offer to get a dump of this wiki in 2 versions:
  * [Manual ](https://github.com/Warzone2100/old-trac-import/wiki/:Category:Manual#) - Information on running and playing Warzone
  * [Resources ](https://github.com/Warzone2100/old-trac-import/wiki/:Category:Resources#) - Maps, Mods and Tools
  * [Development ](https://github.com/Warzone2100/old-trac-import/wiki/:Category:Development#) - Improving Warzone
- * [Download ](https://github.com/Warzone2100/old-trac-import/wiki/:Category:Download#) - Download Mirrors |[Strategy Informer](http://www.strategyinformer.com/pc/warzone2100resurrectionproject/full-game/21489.html)|
 
 ## Special interests
 
