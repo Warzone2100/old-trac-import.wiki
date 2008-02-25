@@ -284,7 +284,7 @@ StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dumm
 ; Redundant components : Numbber of components that are made redundant as a result
 ; Components results : Number of components that are made available for design as a result
 
-**Location**
+==Location==
 
 **Linux:**
 /usr/share/games/warzone2100/mp.wz
