@@ -1,11 +1,11 @@
-==Location of Txt Files==
-**Windows:**
-Unknown, please update me!!!
+## Location of Txt Files
+#### Windows:
+ C:\Program Files\Warzone 2100\mp.wz
 
-**Linux:**
-/usr/share/games/warzone2100/mp.wz
+#### Linux:
+ /usr/share/games/warzone2100/mp.wz
 
-In the folder named stats in mp.wz
+This ziparchive contains a folder named /stats/ which contains the below mentioned files.
 
 ## Body.txt
 Fields( From Left To Right in comma separated file ):-
