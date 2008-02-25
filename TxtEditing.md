@@ -5,7 +5,7 @@
 #### Linux:
  /usr/share/games/warzone2100/mp.wz
 
-This ziparchive contains a folder named /stats/ which contains the below mentioned files.
+This ziparchive contains a folder named /stats/ which contains the files mentioned below.
 
 ## Body.txt
 Fields( From Left To Right in comma separated file ):-
