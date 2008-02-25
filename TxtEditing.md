@@ -1,7 +1,6 @@
 ==Location of Txt Files==
-**Windows**
-Unknown
-Update Me
+**Windows:**
+Unknown, please update me!!!
 
 **Linux:**
 /usr/share/games/warzone2100/mp.wz
