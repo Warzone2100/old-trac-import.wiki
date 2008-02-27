@@ -6,7 +6,7 @@ There exists a pre-alpha Window's release at http://svn.gna.org/svn/warzone/trun
 
 ## Compiling
 
-### Debian Linux
+### Debian GNU/Linux
 
 You need to have the following packages installed:
 
