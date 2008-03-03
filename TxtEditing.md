@@ -126,9 +126,9 @@ WeaponName, techLevel, buildPower, buildPoints, weight, hitPoints, systemPoints,
 
 ; radiusLife : Splash's time to live after impact(flame weapon)
 
-flightSpeed: Velocity of weapon project per second.
+; flightSpeed: Velocity of weapon project per second.
 
-indirectHeight: Seems to be indirect weapon flight height.
+; indirectHeight: Seems to be indirect weapon flight height.
 
 ; fireOnMove : YES # fire on move without accuracy penalties NO impossible to fire on move PARTIAL = fire on move with accuracy penalties
 
@@ -164,8 +164,8 @@ indirectHeight: Seems to be indirect weapon flight height.
 
 ; penetrate(*) : Whether penetrates target or not.
 
-(*) SVN data only Note:To make 2.0.x weapons.txt compatible with SVN, just add a ',0'(not penetrate) to the end of each line.
-
+(*) SVN data only.
+Note:To make 2.0.x weapons.txt compatible with SVN, just add a ',0'(not penetrate) to the end of each line.
 
 ## Templates.txt
 Fields( From Left To Right in comma separated file):-
