@@ -7,6 +7,8 @@
 
 This ziparchive contains a folder named /stats/ which contains the files mentioned below.
 
+warzone.wz = Campaign
+mp.wz = Multiplayer
 ## Body.txt
 Fields( From Left To Right in comma separated file ):-
 ```
