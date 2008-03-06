@@ -7,12 +7,12 @@
 {| class="wikitable"
 !Option !! Effect
 |-valign="top"
-| --help || Show the help and exit 
+| <tt>--help</tt> || Show the help and exit 
 (output to commandline, won't help Windows users much)
 |-valign="top"
-| --version || Output version info and exit
+| <tt>--version</tt> || Output version info and exit
 |-valign="top"
-| --savegame NAME || Load a saved game NAME
+| <tt>--savegame NAME</tt> || Load a saved game NAME
 |}
 
 ## Configuration
