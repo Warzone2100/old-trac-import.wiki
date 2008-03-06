@@ -1,18 +1,16 @@
-
-
 ## Working out tests
 
 
 {| border="1"
 !Option !!Effect
 |-
-| --datadir DIR || Overrides the default location to look for game data, will fall back to default if nothing is found.
+| --datadir <DIR> || Attempt to load game data from DIR. Will fall back to default locations if nothing is found.
 |-
-| --mod MOD || Enable global mod MOD
+| --configdir <DIR> || Set the location of game settings and save games to DIR
 |-
-| --mod_ca MOD || Enable campaign only mod MOD
+| --mod <MOD> || Enable global modification MOD
 |-
-| --mod_mp MOD || Enable multiplay only mod MOD
+| --mod_ca <MOD> || Enable campaign only modification MOD
 |-
-| --configdir DIR || Set the location of game settings and save games to DIR
+| --mod_mp <MOD> || Enable multiplay only modification MOD
 |}
