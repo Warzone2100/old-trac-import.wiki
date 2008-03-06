@@ -37,7 +37,7 @@ To compile from svn this worked on my ubuntu 7.10:
  cd ~ 
  mkdir ../queso
  cd ../queso
- wget http://kent.dl.sourceforge.net/sourceforge/quesoglc/quesoglc-0.6.5.tar.bz2
+ wget http://downloads.sourceforge.net/quesoglc/quesoglc-0.6.5.tar.bz2
  tar -xjf quesogloc-0.6.5.tar.bz2
  cd quesogloc-0.6.5
  
@@ -45,8 +45,7 @@ To compile from svn this worked on my ubuntu 7.10:
  make
  sudo make install
 
-
-Don't forget to update dynamic linker run-time bindings, otherwise warzone will build but won't run.
+Don't forget to update dynamic linker run-time bindings, otherwise warzone will build but won't run:
  sudo ldconfig
 
 ===Building Warzone===
