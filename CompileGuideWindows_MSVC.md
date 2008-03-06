@@ -1,22 +1,13 @@
-This will guide you through the steps necessary to compile Warzone on Windows. Alternatively, there is a guide dedicated to compiling with MinGW, the [Windows Compile Guide (MinGW) ](https://github.com/Warzone2100/old-trac-import/wiki/Windows_Compile_Guide_(MinGW)#).
+This will guide you through the steps necessary to compile Warzone on Windows using Microsoft Visual C++. Alternatively, there is a guide dedicated to compiling with MinGW, the [Windows Compile Guide (MinGW) ](https://github.com/Warzone2100/old-trac-import/wiki/Windows_Compile_Guide_(MinGW)#).
 
 # Prerequesites
-## General
- *Current version of TortoiseSVN from the TortoiseSVN project
- *Flex 2.5 and Bison 1.8 (Bison 2.1 will NOT work)
- *Warzone Developer's Package (Choose the MinGW or MSVC version)
-
-## When using MinGW
- *Install MinGW 5.1.3 from the MinGW project
-  *Candidate version is known to work.
-  * You need to install Core, GCC, Binutils, Make, API and Runtime. Others are optional.
-  *It helps to have MinSys in case you need to compile later versions of GnuWin32 packages.
-
-## When using MSVC
- *Microsoft Visual C++, eg. the MSVC 2005 Express Edtion
- *Microsoft Platform SDK (~400mb)
+ *Current version of [TortoiseSVN](http://tortoisesvn.net/downloads)
+ *[Flex 2.5](http://gnuwin32.sourceforge.net/packages/flex.htm) and [Bison 1.8](http://gnuwin32.sourceforge.net/packages/bison.htm) (Bison 2.1 will NOT work)
+ *[Warzone Developer's Package](http://download.gna.org/warzone/development/devpkg/2.1/msvc80/)
+ *Microsoft Visual C++, eg. the [MSVC 2008 Express Edtion](http://www.microsoft.com/express/vc/)
+ *[Microsoft Platform SDK](http://www.microsoft.com/downloads/details.aspx?familyid=0baf2b35-c656-4969-ace8-e4c0c0716adb) (~400mb)
  *Additional GnuWin packages: GetText, PNG Lib, Ogg and Zlib. The easiest way to get all of these is to use the GetGnuWin32 intalled which will download and install all the latest GNU Win Packages. You will need to downgrade Bison to 1.8. The supplied 2.1 will not work, 2.3 might work, but it is unreliable.
- *Be Advised: many packages in GnuWin32 are badly out of date and you find may yourself updating them from a variety of sources as this project continues
+ *Be Advised: Many packages in GnuWin32 are badly out of date and you find may yourself updating them from a variety of sources as this project continues
 
 # Downloading the sourcecode
 
@@ -27,17 +18,6 @@ This will guide you through the steps necessary to compile Warzone on Windows. A
 
 # Preparing
 
-## General
- *Extract the Developer's Package to a folder of your choice. Remember the location!
-
-## MinGW
-#Open the “makerules” folder in the newly checked out sourcecode directory
-#Copy “config.mk.tmpl” to “config.mk” and change the settings and paths according to your needs
-#Edit /trunk/makerules/config.mk :
-#*Any line starting with ”#” is a comment, you should decoment the correct variables for your setup.
-#*A common problem is that mingw, bison, and flex installers doesnt seem to setup the Path variable, in this case, type “set PATH=%PATH%;<mingw-bin-path>;<bison-and-flex-path>” in the console prompt.
-
-## MSVC
 # Extract the Developer's Package into the directory where you have the Warzone 2100 sourcecode, right where the src/ and data/ directories are.
 #Open the Solution (Warzone2100.sln, MSVC 2005 or higher required) or the Project (Warzone2100.vcproj)
 #Set your environment PATH variable to include:
@@ -47,13 +27,6 @@ This will guide you through the steps necessary to compile Warzone on Windows. A
 #Under Properties –> Debugging –> Set your additional command line arguments. At a minimum you should specify the data directory using the --datadir commandline option
 
 # Compile
-## MinGW
-#Open a Windows Terminal
-#cd to the directory you checked out the source into
-#type “mingw32-make -f Makefile.raw”
-#You will find the exe in the “src” directory
-
-## MSVC
  *Choose “Build / Solution” from the menu
 
 # Final steps
