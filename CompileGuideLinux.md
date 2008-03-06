@@ -45,6 +45,10 @@ To compile from svn this worked on my ubuntu 7.10:
  make
  sudo make install
 
+
+Don't forget to update dynamic linker run-time bindings, otherwise warzone will build but won't run.
+ sudo ldconfig
+
 ===Building Warzone===
 
  cd ~
