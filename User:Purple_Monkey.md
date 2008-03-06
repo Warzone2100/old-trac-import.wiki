@@ -4,7 +4,7 @@
 
 ## General
 
-{| border="1"
+{| class="wikitable"
 !Option !! Effect
 |-valign="top"
 | --help || Show the help and exit 
@@ -17,7 +17,7 @@
 
 ## Configuration
 
-{| border="1"
+{| class="wikitable"
 !Option !! Effect
 |-
 | --fullscreen || Play in fullscreen mode
@@ -32,7 +32,7 @@
 |}
 
 ## Debugging
-{| border="1"
+{| class="wikitable"
 !Option !! Effect
 |-
 | --cheat||Run in cheat mode
@@ -45,7 +45,7 @@
 
 ## Data
 
-{| border="1"
+{| class="wikitable"
 !Option !! Effect
 |-
 | --datadir DIR || Attempt to load game data from DIR. Will fall back to default locations if nothing is found.
