@@ -14,6 +14,7 @@ The current problems with making terrain into VBOs:
  * Building structures on the map may flatten the terrain under them. We have to make sure such changes are synchronized with the VBO.
   * We can draw a special foundation object between the building base plate and the terrain on which it sits. [It does not look as pretty, though.](http://img.rootzilla.de/img/d1mX.png) 
   * Another alternative is to modify the models to be have far deeper bases, and just drive them through the terrain to fit.
+ * A whole class of problems with colours can be "solved" by simply doing colours as a VA instead of a VBO, and recalculating and uploading that array every frame.
 
 The current problems with making structures, features and droids into VBOs:
  * Defensive structures are 'fitted' to the terrain by manipulating the vertex coordinates. We have to make sure that if the terrain changes, the structure's vertex coordinates are recalculated.
