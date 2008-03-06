@@ -20,27 +20,27 @@
 {| class="wikitable"
 !Option !! Effect
 |-valign="top"
-| --fullscreen || Play in fullscreen mode
+| <tt>--fullscreen</tt> || Play in fullscreen mode
 |-valign="top"
-| --window || Play in windowed mode
+| <tt>--window</tt> || Play in windowed mode
 |-valign="top"
-| --resolution WIDTHxHEIGHT || Set the dimensions of the viewport (screen or window)
+| <tt>--resolution WIDTHxHEIGHT</tt> || Set the dimensions of the viewport (screen or window)
 |-valign="top"
-| --shadows/noshadows || Toggle shadows
+| <tt>--shadows/noshadows</tt> || Toggle shadows
 |-valign="top"
-| --sound/nosound || Toggle sound
+| <tt>--sound/nosound</tt> || Toggle sound
 |}
 
 ## Debugging
 {| class="wikitable"
 !Option !! Effect
 |-valign="top"
-| --cheat||Run in cheat mode
+| <tt>--cheat</tt>||Run in cheat mode
 |-valign="top"
-| --debug FLAGS || Show debug for FLAGS (Valid flags are: "all", "main", "sound", 
-"video", "wz", "3d", "texture", "net", "memory", "error", "script")
+| <tt>--debug FLAGS</tt> || Show debug for FLAGS (Valid flags are: "<tt>all</tt>", "<tt>main</tt>", "<tt>sound</tt>", 
+"<tt>video</tt>", "<tt>wz</tt>", "<tt>3d</tt>", "<tt>texture</tt>", "<tt>net</tt>", "<tt>memory</tt>", "<tt>error</tt>", "<tt>script</tt>")
 |-valign="top"
-| --debugfile FILE || Log debug output in FILE
+| <tt>--debugfile FILE</tt> || Log debug output in FILE
 |}
 
 ## Data
@@ -48,14 +48,13 @@
 {| class="wikitable"
 !Option !! Effect
 |-valign="top"
-| --datadir DIR || Attempt to load game data from DIR. 
-Will fall back to default locations if nothing is found.
+| <tt>--datadir DIR</tt> || Set default datadir to DIR
 |-valign="top"
-| --configdir DIR || Set the location of game settings and save games to DIR
+| <tt>--configdir DIR</tt> || Set the location of game settings and save games to DIR
 |-valign="top"
-| --mod MOD || Enable global modification MOD
+| <tt>--mod MOD</tt> || Enable global modification MOD
 |-valign="top"
-| --mod_ca MOD || Enable campaign only modification MOD
+| <tt>--mod_ca MOD</tt> || Enable campaign only modification MOD
 |-valign="top"
-| --mod_mp MOD || Enable multiplay only modification MOD
+| <tt>--mod_mp MOD</tt> || Enable multiplay only modification MOD
 |}
