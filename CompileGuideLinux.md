@@ -77,4 +77,4 @@ Or it says the same but for -lGLU, this will work around the problem:
 LDFLAGS=-L/usr/X11R6/lib ./configure && make
 </pre>
 
-[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#) [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
+[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
