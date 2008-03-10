@@ -32,4 +32,4 @@ gmake
 src/warzone2100
 </pre>
 
-[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
+[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
