@@ -54,4 +54,3 @@ Sometimes you need to execute this command to make sure that the source tree is 
  mingw32-make -f Makefile.raw clean
 
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
-[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
