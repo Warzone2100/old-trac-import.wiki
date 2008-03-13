@@ -48,7 +48,9 @@ This starts a list of vertex coordinates (points) that is *n* lines long. On eac
 This starts a list of polygon faces. As above, each line should be indented with a tab. Each line contains the following information (flags) (points) (texture animation) (texture coordinates). Let's go through them.
 
 ** Flags **
+The flags are in hexadecimal notation.
  * +200 means the polygon is textured. You will want to set this.
+ * +2000 means that the polygon is not to be culled on its back side.
  * +4000 means the polygon has a team colour or is animated. If this is set, you must fill out the animation data block. Otherwise this block is empty.
  * There are other flags (TODO: list them here) but they are obsolete and unused.
 
