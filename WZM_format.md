@@ -101,4 +101,8 @@ FRAMES 3
 CONNECTORS 0
 </pre>
 
+## Remaining issues
+
+PIE models may define polygons that are not to be culled on their back side. Lots of PIE models use this. Since the WZM format is meant to be used for streaming VAs and VBOs to the graphics card, it cannot define per polygon state changes. So either we need to define a per model flag that turns culling on or off, or we have to check for the no culling flag for each polygon during conversion, and if found, add two identical polygons for the WZM model, one facing each direction.
+
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
