@@ -1,13 +1,13 @@
 __NOTOC__
-{|class="wikitable"
+{|class="wikitable" style="width:100%;"
 
-|style="width:80%;"|
+|style="width:70%;"|
 
 **Welcome to the Warzone 2100 Resurrection Wiki**
 <div>The current version is **[2.0.10](http://wz2100.net/downloads)**</div>
 <div>This wiki actually has [[NUMBEROFARTICLES] ](https://github.com/Warzone2100/old-trac-import/wiki/Special:Statistics#) articles.</div>
 
-|style="width:20%;"|
+|style="width:30%;"|
 
  * [Editing guidelines ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Editing_guidelines#)
  * [Common editing problems ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Common_problems#)
