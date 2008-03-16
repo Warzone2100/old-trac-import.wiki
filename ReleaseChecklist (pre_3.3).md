@@ -54,8 +54,10 @@ Don't forget to run ./autogen.sh
  *Link PhysFS statically!
 
 # Create an NSIS installer and updater
-Installer is easiest created using the __BUILD_SCRIPT (adapt __BUILD_CONFIG before)
-For the updater you need to create the necessary patchfiles with GenPat
+Installer is easiest created using the __BUILD_SCRIPT (adapt __BUILD_CONFIG before).
+
+For the updater you need to create the necessary patchfiles with GenPat.
+
 This works as follows:
 GenPat /some/where/old_version /some/where/else/new_version file.vpatch
 
