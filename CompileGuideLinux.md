@@ -25,7 +25,7 @@ To compile from svn this worked on my ubuntu 7.10:
  apt-get install libvorbis-dev
  apt-get install libpopt-dev
  apt-get install libphysfs-dev
- apt-get install libsdl-net1.2
+ apt-get install libsdl-net1.2-dev
  apt-get install libwxgtk2.8-dev
 
  #queso packages
