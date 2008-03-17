@@ -46,6 +46,9 @@ Copy the newly created changelog section over to trunk's Debian changelog. Make 
 ## Tag the release in SVN
 Make sure to create a new tag for this release in the Subversion repository.
 
+## Add new version to the Bug Tracker
+Make sure to create a new version in the Bug Tracker so people can submit bug-reports for it.
+
 ## Create a source tarball
 Don't forget to run ./autogen.sh
 
