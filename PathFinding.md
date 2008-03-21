@@ -1,24 +1,44 @@
-## Existing path-finding
+# Existing path-finding
 
 The current path-finding uses an A* algorithm with chunks of the map divided into "zones" with several "gateways" that connect them to each other. For travel over longer distances, the code first finds a path to the nearest relevant gateway, then uses existing paths between the gateways to send the droid to the right zone, then calculates a path from that gateway and to the final destination.
 
-## New path-finding
+# New path-finding
 
-### Requirements
-#### Threading
-For cleaner design and make effective use of multiple CPUs, the design should be multithreaded, and scale with more threads for multiple cores.
-#### No zones or gateways
+## Requirements
+### Threading
+For cleaner design and to make effective use of multiple CPUs, the design should be multithreaded, and scale with more threads for multiple cores.
+
+Thus the path-finding code needs to:
+ * live in a separate thread, decoupled from the rendering and game logic thread(s);
+ * be built in such a way that it can easily be spread across multiple threads.
+
+### No zones or gateways
 While a neat hack, it turned out to be very hard to make zones and gateways correctly on maps. Even Pumpkin could not do it right.
-#### Clean implementation
+
+Thus the path-finding code needs to:
+ * perform path-finding on a per-tile basis rather than a per-zone basis.
+
+### Clean implementation
 Code should be easy to maintain and understand.
-#### Speed
+
+Thus the path-finding code needs to:
+ * be well-documented, i.e. have plenty of *descriptive* comments'.
+
+### Speed
 Needs to be fast. Should handle a hundred path calculations per second. Probably needs aggressive cacheing.
-#### Group moves
-Since group movement if very frequently used, these should be optimized, and not run as many path-finding calls.
-#### Different terrain
+
+### Group moves
+Since group movement is very frequently used, these should be optimized, and not run as many path-finding calls.
+
+Thus the path-finding code needs to:
+ * perform path-computations only once for a group of droids, rather than once for every droid in a group.
+ * The route should be computed only for a single droid (i.e. the "master")
+ * All other member droids of the group should then follow the "master"-droid
+
+### Different terrain
 Different terrain types and slope angles give different movement speed for different propulsion methods, and the code should take that into account.
 
-### Design suggestion
+## Design suggestion
 We can cache path-finding calculations, so that units that need to go to the same destination from roughly the same source only have to "hook up" to the existing path using dijkstra's. This makes it easy to do group moves and multiple single moves. Also can use roughly the same destination, by doing dijkstra's from destination point. Just need to validate the path - assume that it is fastest for some time (5 of seconds or so) after having first been created, perhaps throw in obstacle avoidance using dijkstra's locally if obstructed. We need to take into account different movement/propulsion properties, eg wheel vs tracks vs hover. With group movement, movement speed/properties are specifically generalized, so this avoids this problem.
 
 In order to avoid collisions with own (allied) units, path steps immediately in front of the unit should be reserved. Reserved tiles have a countdown, which adds to movement cost calculation of units trying to path-find their way through, and in any case they will not enter such tiles and will dijkstra their way out of them if standing on them. Should take into account the future path of the reservee, so that a units in its way are not pushed along the fast lane.
