@@ -15,7 +15,7 @@ The other way to translate is just editing the translation file in a basic text 
 To start translating, download the latest version of the translation file either from the [project trunk](http://svn.gna.org/svn/warzone/trunk/po/) or from the branch dedicated to the [upcoming version of Warzone](http://svn.gna.org/svn/warzone/branches/2.1/po/) (currently 2.1) 
 The files are named according to the common two letter abbreviation for the language (fr for French, de for German (Deutch), etc.)
 
-Open the file you have downloaded either with Poedit or with the text editor of choice. Please note that you must use a text editor instead of a document formating program such as Microsoft Word or Publisher. They will add all kinds of useless gunk to the file you are trying to work on.
+Open the file you have downloaded either with Poedit or with a text editor. Please note that you must use a text editor instead of a document formating program such as Microsoft Word or Publisher. They will add all kinds of useless gunk to the file you are trying to work on. Also, you text editor must support uft-8 text encoding. *Windows Notepad does not.*
 
 Translate the messages, line by line. It's slow going, but remember that you are helping to spread this game to those for whom English is not a native language.
 
