@@ -44,7 +44,9 @@ If a player called "General_PAtton" gives technology documents to "Mrs. Green" (
 When you are finished, or at least when you have made some progress and wish to stop for the time being, send it back to the developers to be included in the game. This can be done in a few ways:
  *Post it in the forums as an attachment
  *email it to warzone-dev at gna dot org
- *Open an item with the [patch tracker](https://gna.org/patch/?func=additem&group=warzone)# Attachments
+ *Open an item with the [patch tracker](https://gna.org/patch/?func=additem&group=warzone)
+
+Note: Developers do not have the time to upload every few hours, so try to make sure you have something significant for them to upload. Also, make sure you are adding to the latest translation file, so that you aren't duplicating work that other people have already done.# Attachments
 
 - [po-cleanup.py](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Translation/po-cleanup.py)
 - [po-remove-untranslated.py](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Translation/po-remove-untranslated.py)
