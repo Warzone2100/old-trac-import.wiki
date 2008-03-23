@@ -18,7 +18,7 @@ While a neat hack, it turned out to be very hard to make zones and gateways corr
 Thus the path-finding code needs to:
  * perform path-finding on a per-tile basis rather than a per-zone basis.
 
--> Zones also improve performance. Autodetecting zones might be an idea. --[DevUrandom ](https://github.com/Warzone2100/old-trac-import/wiki/User:DevUrandom#)
+ -> Zones also improve performance. Autodetecting zones might be an idea. --[DevUrandom ](https://github.com/Warzone2100/old-trac-import/wiki/User:DevUrandom#)
 
 ### Clean implementation
 Code should be easy to maintain and understand.
