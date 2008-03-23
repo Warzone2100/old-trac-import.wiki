@@ -50,7 +50,8 @@ One 256x256 texture map for each model.
  * Unused connectors after the first will get a light attached.
  * Defensive structures will always get a teamcolour.
  * Only built structures will be animated.
- * Structures which are not defensive and have at least one poly with the animation flag will be animated.
+ * Structures which are not defensive and have at least one poly with the animation flag will be animated. (Exception is for "DOOR" type structures.)
+ * See display3d.c:renderStructure() for reference.
 
 [Category:Modding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Modding#) [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)# Attachments
 
