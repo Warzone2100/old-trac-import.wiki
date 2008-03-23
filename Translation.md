@@ -19,6 +19,26 @@ Open the file you have downloaded either with Poedit or with the text editor of 
 
 Translate the messages, line by line. It's slow going, but remember that you are helping to spread this game to those for whom English is not a native language.
 
+==Tokens==
+When you come across symbols such as %u or %s, leave them in the translation. These are called tokens, and they allow the game to insert more information into the message. 
+
+Types of tokens:
+%u - unsigned integer, i.e. 10
+%i - (signed) integer, i.e. -10
+%f - floating point number, i.e. 10.64
+%s - string, i.e. "hello"
+Note: Those tokens must be in the same order as they are in the original string, otherwise it doesn't work.
+
+For Example:
+<pre>
+#: src/multigifts.c:297 
+#, c-format 
+msgid "%s Gives You Technology Documents" 
+msgstr "%s gibt Ihnen Technologiedokumente"
+</pre>
+
+%s is a string (think of it as a string of letters). In this case, it is a username, i.e. "General_PAtton"
+If a player called "General_PAtton" gives technology documents to "Mrs. Green" (English) and to "Frau Grün" (German), Mrs. Green will see the message "General_PAtton Gives You Technology Documents", and Frau Grün will see the message "General_PAtton gibt Ihnen Technologiedokumente"
 
 =Getting your changes published=
 When you are finished, or at least when you have made some progress and wish to stop for the time being, send it back to the developers to be included in the game. This can be done in a few ways:
