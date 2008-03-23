@@ -40,6 +40,13 @@ There is no etched in stone limit but I try for these:
 #### Texture resolution
 One 256x256 texture map for each model.
 
+#### Random info (please sort)
+##### Structures
+ * Unused connectors after the first will get a light attached.
+ * Defensive structures will always get a teamcolour.
+ * Only built structures will be animated.
+ * Structures which are not defensive and have at least one poly with the animation flag will be animated.
+
 [Category:Modding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Modding#) [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)# Attachments
 
 - [page-24-fx.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/PIE_models/page-24-fx.png)
