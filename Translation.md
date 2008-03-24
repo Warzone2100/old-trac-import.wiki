@@ -11,7 +11,7 @@ The other way to translate is just editing the translation file in a basic text 
 
 =Getting Started=
 To start translating, download the latest version of the translation file either from the [project trunk](http://svn.gna.org/svn/warzone/trunk/po/) or from the branch dedicated to the [upcoming version of Warzone](http://svn.gna.org/svn/warzone/branches/2.1/po/) (currently 2.1) 
-The files are named according to the common two letter abbreviation for the language (fr for French, de for German (Deutch), etc.)
+The files are named according to the common two letter abbreviation for the language (fr for French, de for German/Deutsch, etc.)
 
 Open the file you have downloaded either with Poedit or with a text editor. Please note that you must use a text editor instead of a document formating program such as Microsoft Word or Publisher. They will add all kinds of useless gunk to the file you are trying to work on. Also, you text editor must support uft-8 text encoding. *Windows Notepad does not.*
 
@@ -21,19 +21,17 @@ Translate the messages, line by line. It's slow going, but remember that you are
 When you come across symbols such as %u or %s, leave them in the translation. These are called tokens, and they allow the game to insert more information into the message. 
 
 Types of tokens:
-%u - unsigned integer, i.e. 10
-%i - (signed) integer, i.e. -10
-%f - floating point number, i.e. 10.64
-%s - string, i.e. "hello"
+ %u - unsigned integer, i.e. 10
+ %i - (signed) integer, i.e. -10
+ %f - floating point number, i.e. 10.64
+ %s - string, i.e. "hello"
 Note: Those tokens must be in the same order as they are in the original string, otherwise it doesn't work.
 
 For Example:
-<pre>
-#: src/multigifts.c:297 
-#, c-format 
-msgid "%s Gives You Technology Documents" 
-msgstr "%s gibt Ihnen Technologiedokumente"
-</pre>
+ #: src/multigifts.c:297 
+ #, c-format 
+ msgid "%s Gives You Technology Documents" 
+ msgstr "%s gibt Ihnen Technologiedokumente"
 
 %s is a string (think of it as a string of letters). In this case, it is a username, i.e. "General_PAtton"
 If a player called "General_PAtton" gives technology documents to "Mrs. Green" (English) and to "Frau Grün" (German), Mrs. Green will see the message "General_PAtton Gives You Technology Documents", and Frau Grün will see the message "General_PAtton gibt Ihnen Technologiedokumente"
