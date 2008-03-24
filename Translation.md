@@ -7,7 +7,7 @@ There are two main parts to the file: The English message that would appear onsc
 
 There's a simple little program called [Poedit](http://www.poedit.net/) that can make it less difficult to translate, by comparing the English and foreign language side by side. 
 
-The other way to translate is just editing the translation file in a basic text editor (with UTF-8 support) such as [Notepad++](http://notepad-plus.sourceforge.net/) (for Windows) or TextEdit (for Mac OS X). Here, the English and foreign translations are arranged vertically, and all the other, machine-readable stuff can be seen too.
+The other way to translate is just editing the translation file in a basic text editor (with UTF-8 support) such as [Notepad++](http://internap.dl.sourceforge.net/sourceforge/notepad-plus/npp.4.8.2.Installer.exe) (for Windows) or TextEdit (for Mac OS X). Here, the English and foreign translations are arranged vertically, and all the other, machine-readable stuff can be seen too.
 
 =Getting Started=
 To start translating, download the latest version of the translation file either from the [project trunk](http://svn.gna.org/svn/warzone/trunk/po/) or from the branch dedicated to the [upcoming version of Warzone](http://svn.gna.org/svn/warzone/branches/2.1/po/) (currently 2.1) 
