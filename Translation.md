@@ -42,7 +42,10 @@ When you are finished, or at least when you have made some progress and wish to 
  *email it to warzone-dev at gna dot org
  *Open an item with the [patch tracker](https://gna.org/patch/?func=additem&group=warzone)
 
-Note: Developers do not have the time to upload every few hours, so try to make sure you have something significant for them to upload. Also, make sure you are adding to the latest translation file, so that you aren't duplicating work that other people have already done.# Attachments
+Note: Developers do not have the time to upload every few hours, so try to make sure you have something significant for them to upload. Also, make sure you are adding to the latest translation file, so that you aren't duplicating work that other people have already done.
+So after your changes got commited (or when there was a bigger amount of time between you last downloaded the translation file), you should redownload file.
+
+Also note that the original strings in the sourcecode may change with time, which requires updates, too.# Attachments
 
 - [po-cleanup.py](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Translation/po-cleanup.py)
 - [po-remove-untranslated.py](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Translation/po-remove-untranslated.py)
