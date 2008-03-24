@@ -34,7 +34,7 @@ For Example:
  msgstr "%s gibt Ihnen Technologiedokumente"
 
 %s is a string (think of it as a string of letters). In this case, it is a username, i.e. "General_PAtton"
-If a player called "General_PAtton" gives technology documents to "Mrs. Green" (English) and to "Frau Grün" (German), Mrs. Green will see the message "General_PAtton Gives You Technology Documents", and Frau Grün will see the message "General_PAtton gibt Ihnen Technologiedokumente"
+If a player called "General_PAtton" gives technology documents to "Ms. A" (Who lives in UK) and to "Fraulein A" (Who lives in Germany), Ms. A will see the message "General_PAtton Gives You Technology Documents", and Fraulein A will see the message "General_PAtton gibt Ihnen Technologiedokumente"
 
 =Getting your changes published=
 When you are finished, or at least when you have made some progress and wish to stop for the time being, send it back to the developers to be included in the game. This can be done in a few ways:
