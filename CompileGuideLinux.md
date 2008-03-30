@@ -38,8 +38,8 @@ To compile from svn this worked on my ubuntu 7.10:
  mkdir ../queso
  cd ../queso
  wget http://downloads.sourceforge.net/quesoglc/quesoglc-0.6.5.tar.bz2
- tar -xjf quesogloc-0.6.5.tar.bz2
- cd quesogloc-0.6.5
+ tar -xjf quesoglc-0.6.5.tar.bz2
+ cd quesoglc-0.6.5
  
  ./configure
  make
