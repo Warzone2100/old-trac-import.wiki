@@ -32,4 +32,4 @@ We also offer to get a dump of this wiki in 2 versions:
 
 ## Special interests
 
- * [Informations for redistribution requests ](https://github.com/Warzone2100/old-trac-import/wiki/Redistribution#)
+ * [Informations for redistribution requests ](https://github.com/Warzone2100/old-trac-import/wiki/License#)
