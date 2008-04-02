@@ -6,7 +6,7 @@ QuesoGLC (the OpenGL Character Renderer) allows Warzone 2100 to use TrueType fon
 
 On a current Debian unstable, you can install QuesoGLC via "apt-get install libglc-dev" (the package was added 2007-12-28). If you're using an older version you have to use one of the methods below.
 
-## Method 1
+## Install binaries
 
 However, using http://sourceforge.net/forum/forum.php?forum_id=465578 as a source, the following steps may be employed (# denotes root access, $ denotes unprivledged user access):
 
@@ -20,14 +20,29 @@ $ `fakeroot apt-get --build source quesoglc` (root, or appearant root capabiliti
 
 Now you should be able to build Warzone.
 
-## Method 2
+## Build from source
 
 This worked fine for me, but some people might run into dependency problems. configure will complain if that is the case, and you will probably need to install checkinstall.
+ * Install the dependencies
+  * FreeType
+  * FontConfig
  * Download the sources from http://quesoglc.sourceforge.net/
- * Extract into a folder
- * ./configure
- * make
- * sudo checkinstall make install
- * ldconfig
+ * Extract
+ * Configure
+ * Build
+ * Install
+ * Update library cache (otherwise warzone2100 will build, but not run)
+
+ apt-get install libfreetype6-dev
+ apt-get install libfontconfig1-dev
+
+ wget http://downloads.sourceforge.net/quesoglc/quesoglc-0.7.1.tar.bz2
+ tar -xjf quesoglc-0.7.1.tar.bz2
+ cd quesoglc-0.7.1
+
+ ./configure
+ make
+ sudo checkinstall make install
+ sudo ldconfig
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
