@@ -28,27 +28,13 @@ To compile from svn this worked on my ubuntu 7.10:
  apt-get install libsdl-net1.2-dev
  apt-get install libwxgtk2.8-dev
 
- #queso packages
- apt-get install libfreetype6-dev
- apt-get install libfontconfig1-dev
 
-===Building queso===
+### Building QuesoGLC
 
- cd ~ 
- mkdir ../queso
- cd ../queso
- wget http://downloads.sourceforge.net/quesoglc/quesoglc-0.6.5.tar.bz2
- tar -xjf quesoglc-0.6.5.tar.bz2
- cd quesoglc-0.6.5
- 
- ./configure
- make
- sudo make install
+[Instructions for installing QuesoGLC ](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#) can be found on a dedicated page.
 
-Don't forget to update dynamic linker run-time bindings, otherwise warzone will build but won't run:
- sudo ldconfig
 
-===Building Warzone===
+### Building Warzone 2100
 
  cd ~
  mkdir warzone
