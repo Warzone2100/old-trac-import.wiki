@@ -4,6 +4,9 @@ Warzone supports several command line options. Some of them are currently the on
 You can edit the configuration in “Documents and Settings\USERNAME\My Documents\Warzone 2100\config” (Windows), ”~/.warzone2100/config” (Linux), ”~/Library/Application Support/Warzone 2100/config” (Mac) to change other options.
 
 # Using command line options
+
+Preamble: [flags] is a placeholder for the _optional_ flags. If you put a command line switch there, do it wouthout the []!
+
 ## GNU/Linux
 Start Warzone2100 with
  warzone2100 [flags]
