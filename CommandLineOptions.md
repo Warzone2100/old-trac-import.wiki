@@ -5,7 +5,7 @@ You can edit the configuration in “Documents and Settings\USERNAME\My Document
 
 # Using command line options
 
-Preamble: [flags] is a placeholder for the _optional_ flags. If you put a command line switch there, do it wouthout the []!
+Preamble: [flags] is a placeholder for the _optional_ flags. If you put a command line switch there, do it without the []! (The [..] do commonly mean "this is optional" in documentations)
 
 ## GNU/Linux
 Start Warzone2100 with
