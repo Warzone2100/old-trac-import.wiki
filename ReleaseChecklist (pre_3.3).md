@@ -36,6 +36,12 @@ Modify the PACKAGE_STRING macro to "Warzone 2100 <version>", the PACKAGE_VERSION
  #define PACKAGE_VERSION "2.0.8"
  #define VERSION "2.0.8"
 
+## Add new version to the Bug Tracker
+Make sure to create a new version in the Bug Tracker so people can submit bug-reports for it.
+
+## Pull translations from Launchpad
+Do not forget to [download translations from Launchpad](https://translations.launchpad.net/warzone2100/2.1/+pots/warzone2100/).
+
 ## Update trunk change logs
 ### Update trunk ChangeLog
 Copy the newly created ChangeLog entry over to the trunk's ChangeLog (other branches don't matter, but trunk does). (svn merge helps)
@@ -49,9 +55,6 @@ Make sure to create a new tag for this release in the Subversion repository.
 Also in that tag make sure to modify autorevision.conf:
  wc_uri=tags/<tagname>
 Here <tagname> should be the directory name of the tag in Subversion
-
-## Add new version to the Bug Tracker
-Make sure to create a new version in the Bug Tracker so people can submit bug-reports for it.
 
 ## Create a source tarball
 Don't forget to run ./autogen.sh
