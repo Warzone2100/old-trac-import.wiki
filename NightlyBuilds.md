@@ -37,7 +37,7 @@ function build_installer()
                 INSTALLER="${TARGET_DIR}warzone2100_r${REVISION}.exe"
         fi
 
-        if [ ! -f ${INSTALLER} ] ; then
+        if [ ! -f "${INSTALLER}" ] ; then
                 # Clean part of the working copy
                 for dir in lib src pkg po; do
                         rm -r $(svn status "${WC}/${dir}" --no-ignore | grep '^[\?I]' | sed 's/^[\?I] \+//g')
@@ -53,7 +53,10 @@ function build_installer()
                         exit 1
                 }
 
-                mv "${WC}/pkg/nsis/warzone2100-TRUNK.exe" ${INSTALLER}
+                mv "${WC}/pkg/nsis/warzone2100-TRUNK.exe" "${INSTALLER}"
+
+                # Sign the freshly created installer with the "automated key"
+                gpg --local-user 0xb3043ea3 --detach-sign "${INSTALLER}"
         else
                 echo "${INSTALLER} is built already."
         fi
