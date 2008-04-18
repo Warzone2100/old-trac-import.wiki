@@ -8,8 +8,6 @@ For those interested, this is the build script that is used.
 #!sh
 #!/bin/sh
 
-#!/bin/sh
-
 # Path to working copy
 WC="/home/mortis/svn/warzone/wz-trunk"
 
