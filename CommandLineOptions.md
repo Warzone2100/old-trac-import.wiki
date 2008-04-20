@@ -1,17 +1,17 @@
 Warzone supports several command line options. Some of them are currently the only way to change the configuration.
 
-# Configuration
+## Configuration
 You can edit the configuration in “Documents and Settings\USERNAME\My Documents\Warzone 2100\config” (Windows), ”~/.warzone2100/config” (Linux), ”~/Library/Application Support/Warzone 2100/config” (Mac) to change other options.
 
-# Using command line options
+## Using command line options
 
 Preamble: [flags] is a placeholder for the _optional_ flags. If you put a command line switch there, do it without the []! (The [..] do commonly mean "this is optional" in documentations)
 
-## GNU/Linux
+### GNU/Linux
 Start Warzone2100 with
  warzone2100 [flags]
 
-## Windows
+### Windows
 
  * Create a shortcut to the warzone2100.exe and add the flags to the target of the shortcut.
  * Use start/run or a command prompt to execute
@@ -20,7 +20,7 @@ Start Warzone2100 with
 The target could look like
  C:\Program Files\Warzone 2100\warzone2100.exe [flags]
 
-## Mac OS X
+### Mac OS X
 
  * Ctrl-click “Warzone 2100” in the Finder and choose “show package contents”. Then double-click “Contents”, then “MacOS”. There should be a file named “warzone2100.sh”. Open this file in TextEdit and change the last line to:
  exec ./warzone2100 --datadir ../Resources/data [flags]
@@ -29,9 +29,9 @@ The target could look like
  ./warzone2100 --datadir ../Resources/data [flags]
 
 
-# Supported Flags
+## Supported Flags
 
-## General
+### General
 
 {| class="wikitable"
 !Option !! Effect
@@ -44,7 +44,7 @@ The target could look like
 | <tt>--savegame NAME</tt> || Load a saved game NAME
 |}
 
-## Configuration
+### Configuration
 
 {| class="wikitable"
 !Option !! Effect
@@ -60,7 +60,8 @@ The target could look like
 | <tt>--sound/nosound</tt> || Toggle sound
 |}
 
-## Debugging
+### Debugging
+
 {| class="wikitable"
 !Option !! Effect
 |-valign="top"
@@ -72,7 +73,7 @@ The target could look like
 | <tt>--debugfile FILE</tt> || Log debug output in FILE
 |}
 
-## Data
+### Data
 
 {| class="wikitable"
 !Option !! Effect
@@ -87,6 +88,21 @@ The target could look like
 |-valign="top"
 | <tt>--mod_mp MOD</tt> || Enable multiplay only modification MOD
 |}
+
+## Specifying modules
+
+With <tt>--mod</tt> you can specify a mod to be loaded for all games. It may be a directory or a zipfile (maybe more, depending on what [PhysFS](http://icculus.org/physfs/) supports on your system). You have to specify the file extension, i.e. *.wz*.
+
+The mod is searched in the *mods/global/* subdirectory of:
+# Directory specified via *--datadir*
+# The default configuration directory or *--configdir* if supplied
+# *../data/*
+# *<prefix>/share/warzone2100/*
+# *.*
+
+Where '.' represents the location of the binary and **not** the current working directory.
+
+Any files (or directories) in mods/global/autoload/ are always loaded.
 
 [Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)# Attachments
 
