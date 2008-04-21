@@ -63,8 +63,8 @@ function build_installer()
 }
 
 # Build the non-debug installer
-build_installer installer --with-nsis-compression=zlib
+build_installer installer --with-installer-compression=zlib
 
 # Build the debug installer
-build_installer debug-relaxed installer --with-nsis-compression=zlib
+build_installer debug-relaxed installer --with-installer-compression=zlib
 ```
