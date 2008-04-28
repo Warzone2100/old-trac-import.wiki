@@ -7,7 +7,7 @@ There are two main parts to the file: The English message that would appear onsc
 
 There's a simple little program called [Poedit](http://www.poedit.net/) that can make it less difficult to translate, by comparing the English and foreign language side by side. 
 
-The other way to translate is just editing the translation file in a basic text editor (with UTF-8 support) such as [Notepad++](http://notepad-plus.sourceforge.net/) (for Windows) or TextEdit (for Mac OS X). Here, the English and foreign translations are arranged vertically, and all the other, machine-readable stuff can be seen too.
+The other way to translate is just editing the translation file in a basic text editor (with UTF-8 support) such as [Notepad++](http://notepad-plus.sourceforge.net/) (for Windows) or TextEdit (for Mac OS X). On linux, Kate and Gedit works fine. Here, the English and foreign translations are arranged vertically, and all the other, machine-readable stuff can be seen too.
 
 Yet another way is to [register at Launchpad](https://launchpad.net/+login) and [edit the translations](https://translations.launchpad.net/warzone2100/2.1/) there.
 
