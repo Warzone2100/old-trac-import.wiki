@@ -10,6 +10,7 @@ Several things could be wrong:
 #:* Otherwise:
 #:: Get the latest and greatest driver for your video card. On Linux, you might have to install the non-free driver for your card.
 
+
 ## How do I change the screen resolution?
 
 **On Linux:**
@@ -39,11 +40,13 @@ You can pretty much change the resolution to any value you like, but anything ab
 
 (for more flags look at [Command Line Options ](https://github.com/Warzone2100/old-trac-import/wiki/Command_Line_Options#))
 
+
 ## Can I play the cut-scenes/Full Motion Videos from the CDs?
 
 No.
 
 Neither the videos themselves nor the source code for the RPL player were released with Warzone under the GPL. So we can neither distribute the videos nor play the files from the CD.
+
 
 ## Internet/LAN multiplayer doesn't work!
 
@@ -56,11 +59,13 @@ Some useful links:
 
 Also try searching Google for terms like 'port forwarding' or 'open ports firewall'. You could also include the type of your router to get more specific results. For a more detailed description and more troubleshooting please see the [Multiplayer ](https://github.com/Warzone2100/old-trac-import/wiki/Multiplayer#) page.
 
+
 ## I'm a developer/graphics artist. May I contribute to the project?
 
 Yes!
 
 For more information look at: http://wz2100.net/contribute
+
 
 ## I want to work on the sourcecode, how can I submit my changes?
 
@@ -74,11 +79,20 @@ How to send it? You can send it to warzone-dev at gna org. This is a moderated (
 
 A patch will only contain the files that are explicitly added to the SVN repository. Means: Only changes to those files will be included, which (the files) are already on the server or you requested SVN explicitly to add them to the repository.
 
-## The Warzone developers suck!
 
-While some of us do not mind some negative criticism, others surely do. We could as well have spent our time on different things than developing Warzone. Keep that in mind please. Suggestions on how things could be done better are always welcome.
+## I think you do it wrongly
+
+We don't mind criticism, as long as it is constructive. There are some hot topics which easily lead to flamewars, but you will for sure quickly notice that.
+
+Please also keep in mind that we do this all in our freetime and are mostly not professionals or paid for this. So we will not take orders from anyone, and the result of you inquiry is mostly set by how much you can wet our appetite. ;-)
+
+But of course suggestions on how things could be done better are always welcome.
+
+Please do your homework and research whether your suggestion was already given at some point in the past, so requests, for example on the video-sequences or license-choice, don't come up over and over again.
+
 
 ## My question is not listed here
+
 Don't fear to ask, after you read [how to get answers](http://mikeash.com/getting_answers.html). (The examples given in that guide are aimed at programmers, but the sense also applies to other questions.)
 
 Best places to ask are listed on the [contact page](http://wz2100.net/contact).
