@@ -78,4 +78,9 @@ A patch will only contain the files that are explicitly added to the SVN reposit
 
 While some of us do not mind some negative criticism, others surely do. We could as well have spent our time on different things than developing Warzone. Keep that in mind please. Suggestions on how things could be done better are always welcome.
 
+## My question is not listed here
+Don't fear to ask, after you read [how to get answers](http://mikeash.com/getting_answers.html). (The examples given in that guide are aimed at programmers, but the sense also applies to other questions.)
+
+Best places to ask are listed on the [contact page](http://wz2100.net/contact).
+
 [Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
