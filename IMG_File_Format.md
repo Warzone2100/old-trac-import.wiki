@@ -1,6 +1,6 @@
 The .img file format is very easy. It is basically a CSV (comma separated value) file, with the following fields:
 
-  page, start x, start y, end x, end y, destination offset x, destination offset y
+  page, start x, start y, width, height, destination offset x, destination offset y
 
 *page* means which image file we refer to. Each .img file can refer to any number of image files by the same name and a number suffix.
 
