@@ -48,6 +48,13 @@ No.
 Neither the videos themselves nor the source code for the RPL player were released with Warzone under the GPL. So we can neither distribute the videos nor play the files from the CD.
 
 
+## I've ripped the music from the CDs. Do you want to include it?
+
+No, we do not want to include it as this would be copyright infringement. And additionally it would disrespect those people who liberated many parts of the game. After all they were not forced to release the game, it was their decision to do so and everybody should be grateful that they released so much of it.
+
+Also, there would be more consequences to fear than only the legal ones.
+
+
 ## Internet/LAN multiplayer doesn't work!
 
 Try opening up for TCP port 9999 on your NAT routers and firewalls. If you have no clue how to do this, refer to a specialized website.
