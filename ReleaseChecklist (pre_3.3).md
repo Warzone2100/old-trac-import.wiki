@@ -75,6 +75,9 @@ GenPat /some/where/old_version /some/where/else/new_version file.vpatch
 Make sure to list the new release in the [Releases ](https://github.com/Warzone2100/old-trac-import/wiki/Releases#)-article.
 
 ## Announce the release
-In the forums and in the dev mailinglist. And on http://linuxgames.com, http://linux-gamers.net and [freshmeat](http://freshmeat.net/projects/warzone2100/), [ModDB](http://www.moddb.com/games/275/warzone-2100), [softonic](http://warzone-2100.en.softonic.com/), [gamershell](http://www.gamershell.com/news/), [GameDev.net forums](http://www.gamedev.net/community/forums/forum.asp?forum_id=6)
+ * Forum
+ * dev mailinglist
+ * IRC channel
+ * http://linuxgames.com, http://linux-gamers.net, [freshmeat](http://freshmeat.net/projects/warzone2100/), [ModDB](http://www.moddb.com/games/275/warzone-2100), [softonic](http://warzone-2100.en.softonic.com/), [gamershell](http://www.gamershell.com/news/), [GameDev.net forums](http://www.gamedev.net/community/forums/forum.asp?forum_id=6)
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
