@@ -12,7 +12,7 @@ This also does not include fixing problems in maps, or similar. That can be done
 ## Convert .wdg mods into .wz mods
 Possibly utilising the above mentioned 1.10-to-2.1 converter, extract .wdg archives and repack them as .wz (zipfile).
 
-This would possibly include mapping filename hashes back to the correct strings.
+This would possibly include mapping filename hashes back to the correct strings. (Lookup tables sound like an idea.)
 
 The article on [Converting Old Maps ](https://github.com/Warzone2100/old-trac-import/wiki/Converting_Old_Maps#) may be of help.
 
