@@ -20,6 +20,7 @@ Start Warzone2100 with
 The target could look like
  C:\Program Files\Warzone 2100\warzone2100.exe [flags]
 
+---------- added by Delphinio ----------
  * A NTW Mod 1.6.5 example for Warzone 2100 Users.
  * Thats the Folder for the NTW_Mod_v1.6.5.wz file: \Warzone 2100\mods\multiplay\
  * If the File is in, then enter --mod_mp NTW_Mod_v1.6.5.wz to a Shortcut as Target.
