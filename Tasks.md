@@ -16,5 +16,7 @@ This would possibly include mapping filename hashes back to the correct strings.
 
 The article on [Converting Old Maps ](https://github.com/Warzone2100/old-trac-import/wiki/Converting_Old_Maps#) may be of help.
 
+RodZilla is said to have at least parts of this done. Maybe if you contact him, he can send you what he has.
+
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
