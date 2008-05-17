@@ -30,5 +30,9 @@ The Lua events will be evaluated every tick, and when it is time to fire the tri
 When something happens in C code that the scripts could be interested about, the function src/scriptcb.c:eventFireCallbackTrigger is called. This function will call the Lua function data/script/event.lua:doCallbacksFor with as parameters the parameters for the callback functions. doCallbacksFor will checks its list of registered callbacks and invoke all callback functions that are interested in this event.
 
 ### Game Objects
+Game objects like buildings and droids are stored in Lua as Lua objects with a type and an id pointing to the object itself. Various fields, like player, x, y and z are stored in the Lua object but not actually updated when the object moves in the game. The various functions in src/scriptobj.c (near the bottom) provide ways to get the original object back from the Lua stack.
 
 ### Saving & Loading
+Saving and loading is achieved using data/script/save.lua. This script uses a lot of magic to find all Lua objects that were created after it was loaded itself. Some more magic causes it to find a name to give to these objects. Functions itself will not be saved but be referenced to by name. Groups are a reference to C group objects, and these are first converted to a list of droid IDs. The output of this whole procedure is a Lua script, that when run will restore the script state.
+
+On loading the scripts comprising the level are loaded first, and then the saved Lua file is executed.
