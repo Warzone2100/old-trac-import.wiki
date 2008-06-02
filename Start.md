@@ -33,3 +33,8 @@ We also offer to get a dump of this wiki in 2 versions:
 ## Special interests
 
  * [Informations for redistribution requests ](https://github.com/Warzone2100/old-trac-import/wiki/License#)
+
+
+## Further ressources
+
+There is also the [docs project](http://docs.wz2100.net/) from lav_coyote25. It's primarily about the "original" game, but many things are still up to date.
