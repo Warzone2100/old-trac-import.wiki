@@ -67,8 +67,8 @@ The target could look like
 |-valign="top"
 | <tt>--cheat</tt>||Run in cheat mode
 |-valign="top"
-| <tt>--debug FLAGS</tt> || Show debug for FLAGS (Valid flags are: "<tt>all</tt>", "<tt>main</tt>", "<tt>sound</tt>", 
-"<tt>video</tt>", "<tt>wz</tt>", "<tt>3d</tt>", "<tt>texture</tt>", "<tt>net</tt>", "<tt>memory</tt>", "<tt>error</tt>", "<tt>script</tt>")
+| <tt>--debug FLAG</tt> || Show debug for FLAG (Valid flags are: "<tt>all</tt>", "<tt>main</tt>", "<tt>sound</tt>", 
+"<tt>video</tt>", "<tt>wz</tt>", "<tt>3d</tt>", "<tt>texture</tt>", "<tt>net</tt>", "<tt>memory</tt>", "<tt>error</tt>", "<tt>script</tt>"). Every flag must be preceded by a new --debug. "All" includes every other option.
 |-valign="top"
 | <tt>--debugfile FILE</tt> || Log debug output in FILE
 |}
