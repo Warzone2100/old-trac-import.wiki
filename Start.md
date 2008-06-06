@@ -4,7 +4,7 @@ __NOTOC__
 |style="width:70%;"|
 
 **Welcome to the Warzone 2100 Resurrection Wiki**
-<div>The current version is **[2.0.10](http://wz2100.net/downloads)**</div>
+<div>The current version is **[2.0.10](http://wz2100.net/download)**</div>
 <div>This wiki currently has [[NUMBEROFARTICLES] ](https://github.com/Warzone2100/old-trac-import/wiki/Special:Statistics#) articles.</div>
 
 |style="width:30%;"|
