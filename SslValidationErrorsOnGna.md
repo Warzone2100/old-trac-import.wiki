@@ -1,0 +1,13 @@
+## SSL validation errors on Gna
+
+At the moment, we use the bugtracker which Gna! provides. Gna.org uses [SSL](http://en.wikipedia.org/wiki/Secure_Sockets_Layer) encrypted connections. The most known use of SSL is to validate the authenticity of a certain website, like for home banking. But SSL also encrypts the whole client <-> server communication, so that informations like passwords, etc are not transfered in plain text.  That makes it very much harder for a third person to read along your communication and crack your login + password.
+
+Due to the authorising nature, a SSL connection needs a certificate, which in turn needs to be signed by an internet authority (like VeriSign, et al) to proof the identity of a website. These certificates are expensive (around ~150$ per year), which is why gna.org (and many other non-comercial sites) generate their certificate by themselves. This is enough, because they are only interested in the encryption, not the authorisation.
+
+Since no "registered" authority signed that self-created certificate, your browser will complain about an "invalid certificate". This should make you sharp eared when you want to do some online banking, but should not make you worried when surfing gna.org. A self signed (your browser may say "untrusted") certificate doesn't mean that the connection is insecure, it just means, that the website owner isn't validated by a certifying corporation.
+
+FireFox 3 will not show you the website until you created an exception rule. The box you will see when attempting to access http://gna.org/ will have a link at the bottom, guiding you through the proceedure.
+![Firefox3 invalid certificate exception.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3 invalid certificate exception.png/Firefox3 invalid certificate exception.png)
+![Firefox3 invalid certificate button.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3 invalid certificate button.png/Firefox3 invalid certificate button.png)
+![Firefox3 invalid certificate popup.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3 invalid certificate popup.png/Firefox3 invalid certificate popup.png)
+![Firefox3 invalid certificate confirm.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3 invalid certificate confirm.png/Firefox3 invalid certificate confirm.png)
