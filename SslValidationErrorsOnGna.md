@@ -7,9 +7,10 @@ Due to the authorising nature, a SSL connection needs a certificate, which in tu
 Since no "registered" authority signed that self-created certificate, your browser will complain about an "invalid certificate". This should make you sharp eared when you want to do some online banking, but should not make you worried when surfing [gna.org](http://gna.org/). A self signed (your browser may say "untrusted") certificate doesn't mean that the connection is insecure, it just means, that the website owner isn't validated by a certifying corporation.
 
 
-## How it shows up in various browsers and how to add exceptions
+## Troubleshooting
+How it shows up in various browsers and how to add exceptions.
 
-## FireFox 3
+### FireFox 3
 
 FireFox 3 will not show you the website until you created an exception rule. The box you will see when attempting to access [gna.org](http://gna.org/) will have a link at the bottom, guiding you through the proceedure:
 
