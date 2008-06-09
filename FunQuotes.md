@@ -7,7 +7,7 @@ These are fun quotes from comments found in the original source release:
  *src/structure.c: *Something wicked this way comes. This file is almost as evil as [hci.c](http://trac.mortis.eu/warzone/browser/warzone/trunk/src/hci.c?rev=9)*
  *src/structure.c: *Hmm, you seem to have introduced a dirty smelly GOTO along the way*
  *src/structure.c: *K&R notwithstanding, aint no place for gotos in my code, hack-boy*
- *[src/structure.c](https://trac.mortis.eu/warzone/browser/trunk/src/structure.c?rev=4743#L2882): *radar should rotate every three seconds ... 'cause we timed it at Heathrow !*
+ *[src/structure.c](http://trac.mortis.eu/warzone/browser/trunk/src/structure.c?rev=4743#L2882): *radar should rotate every three seconds ... 'cause we timed it at Heathrow !*
  *src/scriptextern.h: *// IHATESCRIPTSANDEVERYTHINGTHEYSTANDFOR(ESPECIALLYONSUNDAYS)*
 
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
