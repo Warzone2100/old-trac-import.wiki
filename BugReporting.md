@@ -18,7 +18,7 @@ Also interesting: [Getting Answers.](http://mikeash.com/getting_answers.html)
 
 ## SSL validation errors on Gna
 
-In case you get "invalid certificate" errors from your browser while attempting to access [gna.org](http://gna.org/), you might want to take a look at our page about [SSL validation errors on Gna ](https://github.com/Warzone2100/old-trac-import/wiki/SSL_validation_errors_on_Gna#).
+In case you get "invalid certificate" errors from your browser while attempting to access [gna.org](https://gna.org/), you might want to take a look at our page about [SSL validation errors on Gna ](https://github.com/Warzone2100/old-trac-import/wiki/SSL_validation_errors_on_Gna#).
 
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
