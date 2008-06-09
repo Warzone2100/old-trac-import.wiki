@@ -3,14 +3,12 @@
 # Use the [search](https://gna.org/bugs/?func=search&group=warzone) to find out, if your bug has not been reported yet.
 # If you did find it there and you have more information than was provided by the original reporter, add your information.
 # If you didn't find it, [submit a new bug report](https://gna.org/bugs/?func=additem&group=warzone).
-# Write something meaningful into the topic. Not “I found a bug”. Instead write “Crash when building units” etc...
-# Put log files, screen shots, back traces and other additional information as a attachment to your post.
-# If you're using the TRUNK version from Subversion, be sure to put the used revision too!
-# Write something meaningful into the summary. Just not "I found a bug", instead use :  "Crash when building units".
+# Write something meaningful into the summary. Not just “I found a bug”, but instead write “Crash when building units” (for example).
 # Write into the report a very detailed description of the bug and how to reproduce it. **This is the most important information!**
+# If you're using the TRUNK version from Subversion, be sure to put the used revision too!
 # State which operating system you are running and which version. This includes the service pack under Windows and the distribution on Linux.
 # Information about the game options you chose and the drivers (video/audio) you use and your hardware is very useful to us.
-# Additionally you could provide back traces or any other information you can get.
+# Additionally you could provide backtraces, logfiles, screenshots and other additional information you can get, as an attachment. (Backtraces in pastebins ("nopaste") or on upload sites are *NOT* useful.)
 # If you can, please attach the crash mini dump file to your bug report. If you are using a executable you compiled yourself, please attach the executable as well, so that the developers can use it to extract information from the dump file.
 
 You should know [How To Ask Questions The Smart Way.](http://www.catb.org/~esr/faqs/smart-questions.html)
