@@ -50,10 +50,7 @@ It will be included and distributed by us very soon!
 
 ## I've ripped the music from the CDs. Do you want to include it?
 
-No, we do not want to include it as this would be copyright infringement. And additionally it would disrespect those people who liberated many parts of the game. After all they were not forced to release the game, it was their decision to do so and everybody should be grateful that they released so much of it.
-
-Also, there would be more consequences to fear than only the legal ones.
-
+Since 2008-06-11 17:53 CET all Warzone 2100 data is free. See: http://forums.wz2100.net/viewtopic.php?f=6&t=1818 It will be included and distributed by us very soon!
 
 ## Internet/LAN multiplayer doesn't work!
 
