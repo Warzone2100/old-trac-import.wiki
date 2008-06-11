@@ -43,10 +43,10 @@ You can pretty much change the resolution to any value you like, but anything ab
 
 ## Can I play the cut-scenes/Full Motion Videos from the CDs?
 
-No.
+No, not from the CD's. :)
 
-Neither the videos themselves nor the source code for the RPL player were released with Warzone under the GPL. So we can neither distribute the videos nor play the files from the CD.
-
+Since 2008-06-11 17:53 CET all Warzone 2100 data is free. See: http://forums.wz2100.net/viewtopic.php?f=6&t=1818
+It will be included and distributed by us very soon!
 
 ## I've ripped the music from the CDs. Do you want to include it?
 
