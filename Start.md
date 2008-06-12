@@ -23,7 +23,7 @@ We also offer to get a dump of this wiki in 2 versions:
  * And a ... of the current article revisions in MediaWikis xml format. 
 (Currently not available...)
 
-## General informations
+## General information
 
  * [Frequently asked questions ](https://github.com/Warzone2100/old-trac-import/wiki/FAQ#)
  * [Manual ](https://github.com/Warzone2100/old-trac-import/wiki/:Category:Manual#) - Information on running and playing Warzone
