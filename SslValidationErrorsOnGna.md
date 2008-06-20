@@ -9,9 +9,9 @@ Since no "registered" authority signed the self-created certificate, your browse
 ## Troubleshooting
 How it shows up in various browsers and how to add exceptions.
 
-### FireFox 3
+### Firefox 3
 
-FireFox 3 will not show you the website until you created an exception rule. The box you will see when attempting to access [gna.org](https://gna.org/) will have a link at the bottom, guiding you through the proceedure:
+Firefox 3 will not show you the website until you created an exception rule. The box you will see when attempting to access [gna.org](https://gna.org/) will have a link at the bottom, guiding you through the proceedure:
 
 ![Firefox3 invalid certificate exception.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3 invalid certificate exception.png/Firefox3 invalid certificate exception.png)
 ![Firefox3 invalid certificate button.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3 invalid certificate button.png/Firefox3 invalid certificate button.png)
