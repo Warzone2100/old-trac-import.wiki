@@ -42,11 +42,9 @@ You can pretty much change the resolution to any value you like, but anything ab
 
 
 ## Can I play the cut-scenes/Full Motion Videos from the CDs?
+No, the cut-scenes may not be played from the CDs.
 
-No, not from the CD's. :)
-
-Since 2008-06-11 17:53 CET all Warzone 2100 data is free. See: http://forums.wz2100.net/viewtopic.php?f=6&t=1818
-It will be included and distributed by us very soon!
+But since 2008-06-11 17:53 CET [all Warzone 2100 data is free](http://forums.wz2100.net/viewtopic.php?f=6&t=1818). We will start including and distributing these videos in an upcoming release.
 
 ## I've ripped the music from the CDs. Do you want to include it?
 
