@@ -12,7 +12,7 @@
 # Additionally you could provide backtraces, logfiles, screenshots and other additional information you can get as an attachment. (Backtraces in pastebins ("nopaste") or on upload sites are *NOT* useful.)
 # If you can, please attach the crash mini dump file to your bug report. If you are using an executable you compiled yourself, please attach the executable as well, so that the developers can use it to extract information from the dump file.
 
-You should know [how to ask questions the smart way](http://www.catb.org/~esr/faqs/smart-questions.html) and you might want to read a further article on [how to report bugs effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html) or [getting answers](http://mikeash.com/getting_answers.html).
+You should know [how to report bugs effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html) and you might want to read a further article on [how to ask questions the smart way](http://www.catb.org/~esr/faqs/smart-questions.html) or [getting answers](http://mikeash.com/getting_answers.html).
 
 ## SSL validation errors on Gna
 
