@@ -64,11 +64,7 @@ Also try searching Google for terms like 'port forwarding' or 'open ports firewa
 
 
 ## I'm a developer/graphics artist. May I contribute to the project?
-
-Yes!
-
-For more information look at: http://wz2100.net/contribute
-
+Yes, we highly anticipate contributions. Before doing duplicate work you should talk with the community and/or the developers. Best ways to do so are the [mailing list](https://gna.org/mail/?group=warzone), the [forums](http://forums.wz2100.net/) and the [irc://irc.freenode.net/warzone2100 IRC channel #warzone2100 on Freenode].
 
 ## I want to work on the sourcecode, how can I submit my changes?
 
