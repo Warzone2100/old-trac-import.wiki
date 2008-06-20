@@ -2,19 +2,17 @@
 
 # Use the [search](https://gna.org/bugs/?func=search&group=warzone) to find out, if your bug has not been reported yet.
 # If you did find it there and you have more information than was provided by the original reporter, add your information.
-# If you didn't find it, [submit a new bug report](https://gna.org/bugs/?func=additem&group=warzone).
+# If you did not find it, [submit a new bug report](https://gna.org/bugs/?func=additem&group=warzone).
 # Write something meaningful into the summary. Not just “I found a bug”, but instead write “Crash when building units” (for example).
-# Write into the report a very detailed description of the bug and how to reproduce it. **This is the most important information!**
-# If you're using the TRUNK version from Subversion, be sure to put the used revision too!
-# State which operating system you are running and which version. This includes the service pack under Windows and the distribution on Linux.
+# Give a very detailed description of the bug and how to reproduce it. **This is the most important information!**
+# If you are using the trunk version from Subversion, be sure to add the used revision, too.
+# If you are using a version from a package repository, be sure to add information on the package.
+# State which operating system and version of it you are running. This includes the service pack under Windows and the distribution on Linux.
 # Information about the game options you chose and the drivers (video/audio) you use and your hardware is very useful to us.
-# Additionally you could provide backtraces, logfiles, screenshots and other additional information you can get, as an attachment. (Backtraces in pastebins ("nopaste") or on upload sites are *NOT* useful.)
-# If you can, please attach the crash mini dump file to your bug report. If you are using a executable you compiled yourself, please attach the executable as well, so that the developers can use it to extract information from the dump file.
+# Additionally you could provide backtraces, logfiles, screenshots and other additional information you can get as an attachment. (Backtraces in pastebins ("nopaste") or on upload sites are *NOT* useful.)
+# If you can, please attach the crash mini dump file to your bug report. If you are using an executable you compiled yourself, please attach the executable as well, so that the developers can use it to extract information from the dump file.
 
-You should know [How To Ask Questions The Smart Way.](http://www.catb.org/~esr/faqs/smart-questions.html)
-It might also help to read [How to Report Bugs Effectively.](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html)
-Also interesting: [Getting Answers.](http://mikeash.com/getting_answers.html)
-
+You should know [how to ask questions the smart way](http://www.catb.org/~esr/faqs/smart-questions.html) and you might want to read a further article on [how to report bugs effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html) or how to [getting answers](http://mikeash.com/getting_answers.html).
 
 ## SSL validation errors on Gna
 
