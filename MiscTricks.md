@@ -30,3 +30,6 @@ for file in *.png ; do
 	rm $file.optipng
 done
 </pre>
+
+
+[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
