@@ -9,5 +9,6 @@ These are fun quotes from comments found in the original source release:
  *src/structure.c: *K&R notwithstanding, aint no place for gotos in my code, hack-boy*
  *[src/structure.c](http://trac.wz2100.net/browser/trunk/src/structure.c?rev=4743#L2882): *radar should rotate every three seconds ... 'cause we timed it at Heathrow !*
  *src/scriptextern.h: *// IHATESCRIPTSANDEVERYTHINGTHEYSTANDFOR(ESPECIALLYONSUNDAYS)*
+ *src/move.c: *_ lovely hack to keep transporters just on the map _ two weeks to go and the hacks just get better !!!*
 
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
