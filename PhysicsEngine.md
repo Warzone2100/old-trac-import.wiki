@@ -3,11 +3,11 @@ Acceleration and common properties:
 
 Due to the limitations of hardware in late 20th,the acceleration and most physics properties are defined constants for different propulsions.
 
-**Gravity:**
+# Gravity
 
 This is no 'real' gravity in Warzone,nothing is affected by/takes gravity into consideration when doing collision/move speed calculations,though projectile system uses a fixed constant gravity factor to emulate the trajectory of indirect fire projectile.
 
-**'Weight':**
+# 'Weight'
 
 All components in Warzone has 'weight',the weight is a factor to determine how fast a unit can run on certain terrain types or how fast a turret can turn,again it's not real physics.
 
