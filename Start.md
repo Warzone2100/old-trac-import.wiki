@@ -36,4 +36,4 @@ We also offer to get a dump of this wiki in 2 versions:
 
 ## Further resources
 
-There is also the [docs project](http://docs.wz2100.net/) from lav_coyote25. It's primarily about the "original" game, but many things are still up to date and worth a look.
+Also there is the [docs project](http://docs.wz2100.net/) maintained by lav_coyote25. It is primarily about the "original" game, but many things are still up to date and worth a look. He would be glad if you wanted to help him with the docs project.
