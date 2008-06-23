@@ -1,13 +1,17 @@
-==.plan:==
+## .plan
+In order of importance:
+# Raycast projectiles
+# Shield generator
 # Zone3:
 #* Renderobjects / meshfile loading (connectors will become bones)
-#* Implement at least one of:
-#** MD3 support
-#** MD5 support
-#** OGRE .mesh/.material/.skeleton support
+#* Support at least one of:
+#** MD3
+#** MD5
+#** OGRE .mesh/.material/.skeleton
 #* Terrain renderer (proper redundancy elimination and effective chunking)
 #* Shaders
-#* Maybe:
-#** Textrendering (FreeType, Pango, ...?)
-#** GUI (Cairo?)
 # Mod metadata (.wrf/.lev replacement)
+# XMPP support (Loudmouth?)
+# Zone3 - maybe:
+#* Textrendering (FreeType, Pango, ...?)
+#* GUI (Cairo?)
