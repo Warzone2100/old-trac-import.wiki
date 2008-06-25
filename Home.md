@@ -1,40 +1,6 @@
-# Welcome to Trac 0.10.3
-
-Trac is a **minimalistic** approach to **web-based** management of
-**software projects**. Its goal is to simplify effective tracking and handling of software issues, enhancements and overall progress.
-
-All aspects of Trac have been designed with the single goal to 
-**help developers write great software** while **staying out of the way**
-and imposing as little as possible on a team's established process and
-culture.
-
-As all Wiki pages, this page is editable, this means that you can
-modify the contents of this page simply by using your
-web-browser. Simply click on the "Edit this page" link at the bottom
-of the page. [WikiFormatting](https://github.com/Warzone2100/old-trac-import/wiki/WikiFormatting) will give you a detailed description of
-available Wiki formatting commands.
-
-"[trac-admin](https://github.com/Warzone2100/old-trac-import/wiki/TracAdmin#) *yourenvdir* initenv" created
-a new Trac environment, containing a default set of wiki pages and some sample
-data. This newly created environment also contains 
-[documentation](https://github.com/Warzone2100/old-trac-import/wiki/TracGuide#) to help you get started with your project.
-
-You can use [trac-admin](https://github.com/Warzone2100/old-trac-import/wiki/TracAdmin#) to configure
-[Trac](http://trac.edgewall.org/) to better fit your project, especially in
-regard to *components*, *versions* and *milestones*. 
-
-
-[TracGuide](https://github.com/Warzone2100/old-trac-import/wiki/TracGuide) is a good place to start.
-
-Enjoy! 
-
-*The Trac Team*
-
-## Starting Points
-
- * [TracGuide](https://github.com/Warzone2100/old-trac-import/wiki/TracGuide) --  Built-in Documentation
- * [The Trac project](http://trac.edgewall.org/) -- Trac Open Source Project
- * [Trac FAQ](http://trac.edgewall.org/wiki/TracFaq) -- Frequently Asked Questions
- * [TracSupport](https://github.com/Warzone2100/old-trac-import/wiki/TracSupport) --  Trac Support
-
-For a complete list of local wiki pages, see [TitleIndex](https://github.com/Warzone2100/old-trac-import/wiki/TitleIndex).
+# Welcome to the Warzone 2100 Trac
+Warzone 2100 is a real-time strategy game. This Trac is used to aid in the development of Warzone 2100, by tracking software issues, and providing navigation aids to the Warzone 2100 source code repository. From this Trac, you can:
+ * [Access the Warzone 2100 Subversion Repository](https://gna.org/svn/?group=warzone)
+ * [Submit patches, bug reports, and feature requests](http://trac.wz2100.net/newticket).  Please:
+  - **[search](http://trac.wz2100.net/search?ticket=on) first** to avoid creating duplicates.
+  - Use the [Settings](http://trac.wz2100.net/settings) link at the top of this page to let us know your email address even if you don't have a Trac userid.  Otherwise we won't be able to follow up with you about your bugreport.
