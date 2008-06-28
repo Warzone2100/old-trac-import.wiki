@@ -48,3 +48,5 @@ when starting Warzone from the terminal (see [bug #11619](https://gna.org/bugs/?
  sudo ln -s /usr/X11R6/lib/libexpat.0.4.dylib      /usr/X11R6/lib/libexpat.0.dylib
 
 Be patient the first time you run Warzone; it may take a minute or two to start up (possibly due to config files, etc. being created?).
+
+[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
