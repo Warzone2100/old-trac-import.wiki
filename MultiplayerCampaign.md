@@ -12,3 +12,6 @@ How could this work? Here is a suggestion:
  * Players who are on an off-world mission are not counted as being "present". Other players may control the units normally controlled by such players in their absence.
  * No secondary mission should be required - but should make the game easier.
  * The General is the only player who can send units off as reinforcements. He/she may have his/her hands full in the main mission, so cooperation and communication is required.
+
+
+[Category:Proposals ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Proposals#)
