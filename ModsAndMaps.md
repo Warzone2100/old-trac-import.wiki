@@ -1,10 +1,19 @@
-You can download maps to play online. Normally you get two files: a .wz-file and an .addon.lev. Put them into ~/.warzone2100/maps and you should be able to select them from within Warzone. For converting old .wdg maps see [Converting Old Maps ](https://github.com/Warzone2100/old-trac-import/wiki/Converting_Old_Maps#).
+Warzone 2100 offers the opportunity to add lots of new things to the game. Mostly people will create maps and mods which are shared as .wz-files.
 
-Mods can change *a lot* of the game. A short list:
+## Maps
+There are lots of maps for Warzone 2100 out there. Unfortunately older maps are not compatible with 2.1 and maps that come in [.wdg-files need to be converted to .wz-files ](https://github.com/Warzone2100/old-trac-import/wiki/Converting_Old_Maps#).
+
+The .wz-file contains at least a .addon.lev-file and a directory 'multiplay'. To be able to use the map it must be placed in the maps-directory ~/.warzone2100/maps. You should be able to select the map for skirmish and multi player games then.
+
+## Mods
+Mods also come in .wz-files, but which files are contained in the .wz-file is highly dependent on what the mod does. With a mod wide areas of the game can be changed:
  * Graphics (Textures)
  * Units
  * Buildings
+ * Sounds
+ * Research Tree
+ * Research Topics
 
-Mods can be activated using the [Command Line Options ](https://github.com/Warzone2100/old-trac-import/wiki/Command_Line_Options#)
+To activate a mod you have to use [Command Line Options ](https://github.com/Warzone2100/old-trac-import/wiki/Command_Line_Options#).
 
 [Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
