@@ -12,14 +12,13 @@ Several things could be wrong:
 
 
 ## How do I change the screen resolution?
-
-**On Linux:**
+### On Linux
 
 Changing the resolution can be done in a similar manner with the '--resolution' startup flag:
 
  $ warzone2100 --resolution 1280x1024
 
-**On Windows:**
+### On Windows
 
 Change your shortcut to Warzone to something like this:
 
@@ -27,7 +26,7 @@ Change your shortcut to Warzone to something like this:
 
 Remember to change the path to match you current installation.
 
-**On Macintosh (WZ v2.0.7):**
+### On Macintosh (WZ v2.0.7)
 
  * Navigate to the “config” file located in: Users/(User Home Directory)/Library/Application Support/Warzone 2100 —> config. Replace (User Home Directory) with the name of your home directory.
  * Make a backup of this file. Right ( or Control ) Click & go to “Duplicate”.
@@ -39,7 +38,6 @@ Remember to change the path to match you current installation.
 You can pretty much change the resolution to any value you like, but anything above 800×600 is recommended. Make sure that your graphics card and monitor support the resolution.
 
 (for more flags look at [Command Line Options ](https://github.com/Warzone2100/old-trac-import/wiki/Command_Line_Options#))
-
 
 ## Can I play the cut-scenes/Full Motion Videos from the CDs?
 No, the cut-scenes may not be played from the CDs.
