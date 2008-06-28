@@ -17,3 +17,5 @@ Firefox 3 will not show you the website until you created an exception rule. The
 ![Firefox3 invalid certificate button.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3 invalid certificate button.png/Firefox3 invalid certificate button.png)
 ![Firefox3 invalid certificate popup.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3 invalid certificate popup.png/Firefox3 invalid certificate popup.png)
 ![Firefox3 invalid certificate confirm.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3 invalid certificate confirm.png/Firefox3 invalid certificate confirm.png)
+
+[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
