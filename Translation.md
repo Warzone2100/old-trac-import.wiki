@@ -50,7 +50,10 @@ So after your changes got commited (or when there was a bigger amount of time be
 Also note that the original strings in the sourcecode may change with time, which requires updates, too.
 
 ==Current status==
-The current status can be viewed at [Launchpad](https://translations.launchpad.net/warzone2100/2.1/+pots/warzone2100), which should be roughly up to date.# Attachments
+The current status can be viewed at [Launchpad](https://translations.launchpad.net/warzone2100/2.1/+pots/warzone2100), which should be roughly up to date.
+
+
+[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)# Attachments
 
 - [po-cleanup.py](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Translation/po-cleanup.py)
 - [po-remove-untranslated.py](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Translation/po-remove-untranslated.py)
