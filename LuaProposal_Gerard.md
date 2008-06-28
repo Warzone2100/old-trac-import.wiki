@@ -65,3 +65,6 @@ This function iterates over all events, and checks whether it is time to check.
 Then, it will evaluate the expression and if it evaluates to true, the eventHandler will be called. If the event was not repeating it will be removed from the list before calling the eventHandler.
 
 Callback triggers are invoked from <code>C</code>. There for each separate script running, all functions registered for that event will be called with arguments specific to the event. No distinction is made for what player and what group, as currently happens. The scripts will have to check for this themselves.
+
+
+[Category:Proposal ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Proposal#)
