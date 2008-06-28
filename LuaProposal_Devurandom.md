@@ -185,4 +185,4 @@ Could look like this:
                            end )
 
 
-[Category:Proposal ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Proposal#)
+[Category:Proposals ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Proposals#)
