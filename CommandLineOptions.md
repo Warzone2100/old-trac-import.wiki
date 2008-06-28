@@ -104,10 +104,9 @@ Where '.' represents the location of the binary and **not** the current working 
 
 Any files (or directories) in mods/global/autoload/ are always loaded.
 
-##### added by Delphinio
- * A NTW Mod 1.6.5 example for Warzone 2100 Users.
- * Thats the Folder for the NTW_Mod_v1.6.5.wz File: \Warzone 2100\mods\multiplay\
- * If the File is in, then enter --mod_mp NTW_Mod_v1.6.5.wz to a Shortcut as Target.
+### Example for NTW Mod v1.6.5 (Windows)
+ * NTW_Mod_v1.6.5.wz has to placed in: \Warzone 2100\mods\multiplay\
+ * Add *--mod_mp NTW_Mod_v1.6.5.wz* to the target of a shortcut to the warzone2100.exe.
 ![Help.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Help.jpg/Help.jpg)
 
 [Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)# Attachments
