@@ -33,3 +33,5 @@ The Collective are dull gray, in addition to their blue team colour.
 Nexus are black, stylish and no-nonsense.
 
 ![Nexus.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Nexus.png/Nexus.png)
+
+[Category:Resources ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Resources#)
