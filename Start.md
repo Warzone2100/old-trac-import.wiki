@@ -16,8 +16,9 @@ __NOTOC__
 |}
 
 Welcome to the wiki of the Warzone 2100 Resurrection Project.
-This place is the major knowledge base of this project, and you are invited to help us improving it or bring in your knowledge about the game. If you are bored and do not know what you can do, you may take a look to our [todo list ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Things_todo#) for this wiki, otherwise you can just review - and correct - some pages if you want. To be able to do so, you need to have a community account. If you don't have one, you can [sign up here](http://forums.wz2100.net/ucp.php?mode=register), otherwise simply login with the same data as in our forums. If you are not bored at all and/or just want to read through this wiki, well, feel free to do so.
-<!--
+The wiki is our major knowledge base and you are invited to help us improving it or bringing in your knowledge about the game.
+
+If you are bored and do not know what you can do to help us with the wiki, you may take a look at our [todo list for this wiki ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Things_todo#) or just review - and correct - pages. To be able to do so, you need to have a community account. Login with the data used in our forums or [sign up](http://forums.wz2100.net/ucp.php?mode=register) to get an account.<!--
 We also offer to get a dump of this wiki in 2 versions:
  * A ... which includes all revisions.
  * And a ... of the current article revisions in MediaWikis xml format. 
