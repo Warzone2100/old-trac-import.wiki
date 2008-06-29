@@ -31,8 +31,7 @@ We also offer to get a dump of this wiki in 2 versions:
  * [Development ](https://github.com/Warzone2100/old-trac-import/wiki/:Category:Development#) - Improving Warzone
 
 ## Special interests
-
- * [Informations for redistribution requests ](https://github.com/Warzone2100/old-trac-import/wiki/License#)
+ * [Information for redistribution requests ](https://github.com/Warzone2100/old-trac-import/wiki/License#)
 
 ## Further resources
 
