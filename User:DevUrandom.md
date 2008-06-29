@@ -1,6 +1,6 @@
 ## .plan
 In order of importance:
-# Raycast projectiles
+# Raycast projectiles [preparations]
 # Shield generator
 # Zone3:
 #* Renderobjects / meshfile loading (connectors will become bones)
