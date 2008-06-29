@@ -13,7 +13,6 @@ This gives betawidget several advantages over the current widget library.
  * It will support much more complex widgets, including but not limited to
   * multi-line text entry fields
   * scrollable widgets
- * 
 
 # Status
 Although still in the early stages quite a lot is functional, namely
@@ -21,3 +20,5 @@ Although still in the early stages quite a lot is functional, namely
  * event handling;
  * the base widget class.
 With most of the core complete focus has shifted to actually implementing the various widget types.
+
+# Developer Information
