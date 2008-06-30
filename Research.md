@@ -10,4 +10,4 @@ The results of research vary according to the topic researched. Generally the re
 ## Upgrading Structures with Modules
 A structure may be upgraded by selecting the upgrade module in the build menu and left-clicking on the structure itself, or by selecting a truck and left-clicking on the structure. Factories, research centers and power generators may be upgraded, after the upgrade is researched.
 
-[:Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/:Category:Manual#)
+[Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
