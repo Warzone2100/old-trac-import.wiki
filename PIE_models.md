@@ -53,6 +53,11 @@ One 256x256 texture map for each model.
  * Structures which are not defensive and have at least one poly with the animation flag will be animated. (Exception is for "DOOR" type structures.)
  * See display3d.c:renderStructure() for reference.
 
+#### Features
+ * Oil resources are animated at half the framerate
+ * All other features will not be animated, but get teamcolours instead
+ * See display3d.c:renderFeature() for reference.
+
 [Category:Modding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Modding#) [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)# Attachments
 
 - [page-24-fx.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/PIE_models/page-24-fx.png)
