@@ -24,3 +24,5 @@ Jammers block enemy sensors by reducing their range and power. They also make it
 
 ## VTOL attack craft
 Units may be fitted with a variety of propulsion systems. This VTOL Attack Craft is ideal for strafing enemy vehicles and flying close escort for land based units.
+
+[Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
