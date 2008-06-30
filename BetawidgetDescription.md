@@ -22,6 +22,9 @@ Although still in the early stages quite a lot is functional, namely
 With most of the core complete focus has shifted to actually implementing the various widget types.
 
 ## Developer Information
-
+### TODO
+ * Switch to a compositing system, whereby each widget has its own Cairo context complete with a re-draw system.
+ * Improve the fitting algorithm for horizontal and vertical boxes (hBox and vBox).
+ * Sprinkle asserts here, there and everywhere!
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
