@@ -1,4 +1,4 @@
-**Structures** are built using construction vehicles. New structures are discovered via [research ](https://github.com/Warzone2100/old-trac-import/wiki/research#) and they may be upgraded to improve their performance and defensive values.
+**Structures** are built using construction [vehicles ](https://github.com/Warzone2100/old-trac-import/wiki/vehicles#). New structures are discovered via [research ](https://github.com/Warzone2100/old-trac-import/wiki/research#) and they may be upgraded to improve their performance and defensive values.
 
 ## Command center
 The Command Centre is the pivotal centre of your base. It's battle computers collate battlefield information and display them on the radar and intelligence screens.
