@@ -4,7 +4,7 @@
 The Command Centre is the pivotal centre of your base. It's battle computers collate battlefield information and display them on the radar and intelligence screens.
 
 ## Resource extractor
-Oil derricks are used to extract resources from oil deposits. Power Generator Power generators convert resources into energy for structures and units. Generators may be upgraded to produce more power.
+Oil derricks are used to extract resources from oil deposits. Power generators convert resources into energy for structures and units. Generators may be upgraded to produce more power.
 
 ## Factory
 Factories produce vehicles of varying sizes and abilities. A light factory turns out smaller vehicles; a heavy factory produces huge tanks and construction vehicles. Factories can be upgraded by the addition of new systems that are available through research. Upgrades lead to faster unit manufacture and improved components. Factories may also be set on constant production (resources permitting) and newly built units can be ordered automatically to anywhere on the map.
