@@ -25,6 +25,7 @@ With most of the core complete focus has shifted to actually implementing the va
 ### TODO
  * Switch to a compositing system, whereby each widget has its own Cairo context complete with a re-draw system.
  * Improve the fitting algorithm for horizontal and vertical boxes (hBox and vBox).
+ * <code>const</code> correctness.
  * Sprinkle asserts here, there and everywhere!
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
