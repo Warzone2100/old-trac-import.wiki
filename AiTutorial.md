@@ -20,13 +20,14 @@ All we had now was theory, what we will do now, will be some practice.
 
 Important: if you use WZS, start it now, deactivate all MODs (we don't want them to interfere) then go to the 'AI' tab and select 'Original 1.10' for all 8 players. Do the same with rules, select 'Original 1.10 rules'. Now Press 'Apply' button. Your playerX snd rules.slo/rules.vlo files now contain 1.10 AI data. And now (this is important!) select "Don't change" for all AIs and especially for rules. This will prevent WZS from overwriting the script files when you start WZ or press 'Apply' button.
 
-Open rules.slo file (.slo files are usually more interesting for editing, as they contain the main script data, .vlo files only contain some data, that a slo file needs for the script). Ok, open it and now press ctrl-f and search for this text: setPowerLevel(1300,playnum);
+Open rules.slo file (.slo files are usually more interesting for editing, as they contain the main script data, .vlo files only contain some data, that a slo file needs for the script). Ok, open it and now press ctrl-f and search for this text: 
+ setPowerLevel(1300,playnum);
 
 You will find it only at 1 place in the text. As you may guess it has something to do with the power in the game. This line sets the amount of power a player has. In this particular case this command is executed when the game starts and it sets the starting power of each player. If you start a no-bases game, you get 1300 start-up power. In 'bases' or 'advanced bases' every player has 2500 power. So what we have here is the starting power of a 'no bases' game, yes this is where it is set, nowhere else.
 
 Now replace 1300 with something that will cover all your building needs when you start the game. For example make it 5000. This is how the entire line should look like:
 
-**setPowerLevel(5000,playnum);**
+ setPowerLevel(5000,playnum);
 
 Save changes. Now start Warzone (again, make sure you have no MODs enabled and rules is set to "Don't change" in WZS, if you use it). Select 'No bases' T1 game, select any map, select any player you want and launch the game. Voila! You have just edited a WZ script. It was pretty easy, wasn't it? Just open a text file, change 1300 to 5000 and you get 5000 power when the game starts.
 
@@ -57,11 +58,9 @@ And the final and maybe the most important purpose of comments is for deactivati
 
 Now there are many different maps, some are easy some are difficult and you might think that 5000 power units is too much for some maps, it is sometimes faster to use comments then to edit the value every time. What if you had 3 versions of this line and only 1 would be enabled at a time, depending on the settings you choose in WZ, like this:
 
-**setPowerLevel(1300,playnum); //Original WZ setting**
-
-**_setPowerLevel(5000,playnum); _For difficult maps**
-
-**_setPowerLevel(500,playnum); _For easy maps**
+ setPowerLevel(1300,playnum); //Original WZ setting
+ _setPowerLevel(5000,playnum); _For difficult maps
+ _setPowerLevel(500,playnum); _For easy maps
 
 Only the first line is currently 'active' and is a part of the script. If you want to play on a difficult map, you just comment-out the first line and remove the comments from the second line and the second line becomes part of the script. The second comment on the second line stays a comment, because of _. You can have as many _ in the comment as you want, only first 2 // characters are important, WZ just skips all following text until the end of the line.
 
@@ -73,7 +72,7 @@ Now you know why there are // and /* */ in the scripts and what they do. But the
 
 Again, let's take rules.slo as our example. Open it (make sure it is original 1.10 rules file). Right under the comments, at the 9th line the actual script starts. Take a look at the first line:
 
-**public STRUCTURESTAT command;**
+ public STRUCTURESTAT command;
 
 What does it mean? If you search through the script, you will see that command is user later on in the script. Command is a variable of type STRUCTURESTAT and this line is a variable declaration. It's like saying "Let the word 'command' be a public variable of type STRUCTURESTAT". Why of type STRUCTURESTAT? STRUCTURESTAT is any structure type, like "Command center", "Factory", "Power generator", it just narrows the usage of the variable, it's not a number, not a unit, it command is a structure type.
 
@@ -81,7 +80,7 @@ The first word in this line, public, means that this variable (command) is also 
 
 Now open rules.vlo file and search for "command", you will find it at the 14th line:
 
-command STRUCTURESTAT "A0CommandCentre"
+ command STRUCTURESTAT "A0CommandCentre"
 
 A0CommandCentre is a normal command center you use when playing WZ games, this is how WZ calls it. So whenever there's command variable used in WZ script, it actually means that something is done with the "command center" type of structure. For example rules.slo file enables this type of structure for all players when the game starts, it doesn't do anything with a particular command center which is in your base, it does something with this type of structure, because command was declared as STRUCTURESTAT variable (and not STRUCTURE).
 
@@ -89,7 +88,7 @@ This is a rather difficult example for beginners, but you will see that you will
 
 Now we know what all 3 words mean in a variable declaration, let's take a look at one more variable declaration. This time let's open player0.slo file. Looks for this line:
 
-private INT count,count2,result,result2,tempx,tempy;
+ private INT count,count2,result,result2,tempx,tempy;
 
 Private means that the variable(s) that are declared only belong to the .slo file, they are not used in the corresponding .vlo file. The second word is variable type. In this case it's INT, which means Integer, or just a number. count,count2,result,result2,tempx,tempy are all variables with same properties (private, INT), that's why they are all declared on one line, separated by commas. It is faster to declare many variables at once. The line ends with a semicolon, which tells WZ that there are no other variables. It's like full stop (.), we humans use to mark the end of the sentence.
 
@@ -120,7 +119,7 @@ And the space for this checkmark you leave on the list, is what a boolean is. Th
 
 Now find this line in player0.slo file:
 
-**private BOOL boolResult,boolResult2;**
+ private BOOL boolResult,boolResult2;
 
 There are 2 variables of type boolean: boolResult and boolResult2. Any of them can be TRUE or FALSE. When you declare them, they stay FALSE, until you set them to TRUE. You can also see boolean variables like flags, it is either set or not set, I think this is the concept Starcraft map editor used, main thing, it can only be TRUE or FALSE, nothing else.
 
@@ -128,11 +127,11 @@ Another variable type, that you usually don't see in the game is GROUP. GROUP is
 
 Some other stuff you have to know about variables: you have to declare variables before using them. You can't put a checkmark near 'vegetables' if you don't leave some space near it, that's why when you open a slo file first you see is a declaration of variables, that will be needed later in the script. Variables are placeholders for information. You can put your laptop in the case, but you can't put a car into it as well as you can assign 3 to an integer variable X, but you can't assign "Python Hover Medium Cannon" to it, because the placeholder for this information would be a TEMPLATE. You end each declaration with a semicolon ; Declaration can be more than 1 line long, only ; marks the end of the declaration, so that you can declare as many variables at a time as you want. Character case is always important in script important, if you declared your variable NumberOfUnits, you can't use numberOfUnits. You can't have spaces in variable names.
 
-SUMMARY.
+### SUMMARY.
 
 Ok, now let's test what we have learned, take a look at this line (I made it up, don't look for it in scripts), what does it tell us?
 
-**private INT count,buildX,buildY,buildX2,buildY2;//declaration of variables of type integer (numbers)**
+ private INT count,buildX,buildY,buildX2,buildY2;//declaration of variables of type integer (numbers).
 
 Private means these variables are only used in this slo file. INT means that these variables can only hold numbers (including negative numbers). The variables are divided with a comma. The declaration ends with a semicolon. 5 variables of type integer are declared. After the declaration, there's a comment, which starts with // and ends with the end of the line.# Attachments
 
