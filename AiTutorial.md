@@ -133,6 +133,8 @@ Ok, now let's test what we have learned, take a look at this line (I made it up,
 
  private INT count,buildX,buildY,buildX2,buildY2;//declaration of variables of type integer (numbers).
 
-Private means these variables are only used in this slo file. INT means that these variables can only hold numbers (including negative numbers). The variables are divided with a comma. The declaration ends with a semicolon. 5 variables of type integer are declared. After the declaration, there's a comment, which starts with // and ends with the end of the line.# Attachments
+Private means these variables are only used in this slo file. INT means that these variables can only hold numbers (including negative numbers). The variables are divided with a comma. The declaration ends with a semicolon. 5 variables of type integer are declared. After the declaration, there's a comment, which starts with // and ends with the end of the line.
+
+[Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)# Attachments
 
 - [wzscript.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/AiTutorial/wzscript.jpg)
