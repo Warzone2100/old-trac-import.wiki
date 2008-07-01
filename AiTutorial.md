@@ -67,7 +67,7 @@ Only the first line is currently 'active' and is a part of the script. If you wa
 
 Now imagine you have a big part of script that you sometimes want to deactivate or activate. It would take too much time putting // on the beginning of each line and then removing them. For this purpose there's a so called multi-line comment. It starts with /* and ends with */. Everything between /* and */ is skipped by WZ, no matter where /* and */ are located. You can put /* and the beginning of the script and */ at the end of the script and deactivate the entire script this way.
 
-# Declaration Keywords.
+### Declaration Keywords.
 
 Now you know why there are // and /* */ in the scripts and what they do. But there are many more characters and words you still are not familiar with.
 
