@@ -23,9 +23,16 @@ With most of the core complete focus has shifted to actually implementing the va
 
 ## Developer Information
 ### TODO
- * Switch to a compositing system, whereby each widget has its own Cairo context complete with a re-draw system.
+ * Switch to a compositing system, whereby each widget has its own Cairo context complete with a re-draw system. (In progress.)
  * Improve the fitting algorithm for horizontal and vertical boxes (hBox and vBox).
  * <code>const</code> correctness.
  * Sprinkle asserts here, there and everywhere!
+
+### Widget Drawing/Painting
+Each widget instance has its own Cairo drawing context along with a flag specifying if the widget needs to be redrawn or not. When the status of a widget changes (e.g., in response to an event handler) the widget should set the redraw flag to <tt>true</tt>.
+
+When a widget is asked to draw itself the widget first checks to see if it needs redrawing or not; if so the user-defined widgetDoDraw method is invoked to draw the widget to the Cairo context; otherwise, no action is taken. Next, the widget draws each of its children in-turn (by calling widgetDraw on them).
+
+The widget system relies on just-in-time compositing to produce the final result which is displayed on-screen. Once all widgets have been drawn they must be composited onto a single image/texture before they can be useful to the user.
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
