@@ -35,4 +35,6 @@ When a widget is asked to draw itself the widget first checks to see if it needs
 
 The widget system relies on just-in-time compositing to produce the final result which is displayed on-screen. Once all widgets have been drawn they must be composited onto a single image/texture before they can be useful to the user.
 
+This compositing process is currently done entirely in software (using cairo). Should the performance prove unacceptable then it is likely that we will switch to OpenGL to hardware accelerate the process.
+
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
