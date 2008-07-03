@@ -23,7 +23,7 @@ With most of the core complete focus has shifted to actually implementing the va
 
 ## Developer Information
 ### TODO
- * Switch to a compositing system, whereby each widget has its own Cairo context complete with a re-draw system. (In progress.)
+ * Switch to a compositing system, whereby each widget has its own Cairo context complete with a re-draw system. (**Done!**)
  * Improve the fitting algorithm for horizontal and vertical boxes (hBox and vBox).
  * <code>const</code> correctness.
  * Sprinkle asserts here, there and everywhere!
