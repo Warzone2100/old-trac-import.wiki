@@ -1,3 +1,5 @@
+See [SqlStatsMetaLanguageTestStuff](https://github.com/Warzone2100/old-trac-import/wiki/SqlStatsMetaLanguageTestStuff) for an example of the current script stuff.
+
 ```
 #!c
 /*
