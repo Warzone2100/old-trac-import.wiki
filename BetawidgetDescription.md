@@ -16,7 +16,7 @@ This gives Betawidget several advantages over the current widget library.
 
 ### Limitations
 The current design of betawidget has two limitations:
-# Widgets must have rectangularbounding boxes (visually they can appear to be any shape; but events &c assume them to be rectangular).
+# Widgets must have rectangular bounding boxes (visually they can appear to be any shape; but events &c assume them to be rectangular).
 # If a widget includes any OpenGL content (e.g. a rotating PIE model) then it will be on-top, even if the widget is covered by other widgets. (A valid, however, unpractical solution would be to use FBOs.)
 
 ## Status
@@ -56,17 +56,19 @@ This is one of the more complex elements of betawidget. In betawidget events com
 All events begin life as a core event, with it being the job of a widgets event dispatcher to convert core events into extended events. The dispatcher also has the job of passing relevant events onto child widgets. 
 
 The current **core events** are:
- * *Mouse down*, which is sent whenever a mouse button is depressed on a widget.
- * *Mouse up*, which is the same as *mouse down* except that it is sent when a mouse button is released.
- * *Mouse move*, sent whenever the mouse moves.
- * *Key down*, used to indicate that a key has been pressed. Should the key remain down for an unspecified period of time (keyboard repeat rate) multiple of the events will be sent to the widget.
- * *Key up*, sent when a key is released (no longer down).
+ * *mouse down*;
+ * *mouse up*;
+ * *mouse move*;
+ * *key down*;
+ * *Key up*.
 
-The default widget event dispatcher (see betawidget/widget.c:widgetHandleEventImpl) uses these core events to generate several **extended events**, which are more convenient. These include:
- * *Mouse click*, which is as the name suggests a click event. The actual semantics of this event are rather complex (and will be explained in a dedicated section).
- * *Mouse enter*, generated when the mouse enters a widget.
- * *Mouse leave*, the opposed of *mouse enter*, sent when the mouse leaves a widget.
- * *Focus*, a pseudo event, generated when either us, or one of our children gains (keyboard) focus.
- * *Blur*, the opposite of *focus*, generated when we are loosing focus (which is **always** as a result of another widget gaining it).
+The default widget event dispatcher (see betawidget/widget.c:<code>widgetHandleEventImpl</code>) uses these core events to generate several **extended events**, which are more convenient. These include:
+ * *mouse click*;
+ * *mouse enter*;
+ * *mouse leave*;
+ * *focus*;
+ * *blur*.
+
+Furthermore it also incurs the responsibility of doing some bookeeping for the widget. This includes thing such as if the widget has focus or not, if the widget has the mouse over it and if the mouse is pressed down.
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
