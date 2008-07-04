@@ -14,6 +14,11 @@ This gives Betawidget several advantages over the current widget library.
   * multi-line text entry fields
   * scrollable widgets
 
+### Limitations
+The current design of betawidget has two limitations:
+# Widgets must have square bounding boxes (visually they can appear to be any shape; but events &c assume them to be rectangular).
+# If a widget includes any OpenGL content (e.g. a rotating PIE model) then it will be on-top, even if the widget is covered by other widgets. (A valid, however, unpractical solution would be to use FBOs.)
+
 ## Status
 Although still in the early stages quite a lot is functional, namely
  * the GObject inspired object system;
