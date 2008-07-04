@@ -24,9 +24,15 @@ With most of the core complete focus has shifted to actually implementing the va
 ## Developer Information
 ### TODO
  * Switch to a compositing system, whereby each widget has its own Cairo context complete with a re-draw system. (**Done!**)
+ * Investigate the best way to get hardware accelerated compositing. (Not currently needed, but interesting nether the less.)
+  * Plain old GL_QUADs with a texture?
+  * Render everything to an FBO (including GL widgets), ideal?
  * Improve the fitting algorithm for horizontal and vertical boxes (hBox and vBox).
  * <code>const</code> correctness.
  * Sprinkle asserts here, there and everywhere!
+ * Define an animation API;
+  * may depend on widgets drawing to OpenGL textures
+  * should be none of the widgets concern.
 
 ### Widget Drawing/Painting
 Each widget instance has its own Cairo drawing context along with a flag specifying if the widget needs to be redrawn or not. When the status of a widget changes (e.g., in response to an event handler) the widget should set the redraw flag to <tt>true</tt>.
@@ -42,6 +48,20 @@ This is one of the more complex elements of betawidget. In betawidget events com
 # **core events** which are events that have a 1:1 mapping with SDL events;
 # **extended events** which are those which have no corresponding SDL event.
 
-All events begin life as a core event, with it being the job of a widgets event dispatcher to convert core events into extended events. The dispatcher also has the job of passing relevant events onto child widgets.
+All events begin life as a core event, with it being the job of a widgets event dispatcher to convert core events into extended events. The dispatcher also has the job of passing relevant events onto child widgets. 
+
+The current **core events** are:
+ * *Mouse down*, which is sent whenever a mouse button is depressed on a widget.
+ * *Mouse up*, which is the same as *mouse down* except that it is sent when a mouse button is released.
+ * *Mouse move*, sent whenever the mouse moves.
+ * *Key down*, used to indicate that a key has been pressed. Should the key remain down for an unspecified period of time (keyboard repeat rate) multiple of the events will be sent to the widget.
+ * *Key up*, sent when a key is released (no longer down).
+
+The default widget event dispatcher (see betawidget/widget.c:widgetHandleEventImpl) uses these core events to generate several **extended events**, which are more convenient. These include:
+ * *Mouse click*, which is as the name suggests a click event. The actual semantics of this event are rather complex (and will be explained in a dedicated section).
+ * *Mouse enter*, generated when the mouse enters a widget.
+ * *Mouse leave*, the opposed of *mouse enter*, sent when the mouse leaves a widget.
+ * *Focus*, a pseudo event, generated when either us, or one of our children gains (keyboard) focus.
+ * *Blur*, the opposite of *focus*, generated when we are loosing focus (which is **always** as a result of another widget gaining it).
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
