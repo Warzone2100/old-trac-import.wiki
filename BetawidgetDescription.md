@@ -39,6 +39,15 @@ With most of the core complete focus has shifted to actually implementing the va
   * may depend on widgets drawing to OpenGL textures
   * should be none of the widgets concern.
 
+### Anatomy of a Dialog
+The following is a sample betawidget dialog. Although (hopefully) the finished GUI will not look anything like this the semantics should remain the same.
+
+![BetawidgetDialog.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/BetawidgetDialog.png/BetawidgetDialog.png)
+
+With class names annotated.
+
+![BetawidgetDialogAnnotated.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/BetawidgetDialogAnnotated.png/BetawidgetDialogAnnotated.png)
+
 ### Widget Drawing/Painting
 Each widget instance has its own Cairo drawing context along with a flag specifying if the widget needs to be redrawn or not. When the status of a widget changes (e.g., in response to an event handler) the widget should set the redraw flag to <tt>true</tt>.
 
