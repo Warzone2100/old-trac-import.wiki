@@ -39,8 +39,8 @@ This compositing process is currently done entirely in software (using cairo). S
 
 ### Event Handling
 This is one of the more complex elements of betawidget. In betawidget events come in two forms:
-# **Core events** which are events that have a 1:1 mapping with SDL events;
-# **extended Events** which are those which have no corresponding SDL event.
+# **core events** which are events that have a 1:1 mapping with SDL events;
+# **extended events** which are those which have no corresponding SDL event.
 
 All events begin life as a core event, with it being the job of a widgets event dispatcher to convert core events into extended events. The dispatcher also has the job of passing relevant events onto child widgets.
 
