@@ -38,6 +38,7 @@ With most of the core complete focus has shifted to actually implementing the va
  * Define an animation API;
   * may depend on widgets drawing to OpenGL textures
   * should be none of the widgets concern.
+ * Find someone to consult on regarding the Lua interface (devurandom?)
 
 ### Anatomy of a Dialog
 The following is a sample betawidget dialog. Although (hopefully) the finished GUI will not look anything like this the semantics should remain the same.
