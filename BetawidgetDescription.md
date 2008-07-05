@@ -30,8 +30,9 @@ With most of the core complete focus has shifted to actually implementing the va
 ### TODO
  * Switch to a compositing system, whereby each widget has its own Cairo context complete with a re-draw system. (**Done!**)
  * Investigate the best way to get hardware accelerated compositing. (Not currently needed, but interesting nether the less.)
-  * Plain old GL_QUADs with a texture?
+  * Plain old <code>GL_QUAD</code>s with a texture?
   * Render everything to an FBO (including GL widgets), ideal?
+  * <code>glDrawPixels</code>, no texture space required?
  * Improve the fitting algorithm for horizontal and vertical boxes (hBox and vBox).
  * <code>const</code> correctness.
  * Sprinkle asserts here, there and everywhere!
