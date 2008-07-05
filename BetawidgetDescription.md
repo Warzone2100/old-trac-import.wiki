@@ -80,4 +80,7 @@ The default widget event dispatcher (see betawidget/widget.c:<code>widgetHandleE
 
 Furthermore it also incurs the responsibility of doing some bookeeping for the widget. This includes thing such as if the widget has focus or not, if the widget has the mouse over it and if the mouse is pressed down.
 
+#### Compatibility
+Although the **core events** are based off of those in SDL Betawidget is not limited to being used with SDL. I am currently in the process of writing a Qt wrapper that will produce core events from Qt events. This will allow for betawidget to be used inside of Warzone Studio (which is also being written in Qt).
+
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
