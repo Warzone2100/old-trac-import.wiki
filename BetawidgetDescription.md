@@ -85,4 +85,8 @@ Furthermore it also incurs the responsibility of doing some bookeeping for the w
 #### Compatibility
 Although the **core events** are based off of those in SDL Betawidget is not limited to being used with SDL. I am currently in the process of writing a Qt wrapper that will produce core events from Qt events. This will allow for betawidget to be used inside of Warzone Studio (which is also being written in Qt).
 
+### Ideas
+
+ * Use glTexImage2D for smaller windows, keep around the contents for fast redraws. Most windows are small.
+
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
