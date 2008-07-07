@@ -15,8 +15,7 @@ This gives Betawidget several advantages over the current widget library.
   * scrollable widgets
 
 ### Limitations
-The current design of betawidget has two limitations:
-# Widgets must have rectangular bounding boxes (visually they can appear to be any shape; but events &c assume them to be rectangular).
+The current design of betawidget has one main limitation:
 # If a widget includes any OpenGL content (e.g. a rotating PIE model) then it will be on-top, even if the widget is covered by other widgets. (A valid, however, unpractical solution would be to use FBOs.)
 
 ## Status
@@ -40,6 +39,7 @@ With most of the core complete focus has shifted to actually implementing the va
   * may depend on widgets drawing to OpenGL textures
   * should be none of the widgets concern.
  * Find someone to consult on regarding the Lua interface (devurandom?)
+ * Add support for bitmap masks for the purposes of mouse-event detection; this will allow for non-rectangular widgets. (**In progress**)
 
 ### Anatomy of a Dialog
 The following is a sample betawidget dialog. Although (hopefully) the finished GUI will not look anything like this the semantics should remain the same.
