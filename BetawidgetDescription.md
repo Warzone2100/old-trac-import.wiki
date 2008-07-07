@@ -85,6 +85,28 @@ Furthermore it also incurs the responsibility of doing some bookeeping for the w
 #### Compatibility
 Although the **core events** are based off of those in SDL Betawidget is not limited to being used with SDL. I am currently in the process of writing a Qt wrapper that will produce core events from Qt events. This will allow for betawidget to be used inside of Warzone Studio (which is also being written in Qt).
 
+### Widget Masking
+It has become apparent that the assumption that all widgets are rectangular (and so have a rectangular bounding box for the purposes of event handling), is not a viable one. Therefore, I am in the process of adding support for masks to betawidget.
+
+How masks work is probably best illustrated by use of a diagram. Consider the following widget
+
+![BetawidgetMaskButton.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/BetawidgetMaskButton.png/BetawidgetMaskButton.png)
+
+the bounding box is represented by a rectangle (dashed line) and the button itself (i.e., what the user sees) by a green hexagon. It would be undesirable for mouse clicks/events outside of the hexagon to be handled by the buttons event handlers. Therefore, to hide, or *mask* unwanted events the following mask is used:
+
+![BetawidgetMaskMask.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/BetawidgetMaskMask.png/BetawidgetMaskMask.png)
+
+as is evident from the image, white regions of the mask allow events to pass unabridged, while black areas do not. Putting this all together gives us the following:
+
+![BetawidgetMaskExploded.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/BetawidgetMaskExploded.png/BetawidgetMaskExploded.png).
+
+The mask *is* a cairo context, much like the context the button itself is rendered too. The difference is that instead of being a 32-bit ARGB surface, it is an A1 or *bit-mapped* surface. (So each pixel is either 1 or 0, with there being 8 pixels packed into a single byte.)
+
+There is no requirement for the mask to be representative of the widget, although masks which do not correspond to the outline of the widget may be counter-intuitive to users.
+
+#### Why Masking is Important
+The advantage of using masking, over say, just a plain bounding rectangle, is that it is possible to arrange widgets in an optically favourable layout. Without masking, it would not be possible for any two widget's bounding boxes to overlap (as multiple events would be generated). If a layout container can be sure that the widgets being added to it make use of masks then it will be able to safely allow for their bounding boxes to overlap.
+
 ### Ideas
 
  * Use glTexImage2D for smaller windows, keep around the contents for fast redraws. Most windows are small.
