@@ -39,7 +39,7 @@ With most of the core complete focus has shifted to actually implementing the va
   * may depend on widgets drawing to OpenGL textures
   * should be none of the widgets concern.
  * Find someone to consult on regarding the Lua interface (devurandom?)
- * Add support for bitmap masks for the purposes of mouse-event detection; this will allow for non-rectangular widgets. (**In progress**)
+ * Add support for bitmap masks for the purposes of mouse-event detection; this will allow for non-rectangular widgets. (**Done!**)
 
 ### Anatomy of a Dialog
 The following is a sample betawidget dialog. Although (hopefully) the finished GUI will not look anything like this the semantics should remain the same.
@@ -82,7 +82,7 @@ The default widget event dispatcher (see betawidget/widget.c:<code>widgetHandleE
 
 Furthermore it also incurs the responsibility of doing some bookkeeping for the widget. This includes thing such as if the widget has focus or not, if the widget has the mouse over it and if the mouse is pressed down.
 
-=### Mouse Click Event Specifics
+#### Mouse Click Event Specifics
 Although a seemingly simple and somewhat superfluous event, the *mouse click* event does serve a specific purpose. This purpose is to emulate the functionality and behaviour that users have come to expect.
 
 In order for a click event to be generated the following events must occur in sequence:
