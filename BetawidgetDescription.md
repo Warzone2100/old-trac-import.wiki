@@ -80,10 +80,21 @@ The default widget event dispatcher (see betawidget/widget.c:<code>widgetHandleE
  * *focus*;
  * *blur*.
 
-Furthermore it also incurs the responsibility of doing some bookeeping for the widget. This includes thing such as if the widget has focus or not, if the widget has the mouse over it and if the mouse is pressed down.
+Furthermore it also incurs the responsibility of doing some bookkeeping for the widget. This includes thing such as if the widget has focus or not, if the widget has the mouse over it and if the mouse is pressed down.
+
+=### Mouse Click Event Specifics
+Although a seemingly simple and somewhat superfluous event, the *mouse click* event does serve a specific purpose. This purpose is to emulate the functionality and behaviour that users have come to expect.
+
+In order for a click event to be generated the following events must occur in sequence:
+ * The widget receives a *mouse down* event;
+ * which is followed by one or more *mouse move* events;
+ * with the corresponding *mouse up* event occurring on the same widget that received the *mouse down* event.
+
+This behaviour is important as it allows a user to 'void' clicking on a widget by moving the mouse off of the widget and releasing the mouse button. This is similar to how, in a game of chess, so long as one does not take ones hand off of a piece, they are still able to change their mind.
 
 #### Compatibility
 Although the **core events** are based off of those in SDL Betawidget is not limited to being used with SDL. I am currently in the process of writing a Qt wrapper that will produce core events from Qt events. This will allow for betawidget to be used inside of Warzone Studio (which is also being written in Qt).
+
 
 ### Widget Masking
 It has become apparent that the assumption that all widgets are rectangular (and so have a rectangular bounding box for the purposes of event handling), is not a viable one. Therefore, I am in the process of adding support for masks to betawidget.
