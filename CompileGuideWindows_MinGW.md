@@ -20,23 +20,14 @@ Now, after installing TortoiseSVN, create an empty directory where you want the 
 Now download the developer's package, you can find it [here](http://download.gna.org/warzone/development/?M=D), make sure to choose the most recent one that has "mingw32" and "2.1" in its name. You will need [7-Zip](http://www.7-zip.org/) (a legally free archiving utility) to extract this file. Extract this file somewhere (I'll assume "C:\devpkg" later on).
 
 Now in the directory where you extracted warzone copy makerules\config.mk.tmpl to makerules\config.mk and open the new file for editing (notepad will do just fine). Now uncomment this line:
- PLATFORM=windows
-(Removing the hash '#' sign will uncomment it).
-
-Do the same for this line:
  MODE=debug
+(Removing the hash '#' sign will uncomment it).
 
 Now set the DEVDIR line to the path where you extracted the developer's package (replace all backslashes by forward slashes, e.g. '\' should be '/'), and if you encounter any spaces in the path prefix those spaces with a backslash like this '\ '. So with the above path you'd have to use this line:
  DEVDIR=C:/devpkg
 
 If you would have extracted the developer's package to "C:\Program Files\Warzone developer package" then your line would have to look like this instead:
  DEVDIR=C:/Program\ Files/Warzone\ developer\ package
-
-Now just uncomment these lines:
- BISON=bison
- FLEX=flex
-
-(If you didn't add Bison and Flex to the "PATH" environment variable above you'll need to provide the full path to bison.exe and flex.exe here instead).
 
 # Lets compile
 Now open a command console ("Start" -> "Run" -> "cmd.exe" -> "OK"). Go to the directory where you downloaded the source code
