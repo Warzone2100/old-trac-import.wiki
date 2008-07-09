@@ -19,7 +19,7 @@ Now, after installing TortoiseSVN, create an empty directory where you want the 
 # Setting things up to get ready for compiling
 Now download the developer's package, you can find it [here](http://download.gna.org/warzone/development/?M=D), make sure to choose the most recent one that has "mingw32" and "2.1" in its name. You will need [7-Zip](http://www.7-zip.org/) (a legally free archiving utility) to extract this file. Extract this file somewhere (I'll assume "C:\devpkg" later on).
 
-Now in the directory where you extracted warzone copy makerules\config.mk.tmpl to makerules\config.mk and open the new file for editing (notepad will do just fine). Now uncomment this line:
+Now in the directory where you extracted the Warzone 2100 sources to (we will name it *%topdir%* in the following), copy *%topdir%*\makerules\config.mk.tmpl to *%topdir%*\config.mk and open the new file for editing (notepad will do just fine). Now uncomment this line:
  MODE=debug
 (Removing the hash '#' sign will uncomment it).
 
