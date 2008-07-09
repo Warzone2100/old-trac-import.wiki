@@ -17,9 +17,13 @@ You will now need to get the Warzone source code. For this install [TortoiseSVN]
 Now, after installing TortoiseSVN, create an empty directory where you want the source code to be downloaded into. Right click that directory and select "SVN Checkout...". In the window that appears enter this for "URL of repository": "http://svn.gna.org/svn/warzone/trunk" (you can replace "http" with "svn" if you wish). Now click "OK" and the source code starts downloading, I suggest you grab a cup of coffee around now (as this might take about 5-10 minutes depending on the quality of your and gna.org's connection).
 
 # Setting things up to get ready for compiling
-Now download the developer's package, you can find it [here](http://download.gna.org/warzone/development/?M=D), make sure to choose the most recent one that has "mingw32" and "2.1" in its name. You will need [7-Zip](http://www.7-zip.org/) (a legally free archiving utility) to extract this file. Extract this file somewhere (I'll assume "C:\devpkg" later on).
+Now download the [developer's package](http://download.gna.org/warzone/development/devpkg/2.1/mingw32/), make sure to choose the most recent one that has "mingw32" and "2.1" in its name.
+If you want to build the translations (not required) you want the *"extras"* variant. Otherwise just take the smaller normal file.
 
-Now in the directory where you extracted the Warzone 2100 sources to (we will name it *%topdir%* in the following), copy *%topdir%*\makerules\config.mk.tmpl to *%topdir%*\config.mk and open the new file for editing (notepad will do just fine). Now uncomment this line:
+You will need [7-Zip](http://www.7-zip.org/) (a legally free archiving utility) to extract this file. We will assume you extracted the devpkg to "C:\devpkg" in the following.
+
+
+In the directory where you extracted the Warzone 2100 sources to (we will name it *%topdir%* in the following), copy *%topdir%*\makerules\config.mk.tmpl to *%topdir%*\config.mk and open the new file for editing (notepad will do just fine). Now uncomment this line:
  MODE=debug
 (Removing the hash '#' sign will uncomment it).
 
