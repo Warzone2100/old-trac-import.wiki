@@ -13,6 +13,7 @@ This gives Betawidget several advantages over the current widget library.
  * It will support much more complex widgets, including but not limited to
   * multi-line text entry fields
   * scrollable widgets
+ * It will have reasonable unicode support (UTF-8); allowing for non-English language input.
 
 ### Limitations
 The current design of betawidget has one main limitation:
@@ -40,6 +41,7 @@ With most of the core complete focus has shifted to actually implementing the va
   * should be none of the widgets concern.
  * Find someone to consult on regarding the Lua interface (devurandom?)
  * Add support for bitmap masks for the purposes of mouse-event detection; this will allow for non-rectangular widgets. (**Done!**)
+ * Add a special *text* event, designed to handle the inputting of text. This is firsty to ensure we are compatible with SDL 1.3 and secondly to make text handling easier. (**In Progress**)
 
 ### Anatomy of a Dialog
 The following is a sample betawidget dialog. Although (hopefully) the finished GUI will not look anything like this the semantics should remain the same.
