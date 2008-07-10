@@ -46,6 +46,6 @@ When this command finishes without error you should have a warzone2100.exe in th
 You could now try to update to the latest version of warzone by right clicking on the warzone source directory and selecting "SVN Update". When that's finished you can recompile warzone according to the above section.
 
 Sometimes you need to execute this command to make sure that the source tree is cleaned up properly before rebuilding/recompiling:
- mingw32-make -f Makefile.raw clean
+ mingw32-make -f makefile.win32 clean
 
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
