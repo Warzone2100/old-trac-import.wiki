@@ -38,7 +38,7 @@ Now open a command console ("Start" -> "Run" -> "cmd.exe" -> "OK"). Go to the di
  cd /d "X:\directory\where\the warzone source\is found"
 
 In that directory type the following to start compiling:
- mingw32-make -f Makefile.raw
+ mingw32-make -f makefile.win32
 
 When this command finishes without error you should have a warzone2100.exe in the "src" directory which you can execute.
 
