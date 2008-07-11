@@ -23,7 +23,7 @@ If you want to build the translations (not required) you want the *"extras"* var
 You will need [7-Zip](http://www.7-zip.org/) (a legally free archiving utility) to extract this file. We will assume you extracted the devpkg to "C:\devpkg" in the following.
 
 
-In the directory where you extracted the Warzone 2100 sources to (we will name it *%topdir%* in the following), copy *%topdir%*\makerules\config.mk.tmpl to *%topdir%*\config.mk and open the new file for editing (notepad will do just fine). Now uncomment this line:
+In the directory where you extracted the Warzone 2100 sources to (we will name it *%topdir%* in the following), copy *%topdir%*\makerules\config.mk.tmpl to *%topdir%*\makerules\config.mk and open the new file for editing (notepad will do just fine). Now uncomment this line:
  MODE=debug
 (Removing the hash '#' sign will uncomment it).
 
