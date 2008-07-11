@@ -3,7 +3,7 @@
 This is the development corner of source-level related development. This Trac is used to aid in the development of Warzone 2100, by tracking software issues, and providing navigation aids to the Warzone 2100 source code repository.
 
 
-You can login (case sensitive!) with the account-data of your [community account](http://forums.wz2100.net/) (as far as you have one) and fill out a [bug report, feature requests](http://developer.wz2100.net/newticket) or submit patches.
+You can login (case sensitive!) with the account-data of your [community account](http://forums.wz2100.net/) (as far as you have one) and fill out a [bug report, feature requests](http://developer.wz2100.net/newticket) or submit patches. But anonymous reports are also possible. (please read below)
 
 **But** please:
   - **[search](http://developer.wz2100.net/search?ticket=on) first** to avoid creating duplicates.
