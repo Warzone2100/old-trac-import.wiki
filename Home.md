@@ -4,7 +4,7 @@ This is the development corner of source-level related development.
 
 This Trac is used to aid in the development of Warzone 2100, by tracking software issues, 
 
-and providing navigation aids to the Warzone 2100 source code repository.
+and providing navigation aids to the [Warzone 2100 source code repository](https://gna.org/svn/?group=warzone).
 
 
 You can login (case sensitive!) with the account-data of your [community account](http://forums.wz2100.net/) (as far as you have one) 
