@@ -2,7 +2,7 @@
 
 ## Revisions that *need* backporting
 These revisions *need* to be backported from trunk to 2.1 *before* releasing 2.1.
-[5507]
+ * [5507]
 
 ## Revisions that aren't backported
 These revisions still aren't backported from trunk to 2.1:
