@@ -14,14 +14,14 @@ You need to have the following packages installed:
  * lib3ds-dev
  * build-essential
 
-After that, as an unprivledged user, run the follwing in 3ds2pie source directory:
+After that, as an unpriviledged user, run the follwing in 3ds2pie source directory:
 
 <pre>
 qmake
 make
 </pre>
 
-In that directory, you now should have a binary named 3ds2pie_gui
+In that directory, you now should have a binary named 3ds2pie_gui.
 
 [Category:Resources ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Resources#) 
 [Category:Tools ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Tools#)
