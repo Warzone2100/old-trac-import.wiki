@@ -23,7 +23,7 @@ The new GUI needs to be:
 ## Potential Solution
 The design which I am proposing (hopefully) solves these problems. Broadly:
  * It uses an object oriented system based off of GObject, albeit heavily stripped down.
- * Drawing it done using cairo, thus providing vector drawing capabilities.
+ * Drawing is done using cairo, thus providing vector drawing capabilities.
  * General design borrowed from Swing.
  * All widgets are containers and so can contain children.
  * Events are passed bottom-up, so if we clicked on a button the click event would pass: Form => ... => Button
