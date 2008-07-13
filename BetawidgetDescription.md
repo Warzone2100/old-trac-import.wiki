@@ -5,7 +5,7 @@ Betawidget is loosely based off of several different GUI toolkits.
  * The object model is based off of GObject (minus a few unnecessary features).
  * The events system was inspired by that of the W3C DOM (JavaScript).
  * The layout mechanism for widgets is taken from Qt.
- * Drawing is done using Cairo.
+ * Drawing is done using Cairo; with SVG files being used to define the visual appearance of widgets.
 
 This gives Betawidget several advantages over the current widget library.
  * It will be scriptable (so modders can create/modify their own GUIs)
