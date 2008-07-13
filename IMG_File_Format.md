@@ -7,3 +7,5 @@ The .img file format is very easy. It is basically a CSV (comma separated value)
 The *offset* fields allow you to modify the positioning of the image at the destination in the GUI.
 
 The .img file **must** have the same name as the image files it describes, and these images files must be continuously enumerated (eg intfac.img refers to intfac0.png, intfac1.png, intfac2.png, and so on).
+
+[[Category:Resources]
