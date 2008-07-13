@@ -8,4 +8,4 @@ The *offset* fields allow you to modify the positioning of the image at the dest
 
 The .img file **must** have the same name as the image files it describes, and these images files must be continuously enumerated (eg intfac.img refers to intfac0.png, intfac1.png, intfac2.png, and so on).
 
-[[Category:Resources]
+[Category:Resources ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Resources#)
