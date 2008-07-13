@@ -1,8 +1,8 @@
-3ds2pie can be used to convert Autodesk 3DS files (which are quite well supported in the industry) to PIE, the model format used internally by Warzone 2100
+3ds2pie can be used to convert Autodesk 3DS files (which are quite well supported in the industry) to [PIE ](https://github.com/Warzone2100/old-trac-import/wiki/PIE_format#), the model format used by Warzone 2100.
 
 ## Status
 
-There exists a pre-alpha Window's release at http://svn.gna.org/svn/warzone/trunk/tools/conversion_tools/3ds2pie.c
+There exists a pre-alpha Windows release at http://svn.gna.org/svn/warzone/trunk/tools/conversion_tools/3ds2pie.c
 
 ## Compiling
 
