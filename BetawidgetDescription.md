@@ -39,9 +39,10 @@ With most of the core complete focus has shifted to actually implementing the va
  * Define an animation API;
   * may depend on widgets drawing to OpenGL textures
   * should be none of the widgets concern.
+ * Define a dragging API for widgets such as sliders.
  * Find someone to consult on regarding the Lua interface (devurandom?)
  * Add support for bitmap masks for the purposes of mouse-event detection; this will allow for non-rectangular widgets. (**Done!**)
- * Add a special *text* event, designed to handle the inputting of text. This is firsty to ensure we are compatible with SDL 1.3 and secondly to make text handling easier. (**In Progress**)
+ * Add a special *text* event, designed to handle the inputting of text. This is firsty to ensure we are compatible with SDL 1.3 and secondly to make text handling easier. (**Done**)
 
 ### Anatomy of a Dialog
 The following is a sample betawidget dialog. Although (hopefully) the finished GUI will not look anything like this the semantics should remain the same.
