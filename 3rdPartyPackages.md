@@ -1,15 +1,12 @@
-# Disclaimer
+The Warzone 2100 Resurrection Project cannot cover every system in existence with [its packages ](https://github.com/Warzone2100/old-trac-import/wiki/Releases#). As the source code is freely available people may create packages for additional systems. If you are the maintainer of one of such package, feel free to add it to this list. If possible, give size and the version of the system the package is made for.
 
-The unofficial binary packages linked on this page are under no control of the Warzone 2100 Resurrection Project.
+## Disclaimer
+The Warzone 2100 Resurrection Project
+ * has no control over the binary packages linked to on this page,
+ * does not release those packages,
+ * does not maintain those packages and
+ * does not check the packages for operability and security.
 
-We have not checked them for operability or security.
-
-Like for all GPL software there is no warranty. Ye be warned!
-
-## Version 2.0.8 RC1
-
- * [MorphOS Binary](http://fabportnawak.free.fr/misc/warzone2100-2.0.8_rc1.lha) (~20.9 MiB, for 1.4.5)
-
-## Version 2.0.6
-
- * [   MorphOS Binary](http://fabportnawak.free.fr/misc/warzone2100-2.0.6.lha)
+## MorphOS
+ * [Version 2.0.8 RC1](http://fabportnawak.free.fr/misc/warzone2100-2.0.8_rc1.lha) (~20.9 MiB, for 1.4.5)
+ * [Version 2.0.6](http://fabportnawak.free.fr/misc/warzone2100-2.0.6.lha) (~20.9 MiB)
