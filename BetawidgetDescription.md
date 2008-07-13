@@ -74,7 +74,8 @@ The current **core events** are:
  * *mouse up*;
  * *mouse move*;
  * *key down*;
- * *key up*.
+ * *key up*;
+ * *text*.
 
 The default widget event dispatcher (see betawidget/widget.c:<code>widgetHandleEventImpl</code>) uses these core events to generate several **extended events**, which are more convenient. These include:
  * *mouse click*;
