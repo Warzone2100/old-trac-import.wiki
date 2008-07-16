@@ -43,6 +43,7 @@ With most of the core complete focus has shifted to actually implementing the va
  * Find someone to consult on regarding the Lua interface (devurandom?)
  * Add support for bitmap masks for the purposes of mouse-event detection; this will allow for non-rectangular widgets. (**Done!**)
  * Add a special *text* event, designed to handle the inputting of text. This is firsty to ensure we are compatible with SDL 1.3 and secondly to make text handling easier. (**Done**)
+ * Implement timer support. (**Done**)
 
 ### Anatomy of a Dialog
 The following is a sample betawidget dialog. Although (hopefully) the finished GUI will not look anything like this the semantics should remain the same.
@@ -95,6 +96,9 @@ In order for a click event to be generated the following events must occur in se
  * with the corresponding *mouse up* event occurring on the same widget that received the *mouse down* event.
 
 This behaviour is important as it allows a user to 'void' clicking on a widget by moving the mouse off of the widget and releasing the mouse button. This is similar to how, in a game of chess, so long as one does not take ones hand off of a piece, they are still able to change their mind.
+
+#### Timers
+Betawidget includes complete support for timers; which are handled in much the same way as any other event. The only main difference, so far as the user need be concerned is that timers are added using <code>widgetAddTimerEventHandler</code> as opposed to <code>widgetAddEventHandler</code>.
 
 #### Compatibility
 Although the **core events** are based off of those in SDL Betawidget is not limited to being used with SDL. I am currently in the process of writing a Qt wrapper that will produce core events from Qt events. This will allow for betawidget to be used inside of Warzone Studio (which is also being written in Qt).
