@@ -1,4 +1,4 @@
-# Sound Architecture
+## Sound Architecture
 
 The basic engine needs the following API:
 
