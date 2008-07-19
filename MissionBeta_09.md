@@ -6,5 +6,7 @@ With the LZ secure, it is time to go on the offensive. With a combat group in th
 
 Once you locate the second Collective base, send the VTOLs in to attack and also to give you a better look at what is inside. Assault this base from the eastern side first and then work your bombardments west until you take out all the defences. The final enemy base is in the northwest corner. This base contains some enemy ground units, so keep a combat group or two ahead of the bombardment group for protection. Also send in VTOL strikes against the hardpoints and Factories to hasten the enemy's destruction.
 
+
+[Template:Campaign 2]
 [Category:Campaign 2 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_2#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
