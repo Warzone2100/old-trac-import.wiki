@@ -12,5 +12,7 @@ Your artillery begins bombarding the main enemy base automatically. Nexus has CB
 
 Now all that remains is the main Nexus base. Send a group to wipe out the few towers and defensive structures between north of the base. Then assemble two large groups and attack the base from north and east simultaneously. This prevents the enemy from concentrating its defences on just one side. If you take a lot of damage, pull back both groups for repairs, and then send them in again. If you have some VTOLs, use them to take out hardpoints. Once you have destroyed all enemy units and structures, the mission is complete.
 
+
+[Template:Campaign 3]
 [Category:Campaign 3 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_3#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
