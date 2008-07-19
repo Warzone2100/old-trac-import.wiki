@@ -12,5 +12,7 @@ Use your Mortars to bombard the defences a bit to the north, including the Tank 
 
 By this time, the New Paradigm forces are boxed in. Send a combat group and a Mortar group north to take out the Scavenger outpost near the map edge. Then use all your Mortars to begin taking out the defences north of the main base in the centre. After the defences are down, rush a group into the base to destroy all the structures, including the objective, and recover any Artifacts. The second LZ is located further south. Wipe it out to complete the mission.
 
+
+[Template:Campaign 1]
 [Category:Campaign 1 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_1#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
