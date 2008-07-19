@@ -4,5 +4,7 @@ This mission is easy, especially after the last few. The mission timer gives you
 ## The Rescue
 The LZ lies in the north-western part of the map. The radar signal is in the southeast. Group all your units and send them toward the signal. You have no Repair Facility, so give your units the "Do or Die" command to prevent them heading back to the LZ when they take damage. Nexus resistance is not heavy. As you approach the radar signal, you will positively identify Team Alpha. Get your combat group to them, and the mission is half over. When your reach the team, you gain control of them. Now you need only get all your surviving units back to the LZ. Just give all units to order to move to the LZ, and they will make their way back on their own. When all arrive, the mission ends. That was not so bad, was it?
 
+
+[Template:Campaign 3]
 [Category:Campaign 3 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_3#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
