@@ -3,5 +3,7 @@ This mission starts off with a bang. The Nexus Intruder Program has infiltrated 
 
 The defences you built earlier should slow the enemy's advance seriously, if it does not stop it altogether. Position large combat groups at the entrances to your bases. Nexus units will arrive on the map at the northwest and in the canter of the western edge. Either way, they must move though the kill zones you established. Your artillery emplacements will blast them to pieces, while your units finish off survivors. When no more Nexus units exist on the map, the mission is complete.
 
+
+[Template:Campaign 3]
 [Category:Campaign 3 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_3#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
