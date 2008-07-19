@@ -1,8 +1,7 @@
 # Backportable revisions for 2.1
 
 ## Revisions that *need* backporting
-These revisions *need* to be backported from trunk to 2.1 *before* releasing 2.1.
- * [5507]
+These revisions *need* to be backported from trunk to 2.1 *before* releasing 2.1. See [#17 Revisions that need to be backported before releasing 2.1] for more details.
 
 ## Revisions that aren't backported
 These revisions still aren't backported from trunk to 2.1:
