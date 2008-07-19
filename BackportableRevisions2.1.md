@@ -87,3 +87,7 @@ These are revisions which we might want to keep trunk only:
  * [5178]
  * [5182]
  * [5187]:5190
+
+These are refactoring changes to the exception handler:
+ * [5384]
+ * [5388]:5391
