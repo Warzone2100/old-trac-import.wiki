@@ -6,5 +6,7 @@ Send a large group south down the road toward the first outpost. You run into a 
 
 The third outpost is also well defended. Several bunkers guard the approaches. The best way to attack is to send one of your groups down the road while the other travels along the western map edge. Assault the outpost from two sides. Once it is levelled, bring a truck down to build an Oil Derrick over the Power Source.
 
+
+[Template:Campaign 1]
 [Category:Campaign 1 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_1#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
