@@ -15,5 +15,7 @@ Return all your combat units to the LZ and regroup for the next advance. Take 20
 
 When all is clear, head down the western map edge. You will attack the main base through the back door. Take out all the defences you can. By now, your VTOLs should be free to assist. There are only a few SAM sites at the main base. After you eliminate them, it is "bombs away". Several Nexus Towers at the base will try to absorb your units. Target these as soon as they become a threat. Once all enemy defences are down, mop up the remaining structures to complete the mission and achieve victory for the Project.
 
+
+[Template:Campaign 3]
 [Category:Campaign 3 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_3#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
