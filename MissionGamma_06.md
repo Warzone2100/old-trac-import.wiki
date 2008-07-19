@@ -6,5 +6,7 @@ Nexus has built a base and two outposts in the area south of the LZ. The terrain
 
 Continue knocking out the SAMs at the other outpost and base. When you have reduced them to rubble, attack the defensive structures at both outposts. Take out the Rocket launchers and remaining Factories as well. After the VTOLs work over the enemy positions, your combat units can just roll in and mop up. Artifacts are located at each outpost there are also two at the base. Recover these and research them before finishing off the last Nexus structure.
 
+
+[Template:Campaign 3]
 [Category:Campaign 3 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_3#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
