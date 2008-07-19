@@ -6,5 +6,7 @@ After the second group arrives, send the first group west along the southern map
 
 If possible, attack the convoy during its trip between bases. Otherwise, advance the two groups west along the north bank of the river. When the convoy crosses the river, attack from the north while the first group attacks from the south. Target the Command unit so it cannot escape. When it has been destroyed, an Artifact will appear. Recover it and then return to the LZ.
 
+
+[Template:Campaign 2]
 [Category:Campaign 2 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_2#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
