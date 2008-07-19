@@ -13,5 +13,7 @@ Now send your group to the western map edge to take out the outpost there. Again
 
 All that remains is Gamma Base. Send in your VTOLs to destroy the AA emplacements, and then the defensive structures. Then advance your combat group to mop up. Do not destroy everything. You want to use the extra time at the end of the mission to prepare for the future. Recover the Artifact at Gamma Base and complete all of your research.
 
+
+[Template:Campaign 3]
 [Category:Campaign 3 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_3#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
