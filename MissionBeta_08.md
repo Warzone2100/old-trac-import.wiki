@@ -4,5 +4,7 @@ You have only 60 minutes to complete your mission, but this is more than enough 
 ## The Satellite Uplink
 There are three enemy bases in this area. The main base is located north of the LZ. However, the Satellite Uplink is located in a smaller base in the northwest corner. You can completely ignore the small base in the northeast, though some of the attack will come from here. Once the attacks against the LZ have subsided, send a group towards the northwest base. While it is locating the small base, transport in a group of Bunker Busters. Once the combat groups have eliminated all Collective units along the path, send in the Bunker Busters to begin reducing the defences around the small base. Destroy all structures inside, including the Satellite Uplink, and recover the Artifacts left behind. When you have accomplished these tasks, return to the LZ to end the mission.
 
+
+[Template:Campaign 2]
 [Category:Campaign 2 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_2#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
