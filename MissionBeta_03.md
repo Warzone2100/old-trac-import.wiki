@@ -12,5 +12,7 @@ After levelling the first base, take some time to repair damaged units and repla
 
 The main Collective base is best of the Cyborg base. Take out the defences at the base of the hill, then wipe out all of the structures on top. However, leave at least one of the hardpoints along the western edge of the map. Since this mission does not have a time limit, you can use this quiet time to prepare for future missions.
 
+
+[Template:Campaign 2]
 [Category:Campaign 2 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_2#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
