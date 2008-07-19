@@ -3,5 +3,7 @@ This mission is not too tough, though the enemy will throw everything it has at 
 
 At Base A, organize your units into groups. If you hustle, you can build a Sensor Tower on the ridge west of point 2. Then assign all of the Mortars to it, and it automatically targets enemy units. Build several hardpoints and bunkers at the north and south entrances east of your main base. Only Cyborgs will attack from the north. You will not need to produce any units at Base A, so save the power for Base B. Once the attacks have died down, you may have to go searching for enemy units to complete the mission. Begin by sending a group from Base A toward the north, then to the northwest corner of the map. The group may find some Cyborgs. Once that area is clear, send a group south down the road, then east and finally north until it arrives at Base B. If the mission still refuses to end, send groups out to search the entire map, but be sure to keep your defences manned in case the enemy sneaks past your patrols.
 
+
+[Template:Campaign 1]
 [Category:Campaign 1 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_1#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
