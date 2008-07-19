@@ -8,5 +8,7 @@ While two of the groups form a defensive line, send the third and the Mortar gro
 
 With the walls down, you can send the combat and Mortar groups up on the ridge above the main enemy base. Take out the Rocket Towers first, then eliminate the Factories. Without the Factories, the enemy cannot produce any new units. Now all you have to do is reduce the defensive structures still remaining. Send a fast unit into the base to recover the Artifacts so you can begin researching such technologies as the Light Bug Body, Mini Rocket Artillery, Composite Alloy, Mini Rocket Battery, and the Heavy Mortar. When all the structures are eliminated, you are ordered to return to LZ 2 to end the mission.
 
+
+[Template:Campaign 1]
 [Category:Campaign 1 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_1#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
