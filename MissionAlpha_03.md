@@ -6,5 +6,7 @@ The second half of the mission is quite easy. You also have a time limit. You mu
 
 Group 1 runs into some Scavengers along the way. However, you do not need to order it to target individual units. Just keep it rolling and it will automatically dispose of all enemies it comes across. The Artifact is located at the north end of the canyon and is defended by a single Flame Tower. Target the Tower and then grab the Artifact. Quickly select the Research menu and start working on the Heavy MG. You now receive orders to head to the LZ. While you can rush back, there is really no need to hurry. You should have plenty of time on the clock. Group 2 will have no problem holding the LZ against other Scavenger attackers. When all of your units are back at the LZ, the mission ends.
 
+
+[Template:Campaign 1]
 [Category:Campaign 1 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_1#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
