@@ -7,5 +7,7 @@ It is time to go on the offensive. Send your Mortars along with an escort group 
 ## Assault the Main Base
 The Scavenger outpost is your next target. When it is destroyed, take a minute to regroup. Make sure your escort force is strong enough to take on some large enemy attacks and bring repaired units back to the front. By now you should have received another Mortar group. Send it, as well as an escort, along the southern map edge, then north to begin bombarding enemy Towers and hardpoints. When the first Mortar group begins attacking the base, the enemy sends a large group to strike back at you. Keep bombarding the defences while the escorts take care of the Paradigm units. After the second Mortar group clears the ridges east of the New Paradigm base, it begins targeting the Factories and other internal defences. Even after the Factories are destroyed, the enemy will still bring in new units by transport and drop them off at their LZ. Destroy all the structures in the enemy base and recover the Artifacts. Begin researching them immediately.  When there are no enemy units or structures left, the mission will end in success.
 
+
+[Template:Campaign 1]
 [Category:Campaign 1 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_1#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
