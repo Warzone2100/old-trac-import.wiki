@@ -7,5 +7,7 @@ Once your VTOLs arrive, organize them into two or three groups. Immediately targ
 ## Ground Attack
 There are a lot of enemy defences, so bring in a group of Bunker Busters. Send this group along with a couple groups of heavy combat units to begin advancing up the road to the base. Take your time and do not rush the assault. If two or more hardpoints can fire on your ground forces, back off and let the VTOLs do their job. The only purpose of the ground force is to get into the base, recover the Artifacts, and mop up any remaining structures. Along the way, they will have to fight off the surviving enemy units. Do not worry about the defences to the south. They will have little effect on your attack. Once the main base is destroyed and the Artifacts recovered, you will be ordered to return to the LZ, where the mission ends.
 
+
+[Template:Campaign 2]
 [Category:Campaign 2 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_2#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
