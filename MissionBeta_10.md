@@ -6,5 +6,7 @@ Bring in a VTOL group and a bombardment group. Send one of your combat groups no
 
 Once the main base is destroyed, all that remains are a few defensive structures. Use the VTOLs and the bombardment group to eradicate the last Collective presence in the area. Then bring all of your units back to the LZ to end the mission.
 
+
+[Template:Campaign 2]
 [Category:Campaign 2 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_2#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
