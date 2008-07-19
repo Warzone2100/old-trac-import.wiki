@@ -6,5 +6,7 @@ Bring in a load of MG and Flamer Vipers in the second transport and send them so
 
 With the outpost destroyed, move your units towards the northeast. Again use the Mortars to reduce the defensive structures while the other units provide cover. You are now fighting the New Paradigm. It is base is much better defended. Once you get through the main defences along the wall, you can send in your groups to level the base. The Command Center and Factory are located in the northeast corner. Take out the latter to prevent new units from being produced. When the base is destroyed and all enemy units are eliminated, the mission will end.
 
+
+[Template:Campaign 1]
 [Category:Campaign 1 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_1#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
