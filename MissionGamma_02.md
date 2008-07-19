@@ -13,5 +13,7 @@ When the wall defences on both sides are in ruins, it is time to rush the base. 
 ## A Nasty Surprise
 You have thwarted the Nexus plan to launch the missiles, but they still have an underground nuclear warhead that will detonate in 20 minutes. Unfortunately, the transports cannot fly in and evacuate your units. Instead, you must get them to a small valley in the north-eastern part of the expanded map. The enemy has several units and defensive towers along the way. The best strategy is to organize all your units, including trucks, into one large group and send it to the safe area. Use your VTOLs for one quick run at a good target. The area is filled with SAMs, so one run is probably all they will get. There is no way to rescue them, so send them out in a blaze of glory. Your units will fire on the enemy automatically as they head for the objective. Once there, you may need to send a few north to take out a couple of Rocket Towers that can fire down into the valley and cause damage to your units. When all your remaining units are at the designated point, the mission will end.
 
+
+[Template:Campaign 3]
 [Category:Campaign 3 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_3#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
