@@ -11,5 +11,7 @@ You can use VTOLs for locating enemy bases and the specific structures within th
 ## The Long March
 As your VTOLs are attacking the enemy's infrastructure, keep bringing in reinforcements. Put the Bunker Buster and bombardment groups to work taking out any remaining defences. Use VTOLs to help take out the hardpoints as your combat groups wipe out the enemy units. Destroy everything here, and collect any Artifacts you find. Use the VTOLs along with the Bunker Busters and bombardment groups to clear a path all the way to the main enemy base. The structure with the radar dish is NASDA Control. Send a unit adjacent to it to capture the building for the Project. Then eliminate all enemy units and structures in the area, and recover any Artifacts you find. When you have completed the objective, return to the LZ and the mission will end.
 
+
+[Template:Campaign 2]
 [Category:Campaign 2 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_2#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
