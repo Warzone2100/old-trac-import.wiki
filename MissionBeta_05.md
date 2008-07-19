@@ -14,5 +14,7 @@ After attacking the airbase, your forces are probably depleted. While getting yo
 ## The Final Push
 Send a group to the area southwest of the first Cyborg outpost. You will receive a secondary objective to destroy or drive off the enemy's transports. The Collective is taking hostages with them as they leave this area. You must advance to the area west of Base 1 and take control of their LZ. The area is well defended by units and defensive structures. Use your new VTOLs to take out the latter, as well as Factories and other installations. You have to reach the LZ before the enemy transports arrive. If you take three heavy combat groups, you should have little trouble during the attack, especially if the VTOLs have softened up the targets for you. Once the LZ is under your control, finish eliminating the Collective from the area. Do not forget to build Oil Rigs at all their old Power Sources. With all of these power sources under your control, you can manufacture several units at once without running out of power.
 
+
+[Template:Campaign 2]
 [Category:Campaign 2 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_2#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
