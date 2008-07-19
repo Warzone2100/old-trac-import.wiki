@@ -61,6 +61,16 @@ These revisions still aren't backported from trunk to 2.1:
  * [5384]:5394
  * [5399]:5402
  * [5412]:5419
+ * [5421]:5446
+ * [5448]:5468
+ * [5470]:5521
+ * [5523]:5527
+ * [5530]:5537
+ * [5539]:5541
+ * [5543]:5559
+ * [5562]:5563
+ * [5565]:5567
+ * [5569]:5572
 
 These are revisions which we might want to keep trunk only:
  * [4839]:4843
