@@ -8,5 +8,7 @@ Begin your slow advance up the narrow neck of land leading north. Along the way,
 ## Into the Base
 After you have broken through the first line of defences at point, move toward the base entrance. Bombard the defences, then rush in to begin destroying the structures. By now the counterattacks should come to an end, especially if you took control of the LZ. Use your Hover Mortar group to begin attacking defensive structures south of the enemy headquarters at point 5. Meanwhile, your main attack force begins its advance from the west after destroying all of the structures and defences. The remainder of the mission is a bombardment by your Mortars. Wipe out the headquarters on top of the hill in the northeast to complete the mission.
 
+
+[Template:Campaign 1]
 [Category:Campaign 1 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_1#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
