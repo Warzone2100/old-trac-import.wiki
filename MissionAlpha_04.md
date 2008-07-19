@@ -11,5 +11,7 @@ With your next groups, head north up the canyon immediately east of the first ou
 
 After you have the Artifact, you receive new orders to defeat the Scavengers. They have another outpost to the north of the Research Center. Send two groups further north to wipe out the last outpost in this zone. Target the Rocket Pits first, and recover any Artifacts you find. After the outpost is in ruins, you be ordered to return to the LZ. Follow the route you took during the advance to avoid additional defences. The truck must demolish the two MG Guard Towers for the mission to end.
 
+
+[Template:Campaign 1]
 [Category:Campaign 1 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_1#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
