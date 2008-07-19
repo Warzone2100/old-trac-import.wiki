@@ -5,5 +5,7 @@ When you arrive at the Beta Base, it is under attack. The previous commander did
 
 Order all of your units to return for repairs at medium damage. Also begin producing some heavy units. You do not have a lot of power at this base, so be careful on production. Cyborgs also can be produced, and they will give you some cheap firepower. After reinforcements arrive, bring in another load of heavy units, then a load of Heavy Mortars, followed by a final load of heavy units. You will probably only be able to get four loads before the transport is shot down by the enemy off-map and out of sight.
 
+
+[Template:Campaign 2]
 [Category:Campaign 2 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_2#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
