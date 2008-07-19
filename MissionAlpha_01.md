@@ -12,5 +12,7 @@ Continue producing MG Vipers. Bring up the new units to add to the two groups. W
 
 The fourth and final outpost is located south of the third. It is heavily defended by both MG Towers, and Flame Towers. There are also a lot of Scavengers around. Bring up some reinforcements and let the Scavengers come out to you first. Also, use this time to complete all the research and produce more units. During this mission, you will find Flamer Technology. Go to the Design menu and create a Flamer on a Viper chassis. Build some of these and send them to the front. Once this is completed, begin your assault. Take out all the Towers before eliminating the base. Recover the Artifact and any barrels you see lying around. These barrels add to your power supply.
 
+
+[Template:Campaign 1]
 [Category:Campaign 1 ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Campaign_1#)
 [Category:Walkthrough ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Walkthrough#)
