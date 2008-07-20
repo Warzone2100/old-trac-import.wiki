@@ -4,7 +4,7 @@ The Warzone 2100 Resurrection Project is releasing new versions of Warzone 2100 
 ### Version 2.1 Beta 4
 Release date: 19th July 2008 ([ChangeLog](http://svn.gna.org/svn/warzone/tags/2.1_beta4/ChangeLog))
 
-Highlights: **lots** of bugfixes, updated language files, balancing changes
+Highlights: support for games between little endian and big endian systems, **lots** of bugfixes, updated language files, balancing changes
 
  * [Source Code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta4.tar.bz2) (~26.4 MiB, tar.bz2)
 
