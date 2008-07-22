@@ -72,8 +72,9 @@ For the updater you need to create the necessary patchfiles with GenPat.
 This works as follows:
 GenPat /some/where/old_version /some/where/else/new_version file.vpatch
 
-## Add new version to the Releases-article (Wiki)
-Make sure to list the new release in the [Releases ](https://github.com/Warzone2100/old-trac-import/wiki/Releases#)-article.
+## Wiki: Releases-article and front page
+ * Make sure to list the new release in the [Releases ](https://github.com/Warzone2100/old-trac-import/wiki/Releases#)-article.
+ * Update the current stable/testing on [front page ](https://github.com/Warzone2100/old-trac-import/wiki/Start#).
 
 ## Announce the release
  * Forum
