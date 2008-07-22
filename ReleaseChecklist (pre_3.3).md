@@ -74,7 +74,7 @@ GenPat /some/where/old_version /some/where/else/new_version file.vpatch
 
 ## Wiki: Releases-article and front page
  * Make sure to list the new release in the [Releases ](https://github.com/Warzone2100/old-trac-import/wiki/Releases#)-article.
- * Update the current stable/testing on [front page ](https://github.com/Warzone2100/old-trac-import/wiki/Start#).
+ * Update the current stable/testing release on the [front page ](https://github.com/Warzone2100/old-trac-import/wiki/Start#).
 
 ## Announce the release
  * Forum
