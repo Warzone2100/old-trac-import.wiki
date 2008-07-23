@@ -10,3 +10,5 @@ The Warzone 2100 Resurrection Project
 ## MorphOS
  * [Version 2.0.8 RC1](http://fabportnawak.free.fr/misc/warzone2100-2.0.8_rc1.lha) (~20.9 MiB, for 1.4.5)
  * [Version 2.0.6](http://fabportnawak.free.fr/misc/warzone2100-2.0.6.lha) (~20.9 MiB)
+
+[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
