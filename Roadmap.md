@@ -13,4 +13,7 @@ NOTE: These pages link to the Trac wiki for one simple reason: these wikipages a
  *  [krushia ](https://github.com/Warzone2100/old-trac-import/wiki/User:Krushia#) - Clean up UI code, develop new scriptable UI model (finish for [2.2 ](https://github.com/Warzone2100/old-trac-import/wiki/roadmap:2.2#)?)
  * [DevUrandom ](https://github.com/Warzone2100/old-trac-import/wiki/User:DevUrandom#)
 
+## See also
+[Trac roadmap](http://developer.wz2100.net/roadmap)
+
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
