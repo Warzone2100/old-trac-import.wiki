@@ -1,11 +1,21 @@
-Warzone 2100 is [copyleft](http://en.wikipedia.org/wiki/Copyleft) licensed under the [GNU General Public License](http://en.wikipedia.org/wiki/GNU_General_Public_License) (GPL for short). This means you can give it to whoever you want, without paying us anything or asking for our permission. If you made changes to it, read what the license says about sharing your changes before distributing.
+Warzone 2100 is licensed under the [GNU General Public License](http://en.wikipedia.org/wiki/GNU_General_Public_License) (GPL) and is as such free libre open source software. While the GPL grants licensees certain rights it also comes with a bunch of obligations.
 
-==For distributors who wish to include Warzone 2100 on CD or DVD==
-We (morally) approve of distribution of Warzone 2100 on CD or DVD along with magazines. You do not need to contact us to seek this approval, you can distribute Warzone 2100 for free or for a fee under the terms of the GNU General Public License just like everybody else.
+## General
+ * Distribution must be under the terms of the GPL.
+ * We cannot and therefore will not release Warzone 2100 under any other license.
+ * You do not have to ask for our permission to distribute Warzone 2100.
+ * There is no need to inform us about any publications, but we would appreciate it.
+ * You may charge a fee or distribute it for free.
+ * There is no need for you to provide information on how to use the source-code or how to compile it.
 
-We would appreciate being noticed about any publications.
-In case you publish an article about Warzone 2100, we would further appreciate permission to publish it or excerpts thereof on our website.
+## Distribution on CD/DVD
+ * Include a copy of the source-code in the directory of the binaries, links to external resources alone are not sufficient.
 
-Be aware that that the GPL requires you to distribute source code along with the program. We recommend putting the .tar.bz2 compressed source code of the same version of Warzone 2100 that you wish to distribute in the same directory on the CD or DVD as the executable, binary compiled version. You do not need to provide a means for the user to install the source code, nor provide any user support for it. Unfortunately, it is not sufficient to provide an URL link to the source code, or offer it on FTP (see this [page](http://www.gnu.org/licenses/gpl-faq.html#DistributeWithSourceOnInternet) for more info).
+## Online distribution
+ * Add a link to the source-code.
 
-The GPL is the only license or permission that Warzone 2100 can be distributed under. We will not (and cannot) give any other permissions for distribution, nor will we offer any kind of warranty or indemnity.
+## Further resources
+[FAQ on the General Public License](http://www.gnu.org/licenses/gpl-faq.html)
+
+## Disclaimer
+This document is not legally binding and has no effect on the license. It is meant as an informative article that enables distributors to get an easily understandable resource for information on distribution of Warzone 2100.
