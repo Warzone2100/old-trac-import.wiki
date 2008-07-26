@@ -1,5 +1,3 @@
-[stub]
-
 When creating models, keep in mind that each tile is 128x128 units, and scale the model accordingly. All new models should only use triangle faces.
 
 You can currently contribute PIE models by either using [PieSlicer](http://www.angelfire.com/falcon/stratadrake/utils/) <!-- FIXME: Replace link to Strata's (slow) page with one to our mirror, as soon as the file is found... --> (only available on Windows), [PieToaster](http://svn.gna.org/svn/warzone/trunk/tools/pietoaster/), Blender using the [Blender PIE plugin](http://svn.gna.org/svn/warzone/trunk/tools/blender/) or the [3DS 2 PIE converter](http://svn.gna.org/svn/warzone/trunk/tools/3ds2pie/) ([compilation instructions ](https://github.com/Warzone2100/old-trac-import/wiki/3ds2pie#)). It may still be possible to use 3DSMax with the 3DSMax plugin from the original source release. Let us know if you get this working.
