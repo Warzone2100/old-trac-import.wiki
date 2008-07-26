@@ -1,5 +1,5 @@
 # Input file
-[[IncludeSource(/trunk/build_tools/code-generators/test_code.tpl)]]
+[[Include(source:trunk/build_tools/code-generators/test_code.tpl, text/plain)]]
 
 # C struct definition output
 ```
