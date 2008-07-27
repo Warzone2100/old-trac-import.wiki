@@ -314,3 +314,18 @@ StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dumm
 ; Structure results : Number of structures that are made available to build as a result
 ; Redundant components : Numbber of components that are made redundant as a result
 ; Components results : Number of components that are made available for design as a result
+
+## propulsion.txt
+
+; Propulsion name
+; Ignored
+; Build power
+; Build points : Affects time to build. Build time = build points / factory build points per second
+; Weight
+; Ignored
+; Ignored
+; Body points : How much it adds to droid endurance
+; IMD name
+; Propulsion type : One of Half-Tracked, Hover, Wheeled, Tracked, Legged, Lift, or Jump
+; Max speed
+; Can it be designed?
