@@ -329,3 +329,13 @@ StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dumm
 ; Propulsion type : One of Half-Tracked, Hover, Wheeled, Tracked, Legged, Lift, or Jump
 ; Max speed
 ; Can it be designed?
+
+## bodypropulsionimd.txt
+
+This file matches bodies to propulsion graphics. This is necessary because some bodies need larger propulsion graphics than others.
+
+; Body name : From body.txt
+; Propulsion name : From propulsion.txt
+; Left IMD
+; Right IMD : Optional, if not present, left is used instead.
+; Ignored
