@@ -1,4 +1,4 @@
-Warzone 2100 is licensed under the [GNU General Public License](http://en.wikipedia.org/wiki/GNU_General_Public_License) (GPL) and is as such free libre open source software. While the GPL grants licensees certain rights it also comes with a bunch of obligations.
+Warzone 2100 is licensed under the [GNU General Public License](http://en.wikipedia.org/wiki/GNU_General_Public_License) (GPL) and is as such free libre open source software. While the GPL grants licensees certain rights it also comes with some obligations.
 
 ## General
  * Distribution must be under the terms of the GPL.
