@@ -12,3 +12,4 @@ These are fun quotes from comments found in the original source release:
  *src/move.c: *_ lovely hack to keep transporters just on the map _ two weeks to go and the hacks just get better !!!*
 
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
+[Category:Code documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Code_documentation#)
