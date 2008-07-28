@@ -68,3 +68,4 @@ Callback triggers are invoked from <code>C</code>. There for each separate scrip
 
 
 [Category:Proposals ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Proposals#)
+[Category:Scripting ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Scripting#)
