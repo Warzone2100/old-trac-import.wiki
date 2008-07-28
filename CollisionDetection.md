@@ -10,4 +10,6 @@ All projectiles in Warzone 2100 are 'real' projectiles with bounding boxes thoug
 
  * trunk and 2.1 branch: All projectiles use bounding boxes to test collision and the hit DICE only affects the missed vector x,y length and whether to use target-prediction when firing projectile. Also the lifespan of projectiles has been extended slightly, so the projectiles can travel a bit further if they miss their target.
 
-[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#) [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
+[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
+[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
+[Category:Code documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Code_documentation#)
