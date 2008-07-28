@@ -5,3 +5,4 @@ The Pumpkin solution to this is that each object has a 'died' field which record
 Take great care to ensure that all objects with 'died' field set have their references changed, or else the game will crash!
 
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
+[Category:Code documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Code_documentation#)
