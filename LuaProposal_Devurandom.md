@@ -1,14 +1,11 @@
-# Events
-
-
-## Prerequisites
+## Events
+### Prerequisites
 
 You should know how tables work in Lua and what userdata is.
 
 Knowing how SDL timers work is also helpful.
 
-
-## Data structures
+### Data structures
 
 Only one needed: A big table, I'll call it *event_table*.
 
@@ -19,8 +16,7 @@ Callback-style events use an Event-userdata as index, I'll write it like this: *
 Under a given index in table, there is another, unordered table: *event_table[idx] = {}*. That is so you can assign more than one eventhandler to an event.
 For simplicities sake I will ignore this fact below!
 
-
-## Internal functions
+### Internal functions
 
 A ticker function, which will do 2 things:
 
@@ -45,7 +41,7 @@ Actually, step (1) has to look a bit more complicated, so that the return-value 
   for (i = lastTick ; i < currentTick ; i++ )
     event_table[ now + event_table[i]() ] = event_table[i]
 
-## External functions
+### External functions
 
   event.link(event, handler)
 
@@ -63,7 +59,7 @@ Implemented for example like this:
   end
 
 
-### Alternative proposal
+#### Alternative proposal
 
   id = event.link(event, handler) -- parameters like above
 
@@ -111,7 +107,7 @@ Example:
   id = event.link( 10, function() if now > 1000 then nexus.destroy() end end )
   event.unlink(id)
 
-## Examples
+### Examples
 
 Assuming *now* contains the current time/tick.
 
@@ -132,7 +128,7 @@ Assuming *now* contains the current time/tick.
 
 event.link( event.init, function() print "hello world" end ) -- Print hello world at the beginning of the game.
 
-## Convenience functions, WZS style
+### Convenience functions, WZS style
 
 *handler* is always a function!
 
@@ -158,7 +154,7 @@ A very simple wrapper to schedule *handler* to execute in *time* ticks:
     return time, handler
 
 
-## Convenience functions, Gerard-style
+### Convenience functions, Gerard-style
 
 *handler* is always a function!
 
@@ -186,3 +182,4 @@ Could look like this:
 
 
 [Category:Proposals ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Proposals#)
+[Category:Scripting ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Scripting#)
