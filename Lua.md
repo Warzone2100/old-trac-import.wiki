@@ -38,3 +38,4 @@ Saving and loading is achieved using data/script/save.lua. This script uses a lo
 On loading the scripts comprising the level are loaded first, and then the saved Lua file is executed.
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
+[Category:Scripting ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Scripting#)
