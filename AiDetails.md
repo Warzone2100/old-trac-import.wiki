@@ -27,4 +27,6 @@ The commander and firesupport AI is fairly simple and straightforward,basically 
 
 There are traces of plans to add advanced 'brain AI' to command turret in source,unfortunately it seems pumpkin didnt have the time to finish it.
 
-[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#) [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
+[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
+[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
+[Category:Code documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Code_documentation#)
