@@ -1,20 +1,18 @@
-3ds2pie can be used to convert Autodesk 3DS files (which are quite well supported in the industry) to [PIE ](https://github.com/Warzone2100/old-trac-import/wiki/PIE_format#), the model format used by Warzone 2100.
+3ds2pie is a converter used to convert Autodesk 3DS files to [PIE ](https://github.com/Warzone2100/old-trac-import/wiki/PIE_format#), the model format utilised by Warzone 2100.
 
-## Status
-
-There exists a pre-alpha Windows release at http://svn.gna.org/svn/warzone/trunk/tools/conversion_tools/3ds2pie.c
+It is currently in an pre-alpha state and can be found at: http://svn.gna.org/svn/warzone/trunk/tools/3ds2pie/
 
 ## Compiling
 
 ### Debian GNU/Linux
 
-You need to have the following packages installed:
+In order to compile 3ds2pie on Debian GNU/Linux make sure that the following packages are installed:
 
- * libqt4-dev (maybe an earlier version of libqt would work),
+ * libqt4-dev (an earlier version of libqt may also work)
  * lib3ds-dev
  * build-essential
 
-After that, as an unpriviledged user, run the follwing in 3ds2pie source directory:
+After that run the following commands as an unprivileged user in the 3ds2pie source directory:
 
 <pre>
 qmake
