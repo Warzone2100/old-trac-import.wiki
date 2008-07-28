@@ -13,5 +13,3 @@ Code Related Documentation, new and old
 
 ## See also
 [Doxygen generated documentation](http://trac.wz2100.net/doxygen/)
-
-[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
