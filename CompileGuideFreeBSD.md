@@ -1,5 +1,4 @@
-# How to Warzoneize FreeBSD?
-## Install Ports Needed
+## Installation of necessary ports
 <pre>
 cd /usr/ports/audio/openal && make install clean &&
 cd /usr/ports/devel/bison2 && make install clean &&
@@ -7,10 +6,10 @@ cd /usr/ports/devel/sdl12 && make install clean &&
 cd /usr/ports/net/sdl_net && make install clean &&
 cd /usr/ports/x11/xorg && make install clean
 </pre>
- *Note1: Don't forget OpenGL-Support for SDL
- *Note2: Maybe bison < 2 is already installed, you need to 'cd /usr/ports/devel/bison && make deinstall' it
+ * Note 1: Don't forget OpenGL-Support for SDL
+ * Note 2: Maybe bison < 2 is already installed, you need to 'cd /usr/ports/devel/bison && make deinstall' it
 
-## Compile Warzone2100
+## Compilation of Warzone 2100
 <pre>
 #!/bin/sh
 set -e
