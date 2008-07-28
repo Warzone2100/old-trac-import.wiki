@@ -15,3 +15,4 @@ There are many things that need to be improved in the network code:
  * There should be a way for players to reconnect if they are dropped during the game.
 
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
+[Category:Code documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Code_documentation#)
