@@ -26,3 +26,4 @@ The current problems with making structures, features and droids into VBOs:
   * **FIXED** by [WZM format ](https://github.com/Warzone2100/old-trac-import/wiki/WZM_format#)
 
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
+[Category:Code documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Code_documentation#)
