@@ -1,6 +1,6 @@
 Warzone Resurrection is written in C and uses the SDL (input and graphics context), OpenGL (graphics), OpenAL (sound) and PhysicsFS (filesystem) libraries.
 
-All development activity goes through our [Gna! project page](https://gna.org/projects/warzone). If you want to contribute, then first add yourself to our mailing lists. You can find us on the [freenode irc network](http://freenode.org/), channel [irc://irc.freenode.org/warzone #warzone] as well.
+All development activity goes through our [Gna! project page](https://gna.org/projects/warzone). If you want to contribute, then first add yourself to our mailing lists. You can find us on the [freenode irc network](http://freenode.org/), channel [irc://irc.freenode.org/warzone2100 #warzone2100] as well.
 
 The source code can be built in several ways. You can use the standard GNU Compiler toolchain with ”./autogen.sh && ./configure && make” (you can skip the ./autogen.sh part if you download a snapshot or release tarball). You can also use static makefiles with “make -f Makefile.raw”. Finally there are build projects for MSVC, Code::Blocks and Xcode.
 
@@ -9,7 +9,7 @@ The source code can be built in several ways. You can use the standard GNU Compi
  * [The ".wz" files ](https://github.com/Warzone2100/old-trac-import/wiki/.WZ_Files#)
  * [Code Documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Code_Documentation#)
 
-# Directory structure
+## Directory structure
 The source is structure as follows:
 
 {| border="1"
@@ -57,21 +57,21 @@ The source is structure as follows:
 
 If you want to get a feel of how Warzone works, you may want to start looking at [src/main.c](http://trac.mortis.eu/warzone/browser/trunk/src/main.c). Command line parsing is done in [src/clparse.c](http://trac.mortis.eu/warzone/browser/trunk/src/clparse.c), and key mappings are in [src/keymap.c](http://trac.mortis.eu/warzone/browser/trunk/src/keymap.c). Enjoy!
 
-==Network==
+### Network
 
 The network code needs a major overhaul. Details in the [Netcode ](https://github.com/Warzone2100/old-trac-import/wiki/Netcode#) page.
 
-==Music==
+### Music
 
 Not a game without an audible theme, to solve this, some community members have made [Music proposals ](https://github.com/Warzone2100/old-trac-import/wiki/Music_proposals#).
 
-# Todo
+## Todo
 See the [TODO](http://trac.mortis.eu/warzone/browser/trunk/TODO) file, and the task list on the gna.org project site. Warzone is a complete and mature game, but it still has great potential for improvement. The source code also needs cleaning. A good place to start is by writing some patches to eliminate compiler warnings, specialy 64bit pointer<->int casting warnings.
 
-# Release check list
-[Release check list ](https://github.com/Warzone2100/old-trac-import/wiki/Release_check_list#)
+## Release check-list
+[Release checklist ](https://github.com/Warzone2100/old-trac-import/wiki/Release_checklist#)
 
-# Naming Conventions
+## Naming Conventions
 
  *Project: Warzone Resurrection Project
  *Title case
@@ -80,7 +80,7 @@ See the [TODO](http://trac.mortis.eu/warzone/browser/trunk/TODO) file, and the t
  *Binary executable: warzone2100
  *All lowercase and no whitespaces
 
-# Trunks and Branches
+## Trunks and Branches
 Code which is or is going to be released, resides in /branches/.
 
 Eg. 2.0.6 is in /branches/2.0/. This is for bugfixes and tiny features.
@@ -118,3 +118,4 @@ What will go into 2.0(.x)? Bugfixes. Tiny features which are strongly requested 
 What should wait until 2.1? What currently is in /trunk/ will not appear before 2.1. What will go into the /trunk/? Anything that involves bigger changes (measured in lines of code) or might break something (including backwards compatibility). This includes any new features.
 
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
+[Category:Code documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Code_documentation#)
