@@ -8,8 +8,8 @@ __NOTOC__
 
 |style="width:30%;"|
 
-<!--* [Editing guidelines ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Editing_guidelines#)
- * [Common editing problems ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Common_problems#)-->
+ * [Editing guidelines ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Editing_guidelines#)
+<!--* [Common editing problems ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Common_problems#)-->
  * [Things todo ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Things_todo#)
 
 |}
