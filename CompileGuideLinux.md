@@ -8,9 +8,7 @@ The source code can be built in two ways:
 
 ## Ubuntu 7.10
 
-To compile from svn this worked on my ubuntu 7.10:
-
-===Packages===
+### Installation of necessary packages
 
  apt-get install subversion
 
@@ -27,11 +25,11 @@ To compile from svn this worked on my ubuntu 7.10:
  apt-get install libsdl-net1.2-dev
  apt-get install libwxgtk2.8-dev
 
-### Building QuesoGLC
+### Building of QuesoGLC
 
 [Instructions for installing QuesoGLC ](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#) can be found on a dedicated page.
 
-### Building Warzone 2100
+### Building of Warzone 2100
 
  cd ~
  mkdir warzone
