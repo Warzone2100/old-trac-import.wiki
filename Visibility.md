@@ -72,3 +72,4 @@ Cyborgs should have low radar detectability, and the player should be able to re
 One issue is that the HQ of a player will be easily detected by enemy players with a EM tracker, since it has a radar. We may want to allow the player to customize the HQ with several choices of turret.
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
+[Category:Code documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Code_documentation#)
