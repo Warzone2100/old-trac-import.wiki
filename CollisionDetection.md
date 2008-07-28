@@ -1,6 +1,6 @@
 ## Units
 
-All mobile units except projectiles in Warzone 2100 use Collision Radius (aka Circular Collision) to test whether two objects are bumped into each other or not like most other RTS games do.
+All mobile units in Warzone 2100 except projectiles use Collision Radius (aka Circular Collision) to test whether two objects are bumped into each other or not which is often used in RTS games.
 
 ## Projectiles
 
