@@ -29,10 +29,7 @@ With most of the core complete focus has shifted to actually implementing the va
 ## Developer Information
 ### TODO
  * Switch to a compositing system, whereby each widget has its own Cairo context complete with a re-draw system. (**Done!**)
- * Investigate the best way to get hardware accelerated compositing. (Not currently needed, but interesting nether the less.)
-  * Plain old <code>GL_QUAD</code>s with a texture?
-  * Render everything to an FBO (including GL widgets), ideal?
-  * <code>glDrawPixels</code>, no texture space required?
+ * Use OpenGL for hardware accelerated compositing. (**Done!**)
  * Improve the fitting algorithm for horizontal and vertical boxes (hBox and vBox).
  * <code>const</code> correctness.
  * Sprinkle asserts here, there and everywhere!
@@ -125,9 +122,5 @@ There is no requirement for the mask to be representative of the widget, althoug
 
 #### Why Masking is Important
 The advantage of using masking, over say, just a plain bounding rectangle, is that it is possible to arrange widgets in an optically favourable layout. Without masking, it would not be possible for any two widget's bounding boxes to overlap (as multiple events would be generated). If a layout container can be sure that the widgets being added to it make use of masks then it will be able to safely allow for their bounding boxes to overlap.
-
-### Ideas
-
- * Use glTexImage2D for smaller windows, keep around the contents for fast redraws. Most windows are small.
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
