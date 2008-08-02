@@ -16,3 +16,5 @@ But anonymous reports are also possible. (please read below)
 **But** please:
   - **[search](http://developer.wz2100.net/search?ticket=on) first** to avoid creating duplicates.
   - Use the [Preferences](http://developer.wz2100.net/prefs) link at the top of this page to let us know your email address even if you don't have a community account. Otherwise we won't be able to follow up with you about your bug report.
+
+Helpful: [wiki markup](https://github.com/Warzone2100/old-trac-import/wiki/WikiFormatting#) documentation
