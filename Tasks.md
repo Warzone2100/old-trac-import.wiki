@@ -28,9 +28,13 @@ The script (Python, PHP, ...) to create that webpage could also be written, whic
 
 ## Big
 
-### Pathfinding
+### Pathfinding - Moving other units
 Tell units a prefered direction when ordering to "go out of the way" in pathfinding.
 If there is no free space, the other unit should try to respect that and even make others move into the same direction. This should help to solve the crowded-area problem.
+
+### Pathfinding - Threat avoidance
+Described here: http://forums.wz2100.net/viewtopic.php?f=6&t=137#p785
+Maybe Troman still has the code/patch. Would likely need to be ported to current trunk. Would perhaps have to be an optional feature, if the performance issues cannot be solved.
 
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
