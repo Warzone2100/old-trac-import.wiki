@@ -9,4 +9,10 @@
  * As a general rule, only fix the coding style of lines you edit, but not that of any other lines.
 
 Current subsystem maintainers:
+ * Scripting: Troman
+ * AI: Troman
+ * Rendering engine: 
+ * Path-finding: 
+ * Object system: 
+ * Sound:
  * ...
