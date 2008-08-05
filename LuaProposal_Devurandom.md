@@ -126,7 +126,7 @@ Assuming *now* contains the current time/tick.
                                             end
                                           end ) -- Will print "dont hurt me" whenever a droid of player "green" gets killed
 
-event.link( event.init, function() print "hello world" end ) -- Print hello world at the beginning of the game.
+  event.link( event.init, function() print "hello world" end ) -- Print hello world at the beginning of the game.
 
 ### Convenience functions, WZS style
 
