@@ -28,6 +28,7 @@ The design which I am proposing (hopefully) solves these problems. Broadly:
  * All widgets are containers and so can contain children.
  * Events are passed bottom-up, so if we clicked on a button the click event would pass: Form => ... => Button
 
-The new library is currently in the development phase and is currently known as betawidget. It can be found at lib/betawidget.
+## Final Solution
+The new library is currently in the development phase and is currently known as betawidget. It can be found at lib/betawidget and [and has an own wiki page ](https://github.com/Warzone2100/old-trac-import/wiki/Betawidget#).
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
