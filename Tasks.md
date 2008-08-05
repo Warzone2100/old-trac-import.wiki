@@ -1,4 +1,5 @@
 ## Small
+
 ### Convert 1.10 mods into 2.1 mods
 Even if the sources for an 1.10 mod exist, it is a cumbersome task to make it load in 2.1. The task is to create a set of shellscripts (or similar) to automate things like:
  * Rename files to lowercase
@@ -31,6 +32,7 @@ The script (Python, PHP, ...) to create that webpage could also be written, whic
 ### Pathfinding - Moving other units
 Tell units a prefered direction when ordering to "go out of the way" in pathfinding.
 If there is no free space, the other unit should try to respect that and even make others move into the same direction. This should help to solve the crowded-area problem.
+
 
 ### Pathfinding - Threat avoidance
 Described here: http://forums.wz2100.net/viewtopic.php?f=6&t=137#p785
