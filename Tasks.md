@@ -28,7 +28,10 @@ Write a [BuildStep](http://buildbot.net/repos/release/docs/reference/buildbot.pr
 
 The script (Python, PHP, ...) to create that webpage could also be written, which should display a ranging of languages. Possibly list of bars, seperated into "translated/green", "fuzzy/yellow", "untranslated/red".
 
+
 ## Big
+
+Tasks requiring knowledge of the topic and requiring C coding skills.
 
 ### Pathfinding - Moving other units
 Tell units a prefered direction when ordering to "go out of the way" in pathfinding.
