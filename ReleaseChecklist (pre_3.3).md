@@ -2,6 +2,8 @@
 Make sure Windows, Linux and Mac OSX versions can be created.
 Test whether the game actually works on these platforms. In both single- and multiplayer!
 
+Have a look at the [Testing ](https://github.com/Warzone2100/old-trac-import/wiki/Testing#) page for a detailed rundown.
+
 ## Bump version numbers
 The following files need editing to have the correct version.
 
