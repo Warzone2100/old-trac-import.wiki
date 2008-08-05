@@ -1,5 +1,7 @@
 ## Small
 
+Tasks related to gathering information and/or turning that information into little scripts.
+
 ### Convert 1.10 mods into 2.1 mods
 Even if the sources for an 1.10 mod exist, it is a cumbersome task to make it load in 2.1. The task is to create a set of shellscripts (or similar) to automate things like:
  * Rename files to lowercase
@@ -25,7 +27,6 @@ RodZilla is said to have at least parts of this done. Maybe if you contact him, 
 Write a [BuildStep](http://buildbot.net/repos/release/docs/reference/buildbot.process.buildstep.BuildStep-class.html) for [Buildbot](http://buildbot.net/), which runs "msgfmt --statistics $file" on every .po file listed in po/LINGUAS, and outputs the result in an easily parsable (CSV, XML, ...) form to be displayed by a webpage.
 
 The script (Python, PHP, ...) to create that webpage could also be written, which should display a ranging of languages. Possibly list of bars, seperated into "translated/green", "fuzzy/yellow", "untranslated/red".
-
 
 ## Big
 
