@@ -10,7 +10,9 @@ __NOTOC__
 
  * [Editing guidelines ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Editing_guidelines#)
 <!--* [Common editing problems ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Common_problems#)-->
- * [Things todo ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Things_todo#)
+ * [Wiki tasks ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Things_todo#)
+ * [Coding/Scripting tasks ](https://github.com/Warzone2100/old-trac-import/wiki/Tasks#)
+ * [Testing procedures ](https://github.com/Warzone2100/old-trac-import/wiki/Testing#)
 
 |}
 
