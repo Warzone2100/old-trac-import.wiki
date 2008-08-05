@@ -29,5 +29,3 @@ Lossless versions available on request. Lower bit-rate versions of the above tra
 **neos**
 
 Some music is in this RPM: http://sophie.zarb.org/rpm/community,x86_64/warzone2100-data
-
-[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
