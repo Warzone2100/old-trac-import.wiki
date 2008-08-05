@@ -59,5 +59,3 @@ Now, every produced unit is displayed in multi player menu and therefore visible
 
 ### Suggestion
 Replace the symbol of the latest produced unit with one of the coloured flags.
-
-[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
