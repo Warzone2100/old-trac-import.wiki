@@ -9,7 +9,7 @@ Highlights: support for games between little endian and big endian systems, **lo
  * [Source Code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta4.tar.bz2) (~26.4 MiB, tar.bz2)
 
 ### Version 2.1 Beta 3
-Beta 3 has never been officially released, but people started to download and play an unannounced version that was available in the download section of Gna. Severe bugs delayed the release of Beta 3 and to avoid confusion Beta 3 will be skipped officially.
+Beta 3 has never been officially released, but people started to download and play an unannounced version that was available in the download section of Gna. Severe bugs delayed the release of Beta 3 and, to avoid confusion, Beta 3 will be skipped officially.
 
 ### Version 2.1 Beta 2
 Release date: 16th March 2008 ([ChangeLog](http://svn.gna.org/svn/warzone/tags/2.1_beta2/ChangeLog))
