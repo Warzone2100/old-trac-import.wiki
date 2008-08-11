@@ -6,4 +6,4 @@ Function: Administrator of [Warzone2100.de](http://warzone2100.de/) (German Warz
 Function in the WRP: Readme, German translation, assisting with SVG-gfx, working on the wiki
 
 ## Wiki to do
- * Split [BetaWidget ](https://github.com/Warzone2100/old-trac-import/wiki/BetaWidget#) into easier handable pieces (requested by EvilGuru)
+ * Split [Betawidget ](https://github.com/Warzone2100/old-trac-import/wiki/Betawidget#) into easier handable pieces (requested by EvilGuru)
