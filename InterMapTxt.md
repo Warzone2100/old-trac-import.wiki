@@ -71,5 +71,5 @@ WikiPedia        http://en.wikipedia.org/wiki/
 # Warzone specific [InterWiki](https://github.com/Warzone2100/old-trac-import/wiki/InterWiki) prefixes
 #
 WarzoneWiki      http://wiki.wz2100.net/                         # Warzone 2100 Wiki
-FreeBSD          http://www.freebsd.org/cgi/query-pr.cgi?pr=     # FreeBSD bug
+FreeBSDBug       http://www.freebsd.org/cgi/query-pr.cgi?pr=     # FreeBSD bug
 ```
