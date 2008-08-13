@@ -31,6 +31,8 @@ With most of the core complete focus has shifted to actually implementing the va
  * Decide how best to do tool-tips.
  * Improve the fitting algorithm for horizontal and vertical boxes (hBox and vBox).
  * Sprinkle asserts here, there and everywhere!
+ * Add SVG loading supporting using <code>libsvg</code> and <code>libsvg-cairo</code>.
+ * Add support for padding around widgets.
  * Clean up <code>widgetHandleEventImpl</code> (**Important**)
  * Find someone to consult on regarding the Lua interface (devurandom?)
  * <code>const</code> correctness (**In progress**).
