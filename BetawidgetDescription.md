@@ -28,19 +28,23 @@ With most of the core complete focus has shifted to actually implementing the va
 
 ## Developer Information
 ### TODO
- * Switch to a compositing system, whereby each widget has its own Cairo context complete with a re-draw system. (**Done!**)
- * Use OpenGL for hardware accelerated compositing. (**Done!**)
+ * Decide how best to do tool-tips.
  * Improve the fitting algorithm for horizontal and vertical boxes (hBox and vBox).
- * <code>const</code> correctness.
  * Sprinkle asserts here, there and everywhere!
- * Define an animation API;
+ * Clean up <code>widgetHandleEventImpl</code> (**Important**)
+ * Find someone to consult on regarding the Lua interface (devurandom?)
+ * <code>const</code> correctness (**In progress**).
+ * Define an animation API; (**In progress/finalised**)
   * may depend on widgets drawing to OpenGL textures
   * should be none of the widgets concern.
+
+### Done
+ * Switch to a compositing system, whereby each widget has its own Cairo context complete with a re-draw system.
+ * Use OpenGL for hardware accelerated compositing.
  * Define a dragging API for widgets such as sliders.
- * Find someone to consult on regarding the Lua interface (devurandom?)
- * Add support for bitmap masks for the purposes of mouse-event detection; this will allow for non-rectangular widgets. (**Done!**)
- * Add a special *text* event, designed to handle the inputting of text. This is firsty to ensure we are compatible with SDL 1.3 and secondly to make text handling easier. (**Done**)
- * Implement timer support. (**Done**)
+ * Add support for bitmap masks for the purposes of mouse-event detection; this will allow for non-rectangular widgets.
+ * Add a special *text* event, designed to handle the inputting of text. This is firsty to ensure we are compatible with SDL 1.3 and secondly to make text handling easier.
+ * Implement timer support.
 
 ### Anatomy of a Dialog
 The following is a sample betawidget dialog. Although (hopefully) the finished GUI will not look anything like this the semantics should remain the same.
