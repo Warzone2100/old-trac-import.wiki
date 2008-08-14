@@ -76,13 +76,15 @@ A patch will only contain the files that are explicitly added to the SVN reposit
 
 ## I think you do it wrongly
 
-We don't mind criticism, as long as it is constructive. There are some hot topics which easily lead to flamewars, but you will for sure quickly notice that.
+We don't mind criticism, as long as it is constructive. There are some hot topics which easily lead to flame wars. We appreciate it if you would try to avoid creating flame wars.
 
-Please also keep in mind that we do this all in our freetime and are mostly not professionals or paid for this. So we will not take orders from anyone, and the result of you inquiry is mostly set by how much you can wet our appetite. ;-)
+Please also keep in mind that we do this all in our spare time and are mostly not professionals or paid for this. You should realize that time is the scarcest of all resources any open source project depends upon. Thus because we do this both voluntarily and in our preciously scarce spare time you should not expect us to change your priorities because you *tell* us to. You will have to *convince* us to do so. Thus your suggestion's chance of being used is determined by your ability to "wet our appetite".
 
-But of course suggestions on how things could be done better are always welcome.
+That said, most suggestions are very welcome. Provided, of course, that you have actually thought it through! It is usually better to ask "Have you thought of doing X this or that way?" than to say "You should do X that way.". See for example the FAQ entry below, which is a *very* common "suggestion", which is rarely thought through and highly unrealistic. Thus *simple* suggestions that require relatively *small* changes to implement have a much higher chance at being taken seriously.
 
-Please do your homework and research whether your suggestion was already given at some point in the past, so requests, for example on the video-sequences or license-choice, don't come up over and over again.
+Also keep in mind that a lot of suggestions are given over, and over again. We hope you understand that this can become very annoying, very fast. Thus please try to find out whether a suggestion has been given before.
+
+Additionally, due to the scarcity of our time, please do your homework and work out your suggestion to a reasonable amount of detail. Otherwise your suggestion might be very difficult to discuss due to it being too vague.
 
 ### You should port Warzone to language XYZ (or 3D engine ABC)!!
 
