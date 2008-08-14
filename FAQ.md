@@ -84,6 +84,10 @@ But of course suggestions on how things could be done better are always welcome.
 
 Please do your homework and research whether your suggestion was already given at some point in the past, so requests, for example on the video-sequences or license-choice, don't come up over and over again.
 
+### You should port Warzone to language XYZ (or 3D engine ABC)!!
+
+You should realize that Warzone is a huge codebase, and porting to some other language or engine will be a enormous job (think months, if not years). We wish to improve the existing code and engine piecemeal, since we believe that is the only realistic way of going about it. We hear requests to port the game to some other language or engine very often, and it can quickly get tiring.
+
 ## My question is not listed here
 
 Don't fear to ask, after you read [how to get answers](http://mikeash.com/getting_answers.html). (The examples given in that guide are aimed at programmers, but the sense also applies to other questions.)
