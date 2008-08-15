@@ -59,7 +59,7 @@ An array of triangle faces given by indexes into the current vertex array and th
         FRAMES 1
                   0.0 0 0 0 0 0 0 0
 
-Describes the animation frames for this mesh. Following the directive is the number of frames. Each following line begins with a tab, then the following numbers: Time spent transforming into the next frame in floating point seconds. An index into the texture array list for this frame. X, Y, and Z translation of the mesh in world space. X, Y, and Z rotation of the mesh. There must be a FRAMES directive, even if the mesh has no animation - just set the number of frames to zero. Translation and rotation may be in floating point.
+Describes the animation frames for this mesh. Following the directive is the number of frames. Each following line begins with a tab, then the following numbers: Time spent transforming into the next frame in floating point seconds. An index into the texture array list for this frame - however, if team colours are enabled, it is ignored and it should be set to zero. X, Y, and Z translation of the mesh in world space. X, Y, and Z rotation of the mesh. There must be a FRAMES directive, even if the mesh has no animation - just set the number of frames to zero. Translation and rotation may be in floating point.
 
         CONNECTORS 1
                   0 0 0
