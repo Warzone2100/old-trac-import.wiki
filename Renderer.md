@@ -25,5 +25,12 @@ The current problems with making structures, features and droids into VBOs:
   * We can solve this be tessellating the triangle fans.
   * **FIXED** by [WZM format ](https://github.com/Warzone2100/old-trac-import/wiki/WZM_format#)
 
+
+## Render branch plan
+
+ * Use WZM instead of PIE format for all models.
+ * Remove support for ANIM3DFRAMES (movie frame) animation. Replace with ANIM3DTRANS (bone heap) animation.
+ * Use vertex arrays for all rendering. No more glBegin ... glEnd. This prepares for the death of immediate mode OpenGL and allows more polygons.
+
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
 [Category:Code documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Code_documentation#)
