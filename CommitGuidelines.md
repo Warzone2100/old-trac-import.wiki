@@ -1,6 +1,4 @@
-## THIS IS PROPOSAL ONLY
-
- * Patches as a rule go into the patch tracker. Give a quick run down of what it does and what it changes.
+* Patches as a rule go into the patch tracker. Give a quick run down of what it does and what it changes.
  * If a subsystem of the code has its own maintainer, that person is free to make commits to this code without posting to the list first.
  * Patches that only fix bugs that make the unplayable or fixes build errors can go in at once.
  * After a patch has been put into the patch tracker, give the development list 48 hours to comment on it.
@@ -13,6 +11,7 @@ Current subsystem maintainers:
  * AI: Troman
  * Rendering engine: 
  * Path-finding: 
- * Object system: 
- * Sound:
- * ...
+ * Betawidget: EvilGuru
+ * Network: EvilGuru
+ * Sound: 
+ * Artwork: Elio
