@@ -23,7 +23,7 @@ Starting from 2.1.x the resolution can be changed in game by using the options m
 
  *Note: Changing the resolution in game will require you to restart Warzone.
 
-### On Linux
+### On Linux (Pre 2.1.x)
 
 Changing the resolution can be done in a similar manner with the '--resolution' startup flag:
 
