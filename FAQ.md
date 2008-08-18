@@ -11,6 +11,18 @@ Several things could be wrong:
 #:: Get the latest and greatest driver for your video card. On Linux, you might have to install the non-free driver for your card.
 
 ## How do I change the screen resolution?
+
+### In 2.1.x
+
+Starting from 2.1.x the resolution can be changed in game by using the options menu:
+
+ 1. Start Warzone 2100
+ 2. Choose the Options menu
+ 3. Choose Video menu
+ 4. Change the resolution field to your desired resolution by left clicking the field
+
+ *Note: Changing the resolution in game will require you to restart Warzone.
+
 ### On Linux
 
 Changing the resolution can be done in a similar manner with the '--resolution' startup flag:
