@@ -29,7 +29,7 @@ Changing the resolution can be done in a similar manner with the '--resolution' 
 
  $ warzone2100 --resolution 1280x1024
 
-### On Windows
+### On Windows (Pre 2.1.x)
 
 Change your shortcut to Warzone to something like this:
 
