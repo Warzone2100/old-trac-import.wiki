@@ -18,7 +18,7 @@ Starting from 2.1.x the resolution can be changed in game by using the options m
 
  1. Start Warzone 2100
  2. Choose the Options menu
- 3. Choose Video menu
+ 3. Choose the Video menu
  4. Change the resolution field to your desired resolution by left clicking the field
 
  *Note: Changing the resolution in game will require you to restart Warzone.
