@@ -14,33 +14,33 @@ Several things could be wrong:
 
 ### In 2.1.x (Windows and Linux)
 
-Starting from 2.1.x the resolution can be changed in game by using the options menu:
+Starting from 2.1.x, the resolution can be changed in game by using the options menu:
 
- 1. Start Warzone 2100
- 2. Choose the Options menu
- 3. Choose the Video menu
- 4. Change the resolution field to your desired resolution by left clicking the field
+#Start Warzone 2100
+#Choose the Options menu
+#Choose the Video menu
+#Change the resolution field by left clicking the field until it reaches your desired resolution
 
  *Note: Changing the resolution in game will require you to restart Warzone.
 
-### On Linux (Pre 2.1.x)
+### In Linux (Pre 2.1.x)
 
 Changing the resolution can be done in a similar manner with the '--resolution' startup flag:
 
  $ warzone2100 --resolution 1280x1024
 
-### On Windows (Pre 2.1.x)
+### In Windows (Pre 2.1.x)
 
 Change your shortcut to Warzone to something like this:
 
- "C:\Program Files\Warzone 2100_205_rc1\warzone2100.exe" --resolution 1280x1024
+ "C:\Program Files\Warzone 2100\warzone2100.exe" --resolution 1280x1024
 
 Remember to change the path to match you current installation.
 
-### On Macintosh (WZ v2.0.7)
+### In Macintosh (2.0.7)
 
  * Navigate to the “config” file located in: Users/(User Home Directory)/Library/Application Support/Warzone 2100 —> config. Replace (User Home Directory) with the name of your home directory.
- * Make a backup of this file. Right ( or Control ) Click & go to “Duplicate”.
+ * Make a backup of this file. Right (or Control) Click & go to “Duplicate”.
  * Now right click on the original file & go to “open with” –> Text Edit.
  * Find the lines that say “width= ”, “height= ”.
  * Change the values for the width & height to match your screen resolution (Width x Height). To find your resolution go to the “System Preferences –> Displays” setting.
@@ -48,7 +48,7 @@ Remember to change the path to match you current installation.
 
 You can pretty much change the resolution to any value you like, but anything above 800×600 is recommended. Make sure that your graphics card and monitor support the resolution.
 
-(for more flags look at [Command Line Options ](https://github.com/Warzone2100/old-trac-import/wiki/Command_Line_Options#))
+(for more flags, look at [Command Line Options ](https://github.com/Warzone2100/old-trac-import/wiki/Command_Line_Options#))
 
 ## Can I play the cut-scenes/Full Motion Videos from the CDs?
 No, the cut-scenes may not be played from the CDs.
