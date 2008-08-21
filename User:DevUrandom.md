@@ -1,6 +1,6 @@
 ## .plan
 In order of importance:
-# Raycast projectiles [preparations]
+# Raycast projectiles [preparations stage]
 # Shield generator
 # Zone3:
 #* Renderobjects / meshfile loading (connectors will become bones)
@@ -15,3 +15,4 @@ In order of importance:
 # Zone3 - maybe:
 #* Textrendering (FreeType, Pango, ...?)
 #* GUI (Cairo?)
+# Dynamic AI Zoning
