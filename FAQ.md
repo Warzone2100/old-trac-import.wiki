@@ -4,7 +4,7 @@ Several things could be wrong:
 
 # You are running with shadows turned on, and your computer can't handle it.
 #: Press alt+s in-game or start warzone with the '--noshadows' flag to turn off shadows.
-# OpenGL is running with software fall-back (if the main-menu is slow too).
+# OpenGL is running in software fall-back mode (if the main-menu is slow too).
 #:* I have an AMD or ATI video card and am using Warzone 2100 2.0.8 or 2.0.9
 #:: Upgrade to 2.0.10 (or newer)
 #:* Otherwise:
@@ -51,9 +51,9 @@ You can pretty much change the resolution to any value you like, but anything ab
 (for more flags, look at [Command Line Options ](https://github.com/Warzone2100/old-trac-import/wiki/Command_Line_Options#))
 
 ## Can I play the cut-scenes/Full Motion Videos from the CDs?
-No, the cut-scenes may not be played from the CDs.
+No, as of right now, the cut-scenes may not be played from the CDs.
 
-But since 2008-06-11 17:53 CET [all Warzone 2100 data is free](http://forums.wz2100.net/viewtopic.php?f=6&t=1818). We will start including and distributing these videos in an upcoming release.
+But since 2008-06-11 17:53 CET, [all Warzone 2100 data is free](http://forums.wz2100.net/viewtopic.php?f=6&t=1818). We will start including and distributing these videos in an upcoming release.
 
 ## I've ripped the music from the CDs. Do you want to include it?
 Since 2008-06-11 17:53 CET [all Warzone 2100 data is free](http://forums.wz2100.net/viewtopic.php?f=6&t=1818). We already have those files and there is no need for you to rip them.
@@ -74,7 +74,7 @@ Also try searching Google for terms like 'port forwarding' or 'open ports firewa
 ## I'm a developer/graphics artist. May I contribute to the project?
 Yes, we highly anticipate contributions. Before doing duplicate work you should talk with the community and/or the developers. Best ways to do so are the [mailing list](https://gna.org/mail/?group=warzone), the [forums](http://forums.wz2100.net/) and the [irc://irc.freenode.net/warzone2100 IRC channel #warzone2100 on Freenode].
 
-## I want to work on the sourcecode, how can I submit my changes?
+## I want to work on the source code; how can I submit my changes?
 
 If you are not a member of the project, you can't commit directly via SVN. You checkout the latest revision from trunk/. Then do your changes and check if they do what you expected. (And don't crash anything or similar.)
 
