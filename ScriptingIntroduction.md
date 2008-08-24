@@ -204,3 +204,4 @@ Example:
 In this example the `everySecond` trigger is defined outside of an event. Such a trigger can be reused by its name. Note that the trigger declaration ends with a semicolon.
 
 [Scripting Manual]
+[Category:Scripting manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Scripting_manual#)
