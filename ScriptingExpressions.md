@@ -87,5 +87,5 @@ Floating point expressions cannot be mixed with integer or boolean expressions. 
 
 See [casts ](https://github.com/Warzone2100/old-trac-import/wiki/Casts_(scripting))#) for more information on casting.
 
-[Scripting Manual]
+[Scripting manual]
 [Category:Scripting manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Scripting_manual#)
