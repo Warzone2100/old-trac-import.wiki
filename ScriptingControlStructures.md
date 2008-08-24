@@ -33,7 +33,7 @@ Examples:
  }
 
 ## while statements
-While statements allow `<code>` to be executed as long as `<bool exp>` evaluates to TRUE. This allows for looping a specific piece of `&lt;code&gt;`. Be careful to not create an infinite loop:
+While statements allow `&lt;code&gt;` to be executed as long as `<bool exp>` evaluates to TRUE. This allows for looping a specific piece of `&lt;code&gt;`. Be careful to not create an infinite loop:
  while (<bool exp>)
  {
   &lt;code&gt;
