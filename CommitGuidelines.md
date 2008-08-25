@@ -9,7 +9,7 @@
 Current subsystem maintainers:
  * Scripting: Troman
  * AI: Troman
- * Projectiles: Devurandom [on sabbatical]
+ * Projectiles: Devurandom [on hiatus]
  * Rendering engine: 
  * Path-finding: 
  * Betawidget: EvilGuru
