@@ -1,6 +1,6 @@
 * Patches as a rule go into the patch tracker. Give a quick run down of what it does and what it changes.
  * If a subsystem of the code has its own maintainer, that person is free to make commits to this code without posting to the list first.
- * Patches that only fix bugs that make the unplayable or fixes build errors can go in at once.
+ * Patches that only fix bugs (no rewrites which fix bugs...) or build errors can go in at once.
  * After a patch has been put into the patch tracker, give the development list 48 hours to comment on it.
  * Try to break larger changes into smaller patches when possible.
  * Do not mix unrelated cleanup and feature changes or bug fixes in the same patch.
@@ -9,6 +9,7 @@
 Current subsystem maintainers:
  * Scripting: Troman
  * AI: Troman
+ * Projectiles: Devurandom [on sabbatical]
  * Rendering engine: 
  * Path-finding: 
  * Betawidget: EvilGuru
