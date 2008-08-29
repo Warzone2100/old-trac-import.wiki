@@ -1,9 +1,15 @@
 **NOTE**: These are instructions for building Warzone 2.1 on OS X 10.4 (Tiger) and may not work on Leopard, although the steps may be similar.
 
 ## Obtain Xcode
-Obtain Xcode (2.4.1 or 2.5 for Tiger) from an OS X installation CD or from the [Apple developer website](http://developer.apple.com/tools/xcode/) (account required).
+Obtain Xcode (2.4.1 or 2.5 for Tiger or 3.1 for Leopard) from an OS X installation CD or from the [Apple developer website](http://developer.apple.com/tools/xcode/) (account required).
 
 ## Obtain/Build Bison
+
+**NOTE**: Skip this section (all of "*Obtain/Build Bison*") if:
+ * Building on Leopard (Leopard has a compatible version of Bison by default)
+ * Using Warzone source code from SVN trunk revision 5887 (28 Aug 2008) or newer (Bison is handled automatically)
+
+
 [Download GNU Bison 2.3](http://ftp.gnu.org/gnu/bison/) or newer as the version shipping with OS X Tiger is old (version 1.28) and does not properly parse the files included in Warzone 2100. Extract the downloaded Bison archive, open Terminal.app, and run the following commands:
  cd /bison_src_directory
  ./configure             # Configure the build environment
