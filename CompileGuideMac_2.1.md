@@ -12,7 +12,7 @@ You will need Xcode version:
 
 **NOTE**: Skip this section (all of "*Obtain/Build Bison*") if:
  * Building on Leopard (Leopard has a compatible version of Bison by default)
- * Using Warzone source code from SVN trunk revision 5887 (28 Aug 2008) or newer (Bison is handled automatically)
+ * Using Warzone source code from SVN **trunk** revision 5887 (28 Aug 2008) or SVN **2.1 branch** revision 5921 (3 Sept 2008) or newer (Bison is handled automatically)
 
 
 [Download GNU Bison 2.3](http://ftp.gnu.org/gnu/bison/) or newer as the version shipping with OS X Tiger is old (version 1.28) and does not properly parse the files included in Warzone 2100. Extract the downloaded Bison archive, open Terminal.app, and run the following commands:
