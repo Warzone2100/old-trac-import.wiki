@@ -13,11 +13,13 @@
  * Scripting: Troman
  * AI: Troman
  * Projectiles: Devurandom [on hiatus]
- * Rendering engine: 
+ * Rendering engine: Per
  * Path-finding: 
  * Betawidget: EvilGuru
  * Network: EvilGuru
  * Sound: 
  * Artwork: Elio
+ * Radar/minimap: Per
+ * Visibility: 
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
