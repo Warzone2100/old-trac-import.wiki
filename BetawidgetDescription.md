@@ -28,13 +28,12 @@ With most of the core complete focus has shifted to actually implementing the va
 
 ## Developer Information
 ### TODO
- * Decide how best to do tool-tips.
  * Improve the fitting algorithm for horizontal and vertical boxes (hBox and vBox).
  * Sprinkle asserts here, there and everywhere!
  * Add SVG loading supporting using <code>libsvg</code> and <code>libsvg-cairo</code>.
  * Add support for padding around widgets.
  * Clean up <code>widgetHandleEventImpl</code> (**Important**)
- * Find someone to consult on regarding the Lua interface (devurandom?)
+ * Find someone to consult on regarding the Lua interface (devurandom?) (**In progress**).
  * <code>const</code> correctness (**In progress**).
  * Define an animation API; (**In progress/finalised**)
   * may depend on widgets drawing to OpenGL textures
@@ -47,6 +46,7 @@ With most of the core complete focus has shifted to actually implementing the va
  * Add support for bitmap masks for the purposes of mouse-event detection; this will allow for non-rectangular widgets.
  * Add a special *text* event, designed to handle the inputting of text. This is firsty to ensure we are compatible with SDL 1.3 and secondly to make text handling easier.
  * Implement timer support.
+ * Decide how best to do tool-tips.
 
 ### Anatomy of a Dialog
 The following is a sample betawidget dialog. Although (hopefully) the finished GUI will not look anything like this the semantics should remain the same.
