@@ -7,10 +7,13 @@ As technology progresses new bodies become available with heavier armour and mor
 Heavy tanks carry huge weapons and are heavily armoured. Expensive in power costs, they are produced slowly, but are hard to destroy. Heavy tanks form the main part of assault forces using their vast weight to crush all opposition.
 
 ## Propulsion systems
-Wheels Good Road Movement Standard Damage Resistance
-Tracks Good Cross-Country Movement Increased Damage Resistance
-Hovers Fast Water and Road Movement Reduced Damage Resistance
-VTOL Fast Aerial Movement Reduced Damage Resistance.
+Wheels: Good Road Movement Standard Damage Resistance.
+
+Tracks: Good Cross-Country Movement Increased Damage Resistance.
+
+Hovers: Fast Water and Road Movement Reduced Damage Resistance.
+
+VTOL: Fast Aerial Movement Reduced Damage Resistance.
 **(this needs some refining)**
 
 ## Commanders
