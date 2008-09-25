@@ -4,7 +4,7 @@ QuesoGLC (the OpenGL Character Renderer) allows Warzone 2100 to use TrueType fon
 
 ### Debian-based Linux Distributions
 
-On a current Debian unstable, you can install QuesoGLC via "apt-get install libglc-dev" (the package was added 2007-12-28). If you're using an older version you have to use one of the methods below.
+On a current Debian unstable (5.0 / Lenny and newer), you can install QuesoGLC via "apt-get install libglc-dev" (the package was added 2007-12-28). If you're using an older version you have to use one of the methods below.
 
 ## Install binaries
 
