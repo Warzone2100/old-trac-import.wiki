@@ -6,6 +6,9 @@ Release date: 28th September 2008 ([ChangeLog](http://svn.gna.org/svn/warzone/ta
 
 Highlights: New Team War (NTW) mod added, fix path finding slowness introduced in 2.1_beta4
 
+ * [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta5.exe) (~28.1 MiB, created with [NSIS](http://nsis.sourceforge.net/))
+ * [Windows Debug Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta5-debug.exe) (~28.2 MiB, created with [NSIS](http://nsis.sourceforge.net/))
+ * [Mac OSX Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta5.dmg) (~32.2 MiB, for 10.4 "Tiger")
  * [Source Code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta5.tar.bz2) (~29.1 MiB, tar.bz2)
 
 ### Version 2.1 Beta 4
