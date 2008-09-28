@@ -1,6 +1,13 @@
 The Warzone 2100 Resurrection Project is releasing new versions of Warzone 2100 since July 2006 and to easily keep track of the different versions this page is providing an overview of the releases by the Warzone 2100 Resurrection Project. If you cannot find a package here, it could be that it is [maintained by a third party ](https://github.com/Warzone2100/old-trac-import/wiki/3rdPartyPackages#).
 
 ## Version 2.1.x
+### Version 2.1 Beta 5
+Release date: 28th September 2008 ([ChangeLog](http://svn.gna.org/svn/warzone/tags/2.1_beta5/ChangeLog))
+
+Highlights: New Team War (NTW) mod added, fix path finding slowness introduced in 2.1_beta4
+
+ * [Source Code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta5.tar.bz2) (~29.1 MiB, tar.bz2)
+
 ### Version 2.1 Beta 4
 Release date: 19th July 2008 ([ChangeLog](http://svn.gna.org/svn/warzone/tags/2.1_beta4/ChangeLog))
 
