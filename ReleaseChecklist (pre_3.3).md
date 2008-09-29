@@ -75,7 +75,9 @@ This works as follows:
 GenPat /some/where/old_version /some/where/else/new_version file.vpatch
 
 ## Wait
-Wait a few days between tagging and actually announcing the release publicly, because nearly always some mistakes creep in, and it is troublesome to sort them out after people started installing/downloading broken versions. By waiting a bit you increase the chances that someone (you, another dev, a quick user, ...) notices your mistakes and you are able to correct them before the actual release.
+Wait a few days between tagging and actually announcing the release publicly, because nearly always some mistakes creep in, and it is troublesome to sort them out after people started installing/downloading broken versions.
+
+By waiting a bit you increase the chances that someone (you, another dev, a quick user, ...) notices your mistakes and you are able to correct them before the actual release.
 
 ## Wiki: Releases-article and front page
  * Make sure to list the new release in the [Releases ](https://github.com/Warzone2100/old-trac-import/wiki/Releases#)-article.
