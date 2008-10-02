@@ -73,4 +73,6 @@ WikiPedia        http://en.wikipedia.org/wiki/
 WarzoneWiki      http://wiki.wz2100.net/                         # Warzone 2100 Wiki
 FreeBSDBug       http://www.freebsd.org/cgi/query-pr.cgi?pr=     # FreeBSD bug
 TracTicket       http://trac.edgewall.org/ticket/                # Trac ticket
+GnaBug           https://gna.org/bugs/?                          # Gna Bugtracker
+GnaPatch         https://gna.org/patch/?                         # Gna Patchtracker
 ```
