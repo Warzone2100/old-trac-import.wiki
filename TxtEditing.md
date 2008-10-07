@@ -104,7 +104,7 @@ WeaponName, techLevel, buildPower, buildPoints, weight, hitPoints, systemPoints,
 
 ; firePause : Pause between shots, it's in '10-sec' according to Kreuvf.
 
-; numExplosions : The number of explosions per shot, damage *= explosion number.
+; numExplosions : The number of explosions to show per shot, no effect on damage
 
 ; numRounds : The number of rounds of a salvo weapon.(Ripple, angel etc)
 
