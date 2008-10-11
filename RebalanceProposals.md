@@ -59,3 +59,12 @@ Now, every produced unit is displayed in multi player menu and therefore visible
 
 ### Suggestion
 Replace the symbol of the latest produced unit with one of the coloured flags.
+
+
+## Changing weapon Ranges
+
+===Present Situation ===
+Some of the weapons I have found to have to far of a range. An example is I sent a group of about 5 tanks out to clearing in the game and the enemy, on the other side of the map was attacking me. That is way to far of a range and should be changed.
+
+### Suggestion
+Lower the range of the batteriers or raise the range of tanks. To even it out if you lower the range of batteriers then you could increase their health and vise verca with the tanks.
