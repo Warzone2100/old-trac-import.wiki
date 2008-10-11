@@ -28,3 +28,6 @@ To gain better overview, the zoom range should be widened.
 
 ## Load/Save Unit Designs
 The ability to store unit your favorite unit designs in order to speed up the game for more experienced players.
+
+## New units to Multiplayer
+I think that new units should ba added to the force editor in the multiplayer game with the same restrictions as normal so that people can start out with a couple of strong units rather then some weaker ones. Also the power allocation for the force editor should be higher.
