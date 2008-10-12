@@ -1,6 +1,6 @@
 # The campaign restoration release
 
- * Replace missing FMVs with something else.
+ * Recreate the FMVs in higher resolution.
  * Allowing playing campaign as multiplayer.
  * Multiplayer save and load.
  * Improve path-finding.
