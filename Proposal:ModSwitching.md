@@ -20,19 +20,19 @@ Affects [/trunk/src/init.c#L161](https://github.com/Warzone2100/warzone2100/tree
 # Proposed new behaviour
  * Start Warzone 2100
    * Try to mount /base in all datadirs
-   * Mount all mods requested (no more mp/cam only mods *simplification, may be postponed*)
+   * Mount all mods requested (no more mp/cam only mods -- *simplification, may be postponed*)
  * Start a game
    * Shutdown Warzone 2100
    * Unmount everything
    * Mount /base
    * Mount /mp
-   * Mount all mods requested (no more mp/cam only mods *simplification, may be postponed*)
+   * Mount all mods requested (no more mp/cam only mods -- *simplification, may be postponed*)
    * Restart Warzone 2100 to catch up all changed files (music, etc)
  * Close a game
    * Shutdown Warzone 2100
    * Unmount everything
    * Mount /base
-   * Mount all mods requested (no more mp/cam only mods *simplification, may be postponed*)
+   * Mount all mods requested (no more mp/cam only mods -- *simplification, may be postponed*)
    * Restart Warzone 2100
 
 The idea behind this is, that a shutdown and restart ensures that no files are still opened, and thus we can mount / unmount without any problems.
