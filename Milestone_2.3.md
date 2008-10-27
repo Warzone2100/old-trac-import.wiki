@@ -1,6 +1,6 @@
 # The enhanced GUI release
 
- * Have a better user interface through out the game.
+ * Have a better user interface throughout the game.
  * Improve path-finding.
  * Improved graphics.
 
