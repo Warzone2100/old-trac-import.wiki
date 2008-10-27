@@ -1,8 +1,6 @@
-# The campaign restoration release
+# The enhanced GUI release
 
- * Recreate the FMVs in higher resolution.
- * Allowing playing campaign as multiplayer.
- * Multiplayer save and load.
+ * Have a better user interface through out the game.
  * Improve path-finding.
  * Improved graphics.
 
