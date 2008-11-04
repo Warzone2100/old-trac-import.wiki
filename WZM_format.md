@@ -8,7 +8,7 @@ The format version. Shall be 1.
 
         TEXTURE nonexisting.png
 
-Texture used for this model. Shall be png format and with only the characters [azAZ_-] allowed.
+Texture used for this model. Shall be png format and with only the characters [az_-] allowed before the ".png" extension.
 
         MESHES 1
 
@@ -16,7 +16,7 @@ The number of separate meshes contained within this model.
 
         MESH 0
 
-This begins the first mesh. All the data below belongs to this first mesh until another MESH directive following a CONNECTORS list.
+This begins the first mesh. All the data below belongs to this first mesh until another MESH directive following a CONNECTORS list. What follows the directive itself shall be a unique string identifying the mesh, should no more than 20 letters long and only contain the characters [azAZ_- ].
 
         TEAMCOLOURS 1
 
