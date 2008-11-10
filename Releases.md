@@ -8,7 +8,7 @@ Highlights: Original sound tracks added
 
  * [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc1.exe) (~41.8 MiB, created with [NSIS](http://nsis.sourceforge.net/))
  * [Windows Debug Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc1-debug.exe) (~41.8 MiB, created with [NSIS](http://nsis.sourceforge.net/))
- * [Mac OSX Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc1.dmg) (~XX.X MiB, for 10.4 "Tiger")
+ * [Mac OSX Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc1.dmg) (~45.7 MiB, for 10.4 "Tiger")
  * [Source Code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc1.tar.bz2) (~42.7 MiB, tar.bz2)
 
 ### Version 2.1 Beta 5
