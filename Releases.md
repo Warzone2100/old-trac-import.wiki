@@ -1,6 +1,16 @@
 The Warzone 2100 Resurrection Project is releasing new versions of Warzone 2100 since July 2006 and to easily keep track of the different versions this page is providing an overview of the releases by the Warzone 2100 Resurrection Project. If you cannot find a package here, it could be that it is [maintained by a third party ](https://github.com/Warzone2100/old-trac-import/wiki/3rdPartyPackages#).
 
 ## Version 2.1.x
+### Version 2.1 RC 1
+Release date: 9th November 2008 ([ChangeLog](http://svn.gna.org/svn/warzone/tags/2.1_rc1/ChangeLog))
+
+Highlights: Original sound tracks added
+
+ * [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc1.exe) (~41.8 MiB, created with [NSIS](http://nsis.sourceforge.net/))
+ * [Windows Debug Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc1-debug.exe) (~41.8 MiB, created with [NSIS](http://nsis.sourceforge.net/))
+ * [Mac OSX Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc1.dmg) (~XX.X MiB, for 10.4 "Tiger")
+ * [Source Code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc1.tar.bz2) (~42.7 MiB, tar.bz2)
+
 ### Version 2.1 Beta 5
 Release date: 28th September 2008 ([ChangeLog](http://svn.gna.org/svn/warzone/tags/2.1_beta5/ChangeLog))
 
