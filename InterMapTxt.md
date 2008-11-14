@@ -75,4 +75,5 @@ FreeBSDBug       http://www.freebsd.org/cgi/query-pr.cgi?pr=     # FreeBSD bug
 TracTicket       http://trac.edgewall.org/ticket/                # Trac ticket
 GnaBug           https://gna.org/bugs/?                          # Gna Bug
 GnaPatch         https://gna.org/patch/?                         # Gna Patch
+WarzoneForum     http://forums.wz2100.net/viewtopic.php?t=       # Warzone 2100 Forum
 ```
