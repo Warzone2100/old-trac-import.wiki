@@ -39,6 +39,7 @@ More things to do:
  * Comment how you do it if it may be difficult to follow.
  * Do not comment out code you want to remove (just remove it, Subversion can always get it back).
  * Always add braces following conditionals (if).
+ * Put curly braces on lines of their own
  * Use C99 fixed size types only where necessary. Otherwise use usual C types.
 
 Make sure your patch does not add any new compiler warnings.
