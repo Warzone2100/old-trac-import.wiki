@@ -203,7 +203,7 @@ Structure for the per-user profile directory. Example places:
  // Game Settings.
  "game": {
      "gamename":         "My Game",
-     "palyername":       "Commander"
+     "palyername":       "Commander",
      "debugmode":        false
  }
  }
