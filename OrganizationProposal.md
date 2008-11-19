@@ -145,3 +145,58 @@ Structure for the per-user profile directory. Example places:
  * Added a "/mods" folder, which has exactly the same structure like in the application dir. This should be used for user- and automatically downloaded mods. In the case of conflicts, the mods in the user directory should always override the global mods.
 
  * "/screendumps" becomes "/screenshots", which should simply a little bit more familiar to users.
+
+
+### Config.cfg
+
+(Symbolic!) Proposal for a more intuitive config file, using JSON-Syntax.
+
+ // This is the configuration file for Warzone 2100.
+ // Please don't edit it manualle unless you know what you do! 
+ 
+ {
+ // Video Settings.
+ "Video": {
+     "width":            800,
+     "height":           600,
+     "bpp":              32,
+     "framerate":        60,
+     "gamma":            22,
+     "showfps":          false,
+     "texturesize":      128,
+     "shake":            false,
+     "visfog":           true,
+     "fog":              true,
+     "fullscreen":       true,
+     "shadows":          true,
+     "colouredcursor":   false,
+     "sequences":        false,
+     "subtitles":        true
+ }, 
+ 
+ // Audio Settings.
+ "Audio": {
+     "sound":            true,
+     "playaudiocds":     true,
+     "voicevol":         100,
+     "fxvol":            100,
+     "cdvol":            50,
+ }  
+ 
+ // Network Settings.
+ "Network": {
+     "lobbyserver":      [   "lobby.wz2100.net",
+                             "lobby2.wz2100.net",
+                             "lobby3.wz2100.net"
+                         ],
+     "lobbyport":        9997,
+     "gameport":         9999
+ } 
+ 
+ // Game Settings.
+ "game": {
+     "gamename":         "My Game",
+     "palyername":       "Commander"
+     "debugmode":        false
+ }
+ }
