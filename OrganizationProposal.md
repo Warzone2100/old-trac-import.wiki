@@ -136,7 +136,7 @@ Structure for the per-user profile directory. Example places:
 
 **The following changes are made:**
 
- * The normal "config" file has been renamed to "config.cfg", to make it more clear that this file stores config values. On this way you can also open this file with a double-click on windows system, when a text-editor is bound to the *.xfg extension. (also take a look at the config proposal on this page)
+ * The normal "config" file has been renamed to "config.cfg", to make it more clear that this file stores config values. On this way you can also open this file with a double-click on windows system, when a text-editor is bound to the *.cfg extension. (also take a look at the config proposal on this page)
 
  * The "multiplay" folder has been renamed to "cache". Since AIvolution stores some cache files there, this directory could be used as a caching-directory for all kind of mods.
 
