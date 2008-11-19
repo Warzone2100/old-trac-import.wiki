@@ -149,6 +149,11 @@ Structure for the per-user profile directory. Example places:
 
 ## Specifications
 
+### mods.cfg
+
+<todo>
+
+
 ### config.cfg
 
 (Symbolic!) Proposal for a more intuitive config file, using [JSON](http://en.wikipedia.org/wiki/JSON)-Syntax. Yes, that would mean that we would need to implement a JSON parser and writer. There are quite some tiny and libs freely available, which have a very low footprint. However, it would also be quite interesting to make the JSON-Interface accessible to the new LUA-Scripting as well, so that mods can create/store/read own config files.
