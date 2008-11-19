@@ -102,7 +102,7 @@ Structure for the game-directory itself. Example places:
 
 Structure for the per-user profile directory. Example places:
 
- * Win: "C:\Users\Admin\Documents\Warzone 2100 2.1"
+ * Win: "C:\Users\~USER~\Documents\Warzone 2100 2.1"
  * Lin: "~/.warzone2100"
  * Mac: ???
 
