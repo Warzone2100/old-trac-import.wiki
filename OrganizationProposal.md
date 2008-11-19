@@ -147,9 +147,11 @@ Structure for the per-user profile directory. Example places:
  * "/screendumps" becomes "/screenshots", which should simply a little bit more familiar to users.
 
 
-### Config.cfg
+## Specifications
 
-(Symbolic!) Proposal for a more intuitive config file, using JSON-Syntax.
+### config.cfg
+
+(Symbolic!) Proposal for a more intuitive config file, using [JSON](http://en.wikipedia.org/wiki/JSON)-Syntax.
 
  // This is the configuration file for Warzone 2100.
  // Please don't edit it manualle unless you know what you do! 
