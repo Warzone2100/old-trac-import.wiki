@@ -4,7 +4,7 @@ This is a proposal to make the file organization a bit more intuitive/logic.
 
 ### Application Directory
 
-Structure for the game-directory itself. For example:
+Structure for the game-directory itself. Example places:
 
  * Win: "C:\Programms\Warzone 2100"
  * Lin: "/opt/games/warzone2100"
@@ -86,17 +86,17 @@ Structure for the game-directory itself. For example:
 
 **The following changes are made:**
 
- * All game data moves into the "/data" folder. Music, Fonts, FMVs, Locales are in their own folders, since they aren't updated frequently. This folder is only for the "official" files.
+ * All game data is moved into the "/data" folder. Music, Fonts, FMVs, Locales are in their own folders, since they aren't updated frequently. This folder is reserved only for "official" files, so no mods should drop something there.
 
- * Documents and documentation will be found in "/docs".
+ * Documents and documentation will be found in "/docs" instead *loose* of the root directory.
 
- * The "/mods" folder contains global (for all users available) mods. Mods are categorized into 3 categories: *Global* for mods which are for both, single player and multi player. Single- or multi player/skirmish-only mods go into the corresponding folder. The "/mods/<gametype>/autoload" folder is intended for mod packages which should be auto-loaded. However, Giel said that he wants to get rid of these folders, so there is a configuration file "/mods/mods.cfg" where auto loading parameters can be defined. 
+ * The "/mods" folder stays the same, but gets an additional sub folder. Mods are categorized into 3 categories: *Global* for mods which are for both, single player and multi player. Single- or multi player/skirmish-only mods. The "/mods/<gametype>/autoload" folder is intended for mod packages which should be auto-loaded. However, Giel said that he wants to get rid of these folders, so there is a configuration file "/mods/mods.cfg" where auto loading can be defined or a certain loading order for mod-stacking.
 
- * "/tools" is a reserved folder for tools (surprise!) which can/will be shipped with future releases. Like launching apps or a map editor.
+ * new folder called "/tools". A reserved folder for tools (surprise!) which can/will be shipped with future releases. Like an launching app, scripts or a map editor.
 
 ### Profile / Settings Directory
 
-Structure for the per-user profile directory. For example:
+Structure for the per-user profile directory. Example places:
 
  * Win: "C:\Users\Admin\Documents\Warzone 2100 2.1"
  * Lin: "~/.warzone2100"
