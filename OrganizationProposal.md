@@ -90,9 +90,9 @@ Structure for the game-directory itself. Example places:
 
 **The following changes are made:**
 
- * All game data is moved into the "/data" folder. Music, Fonts, FMVs, Locales are in their own folders, since they aren't updated frequently. This folder is reserved only for "official" files, so no mods should drop something there.
+ * All game data is moved into the "/data" folder. Music, Fonts, FMVs, Locales are in their own folders, since they aren't updated frequently. This folder is reserved only for "official" files, so no mods should drop something here.
 
- * Documents and documentation will be found in "/docs" instead *loose* of the root directory.
+ * Documents and documentation will be found in "/docs" instead of *loose* in the root directory.
 
  * The "/mods" folder stays the same, but gets an additional sub folder. Mods are categorized into 3 categories: *Global* for mods which are for both, single player and multi player. Single- or multi player/skirmish-only mods. The "/mods/<gametype>/autoload" folder is intended for mod packages which should be auto-loaded. However, Giel said that he wants to get rid of these folders, so there is a configuration file "/mods/mods.cfg" where auto loading can be defined or a certain loading order for mod-stacking.
 
@@ -138,7 +138,7 @@ Structure for the per-user profile directory. Example places:
 
  * The normal "config" file has been renamed to "config.cfg", to make it more clear that this file stores config values. On this way you can also open this file with a double-click on windows system, when a text-editor is bound to the *.cfg extension. (also take a look at the config proposal on this page)
 
- * The "multiplay" folder has been renamed to "cache". Since AIvolution stores some cache files there, this directory could be used as a caching-directory for all kind of mods.
+ * The "multiplay" folder has been renamed to "cache". Since AIvolution stores some cache files there, this directory could be used as a caching-directory for all kind of mods. (Whats about customized SQLite databases as well, when the props-files are replaced?)
 
  * "/multiplay/custommaps" has been moved and renamed to "/maps". A simple folder where people can drop custom map files. It could also be used as storage for automatic downloaded maps. (from other players, for example)
 
