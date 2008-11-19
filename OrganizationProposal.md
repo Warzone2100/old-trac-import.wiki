@@ -21,6 +21,10 @@ Structure for the game-directory itself. Example places:
      |   |   warzone.wz
      |   |   
      |   +---fmv
+     |   |       intro.ogg
+     |   |       [...]
+     |   |       outro.ogg
+     |   |
      |   +---fonts
      |   |       DejaVuSansMono-Bold.ttf
      |   |       DejaVuSansMono.ttf
@@ -110,9 +114,13 @@ Structure for the per-user profile directory. Example places:
      +---cache
      |   +---forces
      |   \---players
-     |           Spieler.sta
+     |           Player.sta
      |           
      +---maps
+     |       ExtraMap1.wz
+     |       [...]
+     |       ExtraMap1.wz
+     |
      +---mods
      |   |   mods.cfg
      |   |   
