@@ -188,8 +188,8 @@ Structure for the per-user profile directory. Example places:
  // Network Settings.
  "Network": {
      "lobbyserver":      [   "lobby.wz2100.net",
-                             "lobby2.wz2100.net",
-                             "lobby3.wz2100.net"
+                             "lobby2.wz2100.net", // Fallback 1
+                             "lobby3.wz2100.net"  // Fallback 2
                          ],
      "lobbyport":        9997,
      "gameport":         9999
