@@ -74,7 +74,11 @@ Structure for the game-directory itself. Example places:
      |   \---styles
      |           readme.print.css
      |           readme.screen.css
-     |           
+     |
+     +---maps
+     |       ExtraMap1.wzmap
+     |       ExtraMap2.wzmap   
+     |
      +---mods
      |   |   mods.cfg
      |   |   
