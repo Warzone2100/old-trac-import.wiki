@@ -156,7 +156,6 @@ Structure for the per-user profile directory. Example places:
 
 All following examples use the [JSON](http://en.wikipedia.org/wiki/JSON)-Syntax. This would mean that we would need to implement a JSON parser and writer. Since there are quite some small-footprint libraries out there,...
 
-
 ### config.cfg
 
 (Symbolic!) Proposal for a more intuitive config file:
