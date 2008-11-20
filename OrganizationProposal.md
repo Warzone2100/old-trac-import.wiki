@@ -321,7 +321,7 @@ This is/should be a file, each mod delivers inside the root of their *.wzmod pac
  //             Mod requires warzone version >= <major>.<minor>
  //   2)  "[1234]" 
  //             Mod required warzone revision/build >= [1234]
- "requires":        "2.1",
+ "gameversion":     "2.1",
  
  // Define where the mod is available. (true, true = global)
  // To prevent user mistakes.
@@ -362,7 +362,7 @@ This is/should be a file, each map delivers inside the root of their *.wzmap pac
  //             Mod requires warzone version >= <major>.<minor>
  //   2)  "[1234]" 
  //             Mod required warzone revision/build >= [1234]
- "requires":        "2.1" ,
+ "gameversion":     "2.1",
  
  // Some additional information.
  "maxplayers":      8 
