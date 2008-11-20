@@ -212,7 +212,7 @@ Proposal for a more intuitive config file:
 
 ### mods.cfg
 
-**Disclaimer:** This is a very raw idea for a mods.cfg configuration file. It feels quite too complex and there is probably room to optimize or simplify this, while achieving the same functionality. Since this file is mainly for the player itself, to create own preferred mod-stacks and auto-load entrys. (Meta-)Mods should probably extend these on there own, when needed. See modinfo.cfg on this page.
+**Disclaimer:** This is a very raw idea for a mods.cfg configuration file. It feels quite too complex and there is probably room to optimize or simplify this, while achieving the same functionality. Meta-Mods should probably extend these on their own.
 
  // This file handles all mod loading.
  // Please don't edit it manually, unless you know what you do!
