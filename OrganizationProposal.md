@@ -233,8 +233,8 @@ Structure for the per-user profile directory. Example places:
     //      "<configname>": [<mods to load>]
     //
     "config": {
-        "config1":      ["example.wz"],
-        "config2":      ["mod1.wz", "mod2.wz", "mod3.wz"]
+        "sampleconfig1":      ["example.wz"],
+        "sampleconfig2":      ["mod1.wz", "mod2.wz", "mod3.wz"]
     }
  }
  
@@ -255,8 +255,8 @@ Structure for the per-user profile directory. Example places:
     //      "<configname>": [<mods to load>]
     //
     "config": {
-        "config1":      ["example.wz"],
-        "config2":      ["mod1.wz", "mod2.wz", "mod3.wz"]
+        "sampleconfig1":      ["example.wz"],
+        "sampleconfig2":      ["mod1.wz", "mod2.wz", "mod3.wz"]
     }
  }
  
@@ -277,8 +277,8 @@ Structure for the per-user profile directory. Example places:
     //      "<configname>": [<mods to load>]
     //
     "config": {
-        "config1":      ["example.wz"],
-        "config2":      ["mod1.wz", "mod2.wz", "mod3.wz"]
+        "sampleconfig1":      ["example.wz"],
+        "sampleconfig2":      ["mod1.wz", "mod2.wz", "mod3.wz"]
     }
  }
  
