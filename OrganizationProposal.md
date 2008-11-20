@@ -293,7 +293,7 @@ This is/should be a file, each mod delivers inside the root of their *.wz packag
  // Modinfo for: My Example Mod
  // ----------------------------------------
  {
-
+ 
  // General mod informarion.
  "modname":         "My Example Mod",
  "description":     "Does nothing",
@@ -322,5 +322,5 @@ This is/should be a file, each mod delivers inside the root of their *.wz packag
  // To prevent user misstakes.
  "singleplayer":    true,
  "multiplayer":     false
-
+ 
  }
