@@ -149,11 +149,6 @@ Structure for the per-user profile directory. Example places:
 
 ## Specifications
 
-### mods.cfg
-
-<todo>
-
-
 ### config.cfg
 
 (Symbolic!) Proposal for a more intuitive config file, using [JSON](http://en.wikipedia.org/wiki/JSON)-Syntax. Yes, that would mean that we would need to implement a JSON parser and writer. There are quite some tiny and libs freely available, which have a very low footprint. However, it would also be quite interesting to make the JSON-Interface accessible to the new LUA-Scripting as well, so that mods can create/store/read own config files.
@@ -206,4 +201,85 @@ Structure for the per-user profile directory. Example places:
      "palyername":       "Commander",
      "debugmode":        false
  }
+ }
+
+### mods.cfg
+
+**Disclaimer:** This is a very raw idea for a mods.cfg configuration file. It feels quite too complex and there is probably room to optimize or simplify this, while achieving the same functionality.
+
+ // This file handles all mod loading.
+ // Please don't edit it manually, unless you know what you do!
+ // For more information about this file tale a look into:
+ //
+ //   <path to game>/docs/en/mods.html
+ {
+ 
+ // Mods for single- & multi player.
+ "global": {
+    
+    // These mods will be automatically loaded every time!
+    "autoload": [
+        "music.wz",
+        "highrestextures.wz",
+        "morepolymodels.wz"
+    ],
+    
+    // Optional mods. 
+    // You can load mod(-stacks) by providing the commandline switch 
+    // "--mod=config1[,config2,...]" or (might be later implemented) in the
+    // in-game mod selector.
+    //
+    // Format: 
+    //      "<configname>": [<mods to load>]
+    //
+    "config": {
+        "config1":      ["example.wz"],
+        "config2":      ["mod1.wz", "mod2.wz", "mod3.wz"]
+    }
+ }
+ 
+ // Single player mods.
+ "singleplayer": {
+     
+    // These mods will be automatically loaded every time!
+    "autoload": [
+        "rebalance.wz"
+    ],
+    
+    // Optional mods. 
+    // You can load mod(-stacks) by providing the commandline switch 
+    // "--mod=config1[,config2,...]" or (might be later implemented) in the
+    // in-game mod selector.
+    //
+    // Format: 
+    //      "<configname>": [<mods to load>]
+    //
+    "config": {
+        "config1":      ["example.wz"],
+        "config2":      ["mod1.wz", "mod2.wz", "mod3.wz"]
+    }
+ }
+ 
+ // Multi player mods.
+ "multiplayer":{
+     
+    // These mods will be automatically loaded every time!
+    "autoload": [
+        "aivolution.wz"
+    ],
+    
+    // Optional mods. 
+    // You can load mod(-stacks) by providing the commandline switch 
+    // "--mod=config1[,config2,...]" or (might be later implemented) in the
+    // in-game mod selector.
+    //
+    // Format: 
+    //      "<configname>": [<mods to load>]
+    //
+    "config": {
+        "config1":      ["example.wz"],
+        "config2":      ["mod1.wz", "mod2.wz", "mod3.wz"]
+    }
+ }
+ 
  }
