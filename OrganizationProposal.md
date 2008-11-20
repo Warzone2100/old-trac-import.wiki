@@ -304,7 +304,7 @@ This is/should be a file, each mod delivers inside the root of their *.wz packag
                         "Me <me at example dot com>", 
                         "Friend <friend at example dot com>", 
                     ],
- "url":             "http://wz2100.net/",
+ "url":             "http://www.example.com/",
  
  // Licence information.
  "license":         "GPL",
