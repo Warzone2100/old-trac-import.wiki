@@ -287,7 +287,7 @@ Structure for the per-user profile directory. Example places:
 
 ### modinfo.cfg
 
-This is/should be a file, each mod delivers inside the root of their *.wz package. This file contains basic information about the mod:
+This is/should be a file, each mod delivers inside the root of their *.mod package. This file contains basic information about the mod:
 
  // ----------------------------------------
  // Modinfo for: My Example Mod
@@ -322,5 +322,44 @@ This is/should be a file, each mod delivers inside the root of their *.wz packag
  // To prevent user misstakes.
  "singleplayer":    true,
  "multiplayer":     false
+ 
+ }
+
+
+### mapinfo.cfg
+
+This is/should be a file, each map delivers inside the root of their *.map package. This file contains basic information about the map:
+
+ // ----------------------------------------
+ // Mapinfo for: My Example Map
+ // ----------------------------------------
+ {
+ 
+ // General mod informarion.
+ "mapname":         "My Example Map",
+ "description":     "Makes fun!",
+ "version":         "1.0",
+ 
+ // Author information.
+ "authors":         [   
+                        "Me <me at example dot com>", 
+                        "Friend <friend at example dot com>", 
+                    ],
+ "url":             "http://example.com/",
+ 
+ // Licence information.
+ "license":         "GPL"
+ "license-note":    "Image x.png and y.png are (c) by OtherFriend and not GPL",
+ "creationdate":    "2008-11-24",
+ 
+ // Minimum required Warzone version. You have 2 types for this field:
+ //   1)  "<major>.<minor>" 
+ //             Mod requires warzone version >= <major>.<minor>
+ //   2)  "[1234]" 
+ //             Mod required warzone revision/build >= [1234]
+ "requires":        "2.1" ,
+ 
+ // Some additional information.
+ "maxplayers":      8 
  
  }
