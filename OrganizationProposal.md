@@ -205,7 +205,7 @@ Structure for the per-user profile directory. Example places:
 
 ### mods.cfg
 
-**Disclaimer:** This is a very raw idea for a mods.cfg configuration file. It feels quite too complex and there is probably room to optimize or simplify this, while achieving the same functionality.
+**Disclaimer:** This is a very raw idea for a mods.cfg configuration file. It feels quite too complex and there is probably room to optimize or simplify this, while achieving the same functionality. Since this file is mainly for the player itself, to create own preferred mod-stacks and auto-load entrys. (Meta-)Mods should probably extend these on there own, when needed. See modinfo.cfg on this page.
 
  // This file handles all mod loading.
  // Please don't edit it manually, unless you know what you do!
@@ -282,4 +282,45 @@ Structure for the per-user profile directory. Example places:
     }
  }
  
+ }
+
+
+### modinfo.cfg
+
+This is/should be a file, each mod delivers inside the root of their *.wz package. This file contains basic information about the mod:
+
+ // ----------------------------------------
+ // Modinfo for: My Example Mod
+ // ----------------------------------------
+ {
+
+ // General mod informarion.
+ "modname":         "My Example Mod",
+ "description":     "Does nothing",
+ "version":         "1.0",
+ 
+ // Author information.
+ "authors":         [   
+                        "Me <me at example dot com>", 
+                        "Friend <friend at example dot com>", 
+                    ],
+ "url":             "http://wz2100.net/",
+ 
+ // Licence information.
+ "license":         "GPL",
+ "license-note":    "Image x.png and y.png are (c) by OtherFriend and not GPL",
+ "creationdate":    "2008-11-24",
+ 
+ // Minimum required Warzone version. You have 2 types for this field:
+ //   1)  "<major>.<minor>" 
+ //             Mod requires warzone version >= <major>.<minor>
+ //   2)  "[1234]" 
+ //             Mod required warzone revision/build >= [1234]
+ "requires":        "2.1",
+ 
+ // Define where the mod is available. (true, true = global)
+ // To prevent user misstakes.
+ "singleplayer":    true,
+ "multiplayer":     false
+
  }
