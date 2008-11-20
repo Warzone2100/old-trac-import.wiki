@@ -158,7 +158,7 @@ All following examples use the [JSON](http://en.wikipedia.org/wiki/JSON)-Syntax.
 
 ### config.cfg
 
-(Symbolic!) Proposal for a more intuitive config file:
+Proposal for a more intuitive config file:
 
  // This is the configuration file for Warzone 2100.
  // Please don't edit it manually, unless you know what you do! 
