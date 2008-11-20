@@ -203,9 +203,9 @@ Proposal for a more intuitive config file:
  } 
  
  // Game Settings.
- "game": {
+ "Game": {
      "gamename":         "My Game",
-     "palyername":       "Commander",
+     "playername":       "Commander",
      "debugmode":        false
  }
  }
