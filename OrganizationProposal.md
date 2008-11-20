@@ -2,6 +2,11 @@
 
 This is a proposal to make the file organization a bit more intuitive/logic.
 
+### File Name Conventions
+
+ * Maps should have *.wzmap as extension instead of *.wz for a better distinguishability.
+ * Mods should have *.wzmod as extension instead of *.wz for a better distinguishability.
+
 ### Application Directory
 
 Structure for the game-directory itself. Example places:
@@ -74,14 +79,14 @@ Structure for the game-directory itself. Example places:
      |   |   mods.cfg
      |   |   
      |   +---global
-     |   |   |   aivolution.wz
-     |   |   |   grim.wz
+     |   |   |   aivolution.wzmod
+     |   |   |   grim.wzmod
      |   |   |   music_1.0.AUTHORS.txt
-     |   |   |   music_1.0.wz
+     |   |   |   music_1.0.wzmod
      |   |   |   
      |   |   \---autoload
      |   +---multiplayer
-     |   |   |   ntw.wz
+     |   |   |   ntw.wzmod
      |   |   |   
      |   |   \---autoload
      |   \---singleplayer
@@ -117,9 +122,9 @@ Structure for the per-user profile directory. Example places:
      |           Player.sta
      |           
      +---maps
-     |       ExtraMap1.wz
+     |       ExtraMap1.wzmap
      |       [...]
-     |       ExtraMap1.wz
+     |       ExtraMap1.wzmap
      |
      +---mods
      |   |   mods.cfg
@@ -219,9 +224,9 @@ Structure for the per-user profile directory. Example places:
     
     // These mods will be automatically loaded every time!
     "autoload": [
-        "music.wz",
-        "highrestextures.wz",
-        "morepolymodels.wz"
+        "music.wzmod",
+        "highrestextures.wzmod",
+        "morepolymodels.wzmod"
     ],
     
     // Optional mods. 
@@ -233,8 +238,8 @@ Structure for the per-user profile directory. Example places:
     //      "<configname>": [<mods to load>]
     //
     "config": {
-        "sampleconfig1":      ["example.wz"],
-        "sampleconfig2":      ["mod1.wz", "mod2.wz", "mod3.wz"]
+        "sampleconfig1":      ["example.wzmod"],
+        "sampleconfig2":      ["mod1.wzmod", "mod2.wzmod", "mod3.wzmod"]
     }
  }
  
@@ -243,7 +248,7 @@ Structure for the per-user profile directory. Example places:
      
     // These mods will be automatically loaded every time!
     "autoload": [
-        "rebalance.wz"
+        "rebalance.wzmod"
     ],
     
     // Optional mods. 
@@ -255,8 +260,8 @@ Structure for the per-user profile directory. Example places:
     //      "<configname>": [<mods to load>]
     //
     "config": {
-        "sampleconfig1":      ["example.wz"],
-        "sampleconfig2":      ["mod1.wz", "mod2.wz", "mod3.wz"]
+        "sampleconfig1":      ["example.wzmod"],
+        "sampleconfig2":      ["mod1.wzmod", "mod2.wzmod", "mod3.wzmod"]
     }
  }
  
@@ -265,7 +270,7 @@ Structure for the per-user profile directory. Example places:
      
     // These mods will be automatically loaded every time!
     "autoload": [
-        "aivolution.wz"
+        "aivolution.wzmod"
     ],
     
     // Optional mods. 
@@ -277,8 +282,8 @@ Structure for the per-user profile directory. Example places:
     //      "<configname>": [<mods to load>]
     //
     "config": {
-        "sampleconfig1":      ["example.wz"],
-        "sampleconfig2":      ["mod1.wz", "mod2.wz", "mod3.wz"]
+        "sampleconfig1":      ["example.wzmod"],
+        "sampleconfig2":      ["mod1.wzmod", "mod2.wzmod", "mod3.wzmod"]
     }
  }
  
@@ -287,7 +292,7 @@ Structure for the per-user profile directory. Example places:
 
 ### modinfo.cfg
 
-This is/should be a file, each mod delivers inside the root of their *.mod package. This file contains basic information about the mod:
+This is/should be a file, each mod delivers inside the root of their *.wzmod package. This file contains basic information about the mod:
 
  // ----------------------------------------
  // Modinfo for: My Example Mod
@@ -319,7 +324,7 @@ This is/should be a file, each mod delivers inside the root of their *.mod packa
  "requires":        "2.1",
  
  // Define where the mod is available. (true, true = global)
- // To prevent user misstakes.
+ // To prevent user mistakes.
  "singleplayer":    true,
  "multiplayer":     false
  
@@ -328,7 +333,7 @@ This is/should be a file, each mod delivers inside the root of their *.mod packa
 
 ### mapinfo.cfg
 
-This is/should be a file, each map delivers inside the root of their *.map package. This file contains basic information about the map:
+This is/should be a file, each map delivers inside the root of their *.wzmap package. This file contains basic information about the map:
 
  // ----------------------------------------
  // Mapinfo for: My Example Map
@@ -349,7 +354,7 @@ This is/should be a file, each map delivers inside the root of their *.map packa
  
  // Licence information.
  "license":         "GPL"
- "license-note":    "Image x.png and y.png are (c) by OtherFriend and not GPL",
+ "license-note":    "",
  "creationdate":    "2008-11-24",
  
  // Minimum required Warzone version. You have 2 types for this field:
