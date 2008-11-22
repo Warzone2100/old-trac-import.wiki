@@ -29,3 +29,10 @@ Site wide search using a pre-adjusted google form. ([like that](http://www.gamed
  * http://vault.wz2100.net/
 
 Listing about mods, maps with rating possibility.
+
+----
+
+**Redirects:**
+
+ * developer.wz2100.net/$ -> contrib.wz2100.net/$
+ * wiki.wz2100.net/$ -> contrib.wz2100.net/wiki/$
