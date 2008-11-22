@@ -309,24 +309,81 @@ This is/should be a file, each mod delivers inside the root of their *.wzmod pac
  "modname":         "My Example Mod",
  "description":     "Does nothing",
  "version":         "1.0",
+ "creationdate":    "2008-11-24",
+ "last-change":     "2008-11-25",
  
- // Author information.
+ // Dependencies; change this, if it is not valid JSON syntax
+ // (although we probably won't use it anyway)
+ // A mod could depend on a map as well (such as a certain script that
+ // defines special areas which fit to that map only); it could depend
+ // on certain other things as well which could be added later
+ //
+ // For a dependency it is necessary for the mod/map/thing to have a
+ // "modname", so that recognition of a mod is not dependent on the file name
+ "mod-dependency": {
+                    "modname": "Harakiri",
+                    "version": ">=2.7"
+                    "version": "=<3.2"
+                   },
+ "mod-dependency": {
+                    "modname": "Big Heads",
+                    "version": ">=0.0.5"
+                   },
+ "map-dependency": {
+                    "mapname": "Big Game Hunters Ultimate",
+                    "version": "2008.11.04"
+                   },
+ 
+ // Author information. Possibility 1.
  "authors":         [   
                         "Me <me at example dot com>", 
                         "Friend <friend at example dot com>", 
                     ],
  "url":             "http://www.example.com/",
  
- // Licence information.
+ // Author information. Possibility 2.
+ "author":          "Kreuvf <kreuvf at example dot com>",
+ "author":          "another Kreuvf <kreuvf at another example dot com>",
+ "co-author":       "Fvuerk <fvuerk at elpmaxe dot com>",
+ "acknowledgment":  "Nice guy for his excellent textures",
+ "acknowledgment":  "The community of example.com for their feedback",
+ "url":             "http://www.example.com/", 
+ 
+ // Licence information. Possibility 1:
  "license":         "GPL",
  "license-note":    "Image x.png and y.png are (c) by OtherFriend and not GPL",
  "creationdate":    "2008-11-24",
+ 
+ // Licence information. Possibility 2:
+ // Would render license-note unneccessary
+ "license": {
+             {
+              "part":        "AI scripts",
+              "license":     "GPLv3+",
+              "license-url": "http://www.gnu.org/licenses/gpl-3.0.html"
+             },
+             {
+              "part":        "textures",
+              "license":     "CC-by-sa 3.0",
+              "license-url": "http://creativecommons.org/licenses/by-sa/3.0/"
+             },
+             {
+              "part":        "GUI icons",
+              "license":     "Public domain"
+             },
+             {
+              "part":        "superheavy_melon_gun.pie",
+              "license":     "GPLv2",
+              "license-url": "http://www.gnu.org/licenses/gpl-2.0.html"
+             }
+ "publication-date":"2008-11-29",
  
  // Minimum required Warzone version. You have 2 types for this field:
  //   1)  "<major>.<minor>" 
  //             Mod requires warzone version >= <major>.<minor>
  //   2)  "[1234]" 
  //             Mod required warzone revision/build >= [1234]
+ // Perhaps for showing people in-game as "version suggested by the mod-author(s)"
  "gameversion":     "2.1",
  
  // Define where the mod is available. (true, true = global)
@@ -335,7 +392,6 @@ This is/should be a file, each mod delivers inside the root of their *.wzmod pac
  "multiplayer":     false
  
  }
-
 
 ### mapinfo.cfg
 
