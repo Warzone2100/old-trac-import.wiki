@@ -10,7 +10,7 @@ Lav's docs project.
 
 Forums.
 
- * http://contrib.wz2100.net/
+ * http://kb.wz2100.net/
 
 Trac (wiki, repo-browser, bugs)
 
@@ -34,5 +34,5 @@ Listing about mods, maps with rating possibility.
 
 **Redirects:**
 
- * developer.wz2100.net/$ -> contrib.wz2100.net/$
- * wiki.wz2100.net/$ -> contrib.wz2100.net/wiki/$
+ * developer.wz2100.net/$ -> kb.wz2100.net/$
+ * wiki.wz2100.net/$ -> kb.wz2100.net/wiki/$
