@@ -16,7 +16,7 @@ Trac (wiki, repo-browser, bugs)
 
  * http://users.wz2100.net/
 
-User profiles like http://users.wz2100.net/<username> since we have multiple pages.
+User profiles like this sheme http://users.wz2100.net/<username> since we have multiple pages it would be quite good to maintain one central user profile page.
 
  * http://search.wz2100.net/
 
