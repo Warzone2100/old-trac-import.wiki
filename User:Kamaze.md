@@ -1,11 +1,11 @@
 **Auth backends:**
 
  * phpBB3 as auth backend. Means bridge Drupal and Trac against the phpBB3.
- * Pro: Modules/Addons do already exist.
- * Con: A bit weired and unflexible, hard-wired to the phpBB.
+  * Pro: Modules/Addons do already exist.
+  * Con: A bit weired and unflexible, hard-wired to the phpBB.
  * Using LDAP
- * Pro: Central user management, Drupal / phpBB3 / Trac have modules to auth against LDAP.
- * Con: Unknown how well synchronization between profiles works.
+  * Pro: Central user management, Drupal / phpBB3 / Trac have modules to auth against LDAP.
+  * Con: Unknown how well synchronization between profiles works.
 
 ----
 
