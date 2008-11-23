@@ -32,7 +32,7 @@
 
  * http://users.wz2100.net/
 
-(Custom/Drupal)) User profiles like this sheme http://users.wz2100.net/<username> since we have multiple pages it would be quite good to maintain one central user profile page.
+(Custom/Drupal) User profiles like this sheme http://users.wz2100.net/<username> since we have multiple pages it would be quite good to maintain one central user profile page.
 
 ----
 
