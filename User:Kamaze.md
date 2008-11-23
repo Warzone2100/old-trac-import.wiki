@@ -1,22 +1,22 @@
 * http://wz2100.net/
 
-Main site. News, downloads, etc...
+(Drupal) Main site. News, downloads, etc...
 
  * http://docs.wz2100.net/
 
-Lav's docs project.
+(Custom) Lav's docs project.
 
  * http://forums.wz2100.net/
 
-Forums.
+(phpBB3) Forums.
 
  * http://kb.wz2100.net/
 
-Trac (wiki, repo-browser, bugs)
+(Trac) (wiki, repo-browser, bugs)
 
  * http://search.wz2100.net/
 
-Site wide search using a pre-adjusted google form. ([like that](http://www.gamedev.net/community/forums/search.asp)) Also make that form selective.
+(Drupal) Site wide search using a pre-adjusted google form. ([like that](http://www.gamedev.net/community/forums/search.asp)) Also make that form selective.
 
 ----
 
@@ -24,15 +24,15 @@ Site wide search using a pre-adjusted google form. ([like that](http://www.gamed
 
  * http://vault.wz2100.net/
 
-Listing about mods, maps with rating possibility.
+(Drupal) Listing about mods, maps with rating possibility.
 
  * http://account.wz2100.net/
 
-Place where people create and maintain their side-wide account. (Password- / E-Mail-change)
+(Drupal) Place where people create and maintain their side-wide account. (Password- / E-Mail-change)
 
  * http://users.wz2100.net/
 
-User profiles like this sheme http://users.wz2100.net/<username> since we have multiple pages it would be quite good to maintain one central user profile page.
+(Custom) User profiles like this sheme http://users.wz2100.net/<username> since we have multiple pages it would be quite good to maintain one central user profile page.
 
 ----
 
