@@ -32,7 +32,7 @@
 
  * http://users.wz2100.net/
 
-(Custom) User profiles like this sheme http://users.wz2100.net/<username> since we have multiple pages it would be quite good to maintain one central user profile page.
+(Custom/Drupal)) User profiles like this sheme http://users.wz2100.net/<username> since we have multiple pages it would be quite good to maintain one central user profile page.
 
 ----
 
@@ -40,3 +40,9 @@
 
  * developer.wz2100.net/$ -> kb.wz2100.net/$
  * wiki.wz2100.net/$ -> kb.wz2100.net/wiki/$
+
+----
+
+**Problems:**
+ * Single-Sign-On-Session is afaik not possible. Users have to login at each section seperatly (with the same username/password, tough)
+ * Keeping profile information in sync seems to become a difficult task.
