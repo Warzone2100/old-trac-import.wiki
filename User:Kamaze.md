@@ -1,4 +1,3 @@
-
 ## Alternative to Inyoka
 
 **Auth backends:**
@@ -55,10 +54,3 @@
  * developer.wz2100.net/$ -> kb.wz2100.net/$ (301: Redirect permanent)
  * wiki.wz2100.net/$ -> kb.wz2100.net/wiki/$ (301: Redirect permanent)
  * forum.wz2100.net/$ -> forums.wz2100.net/$ (301: Redirect permanent)
-
-----
-
-**Problems:**
-
- * Single-Sign-On-Session is afaik not possible. Users have to login at each section seperatly (with the same username/password, tough)
- * Keeping profile information in sync seems to become a difficult task.
