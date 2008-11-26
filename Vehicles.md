@@ -1,5 +1,8 @@
 Vehicle design uses a simple mix and match selection of vehicle parts to create hundreds of different vehicles. Players can see the difference between vehicles as they design them, and can experiment with different weapons, propulsions and bodies to create over 2000 unit types. Here are examples of just a few.
 
+## Light vehicles
+You start with light vehicles, the bodies of light vehicles have the least armour, however it moves quickly, more suited to be used for trucks and sensor arrays or hit and run tactics.
+
 ## Medium tanks
 As technology progresses new bodies become available with heavier armour and more efficient weapon systems. This medium tank is slower moving than the light vehicles, but packs heavier weapons and is more heavily armoured.
 
