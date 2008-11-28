@@ -69,7 +69,7 @@ Command Turret Tiger Tracks - A very tough commander unit, this is the primary t
 
 Heavy Cannon Tiger Tracks - The Collective heavy tank. More powerful than it's New Paradigm and Project equivalents. It is not unusual to see a player copy this design when the technology becomes available.
 
-Lancer Leopard VTOL - The Collective VTOL strike fighter. Eventually gets upgraded with Tank Killer rockets. Operates in packs of 5.
+Lancer Leopard VTOL - The Collective VTOL strike fighter. Eventually gets upgraded with Tank Killer rockets. Operates in squadrons of 5.
 
 HEAP Bomb Bay Panther VTOL - The Collective VTOL heavy bomber. Hideous, clumsy, and spectacularly slow.
 
