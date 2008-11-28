@@ -23,6 +23,8 @@ Vertical Take-Off and Landing aircraft are equipped with the most advanced propu
 
 If armed with non-rocket weapons like the Hyper Velocity Cannon and Pulse Laser, these units cannot attack aerial targets and are purely ground-attack units, but otherwise remain the same. Bunker-Buster armed aircraft are also unable to shoot at other aircraft, and are ineffective against mobile ground targets, but are amazingly destructive against structures, taking down most bunkers and hardpoints in a single hit.
 
+Strike fighters are vulnerable, to an extent, against ground-based AA units and emplacements. Surface-to-Air Missiles are also effective against them, but will usually be unable to stop them from attacking their target.
+
 ## VTOL Bombers
 VTOL bomber aircraft are armed with specialized aircraft-only bomb weapons, which are short ranged and require the aircraft to fly over it's target. Bombs come in two forms: explosive and incendiary. Explosive bombs like the Cluster and HEAP bombs are similar to artillery shells, with a large blast radius. Incendiary bombs like the Phosphor, Thermite and Plasmite bombs set fire to anything within their blast radius, including the ground itself, for a set amount of time. If any ground unit travels on to this burning ground, it too catches fire and takes damage over time. Both types of bombs are exceedingly effective against base structures, hardcrete fortifications, and cyborgs, but are average against other targets.
 
