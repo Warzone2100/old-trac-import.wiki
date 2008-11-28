@@ -1,5 +1,3 @@
-# Campaign Factions
-
 There are five major factions present throughout the Warzone 2100 campaign. Each has it's own distinct style, both aesthetically and functionally, and are very different.
 
 ## Scavengers
@@ -36,12 +34,43 @@ Notable Units:
 
 Sensor Turret Bug Wheels - The New Paradigm scout buggy, used to scout, carry artifacts and direct artillery units.
 
-Heavy Machinegun Bug Half-tracks - The New Paradigm light tank.
+Heavy Machinegun Bug Half-tracks - The New Paradigm light tank. Faster but less durable than it's Project equivalent.
 
-Medium Cannon Scorpion Half-tracks - The New Paradigm medium tank.
+Medium Cannon Scorpion Half-tracks - The New Paradigm medium tank. A very common unit.
 
-Heavy Cannon Mantis Tracks - The New Paradigm heavy tank. Their most powerful unit.
+Heavy Cannon Mantis Tracks - The New Paradigm heavy tank. Their most powerful unit. Weaker than it's Project equivalent.
 
-Mini-Rocket Artillery Bug Half-tracks - A small, fast unit that packs a surprisingly strong punch.
+Mini-Rocket Artillery Bug Half-tracks - A small, fast and unusual unit that packs a surprisingly strong punch.
 
 Lancer Scorpion Hover - The first hovertank encountered in the campaign. A high-speed hit-and-run unit.
+
+## Collective
+An organization operating in the Eastern Sector, little is known about the Collective. Although they are initially not hostile against Project Team Beta, they are more advanced than Project. It is known that they work for NEXUS, referring to NEXUS as "the Machine". They eventually capture the Pre-Collapse Airbase in the Eastern Sector and obtain Vertical Take-Off and Landing(VTOL) aircraft technology well before the Project is able to do so. At some point, they become hostile towards the Project and launch an attack on Beta Base, nearly overwhelming the Project until the Commander of Team Alpha(the player) arrives and holds the fort.
+
+The Project eventually goes on to launch a series of successful attacks against major high-tech Collective positions throughout the Eastern Sector, including the Pre-Collapse Airbase, the Nuclear Reactor, the Satellite Uplink Site and NASDA Central. NEXUS provides the Collective with technology, like Surface-to-Air Missiles(SAMs) and they maintain tech superiority over the Project, but are nevertheless driven back. 
+
+NEXUS, displeased with the Collective's performance, launches a nuclear-armed ballistic missile at Beta Base and tricks the Collective into launching an all-out assault against Beta Base at the same time. Although the Project is able to evacuate, the Collective is completely eradicated.
+
+The Collective appears in missions Beta 1, Beta 2, Beta 3, Beta 4, Beta 5, Beta 6, Beta 7, Beta 8, Beta 9, Beta 10 and Beta 11. It operates in the Eastern Sector.
+
+The Collective's livery is gray. Their vehicle bodies are named after big cats, and are tough in hitpoints and have high kinetic armor, but have low speed and low thermal armor.
+
+
+Light Body - Leopard
+
+Medium Body - Panther
+
+Heavy Body - Tiger
+
+
+Notable Units:
+
+Command Turret Tiger Tracks - A very tough commander unit, this is the primary target of mission Beta 3. It is not unusual to see a player copy this design when the technology becomes available.
+
+Heavy Cannon Tiger Tracks - The Collective heavy tank. More powerful than it's New Paradigm and Project equivalents. It is not unusual to see a player copy this design when the technology becomes available.
+
+Lancer Leopard VTOL - The Collective VTOL strike fighter. Eventually gets upgraded with Tank Killer rockets. Operates in packs of 5.
+
+HEAP Bomb Bay Panther VTOL - The Collective VTOL heavy bomber. Hideous, clumsy, and spectacularly slow.
+
+Lancer Panther Hover - The Collective hovertank. Unsuited for heavy combat.
