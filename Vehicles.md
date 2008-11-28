@@ -1,34 +1,32 @@
 Vehicle design uses a simple mix and match selection of vehicle parts to create hundreds of different vehicles. Players can see the difference between vehicles as they design them, and can experiment with different weapons, propulsions and bodies to create over 2000 unit types. Here are examples of just a few.
 
-## Light vehicles
-You start with light vehicles, the bodies of light vehicles have the least armour, however it moves quickly, more suited to be used for trucks and sensor arrays or hit and run tactics.
+## Light Tanks
+Light bodies like Viper and Bug are available early on, and make up early-game ground armies, using weapons like the Machinegun, Heavy Machinegun, Flamer, and Light Cannon. They use Wheels, Half-Tracks or Tracks as propulsion. Later on, light tanks armed with lightweight but hard-hitting weapons like Lancers or Bunker Busters can be used as hit-and-run units. Light tanks are cheap, nimble and easy to produce.
 
-## Medium tanks
-As technology progresses new bodies become available with heavier armour and more efficient weapon systems. This medium tank is slower moving than the light vehicles, but packs heavier weapons and is more heavily armoured.
+## Medium Tanks
+As technology progresses, new bodies like Cobra become available with heavier armor and more resilient propulsion systems begin appearing. The medium tank is slower than the light vehicles, but packs heavier weapons like the Medium Cannon and Lancer, and is more heavily armored. These vehicles usually ride on Tracks or Half-Tracks, and are somewhat more expensive than light tanks.
 
-## Heavy tanks
-Heavy tanks carry huge weapons and are heavily armoured. Expensive in power costs, they are produced slowly, but are hard to destroy. Heavy tanks form the main part of assault forces using their vast weight to crush all opposition.
+## Heavy Tanks
+Heavy tanks can carry larger and stronger weapons and are very heavily armored. They are expensive, are produced slowly, and are very slow, but are hard to destroy. Heavy tanks form the mainstay of most mid-and-late game armies and can smash their way through anything lighter than themselves using their sheer firepower and superior resilience. Heavy tanks almost always ride on Tracked propulsion and carry heavy-duty weapons like the Heavy Cannon, Assault Gun, and Tank Killer.
 
-## Propulsion systems
-Wheels: Good Road Movement Standard Damage Resistance.
-
-Tracks: Good Cross-Country Movement Increased Damage Resistance.
-
-Hovers: Fast Water and Road Movement Reduced Damage Resistance.
-
-VTOL: Fast Aerial Movement Reduced Damage Resistance.
-**(this needs some refining)**
+## Hover Tanks
+Hovertanks focus on mobility over survivability. They are very fast and hard-hitting, and can travel over water, but are expensive and not as tough as regular tanks. Usually used with medium or heavy bodies, they make excellent hit-&-run units armed with powerful long-ranged lightweight weapons like the Lancer, Hyper Velocity Cannon, Pulse Laser and Scourge Missile. They are, however, particularly vulnerable to artillery and anti-tank weapons(rockets, cannons).
 
 ## Commanders
-Commanders lead other vehicles in battle. They are equipped with laser designators which allow them to nominate targets for an entire group. Commanders form a key part to the game.
+Commanders lead other vehicles in battle, and handle their engagement settings, retreat settings, and fire control settings. They are equipped with laser designators which allow them to nominate targets for an entire group and increase the group's accuracy. They also bring back repaired units to the front line or battle, and act as delivery points for factories. Being valuable units, they are usually built on the toughest chassis and propulsion available.
 
-## Sensor vehicles
-These vehicles are equipped with powerful sensors that allow them to detect enemy units and structures that are outside the range of other vehicles.
+## Sensor Vehicles
+These vehicles are equipped with powerful sensors that allow them to detect enemy units and structures that are outside the range of other vehicles. They are usually used to direct attacks from artillery units and VTOL aircraft.
 
-## Jammer vehicles
-Jammers block enemy sensors by reducing their range and power. They also make it harder for units within their range to be hit Realistic Line of Sight Hills and Structures conceal enemy units Vehicles rely on sensors to detect enemies Fog of War hides enemy movement ECM Jammers conceal units Build radar towers to sweep areas for enemies.
+## VTOL Strike Fighters
+Vertical Take-Off and Landing aircraft are equipped with the most advanced propulsion system available, and are able to fly, unhindered by terrain, at very high speeds. Strike fighter VTOLs are the fastest units in the game, over three times faster than the fastest ground unit. They are armed with rocketry like the Lancer, Tank Killer and Scourge Missile, and can attack any target, whether in the air or on the ground. They make hit-and-run attacks against their targets and have to return to a VTOL Rearming Pad to refill their ammunition supply. Strike fighters are usually built on light or medium bodies. They tend to be weak against structures, but are equally deadly against all other targets.
 
-## VTOL attack craft
-Units may be fitted with a variety of propulsion systems. This VTOL Attack Craft is ideal for strafing enemy vehicles and flying close escort for land based units.
+If armed with non-rocket weapons like the Hyper Velocity Cannon and Pulse Laser, these units cannot attack aerial targets and are purely ground-attack units, but otherwise remain the same. Bunker-Buster armed aircraft are also unable to shoot at other aircraft, and are ineffective against mobile ground targets, but are amazingly destructive against structures, taking down most bunkers and hardpoints in a single hit.
 
+## VTOL Bombers
+VTOL bomber aircraft are armed with specialized aircraft-only bomb weapons, which are short ranged and require the aircraft to fly over it's target. Bombs come in two forms: explosive and incendiary. Explosive bombs like the Cluster and HEAP bombs are similar to artillery shells, with a large blast radius. Incendiary bombs like the Phosphor, Thermite and Plasmite bombs set fire to anything within their blast radius, including the ground itself, for a set amount of time. If any ground unit travels on to this burning ground, it too catches fire and takes damage over time. Both types of bombs are exceedingly effective against base structures, hardcrete fortifications, and cyborgs, but are average against other targets.
+
+The Phosphor and Cluster bomb bays are lightweight and carry several small bombs. Such light bombers will fly around their target, until their bomb load is expended before returning to a Rearming Pad. They perform similarly irrespective of their chassis weight, but are vulnerable to AA fire. They are, like strike fighters, very fast.
+
+The Thermite, HEAP and Plasmite bomb bays are heavy and carry one or two bombs. These heavy bombers, built on medium bodies, are slower than other VTOL aircraft but are still much faster than even hovertanks. They fly to their target, drop their entire bomb load in one pass, and immediately return to a Rearming Pad. Heavy bombers are expensive and can devastate dense groups of units or structures, but are highly vulnerable against Surface-to-Air Missile Sites(SAM Sites).
 [Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
