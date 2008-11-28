@@ -1,7 +1,7 @@
 Vehicle design uses a simple mix and match selection of vehicle parts to create hundreds of different vehicles. Players can see the difference between vehicles as they design them, and can experiment with different weapons, propulsions and bodies to create over 2000 unit types. Here are examples of just a few.
 
 ## Light Tanks
-Light bodies like Viper and Bug are available early on, and make up early-game ground armies, using weapons like the Machinegun, Heavy Machinegun, Flamer, and Light Cannon. They use Wheels, Half-Tracks or Tracks as propulsion. Later on, light tanks armed with lightweight but hard-hitting weapons like Lancers or Bunker Busters can be used as hit-and-run units. Light tanks are cheap, nimble and easy to produce.
+Light bodies like Viper and Bug are available early on, and make up early-game ground armies, using weapons like the Machinegun, Heavy Machinegun, Flamer, and Light Cannon. They use Wheels, Half-Tracks or Tracks as propulsion. Later on, light tanks armed with lightweight but hard-hitting weapons like Lancers or Bunker Busters can be used as hit-and-run units. Light tanks are cheap, nimble and easy to produce, but are unsuited to heavy combat against anything heavier than themselves.
 
 ## Medium Tanks
 As technology progresses, new bodies like Cobra become available with heavier armor and more resilient propulsion systems begin appearing. The medium tank is slower than the light vehicles, but packs heavier weapons like the Medium Cannon and Lancer, and is more heavily armored. These vehicles usually ride on Tracks or Half-Tracks, and are somewhat more expensive than light tanks.
