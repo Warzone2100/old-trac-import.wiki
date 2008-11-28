@@ -9,6 +9,8 @@ As technology progresses, new bodies like Cobra become available with heavier ar
 ## Heavy Tanks
 Heavy tanks can carry larger and stronger weapons and are very heavily armored. They are expensive, are produced slowly, and are very slow, but are hard to destroy. Heavy tanks form the mainstay of most mid-and-late game armies and can smash their way through anything lighter than themselves using their sheer firepower and superior resilience. Heavy tanks almost always ride on Tracked propulsion and carry heavy-duty weapons like the Heavy Cannon, Assault Gun, and Tank Killer.
 
+The most effective weaponry against heavy tanks are cannons and rockets usually carried by other tanks, bunkers or VTOL strike fighters, although the VTOL aircraft variant of the Pulse Laser is also curiously effective against them.
+
 ## Hover Tanks
 Hovertanks focus on mobility over survivability. They are very fast and hard-hitting, and can travel over water, but are expensive and not as tough as regular tanks. Usually used with medium or heavy bodies, they make excellent hit-&-run units armed with powerful long-ranged lightweight weapons like the Lancer, Hyper Velocity Cannon, Pulse Laser and Scourge Missile. They are, however, particularly vulnerable to artillery and anti-tank weapons(rockets, cannons).
 
