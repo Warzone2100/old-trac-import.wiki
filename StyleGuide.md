@@ -10,7 +10,7 @@ The original Warzone was probably highly inspired by the movies Mad Max 2, Termi
 
 ## Scavenger
 
-Scavengers reuse and recycle left-overs from the old world, they do not use new technologies, rather using  what they can find in the environment around them
+Scavengers reuse and recycle left-overs from the old world, they do not use new technologies, rather using  what they can find in the environment around them.
 
 ![Scavenger.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Scavenger.png/Scavenger.png)
 
