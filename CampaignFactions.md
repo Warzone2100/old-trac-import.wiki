@@ -74,3 +74,45 @@ Lancer Leopard VTOL - The Collective VTOL strike fighter. Eventually gets upgrad
 HEAP Bomb Bay Panther VTOL - The Collective VTOL heavy bomber. Hideous, clumsy, and spectacularly slow.
 
 Lancer Panther Hover - The Collective hovertank. Unsuited for heavy combat.
+
+## Project
+The Project started out as a group of citizens who fled Seattle early in 2086 during the Collapse. Many died of disease and starvation during the nuclear winter. Fighting off bands of marauders, the group headed for the Rocky Mountains, which they had heard to be relatively radiation-free. There, they found an abandoned underground base of the former U.S military. It's personnel were all dead, killed by any one of a number of virulent diseases. The group cracked the doors and cleared out the bodies inside.
+
+They knew things would never be the same again, and were determined to build a new world on the ruins. They rebuilt the landing pads and brought the old systems back on line. After 14 years of preparation, they were finally ready to begin the Project.
+
+After establishing a surface base in the Rocky Mountains, restoring 3 military Transports to full operational condition, and recovering Machinegun weapon technology, on July 4 2100, the Project sent out 3 expeditionary teams to specific regions of North America, termed as "sectors".
+
+Team Alpha set out to search for artifacts of the Synaptic Link technology, believed to be housed in a Pre-Collapse structure in the Western Sector. Team Beta set out to search for artifacts of Vertical Take-Off and Landing(VTOL) aircraft technology, believed to be located at a Pre-Collapse Airbase in the Eastern Sector. Team Gamma set out for the Northern Sector; what they were searching for remains unclear.
+
+Team Alpha would encounter the Scavengers and the New Paradigm, eventually defeating them and recovering Synaptic Link technology from the New Paradigm, and establishing 2 major bases in the Western Sector. Team Alpha would thus the first Project expeditionary team to fulfill it's primary objective.
+
+Team Beta would encounter the better-equipped Collective, and would get nearly destroyed had it not been for reinforcements from Alpha Base and the Commander of Team Alpha assisting in the defense. VTOL aircraft technology is eventually found to be located at the Collective-held Pre-Collapse Airbase, which is captured in a major assault by Team Beta, thereby recovering that technology as well. Once the intentions of NEXUS and the Collective become clear, Team Beta sets about to hinder NEXUS' efforts in a series of successful attacks against the Collective's Nuclear Reactor, their Satellite Uplink Site, and NASDA Central. 
+
+This causes NEXUS to retaliate drastically by eradicating Alpha and Beta Bases with nuclear missiles, and eliminating the Collective as well in the process. Team Beta is able to evacuate to the Northern Sector, however.
+
+Team Gamma spends a long time doing nothing at all. They encounter no hostiles and recover no artifacts, and just hang in the sidelines. That is, until it is discovered that the nuclear strikes on Alpha and Beta Bases originated from the Northern Sector. 
+Team Gamma locates and assists in the destruction of NEXUS' nuclear ballistic missile silos, but NEXUS launches an attack on Gamma Base itself and successfully assimilates it, apparently eliminating Team Gamma. However, a few survivors escape and set up a base further south, turning over their leadership to the Commander of former teams Alpha and Beta(the player). With the appearance of the Laser Satellite threat, Team Gamma locates 3 anti-satellite missile silos, which, under the player's command, they capture and use to destroy the NASDA Laser Satellites.
+
+The remaining combined forces of all 3 Project teams assembled in the Northern Sector launches a final attack against what remains of NEXUS, eventually eradicating all opposition and ending the war Dr. Reed had started. With the technology it had sought having been recovered, the Project sets about in building a new world from the ashes, a rise of human civilization once again.
+
+The Project appears in all missions(obviously, it's the player's faction). It operates in the Western, Eastern and Northern Sectors and has it's main headquarters in the Rocky Mountains in former Colorado.
+
+The Project's livery is green. Their vehicle bodies are named after snakes, and have moderate speed, moderate hitpoints, moderate kinetic armor, and low thermal armor.
+
+
+Light Body - Viper
+
+Medium Body - Cobra
+
+Heavy Body - Python
+
+
+Notable Units:
+
+Truck - The basic construction unit. It remains completely useful all throughout the campaign.
+
+Machinegun Viper Wheels - The Project's first combat unit, this is a little buggy strong enough to combat Scavengers, but not much else.
+
+Medium Cannon Cobra Tracks - The Project medium tank. Used from missions Alpha 6 to Alpha 9 as a front-line combat unit. Also used by Team Gamma.
+
+Heavy Cannon Python Tracks - The Project heavy tank. Stronger than it's New Paradigm equivalent, but weaker than it's Collective counterpart. The mainstay of Project ground forces in mission Alpha 12 and throughout the Beta Campaign. Appears again in mission Gamma 4.
