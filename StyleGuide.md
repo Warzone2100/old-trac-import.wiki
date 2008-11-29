@@ -10,11 +10,11 @@ The original Warzone was probably highly inspired by the movies Mad Max 2, Termi
 
 ## Scavenger
 
-Scavengers reuse and recycle left-overs from the old world, they do not create much new.
+Scavengers reuse and recycle left-overs from the old world, they do not use new technologies, rather using  what they can find in the environment around them
 
 ![Scavenger.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Scavenger.png/Scavenger.png)
 
-Notice how the scavengers have reused an old gas station as a workshop. Their colours are typically pastel and unusually brightly colourful for the game. Their equipment is generally things you would see constructed in a scrapheap, and composed of parts from modern day equipment.
+Notice how the scavengers have reused an old gas station as a workshop. Their colours are typically pastel and unusually brightly colourful for the game. Their equipment is generally things you would see constructed in a scrapheap, and composed of parts from modern day equipment and vehicles, such as buses, pick-up trucks etc.
 
 ## Player
 
