@@ -1,19 +1,27 @@
 There are five major factions present throughout the Warzone 2100 campaign. Each has it's own distinct style, both aesthetically and functionally, and are very different.
 
-## Scavengers
+## The Scavengers
 Survivors of the Collapse, the Scavengers are just barely hanging on in the harsh desert environment of the Western Sector(formerly Arizona). Having fallen to barbarianism, and having fought wars over cans of dog food for the past 14 years, the arrival of the Project is not particularly good news for these guys. The New Paradigm takes advantage of this and provides weapons and supplies to the Scavengers in order to make them attack the Project.
 
-With crude and primitive technology, the Scavengers fight using infantry on foot or with crude weapons fitted on improvised vehicles like trucks and school buses. Although somewhat of the threat early on, the Scavengers become more and more of an ineffectual nuisance as time passes and technology advances.
+With crude and primitive technology, the Scavengers fight using infantry on foot or with crude weapons fitted on improvised vehicles like jeeps and school buses. Although somewhat of a threat early on, the Scavengers become more and more of an ineffectual nuisance as time passes and technology advances.
 
 The Scavengers appear in missions Alpha 1, Alpha 2, Alpha 3, Alpha 4, Alpha 5, Alpha 6, Alpha 8, Alpha 9, and Alpha 11. They operate in the Western Sector.
 
-The Scavengers' livery is magenta or cyan. Their vehicles do not use modular construction and are much smaller and weaker than Project vehicles, built on improvised civilian left-overs from before the Collapse and jury-rigged with weapons supplied by the New Paradigm.
+The Scavengers' livery is pink or cyan. Their vehicles do not use modular construction and are much smaller and weaker than Project vehicles, built on improvised civilian left-overs from before the Collapse and jury-rigged with weapons supplied by the New Paradigm.
 
 Notable Units:
 
 Infantry - The weakest unit in the entire game, these are foot soldiers with rifles. They die in 1 or 2 machinegun hits and can even be run over. It sort of hurts to kill these guys.
 
-## New Paradigm
+Firetruck - A red firetruck with a flamethrower mounted on it's roof. Oh, the irony.
+
+School Bus - A yellow school bus with a light cannon.
+
+Buggy - A yellow three-wheeled buggy with a light machinegun. The first Scavenger vehicle to appear.
+
+Jeep - A small yellow jeep, the most common Scavenger vehicle. Comes in machinegun, minipod and mini-rocket launcher variants.
+
+## The New Paradigm
 The New Paradigm is a survivalist organization dedicated to creating a military state in the Western Sector. It has been active since the Collapse, and has been providing weapons to the Scavengers ever since the Project arrived, in an attempt to eliminate the Project from the Western Sector. At the time of their first major encounter with the Project in Alpha 5, they control superior technology, but not by much. They find the Synaptic Link technology before the Project, but the Project is eventually able to recover it from them and establishes technological superiority by Alpha 12. 
 
 After several major battles from missions Alpha 5 through Alpha 11, the Project finally launches a final attack against the New Paradigm in mission Alpha 12 and eliminates it, thereby securing the Western Sector and establishing 2 major bases in the sector. It is discovered that the New Paradigm's systems were infected with the NEXUS Intruder Virus, at which point NEXUS discovers the Project and declares it's hostility against it.
@@ -36,7 +44,7 @@ Sensor Turret Bug Wheels - The New Paradigm scout buggy, used to scout, carry ar
 
 Heavy Machinegun Bug Half-tracks - The New Paradigm light tank. Faster but less durable than it's Project equivalent.
 
-Medium Cannon Scorpion Half-tracks - The New Paradigm medium tank. A very common unit.
+Medium Cannon Scorpion Tracks - The New Paradigm medium tank. A common unit.
 
 Heavy Cannon Mantis Tracks - The New Paradigm heavy tank. Their most powerful unit. Weaker than it's Project equivalent.
 
@@ -44,7 +52,9 @@ Mini-Rocket Artillery Bug Half-tracks - A small, fast and unusual unit that pack
 
 Lancer Scorpion Hover - The first hovertank encountered in the campaign. A high-speed hit-and-run unit.
 
-## Collective
+The New Paradigm also uses Machinegunner, Heavy Gunner, Flamer and Lancer cyborgs.
+
+## The Collective
 An organization operating in the Eastern Sector, little is known about the Collective. Although they are initially not hostile against Project Team Beta, they are more advanced than the Project. It is known that they work for NEXUS, referring to NEXUS as "the Machine". They eventually capture the Pre-Collapse Airbase in the Eastern Sector and obtain Vertical Take-Off and Landing(VTOL) aircraft technology well before the Project is able to do so. At some point, they become hostile towards the Project and launch an attack on Beta Base, nearly overwhelming the Project until the Commander of Team Alpha(the player) arrives and holds the fort.
 
 The Project eventually goes on to launch a series of successful attacks against major high-tech Collective positions throughout the Eastern Sector, including the Pre-Collapse Airbase, the Nuclear Reactor, the Satellite Uplink Site and NASDA Central. NEXUS provides the Collective with technology, like Surface-to-Air Missiles(SAMs) and they maintain tech superiority over the Project, but are nevertheless driven back. 
@@ -75,7 +85,11 @@ HEAP Bomb Bay Panther VTOL - The Collective VTOL heavy bomber. Hideous, clumsy, 
 
 Lancer Panther Hover - The Collective hovertank. Unsuited for heavy combat.
 
-## Project
+Panther Tracks - The Collective medium tank platform, with over a dozen variants, with all kinds of weapons. Includes Medium Cannon, Heavy Machinegun, Lancer, Hyper Velocity Cannon, Assault Cannon, Assault Gun, Tank Killer, Sensor Turret, Bombard, Cyclone Flak, Whirlwind AA, VTOL Strike Turret, Inferno and other odd variants.
+
+The Collective also uses Machinegunner, Assault Gunner, Heavy Gunner, Lancer and Flamer cyborgs.
+
+## The Project
 The Project started out as a group of citizens who fled Seattle early in 2086 during the Collapse. Many died of disease and starvation during the nuclear winter. Fighting off bands of marauders, the group headed for the Rocky Mountains, which they had heard to be relatively radiation-free. There, they found an abandoned underground base of the former U.S military. It's personnel were all dead, killed by any one of a number of virulent diseases. The group cracked the doors and cleared out the bodies inside.
 
 They knew things would never be the same again, and were determined to build a new world on the ruins. They rebuilt the landing pads and brought the old systems back on line. After 14 years of preparation, they were finally ready to begin the Project.
@@ -112,6 +126,8 @@ Notable Units:
 Truck - The basic construction unit. It remains completely useful all throughout the campaign.
 
 Machinegun Viper Wheels - The Project's first combat unit, this is a little buggy strong enough to combat Scavengers, but not much else.
+
+Heavy Machinegun Viper Half-tracks - The Project light tank, as of Alpha 5. Tougher than it's New Paradigm rival.
 
 Medium Cannon Cobra Tracks - The Project medium tank. Used from missions Alpha 6 to Alpha 9 as a front-line combat unit. Also used by Team Gamma.
 
