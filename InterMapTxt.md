@@ -77,4 +77,5 @@ TracTicket       http://trac.edgewall.org/ticket/                # Trac ticket
 GnaBug           https://gna.org/bugs/?                          # Gna Bug
 GnaPatch         https://gna.org/patch/?                         # Gna Patch
 WarzoneForum     http://forums.wz2100.net/viewtopic.php?t=       # Warzone 2100 Forum
+DevML            https://mail.gna.org/public/warzone-dev/$1/msg$2.html # Warzone Development Mailinglist
 ```
