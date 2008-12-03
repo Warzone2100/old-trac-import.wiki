@@ -26,7 +26,7 @@ When building an item power should be accrued on-the-fly. This means that at all
 
 ### Construction method for structures
 
-When building an structure it's health should "grow" on-the-fly with the progress of the construction process. This means that at all times the amount of health points, relative to the structure's maximal amount of health points, *added* to the structure's total amount of health should be equal to the relative amount of construction that has been performed. Note that the total amount of health points a structure can be less than the amount of health points that got added to it during construction. This would then be the result from that structure taking damage during construction.
+When building an structure it's health should "grow" on-the-fly with the progress of the construction process. This means that at all times the amount of health points, relative to the structure's maximal amount of health points, *added* to the structure's total amount of health should be equal to the relative amount of construction that has been performed. Note that the total amount of health points of a structure can be less than the amount of health points that got added to it during construction. This would then be the result from that structure taking damage during construction.
 
 ### Construction method for all items
 
