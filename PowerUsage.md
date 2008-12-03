@@ -1,0 +1,33 @@
+This page describes the current power usage pattern/system and a proposal and motivation for changing it.
+
+## Introduction
+
+With the current system all items that require monetary backing by power to be built are build in a two phase process. Firstly all required power is accrued from the player's current supply of power. Then secondly, after the required power is accrued and reserved for the item being built, de actual construction of the item starts.
+
+## Proposal
+
+As a proposal for the next/new system the phases for the current situation should be merged. This means that construction should start immediately, regardless of whether all power for the built item can be accrued *before* starting construction.
+
+## Motivation
+
+The current system has several drawbacks. I'll summarize a few of them here.
+
+### Buildings, full health
+
+After the power accruing phase has completed a building currently has a 100% of its final health. This means that unfinished buildings, which intuitively should still be relatively weak, are in fact as strong as their finished counterparts. A proposed change in #173 for this was to make the health of a building increase in parallel with the "progress" of the construction phase. That approach would however make it so that unfinished buildings (with partial health) will already have taken 100% of the required power. As a result you can loose 100% of a building's power even when it isn't finished yet. This can, rightfully, be considered to be unfair.
+
+## Requirements
+
+To keep the game play intact and change it only as little as is absolutely required to merge the two building phases, the following requirements should be met by an design and implementation.
+
+### Power accruing method
+
+When building an item power should be accrued on-the-fly. This means that at all times the amount of power taken from the player, relative to the item's total cost should be equal to the relative amount of construction that has been performed. If at any given time power isn't available construction should be halted until power is available. As soon as power is available again this power should be accrued and construction should continue. As a result the construction time of an item may become limited by the amount of power a player has as its income.
+
+### Construction method for structures
+
+When building an structure it's health should "grow" on-the-fly with the progress of the construction process. This means that at all times the amount of health points, relative to the structure's maximal amount of health points, *added* to the structure's total amount of health should be equal to the relative amount of construction that has been performed. Note that the total amount of health points a structure can be less than the amount of health points that got added to it during construction. This would then be the result from that structure taking damage during construction.
+
+### Construction method for all items
+
+When building an item it's construction progress will consume "build points" from the constructing parties. The amount of progress of the construction process should at all times be equal to the amount of "build points" consumed relative to the amount of "build points" required. Thus, similar to the power accruing process, when the constructing parties are no longer able to deliver "build points", construction should be halted until "build points" are available again. As soon as "build points" are available again they should be consumed and the construction should continue. As a result the construction time of an item may become limited by the rate at which the constructing parties can deliver "build points".
