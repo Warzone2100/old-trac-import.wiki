@@ -31,3 +31,23 @@ When building an structure it's health should "grow" on-the-fly with the progres
 ### Construction method for all items
 
 When building an item it's construction progress will consume "build points" from the constructing parties. The amount of progress of the construction process should at all times be equal to the amount of "build points" consumed relative to the amount of "build points" required. Thus, similar to the power accruing process, when the constructing parties are no longer able to deliver "build points", construction should be halted until "build points" are available again. As soon as "build points" are available again they should be consumed and the construction should continue. As a result the construction time of an item may become limited by the rate at which the constructing parties can deliver "build points".
+
+### Cancelling construction
+
+This requirement applies to droids only.
+
+As long as construction is still in progress cancelling of construction should be possible. When the construction of an item is cancelled all power that has been accrued up until that time must be returned to the player.
+
+### Halting construction
+
+This requirement applies to structures only.
+
+Halting of construction can be achieved by making sure no units capable of construction are actively working on constructing the structure.
+
+When construction of a structure is halted, the construction process shall go in reverse. This means that all power accrued up until that time shall be slowly returned by the player at a rate of X<ref>This currently defined in the code, but should be placed here.</ref> units of power per second. The amount of build points (and associated construction progress) should decrease in the same relative amount as the accrued power. Relative to the structure's maximal amount of health points, health points should be *subtracted* from the structure's total amount of health equal to the amount of decreased construction process. Note that the total amount of health points structure points can be less than the amount of health points relative to its maximum equal to the current construction process. This would then be the result from that structure taking damage during construction or "reverse construction".
+
+When a structure's build points or health points reaches zero it shall be removed, whichever of those occurs first. As a result any power that hasn't been retrieved yet shall be lost.
+
+## References
+
+[reflist]
