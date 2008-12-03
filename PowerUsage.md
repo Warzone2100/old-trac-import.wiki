@@ -1,3 +1,5 @@
+[[TOC]]
+
 # Power Usage
 
 This page describes the current power usage pattern/system and a proposal and motivation for changing it.
