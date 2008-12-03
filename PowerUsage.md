@@ -44,10 +44,6 @@ This requirement applies to structures only.
 
 Halting of construction can be achieved by making sure no units capable of construction are actively working on constructing the structure.
 
-When construction of a structure is halted, the construction process shall go in reverse. This means that all power accrued up until that time shall be slowly returned by the player at a rate of X<ref>This currently defined in the code, but should be placed here.</ref> units of power per second. The amount of build points (and associated construction progress) should decrease in the same relative amount as the accrued power. Relative to the structure's maximal amount of health points, health points should be *subtracted* from the structure's total amount of health equal to the amount of decreased construction process. Note that the total amount of health points structure points can be less than the amount of health points relative to its maximum equal to the current construction process. This would then be the result from that structure taking damage during construction or "reverse construction".
+When construction of a structure is halted, the construction process shall go in reverse. This means that all power accrued up until that time shall be slowly returned by the player at a rate of X (X is currently defined in the code, but should be placed here) units of power per second. The amount of build points (and associated construction progress) should decrease in the same relative amount as the accrued power. Relative to the structure's maximal amount of health points, health points should be *subtracted* from the structure's total amount of health equal to the amount of decreased construction process. Note that the total amount of health points structure points can be less than the amount of health points relative to its maximum equal to the current construction process. This would then be the result from that structure taking damage during construction or "reverse construction".
 
 When a structure's build points or health points reaches zero it shall be removed, whichever of those occurs first. As a result any power that hasn't been retrieved yet shall be lost.
-
-## References
-
-[reflist]
