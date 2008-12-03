@@ -51,3 +51,9 @@ When a structure's build points or health points reaches zero it shall be remove
 ### Backwards compatibility
 
 Backwards compatibility for save games should be maintained.
+
+## Design
+
+To meet the above requirements the following design decisions have been made.
+
+**TODO: Add descriptions of design decisions**
