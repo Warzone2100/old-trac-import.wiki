@@ -430,3 +430,99 @@ This is/should be a file, each map delivers inside the root of their *.wzmap pac
  "maxplayers":      8 
  
  }
+
+### Colour support
+This is a proposal for adding basic colour support, so those colours are shown ingame in description texts or whatever. These specification may also be used in-game for different colours of a text-message (e. g. in AI scripts, to have a light red "HELP!!!!").
+
+#### Requirements
+ * Make sure to not allow extreme colours
+ * Make sure to not allow colours that are unreadable as they are very similar to the background colour
+ * Colours should be easy to use
+
+#### Proposal
+This proposal is based on the following principles:
+ * Allow certain colours only
+ * Colours are mixable
+ * The actual colour depends on the GUI theme
+  * brighter, if background is dark
+  * darker, if background is bright
+ * " will need to be escaped, use the escape character for " to escape colour tags
+
+It is assumed that \ is the escape character. Furthermore it is assumed that there are no grayish themes (=background and text colour are quite similar).
+
+##### Colours
+\r for red, \g for green, \b for blue.
+\s for intensive red, \h for intensive green, \c for intensive blue.
+
+A colour is *intensive* if it can be read better with the current theme.
+
+The actual colours shown on screen depend on the GUI theme. <!-- Sorry for the abusive use of divs and spans -->
+
+<div style="background: #101010; color: #FFFFFF; font-weight: 700">Dark theme:
+<span style="color: #880000">\r for red</span>
+
+<span style="color: #888800">\r\g for yellow</span>
+
+<span style="color: #880088">\r\b for purple</span>
+
+<span style="color: #008800">\g for green</span>
+
+<span style="color: #008888">\g\b for teal</span>
+
+<span style="color: #000088">\b for blue</span>
+
+<span style="color: #888888">\r\g\b for gray</span>
+
+
+<span style="color: #EF4040">\s for intensive red</span>
+
+<span style="color: #EFEF40">\s\h for intensive yellow</span>
+
+<span style="color: #EF40EF">\s\c for intensive purple</span>
+
+<span style="color: #40EF40">\h for intensive green</span>
+
+<span style="color: #40EFEF">\h\c for intensive teal</span>
+
+<span style="color: #4040EF">\c for intensive blue</span>
+
+<span style="color: #EFEFEF">\s\h\c for almost white</span>
+
+</div>
+
+<div style="background: #EFEFEF; color: #000000; font-weight: 700">Light theme:
+<span style="color: #5F0000">\r for red</span>
+
+<span style="color: #5F5F00">\r\g for yellow</span>
+
+<span style="color: #5F005F">\r\b for purple</span>
+
+<span style="color: #005F00">\g for green</span>
+
+<span style="color: #005F5F">\g\b for teal</span>
+
+<span style="color: #00005F">\b for blue</span>
+
+<span style="color: #5F5F5F">\r\g\b for gray</span>
+
+
+<span style="color: #880000">\s for intensive red</span>
+
+<span style="color: #888800">\s\h for intensive yellow</span>
+
+<span style="color: #880088">\s\c for intensive purple</span>
+
+<span style="color: #008800">\h for intensive green</span>
+
+<span style="color: #008888">\h\c for intensive teal</span>
+
+<span style="color: #000088">\c for intensive blue</span>
+
+<span style="color: #303030">\s\h\c for almost black</span>
+
+
+</div>
+
+It should be noted that a specific colour has a different appearance on another background.
+
+Additionally to the combinations here, intensive and non-intensive colours should be mixable. This should give users enough possible colours, while preserving the aforementioned requirements. As the unmentioned combinations could add some weird results as well, it is recommended to check every colour before implementing them (*almost black* for example does not behave as expected, it's an exception!).
