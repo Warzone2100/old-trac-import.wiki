@@ -452,7 +452,7 @@ It is assumed that \ is the escape character. Furthermore it is assumed that the
 
 ##### Colours
 \r for red, \g for green, \b for blue.
-\s for intensive red, \h for intensive green, \c for intensive blue.
+\R for intensive red, \G for intensive green, \B for intensive blue.
 
 A colour is *intensive* if it can be read better with the current theme.
 
@@ -474,19 +474,19 @@ The actual colours shown on screen depend on the GUI theme. <!-- Sorry for the a
 <span style="color: #888888">\r\g\b for gray</span>
 
 
-<span style="color: #EF4040">\s for intensive red</span>
+<span style="color: #EF4040">\R for intensive red</span>
 
-<span style="color: #EFEF40">\s\h for intensive yellow</span>
+<span style="color: #EFEF40">\R\G for intensive yellow</span>
 
-<span style="color: #EF40EF">\s\c for intensive purple</span>
+<span style="color: #EF40EF">\R\B for intensive purple</span>
 
-<span style="color: #40EF40">\h for intensive green</span>
+<span style="color: #40EF40">\G for intensive green</span>
 
-<span style="color: #40EFEF">\h\c for intensive teal</span>
+<span style="color: #40EFEF">\G\B for intensive teal</span>
 
-<span style="color: #4040EF">\c for intensive blue</span>
+<span style="color: #4040EF">\B for intensive blue</span>
 
-<span style="color: #EFEFEF">\s\h\c for almost white</span>
+<span style="color: #EFEFEF">\R\G\B for almost white</span>
 
 </div>
 
@@ -506,19 +506,19 @@ The actual colours shown on screen depend on the GUI theme. <!-- Sorry for the a
 <span style="color: #5F5F5F">\r\g\b for gray</span>
 
 
-<span style="color: #880000">\s for intensive red</span>
+<span style="color: #880000">\R for intensive red</span>
 
-<span style="color: #888800">\s\h for intensive yellow</span>
+<span style="color: #888800">\R\G for intensive yellow</span>
 
-<span style="color: #880088">\s\c for intensive purple</span>
+<span style="color: #880088">\R\B for intensive purple</span>
 
-<span style="color: #008800">\h for intensive green</span>
+<span style="color: #008800">\G for intensive green</span>
 
-<span style="color: #008888">\h\c for intensive teal</span>
+<span style="color: #008888">\G\B for intensive teal</span>
 
-<span style="color: #000088">\c for intensive blue</span>
+<span style="color: #000088">\B for intensive blue</span>
 
-<span style="color: #303030">\s\h\c for almost black</span>
+<span style="color: #303030">\R\G\B for almost black</span>
 
 
 </div>
