@@ -11,15 +11,17 @@ The Scavengers' livery is pink or cyan. Their vehicles do not use modular constr
 
 Notable Units:
 
-Infantry - The weakest unit in the entire game, these are foot soldiers with rifles. They die in 1 or 2 machinegun hits and can even be run over. It sort of hurts to kill these guys.
+Scavenger Infantry - The weakest unit in the entire game, these are foot soldiers with rifles. They die in 1 or 2 machinegun hits and can even be run over. It sort of hurts to kill these guys.
 
-Firetruck - A red firetruck with a flamethrower mounted on it's roof. Oh, the irony.
+Trike - A yellow three-wheeler with a light machinegun. The first enemy vehicle to appear.
 
-School Bus - A yellow school bus with a light cannon.
+Buggy - A small yellow buggy, the most common Scavenger vehicle. Armed with a light machinegun or mini-pod rockets.
 
-Buggy - A yellow three-wheeled buggy with a light machinegun. The first Scavenger vehicle to appear.
+Jeep - A small yellow jeep. Comes in machinegun and mini-rocket launcher variants.
 
-Jeep - A small yellow jeep, the most common Scavenger vehicle. Comes in machinegun, minipod and mini-rocket launcher variants.
+Fire Engine - A red firetruck with a flamethrower mounted on it's roof. Oh, the irony. Also comes in a light cannon variant.
+
+School Bus - A yellow school bus with a small cannon. The first cannon vehicle to appear.
 
 ## The New Paradigm
 The New Paradigm is a survivalist organization dedicated to creating a military state in the Western Sector. It has been active since the Collapse, and has been providing weapons to the Scavengers ever since the Project arrived, in an attempt to eliminate the Project from the Western Sector. At the time of their first major encounter with the Project in Alpha 5, they control superior technology, but not by much. They find the Synaptic Link technology before the Project, but the Project is eventually able to recover it from them and establishes technological superiority by Alpha 12. 
@@ -85,7 +87,7 @@ HEAP Bomb Bay Panther VTOL - The Collective VTOL heavy bomber. Hideous, clumsy, 
 
 Lancer Panther Hover - The Collective hovertank. Unsuited for heavy combat.
 
-Panther Tracks - The Collective medium tank platform, with over a dozen variants, with all kinds of weapons. Includes Medium Cannon, Heavy Machinegun, Lancer, Hyper Velocity Cannon, Assault Cannon, Assault Gun, Tank Killer, Sensor Turret, Bombard, Cyclone Flak, Whirlwind AA, VTOL Strike Turret, Inferno and other odd variants.
+Panther Tracks - The Collective medium tank platform, with over a dozen variants, with all kinds of weapons. Includes Medium Cannon, Heavy Machinegun, Lancer, Truck, Hyper Velocity Cannon, Assault Cannon, Assault Gun, Tank Killer, Sensor Turret, Bombard, Cyclone Flak, Whirlwind AA, VTOL Strike Turret, Inferno and other odd variants.
 
 The Collective also uses Machinegunner, Assault Gunner, Heavy Gunner, Lancer and Flamer cyborgs.
 
