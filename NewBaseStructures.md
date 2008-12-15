@@ -10,10 +10,10 @@ We think it's important to follow the original design and layout but sprinkle it
 
 ## Where can i get it?
 The new graphics haven't been included in trunk or any release yet.
-They are all here [http://svn.gna.org/svn/warzone/originals](http://svn.gna.org/svn/warzone/originals) in the following file formats:
-* .blend [WikiPedia:Blender] 3d Model Format
-* .xcf.gz [WikiPedia:Gimp] 2d Graphics Format (compressed)
 To use them ingame they have to be converted.
+They are all here [http://svn.gna.org/svn/warzone/originals](http://svn.gna.org/svn/warzone/originals) in the following file formats:
+ * .blend [WikiPedia:Blender] 3d Model Format
+ * .xcf.gz [WikiPedia:Gimp] 2d Graphics Format (compressed)
 [ToDo](https://github.com/Warzone2100/old-trac-import/wiki/ToDo): Add Information how to convert those models or Provide packages for each structure
 
 
