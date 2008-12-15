@@ -20,13 +20,12 @@ They are all here [http://svn.gna.org/svn/warzone/originals](http://svn.gna.org/
 ## Headquarter
 The headquarter is, when fully upgraded, a fortress, holding 5 (non-artillery) weapons.
 At the moment there's only a rendering of a fully upgraded headquarter.
-[ToDo](https://github.com/Warzone2100/old-trac-import/wiki/ToDo): Add Picture
+![wz2100_shot_001.jpeg](/NewBaseStructures/wz2100_shot_001.jpeg)
 
 
 ## Power Generator
-[ToDo](https://github.com/Warzone2100/old-trac-import/wiki/ToDo): Add Picture
-
-# Attachments
+![wz2100_shot_015.jpeg](/NewBaseStructures/wz2100_shot_015.jpeg)
+![wz2100_shot_014.jpeg](/NewBaseStructures/wz2100_shot_014.jpeg)# Attachments
 
 - [ingame1.jpeg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/NewBaseStructures/ingame1.jpeg)
 - [powergen_ingame1.jpeg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/NewBaseStructures/powergen_ingame1.jpeg)
