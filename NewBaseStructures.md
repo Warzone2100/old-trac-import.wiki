@@ -24,7 +24,7 @@ At the moment there's only a rendering of a fully upgraded headquarter.
 
 
 ## Power Generator
-![powergen_ingame1.jpg](/NewBaseStructures/powergen_ingame1.jpg)
+![powergen_ingame1.jpeg](/NewBaseStructures/powergen_ingame1.jpeg)
 ![wz2100_shot_014.jpeg](/NewBaseStructures/wz2100_shot_014.jpeg)# Attachments
 
 - [ingame1.jpeg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/NewBaseStructures/ingame1.jpeg)
