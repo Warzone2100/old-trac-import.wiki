@@ -20,7 +20,7 @@ They are all here [http://svn.gna.org/svn/warzone/originals](http://svn.gna.org/
 ## Headquarter
 The headquarter is, when fully upgraded, a fortress, holding 5 (non-artillery) weapons.
 At the moment there's only a rendering of a fully upgraded headquarter.
-![wz2100_shot_001.jpeg](/NewBaseStructures/wz2100_shot_001.jpeg)
+![ingame1.jpeg](/NewBaseStructures/ingame1.jpeg)
 
 
 ## Power Generator
