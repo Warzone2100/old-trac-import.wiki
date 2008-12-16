@@ -16,16 +16,16 @@ They are all here [http://svn.gna.org/svn/warzone/originals](http://svn.gna.org/
  * .xcf.gz [WikiPedia:Gimp] 2d Graphics Format (compressed)
 [ToDo](https://github.com/Warzone2100/old-trac-import/wiki/ToDo): Add Information how to convert those models or Provide packages for each structure
 
-
-## Headquarter
+## Structures
+### Headquarter
 The headquarter is, when fully upgraded, a fortress, holding 5 (non-artillery) weapons.
 At the moment there's only a rendering of a fully upgraded headquarter.
 ![ingame1.jpeg](/NewBaseStructures/ingame1.jpeg)
 
 
-## Power Generator
-![powergen_ingame1.jpeg](/NewBaseStructures/powergen_ingame1.jpeg)
-![wz2100_shot_014.jpeg](/NewBaseStructures/wz2100_shot_014.jpeg)# Attachments
+### Power Generator
+![powergen_ingame2.jpeg](/NewBaseStructures/powergen_ingame2.jpeg)
+![powergen_ingame1.jpeg](/NewBaseStructures/powergen_ingame1.jpeg)# Attachments
 
 - [ingame1.jpeg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/NewBaseStructures/ingame1.jpeg)
 - [powergen_ingame1.jpeg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/NewBaseStructures/powergen_ingame1.jpeg)
