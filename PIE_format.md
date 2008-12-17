@@ -53,6 +53,8 @@ The flags are in hexadecimal notation.
  * +2000 means that the polygon is not to be culled on its back side.
  * +4000 means the polygon has a team colour or is animated. If this is set, you must fill out the animation data block. Otherwise this block is empty.
  * There are other flags (TODO: list them here) but they are obsolete and unused.
+Other flags:
+ * +600 means the polygon's texture is not filtered.
 
 ** Points **
  * First add the number of points for this polygon. For all new models, this should be a triangle, so 3.
