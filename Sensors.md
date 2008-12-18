@@ -73,3 +73,5 @@ The Wide Spectrum Sensor is a combination of the Sensor Turret, VTOL Strike Turr
 Like in the cases of the VTOL Strike Turret and VTOL CB Turret/Tower, aircraft can alternatively operate independent of a designating sensor, and can attack any target whose position has been revealed already. In a role reversal, patrolling aircraft can overfly uncharted territory and reveal target positions, which the Wide Spectrum Sensor can lock on to using it's NLOS capability to direct artillery strikes.
 
 Wide Spectrum Sensor Towers are simply a combination of the Sensor Tower, VTOL Radar Tower, CB Tower and VTOL CB Tower all into one package. Unlike it's turret equivalent, it is not capable of NLOS operation. It is very useful, however, since it is capable of simultaneously assigning artillery units, artillery emplacements and VTOL aircraft, and can singlehandedly defend a region from ground, air and artillery attacks.
+
+[Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
