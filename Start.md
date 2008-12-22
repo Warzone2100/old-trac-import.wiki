@@ -3,7 +3,7 @@ __NOTOC__
 
 |style="width:70%;"|
 <div>Current stable release: **[2.1](http://wz2100.net/download)** ([all releases ](https://github.com/Warzone2100/old-trac-import/wiki/Releases#))</div>
-<div>Current testing release: **[None/trunk](http://download.gna.org/warzone/releases/)** ([all releases ](https://github.com/Warzone2100/old-trac-import/wiki/Releases#))</div>
+<div>Current testing release: **[None/trunk](http://download.gna.org/warzone/snapshots/)** ([all releases ](https://github.com/Warzone2100/old-trac-import/wiki/Releases#))</div>
 <div>This wiki currently has [[NUMBEROFARTICLES] ](https://github.com/Warzone2100/old-trac-import/wiki/Special:Statistics#) articles.</div>
 
 |style="width:30%;"|
