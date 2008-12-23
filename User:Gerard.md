@@ -1,0 +1,12 @@
+System used for development:
+ * Pacard Bell Easynote, AMD Turion64 X2 1.8 GHz, 2 GB ram, ATI Mobility Radeon HD 2400
+ * Linux, Debian Testing AMD64
+ * Tools: Geany, ccache 
+
+Personal TODO list:
+ * Finish the script conversion to Lua (80%)
+ * Finish the new terrain renderer (80%)
+ * Remove all warnings for --enable-debug=relaxed
+ * Make the mouse buttons configurable (W3 vs AOE controls)
+ * Add music to the introduction movie
+ * Make Warzone have a real authoritative server
