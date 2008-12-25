@@ -10,3 +10,6 @@ Personal TODO list:
  * Make the mouse buttons configurable (W3 vs AOE controls)
  * Add music to the introduction movie
  * Make Warzone have a real authoritative server
+
+Cool ideas:
+ * Training facility to level your droids without engaging the enemy. This facitlity could produce hostile droids with a zero damage weapon.
