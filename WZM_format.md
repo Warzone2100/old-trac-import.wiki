@@ -62,9 +62,9 @@ An array of triangle faces given by indexes into the current vertex array and th
 Describes the animation frames for this mesh. Following the directive is the number of frames. Each following line begins with a tab, then the following numbers: Time spent transforming into the next frame in floating point seconds. An index into the texture array list for this frame - however, if team colours are enabled, it is ignored and it should be set to zero. X, Y, and Z translation of the mesh in world space. X, Y, and Z rotation of the mesh. There must be a FRAMES directive, even if the mesh has no animation - just set the number of frames to zero. Translation and rotation may be in floating point.
 
         CONNECTORS 1
-                  0 0 0
+                  13 21 2 0
 
-Specifies connection points on the mesh in a list of world space X, Y, Z coordinates. The number following the directive specifies the number of connectors in the list. There must be CONNECTORS directive, even if the mesh has no connectors - just set the number following the directive to zero.
+Specifies connection points on the mesh in a list of world space X, Y, Z coordinates.  The fourth number specifies a type of connector, but should currently always be zero for generic connector.  The number following the directive specifies the number of connectors in the list. There must be a CONNECTORS directive, even if the mesh has no connectors - just set the number following the directive to zero.
 
 ## Example Model
 
