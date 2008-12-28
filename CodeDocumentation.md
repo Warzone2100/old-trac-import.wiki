@@ -2,7 +2,7 @@ Code Related Documentation, new and old
 
  * [Resource handler](https://github.com/Warzone2100/old-trac-import/wiki/Resource_handler#)
  * [AI Details](https://github.com/Warzone2100/old-trac-import/wiki/AI_Details#)
- * [Physics Engine](https://github.com/Warzone2100/old-trac-import/wiki/Physics_Engine#)
+ * [Physics Engine](https://github.com/Warzone2100/old-trac-import/wiki/Physics_engine#)
  * [Collision Detection](https://github.com/Warzone2100/old-trac-import/wiki/Collision_Detection#)
  * [Network code](https://github.com/Warzone2100/old-trac-import/wiki/Network_code#)
  * [New Savegame Format](https://github.com/Warzone2100/old-trac-import/wiki/Savegame_Format#)
