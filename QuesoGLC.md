@@ -10,13 +10,13 @@ On a current Debian unstable (5.0 / Lenny and newer), you can install QuesoGLC v
 
 However, using http://sourceforge.net/forum/forum.php?forum_id=465578 as a source, the following steps may be employed (# denotes root access, $ denotes unprivledged user access):
 
-<pre>
-# `echo "deb-src http://mentors.debian.net/debian unstable main contrib non-free" >> /etc/apt/sources.list`
-# `aptitude update`
-# `apt-get build-dep quesoglc`
-$ `fakeroot apt-get --build source quesoglc` (root, or appearant root capabilities are required to set file permissions during the package build)
-# `dpkg -i libglc-*` (if the above fails due to a libc6 version dependency error, and libc6 is at least 2.7-x, run `dpkg --force-depends-version -i libglc-*`)
-</pre>
+```
+# echo "deb-src http://mentors.debian.net/debian unstable main contrib non-free" >> /etc/apt/sources.list`
+# aptitude update
+# apt-get build-dep quesoglc
+$ fakeroot apt-get --build source quesoglc (root, or appearant root capabilities are required to set file permissions during the package build)
+# dpkg -i libglc-* (if the above fails due to a libc6 version dependency error, and libc6 is at least 2.7-x, run `dpkg --force-depends-version -i libglc-*`)
+```
 
 Now you should be able to build Warzone.
 
@@ -33,16 +33,18 @@ This worked fine for me, but some people might run into dependency problems. con
  * Install
  * Update library cache (otherwise warzone2100 will build, but not run)
 
- apt-get install libfreetype6-dev
- apt-get install libfontconfig1-dev
+```
+apt-get install libfreetype6-dev
+apt-get install libfontconfig1-dev
 
- wget http://downloads.sourceforge.net/quesoglc/quesoglc-0.7.1.tar.bz2
- tar -xjf quesoglc-0.7.1.tar.bz2
- cd quesoglc-0.7.1
+wget http://downloads.sourceforge.net/quesoglc/quesoglc-0.7.1.tar.bz2
+tar -xjf quesoglc-0.7.1.tar.bz2
+cd quesoglc-0.7.1
 
- ./configure
- make
- sudo checkinstall make install
- sudo ldconfig
+./configure
+make
+sudo checkinstall make install
+sudo ldconfig
+```
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
