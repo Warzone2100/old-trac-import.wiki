@@ -8,7 +8,7 @@ With class names annotated.
 ![BetawidgetDialogAnnotated.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/BetawidgetDialogAnnotated.png/BetawidgetDialogAnnotated.png)
 
 ## Widget Drawing/Painting
-Each widget instance has its own Cairo drawing context along with a flag specifying if the widget needs to be redrawn or not. When the status of a widget changes (e.g., in response to an event handler) the widget should set the redraw flag to <tt>true</tt>.
+Each widget instance has its own Cairo drawing context along with a flag specifying if the widget needs to be redrawn or not. When the status of a widget changes (e.g., in response to an event handler) the widget should set the redraw flag to `true`.
 
 When a widget is asked to draw itself the widget first checks to see if it needs redrawing or not; if so the user-defined widgetDoDraw method is invoked to draw the widget to the Cairo context; otherwise, no action is taken. Next, the widget draws each of its children in-turn (by calling widgetDraw on them).
 
