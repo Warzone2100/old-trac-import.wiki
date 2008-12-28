@@ -31,7 +31,7 @@ The current **core events** are:
  * *key up*;
  * *text*.
 
-The default widget event dispatcher (see betawidget/widget.c:<code>widgetHandleEventImpl</code>) uses these core events to generate several **extended events**, which are more convenient. These include:
+The default widget event dispatcher (see [betawidget/src/widget.c](https://github.com/Warzone2100/warzone2100/tree/master/lib/betawidget/src/widget.c): `widgetHandleEventImpl`) uses these core events to generate several **extended events**, which are more convenient. These include:
  * *mouse click*;
  * *mouse enter*;
  * *mouse leave*;
@@ -51,7 +51,7 @@ In order for a click event to be generated the following events must occur in se
 This behaviour is important as it allows a user to 'void' clicking on a widget by moving the mouse off of the widget and releasing the mouse button. This is similar to how, in a game of chess, so long as one does not take ones hand off of a piece, they are still able to change their mind.
 
 ### Timers
-Betawidget includes complete support for timers; which are handled in much the same way as any other event. The only main difference, so far as the user need be concerned is that timers are added using <code>widgetAddTimerEventHandler</code> as opposed to <code>widgetAddEventHandler</code>.
+Betawidget includes complete support for timers; which are handled in much the same way as any other event. The only main difference, so far as the user need be concerned is that timers are added using `widgetAddTimerEventHandler` as opposed to `widgetAddEventHandler`
 
 ### Compatibility
 Although the **core events** are based off of those in SDL Betawidget is not limited to being used with SDL. I am currently in the process of writing a Qt wrapper that will produce core events from Qt events. This will allow for betawidget to be used inside of Warzone Studio (which is also being written in Qt).
