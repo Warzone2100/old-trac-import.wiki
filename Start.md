@@ -1,4 +1,8 @@
+<!--
 __NOTOC__
+
+-->
+
 {|class="wikitable" style="width:100%;"
 
 |style="width:70%;"|
@@ -27,13 +31,13 @@ We also offer to get a dump of this wiki in 2 versions:
 
 ## General information
 
- * [Frequently asked questions ](https://github.com/Warzone2100/old-trac-import/wiki/FAQ#)
- * [Manual ](https://github.com/Warzone2100/old-trac-import/wiki/:Category:Manual#) - Information on running and playing Warzone
- * [Resources ](https://github.com/Warzone2100/old-trac-import/wiki/:Category:Resources#) - Maps, Mods and Tools
- * [Development ](https://github.com/Warzone2100/old-trac-import/wiki/:Category:Development#) - Improving Warzone
+ * [Frequently asked questions](https://github.com/Warzone2100/old-trac-import/wiki/FAQ#)
+ * [Manual](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#) - Information on running and playing Warzone
+ * [Resources](https://github.com/Warzone2100/old-trac-import/wiki/Category:Resources#) - Maps, Mods and Tools
+ * [Development](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#) - Improving Warzone
 
 ## Special interests
- * [Information for redistribution requests ](https://github.com/Warzone2100/old-trac-import/wiki/License#)
+ * [Information for redistribution requests](https://github.com/Warzone2100/old-trac-import/wiki/License#)
 
 ## Further resources
 
