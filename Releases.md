@@ -196,5 +196,3 @@ Snapshots will often **not** work with data of lower revision.
 COMMENT BY KREUVF: What's this? Snapshot # svn-revision? or nightly?
 
 -->
-
-[Category:Development](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
