@@ -2,13 +2,11 @@
 
 Several things could be wrong:
 
-# You are running with shadows turned on, and your computer can't handle it.
-#: Press alt+s in-game or start warzone with the '--noshadows' flag to turn off shadows.
-# OpenGL is running in software fall-back mode (if the main-menu is slow too).
-#:* I have an AMD or ATI video card and am using Warzone 2100 2.0.8 or 2.0.9
-#:: Upgrade to 2.0.10 (or newer)
-#:* Otherwise:
-#:: Get the latest and greatest driver for your video card. On Linux, you might have to install the non-free driver for your card.
+ 1. You are running with shadows turned on, and your computer can't handle it.
+  * Press alt+s in-game or start warzone with the '--noshadows' flag to turn off shadows.
+ 1. OpenGL is running in software fall-back mode (if the main-menu is slow too). I have an AMD or ATI video card and am using Warzone 2100 2.0.8 or 2.0.9
+  * Upgrade to 2.0.10 (or newer)
+  * Get the latest and greatest driver for your video card. On Linux, you might have to install the non-free driver for your card.
 
 ## How do I change the screen resolution?
 
@@ -16,35 +14,37 @@ Several things could be wrong:
 
 Starting from 2.1.x, the resolution can be changed in game by using the options menu:
 
-#Start Warzone 2100
-#Choose the Options menu
-#Choose the Video menu
-#Change the resolution field by left clicking the field until it reaches your desired resolution
+ 1. Start Warzone 2100
+ 1. Choose the Options menu
+ 1. Choose the Video menu
+ 1. Change the resolution field by left clicking the field until it reaches your desired resolution
 
- *Note: Changing the resolution in game will require you to restart Warzone.
+Note: Changing the resolution in game will require you to restart Warzone.
 
 ### In Linux (Pre 2.1.x)
 
 Changing the resolution can be done in a similar manner with the '--resolution' startup flag:
-
- $ warzone2100 --resolution 1280x1024
+```
+$ warzone2100 --resolution 1280x1024
+```
 
 ### In Windows (Pre 2.1.x)
 
 Change your shortcut to Warzone to something like this:
-
- "C:\Program Files\Warzone 2100\warzone2100.exe" --resolution 1280x1024
+```
+"C:\Program Files\Warzone 2100\warzone2100.exe" --resolution 1280x1024
+```
 
 Remember to change the path to match you current installation.
 
 ### In Macintosh (2.0.7)
 
- * Navigate to the “config” file located in: Users/(User Home Directory)/Library/Application Support/Warzone 2100 —> config. Replace (User Home Directory) with the name of your home directory.
- * Make a backup of this file. Right (or Control) Click & go to “Duplicate”.
- * Now right click on the original file & go to “open with” –> Text Edit.
- * Find the lines that say “width= ”, “height= ”.
- * Change the values for the width & height to match your screen resolution (Width x Height). To find your resolution go to the “System Preferences –> Displays” setting.
- * Now save the “config” file & start Warzone!
+ 1. Navigate to the “config” file located in: Users/(User Home Directory)/Library/Application Support/Warzone 2100 —> config. Replace (User Home Directory) with the name of your home directory.
+ 1. Make a backup of this file. Right (or Control) Click & go to “Duplicate”.
+ 1. Now right click on the original file & go to “open with” –> Text Edit.
+ 1. Find the lines that say “width= ”, “height= ”.
+ 1. Change the values for the width & height to match your screen resolution (Width x Height). To find your resolution go to the “System Preferences –> Displays” setting.
+ 1. Now save the “config” file & start Warzone!
 
 You can pretty much change the resolution to any value you like, but anything above 800×600 is recommended. Make sure that your graphics card and monitor support the resolution.
 
