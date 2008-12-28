@@ -187,9 +187,12 @@ Highlights: PNG instead of PCX, increased max. number of polygons and vertices f
  * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone-2.0.3.package) (~20.0 MiB, created with [Autopackage](http://autopackage.org/))
  * [Sourcecode](http://download.gna.org/warzone/releases/2.0/warzone-2.0.3.tar.bz2) (~19.0 MiB, tar.bz2)
 
-<!--## Development Snapshots
+<!--
+## Development Snapshots
 Development snapshots are usually more up to date than the official release and may contain new features or bugfixes. But they may also be unstable and contain more bugs than the release.
 Snapshots will often **not** work with data of lower revision.
-COMMENT BY KREUVF: What's this? Snapshot # svn-revision? or nightly?-->
+COMMENT BY KREUVF: What's this? Snapshot # svn-revision? or nightly?
 
-[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
+-->
+
+[Category:Development](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
