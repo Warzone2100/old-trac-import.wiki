@@ -2,13 +2,13 @@ The terrain textures for a terrain set are stored in data/texpages as a radar fi
 
 This is what the tertilesc1 set looks like:
 
-<code>
-  data/texpages/tertilesc1hw.radar
-  data/texpages/tertilesc1hw-16/
-  data/texpages/tertilesc1hw-32/
-  data/texpages/tertilesc1hw-64/
-  data/texpages/tertilesc1hw-128/
-</code>
+```
+data/texpages/tertilesc1hw.radar
+data/texpages/tertilesc1hw-16/
+data/texpages/tertilesc1hw-32/
+data/texpages/tertilesc1hw-64/
+data/texpages/tertilesc1hw-128/
+```
 
 The radar file contains the radar colours for a texture set, with each line containing the colour for the corresponding tile number (but since tiles start counting from zero, line 3 would correspond to the file tile-02). The colours are defined as 3 hex numbers of size 2, with each component defining the red, green and blue colour components, respectively. This is the same way colours are usually defined in HTML pages. For example, a radar colour 'FFFFFF' would mean that each of the red, green and blue colour components have intensity 255 (the maximum possible). Water tiles in the alpha campaign has the value '000041' which gives water tiles a soft blue colour in the radar view.
 
