@@ -1,3 +1,5 @@
+[[PageOutline]]
+
 The Warzone 2100 Resurrection Project is releasing new versions of Warzone 2100 since July 2006 and to easily keep track of the different versions this page is providing an overview of the releases by the Warzone 2100 Resurrection Project. If you cannot find a package here, it could be that it is [maintained by a third party ](https://github.com/Warzone2100/old-trac-import/wiki/3rdPartyPackages#).
 
 ## Version 2.1.x
