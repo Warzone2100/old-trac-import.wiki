@@ -1,5 +1,6 @@
 #### reduce_pngsize.sh
-<pre>
+```
+#!sh
 for file in *.png ; do
 	optipng -q -o3 $file -out $file.optipng
 	cp $file $file.opt-png && opt-png -q $file.opt-png
@@ -29,7 +30,7 @@ for file in *.png ; do
 	rm $file.opt-png
 	rm $file.optipng
 done
-</pre>
+```
 
 
 [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
