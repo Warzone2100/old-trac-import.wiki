@@ -8,11 +8,11 @@ With most of the core complete focus has shifted to actually implementing the va
 ## Todo
  * Improve the fitting algorithm for horizontal and vertical boxes (hBox and vBox).
  * Sprinkle asserts here, there and everywhere!
- * Add SVG loading support using <code>libsvg</code> and <code>libsvg-cairo</code>.
+ * Add SVG loading support using `libsvg` and `libsvg-cairo`.
  * Add support for padding around widgets.
- * Clean up <code>widgetHandleEventImpl</code> (**Important**)
+ * Clean up `widgetHandleEventImpl` (**Important**)
  * Find someone to consult on regarding the Lua interface (devurandom?) (**In progress**).
- * <code>const</code> correctness (**In progress**).
+ * `const` correctness (**In progress**).
  * Define an animation API; (**In progress/finalised**)
   * may depend on widgets drawing to OpenGL textures
   * should be none of the widgets concern.
