@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-[[PageOutline]]
+[[TOC]]
 
 ## My Warzone is running very slowly, why? How can I fix it?
 
