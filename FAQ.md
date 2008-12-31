@@ -1,3 +1,5 @@
+# Frequently Asked Questions
+
 [[PageOutline]]
 
 ## My Warzone is running very slowly, why? How can I fix it?
