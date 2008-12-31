@@ -1,4 +1,4 @@
-## Features
+# Features
 
 Warzone 2100 is a 3D realtime strategy game on a future Earth.
 
