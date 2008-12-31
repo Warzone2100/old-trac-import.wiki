@@ -1,16 +1,17 @@
 ## Installation of necessary ports
-<pre>
+```
 cd /usr/ports/audio/openal && make install clean &&
 cd /usr/ports/devel/bison2 && make install clean &&
 cd /usr/ports/devel/sdl12 && make install clean &&
 cd /usr/ports/net/sdl_net && make install clean &&
 cd /usr/ports/x11/xorg && make install clean
-</pre>
+```
  * Note 1: Don't forget OpenGL-Support for SDL
  * Note 2: Maybe bison < 2 is already installed, you need to 'cd /usr/ports/devel/bison && make deinstall' it
 
 ## Compilation of Warzone 2100
-<pre>
+```
+#!sh
 #!/bin/sh
 set -e
 tar xjf warzone2100-2.0.6.tar.bz2
@@ -29,6 +30,6 @@ export CPPFLAGS='-I/usr/local/include -I/usr/X11R6/include'
 ./configure
 gmake
 src/warzone2100
-</pre>
+```
 
-[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
+[Category:Coding](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
