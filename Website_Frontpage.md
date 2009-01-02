@@ -7,12 +7,12 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 
 ## Do you want to learn more about Warzone 2100?
 
-Then check out the [screenshots](http://wz2100.net/screenshots), [game features](http://wz2100.net/features) or learn more about [our project](http://wz2100.net/about).
+Then check out the [screenshots](https://github.com/Warzone2100/old-trac-import/wiki/Screenshots#), [game features](https://github.com/Warzone2100/old-trac-import/wiki/Features#) or learn more [about our project](https://github.com/Warzone2100/old-trac-import/wiki/About#).
 
 
 ## Download Warzone 2100
 
-The latest release is **2.1.0** and can be obtained from our [download page](http://wz2100.net/download).
+The latest release is **2.1.0** and can be obtained from our [download page](https://github.com/Warzone2100/old-trac-import/wiki/Download#).
 
 ## Latest news
 
