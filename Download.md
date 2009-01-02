@@ -3,7 +3,7 @@
 
 We'll only list the latest Versions here. 
 
-If you want to take a look to our past or if you need an older release, you can find them at: [Releases](http://developer.wz2100.net/wiki/Releases)
+If you want to take a look to our past or if you need an older release, you can find them at: [Releases](https://github.com/Warzone2100/old-trac-import/wiki/Releases#)
 
 
 ## Latest releases
