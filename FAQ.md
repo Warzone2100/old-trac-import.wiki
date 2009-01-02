@@ -57,10 +57,10 @@ You can pretty much change the resolution to any value you like, but anything ab
 ## Can I play the cut-scenes/Full Motion Videos from the CDs?
 No, as of right now, the cut-scenes may not be played from the CDs.
 
-But since 2008-06-11 17:53 CET, [all Warzone 2100 data is free](http://forums.wz2100.net/viewtopic.php?f=6&t=1818). We will start including and distributing these videos in an upcoming release.
+But since 2008-06-11 17:53 CET, [WarzoneForum:1818 all Warzone 2100 data is free]. We will start including and distributing these videos in an upcoming release.
 
 ## I've ripped the music from the CDs. Do you want to include it?
-Since 2008-06-11 17:53 CET [all Warzone 2100 data is free](http://forums.wz2100.net/viewtopic.php?f=6&t=1818). We already have those files and there is no need for you to rip them.
+Since 2008-06-11 17:53 CET [WarzoneForum:1818 all Warzone 2100 data is free]. We already have those files and there is no need for you to rip them.
 
 They will be included in an upcoming release.
 
@@ -112,4 +112,4 @@ Don't fear to ask, after you read [how to get answers](http://mikeash.com/gettin
 
 Best places to ask are listed on the [contact page](http://wz2100.net/contact).
 
-[Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
+[Category:Manual](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
