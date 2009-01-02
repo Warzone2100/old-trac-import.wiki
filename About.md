@@ -12,4 +12,30 @@ The Warzone 2100 Resurrection Project aims to continue the vision of Pumpkin stu
 
 ## The team
 
-To be done...
+### Developers
+
+ * Buginator
+ * Cybersphinx
+ * DevUrandom
+ * EvilGuru
+ * Gerard
+ * Iamtheari
+ * Per
+ * Troman
+
+### Artists
+
+ * Elio
+
+### Moderators
+
+ * Kreuvf
+ * Lav_coyote25
+
+### Webmaster
+
+ * Kamaze
+
+### Inactive
+
+<I need a list...>
