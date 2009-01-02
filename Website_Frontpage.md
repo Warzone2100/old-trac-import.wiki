@@ -16,11 +16,11 @@ The latest release is **2.1.0** and can be obtained from our [download page](htt
 
 ## Latest news
 
- * (2009-01-01) [Happy new year and some website changes](http://forums.wz2100.net/viewtopic.php?f=1&t=2536)
- * (2008-12-21) [Warzone 2100 version 2.1 final released](http://forums.wz2100.net/viewtopic.php?f=1&t=2481)
- * (2008-11-30) [Warzone 2100 version 2.1 RC 2 released](http://forums.wz2100.net/viewtopic.php?f=1&t=2416)
- * (2008-11-09) [Warzone 2100 version 2.1 RC 1 released](http://forums.wz2100.net/viewtopic.php?f=1&t=2346)
- * (2008-09-28) [Warzone 2100 version 2.1 beta 5 released](http://forums.wz2100.net/viewtopic.php?f=1&t=2214)
+ * (2009-01-01) [WarzoneForum:2536 Happy new year and some website changes]
+ * (2008-12-21) [WarzoneForum:2481 Warzone 2100 version 2.1 final released]
+ * (2008-11-30) [WarzoneForum:2416 Warzone 2100 version 2.1 RC 2 released]
+ * (2008-11-09) [WarzoneForum:2346 Warzone 2100 version 2.1 RC 1 released]
+ * (2008-09-28) [WarzoneForum:2214 Warzone 2100 version 2.1 beta 5 released]
 
 All news and announcements can be found in our [news and announcements forum](http://forums.wz2100.net/viewforum.php?f=1).# Attachments
 
