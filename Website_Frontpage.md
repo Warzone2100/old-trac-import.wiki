@@ -16,7 +16,7 @@ The latest release is **2.1.0** and can be obtained from our [download page](htt
 
 ## Latest news
 
- * (2009-01-01) [WarzoneForum:2536 Happy new year and some website changes]
+ * (2009-01-01) [WarzoneForum:2536 Happy New Year and Welcome to our updated Website]
  * (2008-12-21) [WarzoneForum:2481 Warzone 2100 version 2.1 final released]
  * (2008-11-30) [WarzoneForum:2416 Warzone 2100 version 2.1 RC 2 released]
  * (2008-11-09) [WarzoneForum:2346 Warzone 2100 version 2.1 RC 1 released]
