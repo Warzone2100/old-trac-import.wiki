@@ -1,5 +1,32 @@
 
 # Download
-# Attachments
+
+We'll only list the latest Versions here. If you want to take a look to our past or if you need an older release, you can find them at: [Releases](https://github.com/Warzone2100/old-trac-import/wiki/Releases#)
+
+
+## Latest releases
+
+### Stable / 2.1.0 / 2008-12-21
+
+| [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.0.exe) ([Debug](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.0-debug.exe)) | ~42 MiB |
+| --- | --- |
+| [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.0.dmg) | ~42 MiB |
+| [Source code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.0.tar.bz2) | ~42 MiB |
+
+#### Note for OS X
+
+ 1. We are aware of several issues in 2.1 RC2 for OS X which should hopefully be resolved for 2.2
+ 1. If you're on 10.4 you need X11 installed, which can be found on the install DVD 
+
+
+## For developers
+
+ * [SVN Repository](https://gna.org/svn/?group=warzone)
+ * [Browse SVN Repository (HTTP)](http://svn.gna.org/viewcvs/warzone/trunk/)
+ * [Daily Trunk Snapshoot](http://svn.gna.org/daily/warzone-snapshot.tar.gz)
+
+Developers may also interested in our
+
+ * [Developer Packages](http://download.gna.org/warzone/development/devpkg/)# Attachments
 
 - [warzone2100a.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Download/warzone2100a.png)
