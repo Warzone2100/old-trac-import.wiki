@@ -10,10 +10,10 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 ![http://wz2100.net/img/icons/book.png, width=16, height=16, link=, alt="", title=""](http://wz2100.net/img/icons/book.png, width=16, height=16, link=, alt="", title="") **[About the project](https://github.com/Warzone2100/old-trac-import/wiki/About#)**
 ![http://wz2100.net/img/icons/server_go.png, width=16, height=16, link=, alt="", title=""](http://wz2100.net/img/icons/server_go.png, width=16, height=16, link=, alt="", title="") **[Download latest release](https://github.com/Warzone2100/old-trac-import/wiki/Download#) (2.1.0)**
 
-![http://wz2100.net/img/screenshots/1_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](http://wz2100.net/img/screenshots/1_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title="")
-![http://wz2100.net/img/screenshots/2_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](http://wz2100.net/img/screenshots/2_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title="")
-![http://wz2100.net/img/screenshots/3_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](http://wz2100.net/img/screenshots/3_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title="")
-![http://wz2100.net/img/screenshots/4_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](http://wz2100.net/img/screenshots/4_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title="")
+![1_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](/1_thumb.jpg, with=160, height=120, link=wiki/Screenshots, alt="", title="")
+![2_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](/2_thumb.jpg, with=160, height=120, link=wiki/Screenshots, alt="", title="")
+![3_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](/3_thumb.jpg, with=160, height=120, link=wiki/Screenshots, alt="", title="")
+![4_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](/4_thumb.jpg, with=160, height=120, link=wiki/Screenshots, alt="", title="")
 ```
 
 ## Latest news
