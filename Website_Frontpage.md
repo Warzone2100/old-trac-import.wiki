@@ -9,9 +9,9 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 <table style="text-align:center;margin:10px auto;">
 <tr>
     <td style="font-weight:bold;">
-        <a href="http://wz2100.net/features">Game features</a> | 
-        <a href="http://wz2100.net/about">About the project</a> | 
-        <a href="http://wz2100.net/download">Download latest release</a> (2.1.0)
+        <img src="http://wz2100.net/img/icons/table.png" width="16" height="16" alt="" /> <a href="http://wz2100.net/features">Game features</a> | 
+        <img src="http://wz2100.net/img/icons/book.png" width="16" height="16" alt="" /> <a href="http://wz2100.net/about">About the project</a> | 
+        <img src="http://wz2100.net/img/icons/server_go.png" width="16" height="16" alt="" /> <a href="http://wz2100.net/download">Download latest release</a> (2.1.0)
     </td>
 </tr>
 <tr>
