@@ -8,22 +8,17 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 #!html
 <table style="width:800px;text-align:center;margin:10px auto;">
 <tr>
-    <td style=""><h2>More informations</h2></td>
-    <td style=""><h2>Download</h2></td>
-</tr>
-<tr>
     <td>
         <a href="http://wz2100.net/screenshots"><img src="http://wz2100.net/img/screenshots/1_thumb.jpg" width="160" height="120" alt="" /></a>
         <a href="http://wz2100.net/screenshots"><img src="http://wz2100.net/img/screenshots/2_thumb.jpg" width="160" height="120" alt="" /></a>
         <a href="http://wz2100.net/screenshots"><img src="http://wz2100.net/img/screenshots/3_thumb.jpg" width="160" height="120" alt="" /></a>
-        <br />
-        <a href="http://wz2100.net/screenshots"><strong>Screenshots</strong></a>
-        <a href="http://wz2100.net/features"><strong>Game Features</strong></a>
-        <a href="http://wz2100.net/about"><strong>About Us</strong></a>
     </td>
     <td>
-        Latest <strong>stable</strong> release: <a href="http://developer.wz2100.net/wiki/Download"><strong>2.1.0</strong></a><br />
-        Latest <strong>testing</strong> release: none
+        <ul>
+          <li><a href="http://wz2100.net/download"><strong>Download</strong></a></li>
+          <li><a href="http://wz2100.net/features"><strong>Game Features</strong></a></li>
+          <li><a href="http://wz2100.net/about"><strong>About Us</strong></a></li>
+        </ul>
     </td>
 </tr>
 </table>
