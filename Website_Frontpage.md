@@ -6,7 +6,7 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 
 ```
 #!html
-<table style="width:80%;text-align:center;">
+<table style="width:800px;text-align:center;margin:10px auto;">
 <tr>
     <td style=""><h2>More informations</h2></td>
     <td style=""><h2>Download</h2></td>
