@@ -5,14 +5,29 @@
 In Warzone 2100 you command the forces of "The Project" in a battle to rebuild the world after mankind has almost been destroyed by nuclear missiles. The game offers campaign, tutorial, multi-player and single-player skirmish modes. An extensive tech tree with over 400 different technologies, combined with the unit design system, allows for a wide variety of possible units and tactics. Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and is currently developed by the Warzone 2100 Resurrection Project.
 
 
-## Do you want to learn more about Warzone 2100?
 
-Then check out the [screenshots](https://github.com/Warzone2100/old-trac-import/wiki/Screenshots#), [game features](https://github.com/Warzone2100/old-trac-import/wiki/Features#) or learn more [about our project](https://github.com/Warzone2100/old-trac-import/wiki/About#).
+[Game features](https://github.com/Warzone2100/old-trac-import/wiki/Features#) - [about our project](https://github.com/Warzone2100/old-trac-import/wiki/About#)
 
-
-## Download Warzone 2100
-
-The latest release is **2.1.0** and can be obtained from our [download page](https://github.com/Warzone2100/old-trac-import/wiki/Download#).
+```
+#!html
+<table style="width:100%;text-align:center;">
+<tr>
+    <td style="width:50%;"><h2>Screenhots</h2></td>
+    <td style="width:50%;"><h2>Download Warzone 2100</h2></td>
+</tr>
+<tr>
+    <td>
+        <a href="http://wz2100.net/screenshots"><img src="http://wz2100.net/img/screenshots/1_thumb.jpg" width="160" height="120" alt="" /></a>
+        <a href="http://wz2100.net/screenshots"><img src="http://wz2100.net/img/screenshots/2_thumb.jpg" width="160" height="120" alt="" /></a>
+        <a href="http://wz2100.net/screenshots"><img src="http://wz2100.net/img/screenshots/3_thumb.jpg" width="160" height="120" alt="" /></a>
+    </td>
+    <td>
+        Latest <strong>stable</strong> release: <a href="http://developer.wz2100.net/wiki/Download"><strong>2.1.0</strong></a><br />
+        Latest <strong>testing</strong> release: none
+    </td>
+</tr>
+</table>
+```
 
 ## Latest news
 
