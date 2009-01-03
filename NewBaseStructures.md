@@ -1,5 +1,7 @@
-[[PageOutline]]
 # New Base Structures
+
+[[TOC]]
+
 ## Description
 This Pages will provide an overview over the current progress of replacing the original warzone base structures with high-detailed models and high-resolution textures.
 They're not included in neither trunk or any release. Until then, if you want to have a look ingame you have to help yourself.
