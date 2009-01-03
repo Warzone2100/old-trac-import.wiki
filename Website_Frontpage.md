@@ -6,8 +6,8 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 
 ```
 #!div style="text-align: center;"
-![http://wz2100.net/img/icons/table.png, with=16, height=16, link=, alt="", title=""](http://wz2100.net/img/icons/table.png, with=16, height=16, link=, alt="", title="") **[Game features](https://github.com/Warzone2100/old-trac-import/wiki/Features#)**
-![http://wz2100.net/img/icons/book.png, width=16, height=16, link=, alt="", title=""](http://wz2100.net/img/icons/book.png, width=16, height=16, link=, alt="", title="") **[About the project](https://github.com/Warzone2100/old-trac-import/wiki/About#)**
+![http://wz2100.net/img/icons/table.png, with=16, height=16, link=, alt="", title=""](http://wz2100.net/img/icons/table.png, with=16, height=16, link=, alt="", title="") **[Game features](https://github.com/Warzone2100/old-trac-import/wiki/Features#)** - 
+![http://wz2100.net/img/icons/book.png, width=16, height=16, link=, alt="", title=""](http://wz2100.net/img/icons/book.png, width=16, height=16, link=, alt="", title="") **[About the project](https://github.com/Warzone2100/old-trac-import/wiki/About#)** - 
 ![http://wz2100.net/img/icons/server_go.png, width=16, height=16, link=, alt="", title=""](http://wz2100.net/img/icons/server_go.png, width=16, height=16, link=, alt="", title="") **[Download latest release](https://github.com/Warzone2100/old-trac-import/wiki/Download#) (2.1.0)**
 
 ![1_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](/1_thumb.jpg, with=160, height=120, link=wiki/Screenshots, alt="", title="")
