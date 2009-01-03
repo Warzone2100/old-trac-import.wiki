@@ -12,13 +12,7 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
         <a href="http://wz2100.net/screenshots"><img src="http://wz2100.net/img/screenshots/1_thumb.jpg" width="160" height="120" alt="" /></a>
         <a href="http://wz2100.net/screenshots"><img src="http://wz2100.net/img/screenshots/2_thumb.jpg" width="160" height="120" alt="" /></a>
         <a href="http://wz2100.net/screenshots"><img src="http://wz2100.net/img/screenshots/3_thumb.jpg" width="160" height="120" alt="" /></a>
-    </td>
-    <td style="text-align:left;">
-        <ul style="vertical-align:center;">
-          <li><a href="http://wz2100.net/download"><strong>Download</strong></a></li>
-          <li><a href="http://wz2100.net/features"><strong>Game Features</strong></a></li>
-          <li><a href="http://wz2100.net/about"><strong>About Us</strong></a></li>
-        </ul>
+        <a href="http://wz2100.net/screenshots"><img src="http://wz2100.net/img/screenshots/3_thumb.jpg" width="160" height="120" alt="" /></a>
     </td>
 </tr>
 </table>
