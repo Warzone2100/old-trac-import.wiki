@@ -6,7 +6,7 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 
 
 
-[Game features](https://github.com/Warzone2100/old-trac-import/wiki/Features#) - [about our project](https://github.com/Warzone2100/old-trac-import/wiki/About#)
+    [Game features](https://github.com/Warzone2100/old-trac-import/wiki/Features#) - [about our project](https://github.com/Warzone2100/old-trac-import/wiki/About#)
 
 ```
 #!html
