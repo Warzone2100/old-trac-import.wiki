@@ -8,7 +8,7 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 #!html
 <table style="text-align:center;margin:10px auto;">
 <tr>
-    <td>
+    <td style="font-weight:bold;">
         <a href="http://wz2100.net/features">Game features</a> | 
         <a href="http://wz2100.net/about">About the project</a> | 
         <a href="http://wz2100.net/download">Download latest release</a> (2.1.0)
