@@ -1,12 +1,24 @@
 # Screenshots
 
-| [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] |
-| --- | --- | --- | --- | --- |
-| [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] |
-| [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] |
-| [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] |
-| [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] |
-# Attachments
+```
+#!html
+<table style="margin:10px auto;text-align:center;">
+ <tr>
+   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
+   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
+   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
+   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
+   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
+ </tr>
+ <tr>
+   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
+   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
+   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
+   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
+   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
+ </tr>
+</table>
+```# Attachments
 
 - [artillery-and-sensors-thumb.jpeg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Screenshots/artillery-and-sensors-thumb.jpeg)
 - [artillery-and-sensors.jpeg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Screenshots/artillery-and-sensors.jpeg)
