@@ -1,6 +1,12 @@
 # Screenshots
 
-To be done...# Attachments
+| [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] |
+| --- | --- | --- | --- | --- |
+| [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] |
+| [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] |
+| [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] |
+| [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] | [[Image()]] |
+# Attachments
 
 - [artillery-and-sensors-thumb.jpeg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Screenshots/artillery-and-sensors-thumb.jpeg)
 - [artillery-and-sensors.jpeg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Screenshots/artillery-and-sensors.jpeg)
