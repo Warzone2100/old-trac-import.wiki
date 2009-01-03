@@ -1,5 +1,18 @@
 # Screenshots
 
+<!--
+
+Please keep this given table. Thumbnails have to be 160x120px, 
+also do not simply crop the whole screen shot to the thumbnail size!
+Select a interesting area and crop it a bit to the thumbnail size.
+
+The screen shot itself should be at least 800x600px and as maximum 1600x1200.
+However, smaller screen shots are recommended!
+
+
+
+-->
+
 ```
 #!html
 <table style="margin:10px auto;text-align:center;">
