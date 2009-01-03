@@ -12,8 +12,8 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 #!html
 <table style="width:100%;text-align:center;">
 <tr>
-    <td style="width:60%;"><h2>Screenhots</h2></td>
-    <td style="width:40%;"><h2>Download Warzone 2100</h2></td>
+    <td style=""><h2>Screenhots</h2></td>
+    <td style=""><h2>Download Warzone 2100</h2></td>
 </tr>
 <tr>
     <td>
