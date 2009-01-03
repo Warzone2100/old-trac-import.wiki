@@ -13,23 +13,18 @@
   -->
 
 ```
-#!html
-<table style="margin:10px auto;text-align:center;">
- <tr>
-   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
-   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
-   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
-   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
-   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
- </tr>
- <tr>
-   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
-   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
-   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
-   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
-   <td><a href=""><img src="" width="160" height="120" alt=""></a></td>
- </tr>
-</table>
+#!div style="text-align: center;"
+![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
+![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
+![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
+![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
+![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
+
+![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
+![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
+![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
+![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
+![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
 ```# Attachments
 
 - [artillery-and-sensors-thumb.jpeg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Screenshots/artillery-and-sensors-thumb.jpeg)
