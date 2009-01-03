@@ -8,7 +8,6 @@ With most of the core complete focus has shifted to actually implementing the va
 ## Todo
  * Improve the fitting algorithm for horizontal and vertical boxes (hBox and vBox).
  * Sprinkle asserts here, there and everywhere!
- * Add SVG loading support using `libsvg` and `libsvg-cairo`.
  * Add support for padding around widgets.
  * Clean up `widgetHandleEventImpl` (**Important**)
  * Find someone to consult on regarding the Lua interface (devurandom?) (**In progress**).
@@ -25,6 +24,7 @@ With most of the core complete focus has shifted to actually implementing the va
  * Add a special *text* event, designed to handle the inputting of text. This is firsty to ensure we are compatible with SDL 1.3 and secondly to make text handling easier.
  * Implement timer support.
  * Decide how best to do tool-tips.
+ * Add SVG loading support using `libsvg` and `libsvg-cairo`.
 
 [Template:Betawidget]
 [Category:Betawidget ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Betawidget#)
