@@ -22,7 +22,7 @@ Please make sure that you follow the following points, depending on your operati
  * As anonymous user, use the [/prefs preferences link] at the top of this page to let us know your email address.
 
    Otherwise we won't be able to follow up with you about your bug report.
- * Make sure that you [how to report bugs](https://github.com/Warzone2100/old-trac-import/wiki/BugReporting#), if you want to create a bug report.
+ * Make sure that you read [how to report bugs](https://github.com/Warzone2100/old-trac-import/wiki/BugReporting#), if you want to create a bug report.
 
 ### Creating & Editing Wiki pages
 
