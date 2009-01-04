@@ -30,3 +30,9 @@ Please make sure that you follow the following points, depending on your operati
  * Make use of the [wiki markup](http://developer.wz2100.net/wiki/WikiFormatting) where it is necessary and useful.
  * **Always** write a change information, when editing or creating a Wiki page.
  * Make sure that your page or edit follows our [WikiStyleGuide](https://github.com/Warzone2100/old-trac-import/wiki/WikiStyleGuide).
+
+## Useful links
+
+ * [Wiki timeline](http://developer.wz2100.net/timeline?daysback=5&wiki=on)
+ * [Ticket timeline](http://developer.wz2100.net/timeline?daysback=5&ticket=on)
+ * [Checkin timeline](http://developer.wz2100.net/timeline?daysback=5&changeset=on)
