@@ -1,10 +1,12 @@
 # Welcome to the Warzone 2100 Trac
 
+[[TOC]]
+
 Trac is the project management system we use, to keep track of source changes, bug reports, documentation (source & wiki) and a lot more.
 
 ## Using trac
 
-As anonymous user you have read-access on our whole Trac and you can [create a new ticket](http://developer.wz2100.net/newticket) 
+As anonymous user you have read-access on our whole Trac and you can [create a new ticket](http://developer.wz2100.net/newticket).
 
 But make sure that you'd read the guideline -below this paragraph- **before**!
 
