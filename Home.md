@@ -1,20 +1,25 @@
 # Welcome to the Warzone 2100 Trac
 
-This is the development corner of source-level related development. 
+Trac is the project management system we use, to keep track of source changes, bug reports, documentation (source & wiki) and a lot more.
 
-This Trac is used to aid in the development of Warzone 2100, by tracking software issues, 
+## Using trac
 
-and providing navigation aids to the [Warzone 2100 source code repository](https://gna.org/svn/?group=warzone).
+As anonymous user you have read-access on our whole Trac and you can [create a new ticket](http://developer.wz2100.net/newticket).
 
+If you have a [community account](http://forums.wz2100.net/), you can [login](http://developer.wz2100.net/login) (case sensitive!) with the same data. This gives you the ability to create new Wiki pages and edit most of the existing ones. As an authenticated user, your e-mail address is automatically set in your Trac preferences, so you'll be automatically informed about the progress of [your tickets](http://developer.wz2100.net/report/7).
 
-You can login (case sensitive!) with the account-data of your [community account](http://forums.wz2100.net/) (as far as you have one) 
+## Guidelines
 
-and fill out a [bug report, feature requests](http://developer.wz2100.net/newticket) or submit patches. 
+Please make sure that you follow the following points, depending on your operation.
 
-But anonymous reports are also possible. (please read below)
+### Ticket creation
 
-**But** please:
-  - **[search](http://developer.wz2100.net/search?ticket=on) first** to avoid creating duplicates.
-  - Use the [Preferences](http://developer.wz2100.net/prefs) link at the top of this page to let us know your email address even if you don't have a community account. Otherwise we won't be able to follow up with you about your bug report.
+ * [Search](http://developer.wz2100.net/search?ticket=on) if an existing ticket already handles your problem, to avoid creating duplicates.
+ * As anonymous user, use the [preferences link](http://developer.wz2100.net/prefs) at the top of this page to let us know your email address. Otherwise we won't be able to follow up with you about your bug report. 
 
-Helpful: [wiki markup](https://github.com/Warzone2100/old-trac-import/wiki/WikiFormatting#) documentation
+### Creating & Editing Wiki pages
+
+ * **Before** creating new pages, please [search](http://developer.wz2100.net/search?wiki=on) if such a page doesn't already exist.
+ * Make use of the [wiki markup](http://developer.wz2100.net/wiki/WikiFormatting) where it is necessary and usefull.
+ * **Always** write a change information, when editing or creating a Wiki page.
+ * Make sure that your page or edit follows our [WikiStyleGuide](https://github.com/Warzone2100/old-trac-import/wiki/WikiStyleGuide).
