@@ -31,6 +31,11 @@ Please make sure that you follow the following points, depending on your operati
  * **Always** write a change information, when editing or creating a Wiki page.
  * Make sure that your page or edit follows our [WikiStyleGuide](https://github.com/Warzone2100/old-trac-import/wiki/WikiStyleGuide).
 
+### Wiki troubleshooting
+
+ * If you can't edit or create a wiki page, make sure that you're [/login logged in].
+ * If you're logged in but there is no "Edit this page" button at the bottom, check if you're trying to edit one of our [RestrictedWikiPages](https://github.com/Warzone2100/old-trac-import/wiki/RestrictedWikiPages).
+
 ## Useful links
 
  * [/timeline?daysback=5&wiki=on Wiki timeline]
