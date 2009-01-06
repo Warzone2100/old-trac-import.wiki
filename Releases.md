@@ -12,7 +12,7 @@ Highlights: Only a minor bugfix since 2.1 RC 2.
 
  * [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.0.exe) (~41.8 MiB, created with [NSIS](http://nsis.sourceforge.net/))
  * [Windows Debug Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.0-debug.exe) (~41.8 MiB, created with [NSIS](http://nsis.sourceforge.net/))
- * [Mac OSX Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.0.dmg) (~XX.X MiB, for 10.4 "Tiger")
+ * [Mac OSX Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.0.dmg) (~XX.X MiB, for 10.4/Tiger or 10.5/Leopard)
  * [Source Code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.0.tar.bz2) (~42.8 MiB, tar.bz2)
 
 ### Version 2.1 RC 2
@@ -22,7 +22,7 @@ Highlights: Updated translations and out-of-sync issues are largely fixed
 
  * [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc2.exe) (~41.8 MiB, created with [NSIS](http://nsis.sourceforge.net/))
  * [Windows Debug Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc2-debug.exe) (~41.8 MiB, created with [NSIS](http://nsis.sourceforge.net/))
- * [Mac OSX Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc2.dmg) (~46.2 MiB, for 10.4 "Tiger")
+ * [Mac OSX Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc2.dmg) (~46.2 MiB, for 10.4/Tiger or 10.5/Leopard)
  * [Source Code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc2.tar.bz2) (~42.7 MiB, tar.bz2)
 
 ### Version 2.1 RC 1
@@ -32,7 +32,7 @@ Highlights: Original sound tracks added
 
  * [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc1.exe) (~41.8 MiB, created with [NSIS](http://nsis.sourceforge.net/))
  * [Windows Debug Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc1-debug.exe) (~41.8 MiB, created with [NSIS](http://nsis.sourceforge.net/))
- * [Mac OSX Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc1.dmg) (~45.7 MiB, for 10.4 "Tiger")
+ * [Mac OSX Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc1.dmg) (~45.7 MiB, for 10.4/Tiger or 10.5/Leopard)
  * [Source Code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_rc1.tar.bz2) (~42.7 MiB, tar.bz2)
 
 ### Version 2.1 Beta 5
@@ -42,7 +42,7 @@ Highlights: New Team War (NTW) mod added, fix path finding slowness introduced i
 
  * [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta5.exe) (~28.1 MiB, created with [NSIS](http://nsis.sourceforge.net/))
  * [Windows Debug Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta5-debug.exe) (~28.2 MiB, created with [NSIS](http://nsis.sourceforge.net/))
- * [Mac OSX Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta5.dmg) (~32.2 MiB, for 10.4 "Tiger")
+ * [Mac OSX Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta5.dmg) (~32.2 MiB, for 10.4/Tiger or 10.5/Leopard)
  * [Source Code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta5.tar.bz2) (~29.1 MiB, tar.bz2)
 
 ### Version 2.1 Beta 4
@@ -71,7 +71,7 @@ Highlights: Internationalisation support, 64bit support, multi-turrets for units
 
  * [Windows Installer - Revision 1](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta1-[1].exe) (~26.4 MiB, created with [NSIS](http://nsis.sourceforge.net/))
  * [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta1.exe) (~26.4 MiB, created with [NSIS](http://nsis.sourceforge.net/))
- * [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta1.dmg) (~42.3 MiB, for 10.4 "Tiger")
+ * [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta1.dmg) (~42.3 MiB, for 10.4/Tiger or 10.5/Leopard)
  * [Source Code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta1.tar.bz2) (~32.4 MiB, tar.bz2)
 
 ## Version 2.0.x
@@ -83,7 +83,7 @@ Highlights: bug fixes
  * [Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.10.exe) (~15.8 MiB, created with [NSIS](http://nsis.sourceforge.net/))
 [Windows Updater from 2.0.8](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.10.update-2.0.8.exe) (~1.9 MiB, created with [NSIS](http://nsis.sourceforge.net/))
  * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.10.mojo) (~16.2 MiB, created with [MojoSetup](http://icculus.org/mojosetup/))
- * [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.10.dmg) (~15.4 MiB, for 10.4 "Tiger")
+ * [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.10.dmg) (~15.4 MiB, for 10.4/Tiger or 10.5/Leopard)
  * [Source Code](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.10.tar.bz2) (~12.7 MiB, tar.bz2)
 
 ### Version 2.0.9
@@ -104,7 +104,7 @@ Highlights: bug fixes
  * [Windows Updater from 2.0.8_rc1](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8.update-2.0.8_rc1.exe) (~6.4 MiB, created with [NSIS](http://nsis.sourceforge.net/))
  * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8.mojo) (~16.2 MiB, created with [MojoSetup](http://icculus.org/mojosetup/))
  * [Debian Package](http://download.gna.org/warzone/releases/2.0/warzone2100_2.0.8-0_i386.deb) (~13.4 MiB, for Debian 4.0 "Etch")
- * [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8.dmg) (~15.3 MiB, for 10.4 "Tiger")
+ * [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8.dmg) (~15.3 MiB, for 10.4/Tiger or 10.5/Leopard)
  * [Source Code](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8.tar.bz2) (~12.6 MiB, tar.bz2)
 
 ### Version 2.0.8 RC 1
@@ -114,7 +114,7 @@ Release date: 22nd October 2007 ([ChangeLog](http://svn.gna.org/svn/warzone/tags
  * [Windows Updater](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8_rc1.update.exe) (~2.2 MiB, created with [NSIS](http://nsis.sourceforge.net/))
  * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8_rc1.mojo) (~22.5 MiB, created with [MojoSetup](http://icculus.org/mojosetup/))
  * [Debian Package](http://download.gna.org/warzone/releases/2.0/warzone2100_2.0.8-rc1-0_i386.deb) (~18.3 MiB, for Debian 4.0 "Etch")
- * [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8-rc1.dmg) (~21.5 MiB, for 10.4 "Tiger")
+ * [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8-rc1.dmg) (~21.5 MiB, for 10.4/Tiger or 10.5/Leopard)
  * [Source Code](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.8_rc1.tar.bz2) (~18.6 MiB, tar.bz2)
 
 ### Version 2.0.7
@@ -127,7 +127,7 @@ Highlights: lobby server support, screenshots in PNG format
  * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.7.package)(~17,2 MiB, created with [AutoPackage](http://autopackage.org/))
  * [Ubuntu Package](http://download.gna.org/warzone/releases/2.0/warzone2100_2.0.7-0_i386.deb) (~18,3 MiB, for Ubuntu 6.10 "Edgy Eft" and 7.04 "Feisty Fawn")
  * [Debian Package](http://download.gna.org/warzone/releases/2.0/warzone2100_2.0.7-0.1_i386.deb) (~18,3 MiB, for Debian 4.0 "Etch")
- * [MacOS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.7.dmg) (~24,7 MiB, for 10.4 "Tiger")
+ * [MacOS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.7.dmg) (~24,7 MiB, for 10.4/Tiger or 10.5/Leopard)
  * [Source Code](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.7.tar.bz2) (~18,7 MiB, tar.bz2)
 
 ### Version 2.0.6
@@ -147,7 +147,7 @@ Highlights: beacons, saves on Mac version cross-compatible
 
  * [Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5.exe) (~20.2 MiB, created with [NSIS](http://nsis.sourceforge.net/))
  * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5.package) (~17.4 MiB, created with [AutoPackage](http://autopackage.org/))
- * [MacOS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5.dmg) (~20.9 MiB, for 10.4 "Tiger")
+ * [MacOS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5.dmg) (~20.9 MiB, for 10.4/Tiger or 10.5/Leopard)
  * [Source Code](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5.tar.bz2) (~18.9 MiB, tar.bz2)
 
 ### Version 2.0.5 RC 1
@@ -155,7 +155,7 @@ Release date: 7th December 2006 ([ChangeLog](http://svn.gna.org/viewcvs/warzone/
 
  * [Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5_rc1.exe) (~29.6 MiB, created with [NSIS](http://nsis.sourceforge.net/))
  * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5_rc1.package) (~20.1 MiB, created with [AutoPackage](http://autopackage.org/))
- * [MacOS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5_rc1.dmg) (~22.0 MiB, for 10.4 "Tiger")
+ * [MacOS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5_rc1.dmg) (~22.0 MiB, for 10.4/Tiger or 10.5/Leopard)
  * [Sourcecode](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.5_rc1.tar.bz2) (~19.0 MiB, tar.bz2)
 
 ### Version 2.0.4
@@ -165,7 +165,7 @@ Highlights: MacOS support, scripting engine extended
 
  * [Windows Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.4.exe) (~23.0 MiB, created with [NSIS](http://nsis.sourceforge.net/))
  * [Linux Installer](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.4.package) (~20.1 MiB, created with [AutoPackage](http://autopackage.org/))
- * [MacOS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.4.dmg) (~22.0 MiB, for 10.4 "Tiger")
+ * [MacOS X Universal Binary](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.4.dmg) (~22.0 MiB, for 10.4/Tiger or 10.5/Leopard)
  * [Sourcecode](http://download.gna.org/warzone/releases/2.0/warzone2100-2.0.4.tar.bz2) (~19.0 MiB, tar.bz2)
 
 ### Version 2.0.4 RC 2
@@ -198,3 +198,4 @@ Snapshots will often **not** work with data of lower revision.
 COMMENT BY KREUVF: What's this? Snapshot # svn-revision? or nightly?
 
 -->
+
