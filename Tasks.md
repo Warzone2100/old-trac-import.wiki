@@ -39,7 +39,7 @@ If there is no free space, the other unit should try to respect that and even ma
 
 
 ### Pathfinding - Threat avoidance
-Described here: http://forums.wz2100.net/viewtopic.php?f=6&t=137#p785
+Described here: WarzoneForum:137#p785
 Maybe Troman still has the code/patch. Would likely need to be ported to current trunk. Would perhaps have to be an optional feature, if the performance issues cannot be solved.
 
 
