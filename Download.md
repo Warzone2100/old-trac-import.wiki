@@ -24,7 +24,7 @@ If you want to take a look to our past or if you need an older release, you can 
 ## For developers
 
  * [SVN Repository](https://gna.org/svn/?group=warzone)
- * [Browse SVN Repository (HTTP)](http://svn.gna.org/viewcvs/warzone/trunk/)
+ * [Browse SVN Repository (HTTP)](https://github.com/Warzone2100/warzone2100/tree/master)
  * [Daily Trunk Snapshoot](http://svn.gna.org/daily/warzone-snapshot.tar.gz)
 
 Developers may also interested in our
