@@ -1,17 +1,17 @@
 When creating models, keep in mind that each tile is 128x128 units, and scale the model accordingly. All new models should only use triangle faces.
 
-You can currently contribute PIE models by either using [PieSlicer](http://www.angelfire.com/falcon/stratadrake/utils/) <!-- FIXME: Replace link to Strata's (slow) page with one to our mirror, as soon as the file is found... --> (only available on Windows), [PieToaster](http://svn.gna.org/svn/warzone/trunk/tools/pietoaster/), Blender using the [Blender PIE plugin](http://svn.gna.org/svn/warzone/trunk/tools/blender/) or the [3DS 2 PIE converter](http://svn.gna.org/svn/warzone/trunk/tools/3ds2pie/) ([compilation instructions ](https://github.com/Warzone2100/old-trac-import/wiki/3ds2pie#)). It may still be possible to use 3DSMax with the 3DSMax plugin from the original source release. Let us know if you get this working.
+You can currently contribute PIE models by either using [PieSlicer](http://www.angelfire.com/falcon/stratadrake/utils/) <!-- FIXME: Replace link to Strata's (slow) page with one to our mirror, as soon as the file is found... --> (only available on Windows), [PieToaster](https://github.com/Warzone2100/warzone2100/tree/master/tools/pietoaster), Blender using the [Blender PIE plugin](https://github.com/Warzone2100/warzone2100/tree/master/tools/blender) or the [3DS 2 PIE converter](https://github.com/Warzone2100/warzone2100/tree/master/tools/3ds2pie) ([compilation instructions](https://github.com/Warzone2100/old-trac-import/wiki/3ds2pie#)). It may still be possible to use 3DSMax with the 3DSMax plugin from the original source release. Let us know if you get this working.
 
 Here are a number of old but useful tutorials on how to use PieSlicer: http://docs.wz2100.net/utilities/notyet.html
 
-You should take a look at the detailed explanation of the [PIE format ](https://github.com/Warzone2100/old-trac-import/wiki/PIE_format#), so you know what the format itself supports and what not.
+You should take a look at the detailed explanation of the [PIE format](https://github.com/Warzone2100/old-trac-import/wiki/PIE_format#), so you know what the format itself supports and what not.
 
 ## Textures
 You can add support for one of two kinds of dynamic content in your model: Animation or team colours. Both are specified the same way in the texture itself - by horizontally duplicating the image. For animation, each duplication represents one frame of animation. For team colours, there should be eight versions of the image in total, each in a player colour.
 
 Here is an example of animation frames (cyborg feet):
 
-![animation-example.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/animation-example.png/animation-example.png)
+![Animation-example.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Animation-example.png/Animation-example.png)
 
 Here is an example of team colours (cyborg upper bodies):
 
@@ -48,6 +48,6 @@ One 256x256 texture map for each model.
  * All other features will not be animated, but get teamcolours instead
  * See display3d.c:renderFeature() for reference.
 
-[Category:Modding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Modding#) [Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)# Attachments
+[Category:Modding](https://github.com/Warzone2100/old-trac-import/wiki/Category:Modding#) [Category:Development](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)# Attachments
 
 - [page-24-fx.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/PIE_models/page-24-fx.png)
