@@ -104,78 +104,105 @@ To have more flexibility to the Lobbyserver-protocol and avoid the tag-overkill 
 
 (Just the raw idea, the data organizing still needs the final touch)
 
-**Adding a game**
- {
-     "lobbyquery": {
-         "version": 1,  // Protocol version, not game-version.
-         "query": {
-             "command": "add",
-             "name": "MyGameName",
-             "map": "SK-Rush",
-             "players": 4,
-             "tech": "T1"
-         }
-     }
- }
+#### Adding a game
+```
+#!js
+{
+    "lobbyquery": {
+        "version": 1,  // Protocol version, not game-version.
+        "query": {
+            "command": "add",
+            "name": "MyGameName",
+            "map": "SK-Rush",
+            "players": 4,
+            "tech": "T1"
+        }
+    }
+}
+```
 
-**Response on successful entry**
- {
-     "lobbyquery": {
-         "version": 1,
-         "query": {
-             "command": "add-ack",
-             "id": "kjsdNdi28asjdnck"
-         }
-     }
- }
+#### Response on successful entry
+```
+#!js
+{
+    "lobbyquery": {
+        "version": 1,
+        "query": {
+            "command": "add-ack",
+            "id": "kjsdNdi28asjdnck"
+        }
+    }
+}
+```
 
-**Keep-alive signal** (To tell the lobbyserver that the game is still open)
- {
-     "lobbyquery": {
-         "version": 1,
-         "query": {
-             "command": "heartbeat",
-             "id": "kjsdNdi28asjdnck"
-         }
-     }
- }
+#### Keep-alive signal
 
-**Close signal** (If the host cancels the game or the game starts)
- {
-     "lobbyquery": {
-         "version": 1,
-         "query": {
-             "command": "goodbye",
-             "id": "kjsdNdi28asjdnck"
-         }
-     }
- }
+To tell the lobbyserver that the game is still open
 
-**Update signal** (If the host changes the settings)
- {
-     "lobbyquery": {
-         "version": 1,
-         "query": {
-             "command": "update",
-             "id": "kjsdNdi28asjdnck"
-             "map": "SomethingOther"
-         }
-     }
- }
+```
+#!js
+{
+    "lobbyquery": {
+        "version": 1,
+        "query": {
+            "command": "heartbeat",
+            "id": "kjsdNdi28asjdnck"
+        }
+    }
+}
+```
 
-**Request list**
- {
-     "lobbyquery": {
-         "version": 1,
-         "query": {
-             "command": "list",
-             "filter": [
-                 {"map": "SK-Rush"}
-                 {"tech": "T3"}
-             ]
-         }
-     }
- }
+#### Close signal
 
+If the host cancels the game or the game starts
 
-[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
+```
+#!js
+{
+    "lobbyquery": {
+        "version": 1,
+        "query": {
+            "command": "goodbye",
+            "id": "kjsdNdi28asjdnck"
+        }
+    }
+}
+```
+
+#### Update signal
+
+If the host changes the settings
+
+```
+#!js
+{
+    "lobbyquery": {
+        "version": 1,
+        "query": {
+            "command": "update",
+            "id": "kjsdNdi28asjdnck"
+            "map": "SomethingOther"
+        }
+    }
+}
+```
+
+#### Request list
+```
+#!js
+
+{
+    "lobbyquery": {
+        "version": 1,
+        "query": {
+            "command": "list",
+            "filter": [
+                {"map": "SK-Rush"}
+                {"tech": "T3"}
+            ]
+        }
+    }
+}
+```
+
+[Category:Development](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
