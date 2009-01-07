@@ -8,7 +8,7 @@ The following pieces of artwork are currently wanted for inclusion into the game
  * Droid bodies and defensive buildings capable of holding more than one weapon turret
 
 Other
- * A decent TrueType font for the game. See thread http://forums.wz2100.net/?topic=1085.0 for inspiration. Unfortunately the first font does not work because it does not have capital letters, and the letter I could not track the author to ask for a usable license for it, so we need someone to find or make us a new font.
+ * A decent TrueType font for the game. See thread WarzoneForum:1085.0 for inspiration. Unfortunately the first font does not work because it does not have capital letters, and the letter I could not track the author to ask for a usable license for it, so we need someone to find or make us a new font.
 
 If you have suggestions for things we should include in the game, please suggest them in the forum!
 
