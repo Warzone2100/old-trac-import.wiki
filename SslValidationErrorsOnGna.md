@@ -13,9 +13,9 @@ How it shows up in various browsers and how to add exceptions.
 
 Firefox 3 will not show you the website until you created an exception rule. The box you will see when attempting to access [gna.org](https://gna.org/) will have a link at the bottom, guiding you through the proceedure:
 
-![Firefox3 invalid certificate exception.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3 invalid certificate exception.png/Firefox3 invalid certificate exception.png)
-![Firefox3 invalid certificate button.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3 invalid certificate button.png/Firefox3 invalid certificate button.png)
-![Firefox3 invalid certificate popup.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3 invalid certificate popup.png/Firefox3 invalid certificate popup.png)
-![Firefox3 invalid certificate confirm.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3 invalid certificate confirm.png/Firefox3 invalid certificate confirm.png)
+![Firefox3_invalid_certificate_exception.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3_invalid_certificate_exception.png/Firefox3_invalid_certificate_exception.png)
+![Firefox3_invalid_certificate_button.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3_invalid_certificate_button.png/Firefox3_invalid_certificate_button.png)
+![Firefox3_invalid_certificate_popup.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3_invalid_certificate_popup.png/Firefox3_invalid_certificate_popup.png)
+![Firefox3_invalid_certificate_confirm.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Firefox3_invalid_certificate_confirm.png/Firefox3_invalid_certificate_confirm.png)
 
-[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
+[Category:Development](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
