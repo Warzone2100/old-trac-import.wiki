@@ -6,7 +6,7 @@ On the 6th December 2004, the source code of Warzone 2100 has been released unde
 
 ## Stage 2
 
-On 5th June 2008, jaywalker_eidos - an employee of Eidos-Interactive and a fan of Warzone 2100 :) - joined our forums and offered his help to clarify the licensing issue about the data, and if it would be possible to release the missing music and FMVs as well. As the result of his - and some people of the Warzone 2100 community - work, the licensing issue about the main data has been clarified and the FMVs + music has also been released under the terms of the GNU GPL. On 11th June 2008, 16:53 CET, an updated [readme](http://forums.wz2100.net/viewtopic.php?f=3&t=1818#p17202) for the Warzone 2100 liberation has been released.
+On 5th June 2008, jaywalker_eidos - an employee of Eidos-Interactive and a fan of Warzone 2100 :) - joined our forums and offered his help to clarify the licensing issue about the data, and if it would be possible to release the missing music and FMVs as well. As the result of his - and some people of the Warzone 2100 community - work, the licensing issue about the main data has been clarified and the FMVs + music has also been released under the terms of the GNU GPL. On 11th June 2008, 16:53 CET, an updated [WarzoneForum:1818#p17202 readme] for the Warzone 2100 liberation has been released.
 
 ## New readme
 
