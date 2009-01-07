@@ -56,21 +56,21 @@ The source is structure as follows:
 | /debian || Support files for building Debian packages
 |}
 
-If you want to get a feel of how Warzone works, you may want to start looking at [src/main.c](http://trac.mortis.eu/warzone/browser/trunk/src/main.c). Command line parsing is done in [src/clparse.c](http://trac.mortis.eu/warzone/browser/trunk/src/clparse.c), and key mappings are in [src/keymap.c](http://trac.mortis.eu/warzone/browser/trunk/src/keymap.c). Enjoy!
+If you want to get a feel of how Warzone works, you may want to start looking at [src/main.c](https://github.com/Warzone2100/warzone2100/tree/master/src/main.c). Command line parsing is done in [src/clparse.c](https://github.com/Warzone2100/warzone2100/tree/master/src/clparse.c), and key mappings are in [src/keymap.c](https://github.com/Warzone2100/warzone2100/tree/master/src/keymap.c). Enjoy!
 
 ### Network
 
-The network code needs a major overhaul. Details in the [Netcode ](https://github.com/Warzone2100/old-trac-import/wiki/Netcode#) page.
+The network code needs a major overhaul. Details in the [Netcode](https://github.com/Warzone2100/old-trac-import/wiki/Netcode#) page.
 
 ### Music
 
-Not a game without an audible theme, to solve this, some community members have made [Music proposals ](https://github.com/Warzone2100/old-trac-import/wiki/Music_proposals#).
+Not a game without an audible theme, to solve this, some community members have made [Music proposals](https://github.com/Warzone2100/old-trac-import/wiki/Music_proposals#).
 
 ## Todo
-See the [TODO](http://trac.mortis.eu/warzone/browser/trunk/TODO) file, and the task list on the gna.org project site. Warzone is a complete and mature game, but it still has great potential for improvement. The source code also needs cleaning. A good place to start is by writing some patches to eliminate compiler warnings, specialy 64bit pointer<->int casting warnings.
+See the [TODO](https://github.com/Warzone2100/warzone2100/tree/master/TODO) file, and the task list on the gna.org project site. Warzone is a complete and mature game, but it still has great potential for improvement. The source code also needs cleaning. A good place to start is by writing some patches to eliminate compiler warnings, specialy 64bit pointer<->int casting warnings.
 
 ## Release check-list
-[Release checklist ](https://github.com/Warzone2100/old-trac-import/wiki/Release_checklist#)
+[Release checklist](https://github.com/Warzone2100/old-trac-import/wiki/Release_checklist#)
 
 ## Naming Conventions
 
@@ -109,7 +109,7 @@ You may want to look into the [SVN-book](http://svnbook.red-bean.com/nightly/en/
 
 Some info about branching: (the why)
 
- *the [Wikipedia article about branching](http://en.wikipedia.org/wiki/Branching_%28software%29)
+ *the [WikiPedia:Branching_(software) Wikipedia article about branching]
  *a paper on branching and its reasons: [Streamed Lines: Branching Patterns for Parallel Software](http://www.cmcrossroads.com/bradapp/acme/branching/)
 
 The /trunk/ is already extremely different from /branches/2.0/(and thus 2.0.6) when it comes to the code. That's also what makes backports more difficult. Not all of those changes are visible to the user.
@@ -118,6 +118,6 @@ What will go into 2.0(.x)? Bugfixes. Tiny features which are strongly requested 
 
 What should wait until 2.1? What currently is in /trunk/ will not appear before 2.1. What will go into the /trunk/? Anything that involves bigger changes (measured in lines of code) or might break something (including backwards compatibility). This includes any new features.
 
-[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
-[Category:Code documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Code_documentation#)
-[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
+[Category:Coding](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
+[Category:Code_documentation](https://github.com/Warzone2100/old-trac-import/wiki/Category:Code_documentation#)
+[Category:Development](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
