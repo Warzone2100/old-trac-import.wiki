@@ -1,5 +1,5 @@
 # Development
-
+[[TOC]]
 Even the retail version of Warzone 2100 offered a lot of possibilities to create new content and game modes. These are the parts of Warzone 2100 that you can edit to make it the best RTS around.
 ## Maps
 Maps can be edited using [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld). If you have old maps for the retail version you can [convert](https://github.com/Warzone2100/old-trac-import/wiki/Converting_Old_Maps#) them.
