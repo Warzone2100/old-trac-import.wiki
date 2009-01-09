@@ -16,13 +16,15 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 ![4_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](/4_thumb.jpg, with=160, height=120, link=wiki/Screenshots, alt="", title="")
 ```
 
-## Latest news
+## Latest happenings
+Legend: B # Blog; N News
 
- * (2009-01-01) [WarzoneForum:2536 Happy New Year and Welcome to our updated Website]
- * (2008-12-21) [WarzoneForum:2481 Warzone 2100 version 2.1 final released]
- * (2008-11-30) [WarzoneForum:2416 Warzone 2100 version 2.1 RC 2 released]
- * (2008-11-09) [WarzoneForum:2346 Warzone 2100 version 2.1 RC 1 released]
- * (2008-09-28) [WarzoneForum:2214 Warzone 2100 version 2.1 beta 5 released]
+ * (2009-01-08 - B) [WarzoneBlog:2009/1/8/the-new-terrain-renderer The new terrain renderer]
+ * (2009-01-01 - N) [WarzoneForum:2536 Happy New Year and Welcome to our updated Website]
+ * (2008-12-21 - N) [WarzoneForum:2481 Warzone 2100 version 2.1 final released]
+ * (2008-11-30 - N) [WarzoneForum:2416 Warzone 2100 version 2.1 RC 2 released]
+ * (2008-11-09 - N) [WarzoneForum:2346 Warzone 2100 version 2.1 RC 1 released]
+ * (2008-09-28 - N) [WarzoneForum:2214 Warzone 2100 version 2.1 beta 5 released]
 
 All news and announcements can be found in our [news and announcements forum](http://forums.wz2100.net/viewforum.php?f=1).# Attachments
 
