@@ -72,7 +72,7 @@ WikiPedia        http://en.wikipedia.org/wiki/
 #
 WarzoneWiki      http://developer.wz2100.net/wiki/               # Warzone 2100 Wiki
 WarzoneForum     http://forums.wz2100.net/viewtopic.php?t=       # Warzone 2100 Forum
-WarzoneBlog      http://blog.wz2100.net/                         # Warzone 2100 Blog
+WarzoneBlog      http://blog.wz2100.net/$1/$2/$3/$4              # Warzone 2100 Blog
 FreeBSDBug       http://www.freebsd.org/cgi/query-pr.cgi?pr=     # FreeBSD bug
 [TracWiki](https://github.com/Warzone2100/old-trac-import/wiki/TracWiki)         http://trac.edgewall.org/wiki/                  # Trac wiki
 TracTicket       http://trac.edgewall.org/ticket/                # Trac ticket
