@@ -1,7 +1,7 @@
 The following pieces of artwork are currently wanted for inclusion into the game:
 
 3D Models
- * ECM turret - being worked on by cathuria
+ * ECM turret
  * Trees and bushes
  * Ruins and destroyed buildings of all kinds
  * Scavenger constructions (makeshift buildings)
