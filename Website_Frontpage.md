@@ -19,7 +19,7 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 ## Latest happenings
 Legend: **B**log, **N**ews
 
- * (2009-01-08 - B) [The new terrain renderer](http://blog.wz2100.net/2009/1/8/the-new-terrain-renderer)
+ * (2009-01-08 - B) [WarzoneBlog:2009:1:8:the-new-terrain-renderer The new terrain renderer]
  * (2009-01-01 - N) [WarzoneForum:2536 Happy New Year and Welcome to our updated Website]
  * (2008-12-21 - N) [WarzoneForum:2481 Warzone 2100 version 2.1 final released]
  * (2008-11-30 - N) [WarzoneForum:2416 Warzone 2100 version 2.1 RC 2 released]
