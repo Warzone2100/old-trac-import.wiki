@@ -19,6 +19,7 @@ Some Structures are already converted and available as a mod.
 ## Structures
 ### Headquarter
 ![ingame1.jpeg](/NewBaseStructures/ingame1.jpeg)
+![wz2100_shot_035_slice.jpg](/NewBaseStructures/wz2100_shot_035_slice.jpg)
 
 [The Headquarter](https://github.com/Warzone2100/old-trac-import/wiki/NewGraphicsHeadquarter#) is, when fully upgraded, a fortress, holding 5 (non-artillery) weapons.
 At the moment there's only a rendering of a fully upgraded headquarter.
