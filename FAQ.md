@@ -1,16 +1,21 @@
 # Frequently Asked Questions
 
+First, make sure you are running the latest version of Warzone 2100. You can download it from the [Download](https://github.com/Warzone2100/old-trac-import/wiki/Download#) page.
+
 [[TOC]]
+
+## How do I enable Cheats?
+
+If you are stuck, and need an extra edge in the singleplayer campaign, take a look at [Cheats](https://github.com/Warzone2100/old-trac-import/wiki/Cheats#).
 
 ## My Warzone is running very slowly, why? How can I fix it?
 
 Several things could be wrong:
 
- 1. You are running with shadows turned on, and your computer can't handle it.
-  * Press alt+s in-game or start warzone with the '--noshadows' flag to turn off shadows.
- 1. OpenGL is running in software fall-back mode (if the main-menu is slow too). I have an AMD or ATI video card and am using Warzone 2100 2.0.8 or 2.0.9
-  * Upgrade to 2.0.10 (or newer)
+ 1. OpenGL is running in software fall-back mode (if the main-menu is slow too).
   * Get the latest and greatest driver for your video card. On Linux, you might have to install the non-free driver for your card.
+ 2. You are running with shadows turned on, and your computer can't handle it.
+  * Press alt+s in-game or start warzone with the '--noshadows' flag to turn off shadows.
 
 ## How do I change the screen resolution?
 
@@ -41,28 +46,10 @@ Change your shortcut to Warzone to something like this:
 
 Remember to change the path to match you current installation.
 
-### In Macintosh (2.0.7)
-
- 1. Navigate to the “config” file located in: Users/(User Home Directory)/Library/Application Support/Warzone 2100 —> config. Replace (User Home Directory) with the name of your home directory.
- 1. Make a backup of this file. Right (or Control) Click & go to “Duplicate”.
- 1. Now right click on the original file & go to “open with” –> Text Edit.
- 1. Find the lines that say “width= ”, “height= ”.
- 1. Change the values for the width & height to match your screen resolution (Width x Height). To find your resolution go to the “System Preferences –> Displays” setting.
- 1. Now save the “config” file & start Warzone!
-
-You can pretty much change the resolution to any value you like, but anything above 800×600 is recommended. Make sure that your graphics card and monitor support the resolution.
-
-(for more flags, look at [Command Line Options ](https://github.com/Warzone2100/old-trac-import/wiki/Command_Line_Options#))
-
 ## Can I play the cut-scenes/Full Motion Videos from the CDs?
 No, as of right now, the cut-scenes may not be played from the CDs.
 
-But since 2008-06-11 17:53 CET, [WarzoneForum:1818 all Warzone 2100 data is free]. We will start including and distributing these videos in an upcoming release.
-
-## I've ripped the music from the CDs. Do you want to include it?
-Since 2008-06-11 17:53 CET [WarzoneForum:1818 all Warzone 2100 data is free]. We already have those files and there is no need for you to rip them.
-
-They will be included in an upcoming release.
+But since 2008-06-11 17:53 CET, [WarzoneForum:1818 all Warzone 2100 data is free]. Video playback support will very probably be included in the upcoming 2.2 release.
 
 ## Internet/LAN multiplayer doesn't work!
 
@@ -76,7 +63,7 @@ Some useful links:
 Also try searching Google for terms like 'port forwarding' or 'open ports firewall'. You could also include the type of your router to get more specific results. For a more detailed description and more troubleshooting please see the [Multiplayer ](https://github.com/Warzone2100/old-trac-import/wiki/Multiplayer#) page.
 
 ## I'm a developer/graphics artist. May I contribute to the project?
-Yes, we highly appreciate contributions. Before doing duplicate work you should talk with the community and/or the developers. Best ways to do so are the [mailing list](https://gna.org/mail/?group=warzone), the [forums](http://forums.wz2100.net/) and the [irc://irc.freenode.net/warzone2100 IRC channel #warzone2100 on Freenode].
+Yes, we highly appreciate contributions. Before doing duplicate work you should talk with the community and/or the developers. Best ways to do so are the [mailing list](https://gna.org/mail/?group=warzone), the [forums](http://forums.wz2100.net/) and the [irc://irc.freenode.net/warzone2100 IRC channel #warzone2100 on Freenode]. Check out [Development](https://github.com/Warzone2100/old-trac-import/wiki/Development#) for more information.
 
 ## I want to work on the source code; how can I submit my changes?
 
