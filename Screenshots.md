@@ -14,7 +14,7 @@
 
 ```
 #!div style="text-align: center;"
-![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
+![hideandseek.jpg, with=160, height=120, link="", alt="", title=""](/Screenshots/hideandseek.jpg, with=160, height=120, link="", alt="", title="")
 ![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
 ![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
 ![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
