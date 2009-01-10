@@ -12,20 +12,55 @@
 
   -->
 
+## Original Style
+
 ```
 #!div style="text-align: center;"
 ![hideandseek.jpg, with=160, height=120](/Screenshots/hideandseek.jpg, with=160, height=120)
-![elite-force.jpg, with=160, height=120, link="elite-force-thumb.jpg", alt="", title="A High-Ranked Commander Group kills enemy tank"](/Screenshots/elite-force.jpg, with=160, height=120, link="elite-force-thumb.jpg", alt="", title="A High-Ranked Commander Group kills enemy tank")
-![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
-![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
-![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
+![elite-force-thumb.png, with=160, height=120, link=attachment:elite-force.jpg, title="A high-ranked Commander group kills enemy tank"](/elite-force-thumb.png, with=160, height=120, link=attachment/elite-force.jpg, title="A high-ranked Commander group kills enemy tank")
+![artillery-and-sensors-thumb.jpeg, with=160, height=120, link=attachment:artillery-and-sensors.jpeg, title="Artillery will use sensors for better targeting"](/artillery-and-sensors-thumb.jpeg, with=160, height=120, link=attachment/artillery-and-sensors.jpeg, title="Artillery will use sensors for better targeting")
+![battles-thumb.jpeg, with=160, height=120, link=attachment:battles.jpeg, title="A battle between Mini-Rocket tanks"](/battles-thumb.jpeg, with=160, height=120, link=attachment/battles.jpeg, title="A battle between Mini-Rocket tanks")
+![artillery-from-sea-thumb.jpeg, with=160, height=120, link=attachment:artillery-from-sea.jpeg, title="Mortars attacking from sea-side"](/artillery-from-sea-thumb.jpeg, with=160, height=120, link=attachment/artillery-from-sea.jpeg, title="Mortars attacking from sea-side")
 
-![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
-![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
-![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
-![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
-![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
-```# Attachments
+![tankbuster-assault-thumb.jpg, with=160, height=120, link=attachment:tankbuster-assault.jpg, title="Tank-Buster VTOLs doing an attack"](/tankbuster-assault-thumb.jpg, with=160, height=120, link=attachment/tankbuster-assault.jpg, title="Tank-Buster VTOLs doing an attack")
+![heavy-battle-thumb.jpg, with=160, height=120, link=attachment:heavy-battle.jpg, title="Forces attacking a base"](/heavy-battle-thumb.jpg, with=160, height=120, link=attachment/heavy-battle.jpg, title="Forces attacking a base")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+```
+
+## Grim's Textures
+```
+#!div style="text-align: center;"
+![flamer-attack-thumb.jpg, with=160, height=120, link=attachment:flamer-attack.jpg, title="Flamer's attacking an enemy"](/flamer-attack-thumb.jpg, with=160, height=120, link=attachment/flamer-attack.jpg, title="Flamer's attacking an enemy")
+![design-screen-thumb.jpeg, with=160, height=120, link=attachment:design-screen.jpeg, title="The Unit Designer"](/design-screen-thumb.jpeg, with=160, height=120, link=attachment/design-screen.jpeg, title="The Unit Designer")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+```
+
+## In Development
+```
+#!div style="text-align: center;"
+![rockies-thumb.jpg, with=160, height=120, link=attachment:rockies.jpg, title="Mountain scene"](/rockies-thumb.jpg, with=160, height=120, link=attachment/rockies.jpg, title="Mountain scene")
+![new-hq-and-powergen-thumb.jpeg, with=160, height=120, link=attachment:new-hq-and-powergen.jpeg, title="New Models and Terrain"](/new-hq-and-powergen-thumb.jpeg, with=160, height=120, link=attachment/new-hq-and-powergen.jpeg, title="New Models and Terrain")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+```
+# Attachments
 
 - [artillery-and-sensors-thumb.jpeg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Screenshots/artillery-and-sensors-thumb.jpeg)
 - [artillery-and-sensors.jpeg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Screenshots/artillery-and-sensors.jpeg)
