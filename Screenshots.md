@@ -24,7 +24,7 @@
 
 ![tankbuster-assault-thumb.jpg, with=160, height=120, link=attachment:tankbuster-assault.jpg, title="Tank-Buster VTOLs doing an attack"](/tankbuster-assault-thumb.jpg, with=160, height=120, link=attachment/tankbuster-assault.jpg, title="Tank-Buster VTOLs doing an attack")
 ![heavy-battle-thumb.jpg, with=160, height=120, link=attachment:heavy-battle.jpg, title="Forces attacking a base"](/heavy-battle-thumb.jpg, with=160, height=120, link=attachment/heavy-battle.jpg, title="Forces attacking a base")
-![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+![death-from-above-thumb.jpg, with=160, height=120, link=attachment:death-from-above.jpg, title="Death from Above"](/death-from-above-thumb.jpg, with=160, height=120, link=attachment/death-from-above.jpg, title="Death from Above")
 ![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
 ![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
 ```
@@ -50,8 +50,8 @@
 #!div style="text-align: center;"
 ![rockies-thumb.jpg, with=160, height=120, link=attachment:rockies.jpg, title="Mountain scene"](/rockies-thumb.jpg, with=160, height=120, link=attachment/rockies.jpg, title="Mountain scene")
 ![new-hq-and-powergen-thumb.jpeg, with=160, height=120, link=attachment:new-hq-and-powergen.jpeg, title="New Models and Terrain"](/new-hq-and-powergen-thumb.jpeg, with=160, height=120, link=attachment/new-hq-and-powergen.jpeg, title="New Models and Terrain")
-![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
-![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
+![new-terrain-thumb.jpg, with=160, height=120, link=attachment:new-terrain.jpg, title="Scavenger Base"](/new-terrain-thumb.jpg, with=160, height=120, link=attachment/new-terrain.jpg, title="Scavenger Base")
+![highlands-thumb.jpg, with=160, height=120, link=attachment:highlands.jpg, title="The Urban Tileset"](/highlands-thumb.jpg, with=160, height=120, link=attachment/highlands.jpg, title="The Urban Tileset")
 ![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
 
 ![, with=160, height=120, link=attachment:, title=""](/, with=160, height=120, link=attachment/, title="")
