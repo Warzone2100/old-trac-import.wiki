@@ -15,7 +15,7 @@
 ```
 #!div style="text-align: center;"
 ![hideandseek.jpg, with=160, height=120](/Screenshots/hideandseek.jpg, with=160, height=120)
-![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
+![elite-force.jpg, with=160, height=120, link="elite-force-thumb.jpg", alt="", title="A High-Ranked Commander Group kills enemy tank"](/Screenshots/elite-force.jpg, with=160, height=120, link="elite-force-thumb.jpg", alt="", title="A High-Ranked Commander Group kills enemy tank")
 ![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
 ![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
 ![, with=160, height=120, link="", alt="", title=""](/Screenshots/, with=160, height=120, link="", alt="", title="")
