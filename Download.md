@@ -21,6 +21,10 @@ If you want to take a look to our past or if you need an older release, you can 
  1. If you're on 10.4 you need X11 installed, which can be found on the install DVD 
 
 
+## Older releases
+
+Older release can be found on the [releases page](https://github.com/Warzone2100/old-trac-import/wiki/Releases#).
+
 ## For developers
 
  * [SVN Repository](https://gna.org/svn/?group=warzone)
