@@ -4,9 +4,9 @@ Bugs are different kinds of errors and glitches that sometimes can even lead to 
 
 ## How to report bugs
 
- 1. Use the [search](https://gna.org/bugs/?func=search&group=warzone) to find out, if your bug has not been reported yet.
+ 1. Use the [search](http://developer.wz2100.net/search) to find out, if your bug has not been reported yet.
  1. If you did find it there and you have more information than was provided by the original reporter, add your information.
- 1. If you did not find it, [submit a new bug report](https://gna.org/bugs/?func=additem&group=warzone).
+ 1. If you did not find it, [submit a new bug report](http://developer.wz2100.net/newticket).
  1. Write something meaningful into the summary. Not just "I found a bug", but instead write "Crash when building units" (for example).
  1. Give a very detailed description of the bug and how to reproduce it. **This is the most important information! **
  1. If you are using the trunk version from Subversion, be sure to add the used revision, too.
@@ -19,6 +19,8 @@ Bugs are different kinds of errors and glitches that sometimes can even lead to 
 You should know [how to report bugs effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html) and you might want to read a further article on [how to ask questions the smart way](http://www.catb.org/~esr/faqs/smart-questions.html) or [getting answers](http://mikeash.com/getting_answers.html).
 
 ## SSL validation errors on Gna
+
+(This section is outdated)
 
 In case you get "invalid certificate" errors from your browser while attempting to access [gna.org](https://gna.org/), you might want to take a look at our page about [SSL validation errors on Gna](https://github.com/Warzone2100/old-trac-import/wiki/SSL_validation_errors_on_Gna#).
 
