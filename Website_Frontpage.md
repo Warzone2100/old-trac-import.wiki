@@ -20,6 +20,8 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 ![4_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](/4_thumb.jpg, with=160, height=120, link=wiki/Screenshots, alt="", title="")
 ```
 
+----
+
 ## Latest happenings
 Legend: **B**log, **N**ews
 
