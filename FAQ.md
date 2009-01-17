@@ -1,6 +1,6 @@
-[[TOC]]
-
 # Frequently Asked Questions
+
+[[TOC]]
 
 First, make sure you are running the latest version of Warzone 2100. You can download it from the [Download](https://github.com/Warzone2100/old-trac-import/wiki/Download#) page.
 
