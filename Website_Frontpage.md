@@ -10,6 +10,8 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 [[span(**[wiki:About About the project]**, id=about-project, class=icon)]] - 
 [[span(**[wiki:Download Download latest release] (2.1.1)**, id=download-release, class=icon)]]
 
+----
+
 ![1_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](/1_thumb.jpg, with=160, height=120, link=wiki/Screenshots, alt="", title="")
 ![2_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](/2_thumb.jpg, with=160, height=120, link=wiki/Screenshots, alt="", title="")
 ![3_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](/3_thumb.jpg, with=160, height=120, link=wiki/Screenshots, alt="", title="")
