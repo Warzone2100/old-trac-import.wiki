@@ -95,6 +95,4 @@ You should realize that Warzone is a huge codebase, and porting to some other la
 
 ## My question is not listed here
 
-Don't fear to ask, after you read [how to get answers](http://mikeash.com/getting_answers.html). (The examples given in that guide are aimed at programmers, but the sense also applies to other questions.)
-
-Best places to ask are listed on the [contact page](http://wz2100.net/contact).
+Don't fear to ask, after you read [how to get answers](http://mikeash.com/getting_answers.html). (The examples given in that guide are aimed at programmers, but the sense also applies to other questions.) Best places to ask are listed on the [contact page](http://wz2100.net/contact).
