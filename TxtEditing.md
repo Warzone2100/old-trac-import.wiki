@@ -278,7 +278,7 @@ Fields( From Left To Right in comma separated file ):-
 ```
 StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dummyValue
 ```
-; StructureName : The internal name of structureto assign weapon(s) to.The structure must exist in structures.txt.
+; StructureName : The internal name of structureto assign weapon(s) to. The structure must exist in structures.txt.
 
 ; Weapon1Name : The internal name of the 1st weapon.
 
@@ -296,38 +296,67 @@ StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dumm
 ## research.txt
 
 ; Name : The name of the researcht topic (looked up in string list)
+
 ; Tech level : Tech level of research topic
+
 ; Tech Code : Zero if major tech, one if minor tech.
+
 ; Subgroup icon ID : ??
+
 ; Icon ID : Which icon to display for tech.
+
 ; IMD name : First IMD to display for tech
+
 ; IMD2 name : Second IMD to display for tech ?
+
 ; msgName : Message for tech; must be zero for minor techs
+
 ; struct name : ?
+
 ; comp name : ?
+
 ; Research points : Points cost to research it
+
 ; keyTopic : Is it a key topic? Visual effect only.
+
 ; PR required : Number of prerequisites required
+
 ; Functions : Number of functions associated with it
+
 ; Structures : Number of structures ??
+
 ; Redundant structures : Number of structures that are made redundant as a result
+
 ; Structure results : Number of structures that are made available to build as a result
+
 ; Redundant components : Numbber of components that are made redundant as a result
+
 ; Components results : Number of components that are made available for design as a result
 
 ## propulsion.txt
 
 ; Propulsion name
+
 ; Ignored
+
 ; Build power
+
 ; Build points : Affects time to build. Build time = build points / factory build points per second
+
 ; Weight
+
 ; Ignored
+
 ; Ignored
+
 ; Body points : How much it adds to droid endurance
+
 ; IMD name
+
 ; Propulsion type : One of Half-Tracked, Hover, Wheeled, Tracked, Legged, Lift, or Jump
+
 ; Max speed
+
 ; Can it be designed?
 
 ## bodypropulsionimd.txt
@@ -335,7 +364,11 @@ StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dumm
 This file matches bodies to propulsion graphics. This is necessary because some bodies need larger propulsion graphics than others.
 
 ; Body name : From body.txt
+
 ; Propulsion name : From propulsion.txt
+
 ; Left IMD
+
 ; Right IMD : Optional, if not present, left is used instead.
+
 ; Ignored
