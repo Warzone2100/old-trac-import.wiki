@@ -10,20 +10,8 @@ The source code can be built in two ways:
 
 ### Installation of necessary packages
 
- apt-get install subversion
-
- apt-get install build-essential
- apt-get install automake
- apt-get install flex bison
-
- apt-get install libsdl1.2-dev
- apt-get install libopenal-dev
- apt-get install libpng12-dev
- apt-get install libvorbis-dev
- apt-get install libpopt-dev
- apt-get install libphysfs-dev
- apt-get install libsdl-net1.2-dev
- apt-get install libwxgtk2.8-dev
+ apt-get install subversion build-essential  automake flex bison libsdl1.2-dev libopenal-dev libpng12-dev libvorbis-dev libpopt-dev libphysfs-dev 
+ libsdl-net1.2-dev libwxgtk2.8-dev libtheora-dev
 
 ### Building of QuesoGLC
 
