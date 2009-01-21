@@ -13,48 +13,27 @@ The source code can be built in several ways. You can use the standard GNU Compi
 ## Directory structure
 The source is structure as follows:
 
-{| border="1"
-|+ Directory source structure
-! Directory !! Description
-|-
-| / || The root directory, containing build scripts mostly
-|-
-| /src || The main source code directory
-|-
-| /lib || Additional code factored into multiple separate parts
-|-
-| /lib/framework || Basic code and types used everywhere else
-|-
-| /lib/gamelib || todo: add gamelib information here
-|-
-| /lib/ivis02 || This used to be the old software renderer, which has been removed
-|-
-| /lib/ivis_common || Common code between all renderers
-|-
-| /lib/ivis_opengl || The OpenGL graphics renderer
-|-
-| /lib/netplay || Network code
-|-
-| /lib/script || Much of the scripting logic resides here
-|-
-| /lib/sequence || Code to show game videos (currently doesn't do much)
-|-
-| /lib/sound || Sound code
-|-
-| /lib/widget || Widget (basic UI) code
-|-
-| /m4 || m4 files beloning to the GNU build toolchain
-|-
-| /data || All the data files we can legally distribute
-|-
-| /win32 || MSVC project files and icons
-|-
-| /autopackage || Support files for building AutoPackages
-|-
-| /makerules || Support files for the Makefile.raw build
-|-
-| /debian || Support files for building Debian packages
-|}
+| **Directory** | **Description**|
+| --- | --- |
+| /| The root directory, containing build scripts mostly|
+| /src | The main source code directory|
+| /lib | Additional code factored into multiple separate parts|
+| /lib/framework | Basic code and types used everywhere else|
+| /lib/gamelib | todo: add gamelib information here|
+| /lib/ivis02 | This used to be the old software renderer, which has been removed|
+| /lib/ivis_common | Common code between all renderers|
+| /lib/ivis_opengl | The OpenGL graphics renderer|
+| /lib/netplay | Network code|
+| /lib/script | Much of the scripting logic resides here|
+| /lib/sequence | Code to show game videos (currently doesn't do much)|
+| /lib/sound | Sound code|
+| /lib/widget | Widget (basic UI) code|
+| /m4 | m4 files beloning to the GNU build toolchain|
+| /data | All the data files we can legally distribute|
+| /win32 | MSVC project files and icons|
+| /autopackage | Support files for building AutoPackages|
+| /makerules | Support files for the Makefile.raw build|
+| /debian | Support files for building Debian packages|
 
 If you want to get a feel of how Warzone works, you may want to start looking at [src/main.c](https://github.com/Warzone2100/warzone2100/tree/master/src/main.c). Command line parsing is done in [src/clparse.c](https://github.com/Warzone2100/warzone2100/tree/master/src/clparse.c), and key mappings are in [src/keymap.c](https://github.com/Warzone2100/warzone2100/tree/master/src/keymap.c). Enjoy!
 
@@ -74,12 +53,12 @@ See the [TODO](https://github.com/Warzone2100/warzone2100/tree/master/TODO) file
 
 ## Naming Conventions
 
- *Project: Warzone Resurrection Project
- *Title case
- *Product: Warzone 2100
- *With a capital 'W'
- *Binary executable: warzone2100
- *All lowercase and no whitespaces
+ * Project: Warzone Resurrection Project
+ * Title case
+ * Product: Warzone 2100
+ * With a capital 'W'
+ * Binary executable: warzone2100
+ * All lowercase and no whitespaces
 
 ## Trunks and Branches
 Code which is or is going to be released, resides in /branches/.
@@ -92,8 +71,8 @@ Main development will take place in the trunk (/trunk/). Main development here m
 
 As for branches, we should really distinguish between two distinct kinds of branches:
 
- *release branches;
- *development branches
+ * release branches;
+ * development branches
 
 Release branches are branches meant to stabilize the codebase, so these should only receive bug fixes, and at rare occasions small feature expansions. (E.g. the 2.0.x branch is a release branch in this respect, /branches/2.0/)
 
@@ -109,8 +88,8 @@ You may want to look into the [SVN-book](http://svnbook.red-bean.com/nightly/en/
 
 Some info about branching: (the why)
 
- *the [WikiPedia:Branching_(software) Wikipedia article about branching]
- *a paper on branching and its reasons: [Streamed Lines: Branching Patterns for Parallel Software](http://www.cmcrossroads.com/bradapp/acme/branching/)
+ * the [WikiPedia:Branching_(software) Wikipedia article about branching]
+ * a paper on branching and its reasons: [Streamed Lines: Branching Patterns for Parallel Software](http://www.cmcrossroads.com/bradapp/acme/branching/)
 
 The /trunk/ is already extremely different from /branches/2.0/(and thus 2.0.6) when it comes to the code. That's also what makes backports more difficult. Not all of those changes are visible to the user.
 
