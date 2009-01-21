@@ -10,8 +10,8 @@ The source code can be built in two ways:
 
 ### Installation of necessary packages
 
- apt-get install subversion build-essential  automake flex bison libsdl1.2-dev libopenal-dev libpng12-dev libvorbis-dev libpopt-dev libphysfs-dev 
- libsdl-net1.2-dev libwxgtk2.8-dev libtheora-dev
+ apt-get install subversion build-essential  automake flex bison libsdl1.2-dev libopenal-dev libpng12-dev 
+ libvorbis-dev libpopt-dev libphysfs-dev  libsdl-net1.2-dev libwxgtk2.8-dev libtheora-dev libglc-dev 
 
 ### Building of QuesoGLC
 
@@ -25,10 +25,7 @@ The source code can be built in two ways:
 
  svn co svn://svn.gna.org/svn/warzone/trunk/ .
 
- ./autogen.sh
- ./configure
- make
- sudo make install
+ ./autogen.sh && ./configure && make && sudo make install
 
 ## Problems and Solutions
 
