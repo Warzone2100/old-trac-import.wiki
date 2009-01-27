@@ -52,6 +52,7 @@ Make sure your patch does not add any new compiler warnings.
 For gnu indent, you can use the following switches:
 
 ```
+#!sh
 indent --dont-break-procedure-type --no-space-after-function-call-names --use-tabs --tab-size4 -i4 --brace-indent0 --line-length120 <files>
 ```
 
@@ -76,8 +77,6 @@ max-instatement-indent=8
 and call astyle like:
 
 ```
+#!sh
 astyle --options=astyle <files>
 ```
-
-
-[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
