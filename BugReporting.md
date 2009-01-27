@@ -23,6 +23,3 @@ You should know [how to report bugs effectively](http://www.chiark.greenend.org.
 (This section is outdated)
 
 In case you get "invalid certificate" errors from your browser while attempting to access [gna.org](https://gna.org/), you might want to take a look at our page about [SSL validation errors on Gna](https://github.com/Warzone2100/old-trac-import/wiki/SSL_validation_errors_on_Gna#).
-
-
-[Category:Development](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
