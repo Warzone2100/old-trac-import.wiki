@@ -10,6 +10,3 @@ These are fun quotes from comments found in the original source release:
  * [src/structure.c](https://github.com/Warzone2100/warzone2100/tree/master/src/structure.c#L2882): *radar should rotate every three seconds ... 'cause we timed it at Heathrow !*
  * [src/scriptextern.h](https://github.com/Warzone2100/warzone2100/tree/master/game/src/ScriptExtern.h#L35): *// IHATESCRIPTSANDEVERYTHINGTHEYSTANDFOR(ESPECIALLYONSUNDAYS)*
  * [src/move.c](https://github.com/Warzone2100/warzone2100/tree/master/game/src/Move.c#L3819): *_ lovely hack to keep transporters just on the map _ two weeks to go and the hacks just get better !!!*
-
-[Category:Coding](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
-[Category:Code documentation](https://github.com/Warzone2100/old-trac-import/wiki/Category:Code_documentation#)
