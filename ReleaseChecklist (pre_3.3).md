@@ -29,7 +29,10 @@ Then secondly in the version table modify the "FileVersion" and "ProductVersion"
 
 ### [debian/changelog](https://github.com/Warzone2100/warzone2100/blob/master/debian/changelog)
 You will need to add a new entry to the changelog (at the top of the file). This probably is the easiest to do by using the "dch" command line tool; use it like this:
- dch -v <version>-<revision>
+```
+#!sh
+dch -v <version>-<revision>
+```
 Make sure *not* to use underscores ('_') for suffixes like '_p1' or '_rc1', use a tilde ('~') instead.
 
 In almost all cases you would want the <revision> to be 0 (zero) as this represents the package revision. Which in Debian starts at zero for packages released by upstream itself.
@@ -82,6 +85,7 @@ For the updater you need to create the necessary patchfiles with GenPat.
 
 This works as follows:
 ```
+#!sh
 GenPat /some/where/old_version /some/where/else/new_version file.vpatch
 ```
 
@@ -99,5 +103,3 @@ By waiting a bit you increase the chances that someone (you, another dev, a quic
  * dev mailinglist
  * IRC channel
  * http://linuxgames.com, http://linux-gamers.net, [freshmeat](http://freshmeat.net/projects/warzone2100/), [ModDB](http://www.moddb.com/games/275/warzone-2100), [softonic](http://warzone-2100.en.softonic.com/), [gamershell](http://www.gamershell.com/news/), [GameDev.net forums](http://www.gamedev.net/community/forums/forum.asp?forum_id=6)
-
-[Category:Development](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
