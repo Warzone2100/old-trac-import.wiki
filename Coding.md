@@ -56,9 +56,9 @@ See the [TODO](https://github.com/Warzone2100/warzone2100/tree/master/TODO) file
  * Project: Warzone Resurrection Project
  * Title case
  * Product: Warzone 2100
- * With a capital 'W'
+   * With a capital 'W'
  * Binary executable: warzone2100
- * All lowercase and no whitespaces
+   * All lowercase and no whitespaces
 
 ## Trunks and Branches
 Code which is or is going to be released, resides in /branches/.
@@ -71,7 +71,7 @@ Main development will take place in the trunk (/trunk/). Main development here m
 
 As for branches, we should really distinguish between two distinct kinds of branches:
 
- * release branches;
+ * release branches
  * development branches
 
 Release branches are branches meant to stabilize the codebase, so these should only receive bug fixes, and at rare occasions small feature expansions. (E.g. the 2.0.x branch is a release branch in this respect, /branches/2.0/)
@@ -96,7 +96,3 @@ The /trunk/ is already extremely different from /branches/2.0/(and thus 2.0.6) w
 What will go into 2.0(.x)? Bugfixes. Tiny features which are strongly requested and possible without breaking anything. The Changelog contains the current changes.
 
 What should wait until 2.1? What currently is in /trunk/ will not appear before 2.1. What will go into the /trunk/? Anything that involves bigger changes (measured in lines of code) or might break something (including backwards compatibility). This includes any new features.
-
-[Category:Coding](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
-[Category:Code_documentation](https://github.com/Warzone2100/old-trac-import/wiki/Category:Code_documentation#)
-[Category:Development](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
