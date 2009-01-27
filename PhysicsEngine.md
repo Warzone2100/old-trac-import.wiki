@@ -10,6 +10,3 @@ This is no 'real' gravity in Warzone, nothing is affected by/takes gravity into 
 ## 'Weight'
 
 All components in Warzone have 'weight', the weight is a factor to determine how fast a unit can run on certain terrain types or how fast a turret can turn.
-
-[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
-[Category:Code documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Code_documentation#)
