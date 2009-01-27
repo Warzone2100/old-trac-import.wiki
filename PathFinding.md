@@ -53,3 +53,34 @@ Procedure:
  * If we did not find a cached path, eventually the two dijkstra searches will meet at some tile. Where it does, generate paths to from both endpoints and splice them to form an optimal, new path.
 
 This design assumes that if an existing, valid and optimal path for a given propulsion has a closer Manhattan distance than our endpoints, it is also more optimal. This should be the case unless I have overlooked something.
+
+
+# Pathfinding in the different versions of Warzone 2100
+## 2.1 path-finding and older
+
+The current Warzone path-finding code is an A* that is split among game frames, so that one large path-finding job does not slow down the game. It tries to reuse existing paths if it finds one (not sure about the exact heuristic it uses). The map is split into a number of zones, each with a number of gateways to other zones. Paths are calculated between these zones, and when a droid calculates a non-trivial path, it calculates a path to its nearest gateway, then uses existing gateway paths to get to the destination zone, then calculates a path from the entry gateway to the destination point. Warzone does not take movement cost into account when deciding on the fastest path - movement cost depends on propulsion and angle of terrain.
+
+A new path-finding code should:
+ * Be fast (at least as fast as the current code)
+ * Be maintainable (much more easy to bugfix and read than the current code)
+ * Not use zones and gateways (too hard for mod/map makers, bad zone/gateway placement really hurt path-finding)
+
+Idea space:
+ * We can make much more efficient use of existing paths. We can search for the closest cached path in manhattan distance, and if close enough, do two dijkstra searches, one from start and one from destination, and continue until either 1) we find two ends of the path, or 2) the search spaces meet, in which case the closest existing path was not the best path between start and destination after all. This guarantees that we find the shortest path, as long as no path is shorter than manhattan distance (but this is not strictly speaking true for Warzone, since we can move diagonally).
+ * We can assume that an existing path remains valid as shortest path for at least 2-3 seconds after they have been created, and can be reused with simple validity checking in that time frame.
+ * In order to avoid collisions with own (allied) units, path steps immediately in front of the unit should be reserved. Reserved tiles have a countdown, which adds to movement cost calculation of units trying to path-find their way through, and in any case they will not enter such tiles and will dijkstra their way out of them if standing on them. Should take into account the future path of the reservee, so that a units in its way are not pushed along the fast lane.
+ * For easy lookup in a path, each path could store a map of itself in a bitfield the size of the map.
+ * Automatically generate the zones/gateways
+ * Store for each block of 4x4 tiles the direction to go for every block on the map (will take 8MiB of memory on a 256x256 map). This will not take into account structures that were built.
+ * Make units automatically go in formation when close to an unit traveling (partially) the same path. Calculate only one path for the entire formation, and change formation width to pass trough narrow passages.
+ * In general: use the path of nearby units with approximately the same destination (or origin)
+
+## 2.2 path-finding, and more recent
+
+New in 2.2 is that the path-finding code is multi-threaded, and is no longer arbitrarily broken up into game frames. We also exploit a second (but not third etc yet) CPU, if available. We also no longer make use of gateways and zones. The path management code has become much leaner and cleaner.
+
+The following things are low-hanging fruit to be fixed in regards to improving path-finding:
+ * We should fix the bug thatmakes droids go in circles when pushed off their path (GnaBug:12363)
+ * We should improve the AI scripting so that it does not attempt to send droids where they cannot possibly go (eg over water).
+ * Find some solution to the problem of droid collisions, because when they get into these mass-collisions they spend a lot of cpu trying to get out.
+ * Fix the path recycling algorithm which may have been broken to some extend or another since forever.
