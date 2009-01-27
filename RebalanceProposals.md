@@ -1,6 +1,3 @@
-[proposal|which leads to an improved game balance]
-
-
 ## Experience System
 
 In WZ, experience points are earned with every kill. Some changes of the experience system could be usefull.
