@@ -54,7 +54,7 @@ See the [TODO](https://github.com/Warzone2100/warzone2100/tree/master/TODO) file
 ## Naming Conventions
 
  * Project: Warzone Resurrection Project
- * Title case
+   * Title case
  * Product: Warzone 2100
    * With a capital 'W'
  * Binary executable: warzone2100
