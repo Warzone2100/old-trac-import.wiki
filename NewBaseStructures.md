@@ -33,7 +33,11 @@ At the moment there's only a rendering of a fully upgraded headquarter.
 ### Research Center
 ![research_ingame1.jpeg](/NewBaseStructures/research_ingame1.jpeg)
 
-[The Research Center](https://github.com/Warzone2100/old-trac-import/wiki/NewGraphicsResearch#) will have three upgrades. The base structure is w/o the 4 arms and the sphere. then a sphere (synaptic-link), and finally the 4 arms (dedicated synaptic-link)# Attachments
+[The Research Center](https://github.com/Warzone2100/old-trac-import/wiki/NewGraphicsResearch#) will have three upgrades. The base structure is w/o the 4 arms and the sphere. then a sphere (synaptic-link), and finally the 4 arms (dedicated synaptic-link)
+
+
+## Recent Changes
+[[ChangeLog(/originals/newbasestructures, 2)]]# Attachments
 
 - [ingame1.jpeg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/NewBaseStructures/ingame1.jpeg)
 - [powergen_ingame1.jpeg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/NewBaseStructures/powergen_ingame1.jpeg)
