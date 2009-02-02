@@ -1,4 +1,6 @@
-[[PageOutline]]
+# Command Line Options
+
+[[TOC]]
 
 Warzone supports several command line options. Some of them are currently the only way to change the configuration.
 
