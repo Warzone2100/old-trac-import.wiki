@@ -1,3 +1,7 @@
+# Linux Compile Guide
+
+[[TOC]]
+
 ## Instructions
 
 The source code can be built in two ways:
