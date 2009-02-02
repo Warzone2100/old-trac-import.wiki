@@ -5,7 +5,7 @@ Even the retail version of Warzone 2100 offered a lot of possibilities to create
 Maps can be edited using [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld). If you have old maps for the retail version you can [convert](https://github.com/Warzone2100/old-trac-import/wiki/Converting_Old_Maps#) them.
 
 ## Artwork/Models
-To see some of the artwork we need, visit [Artwork_wanted](https://github.com/Warzone2100/old-trac-import/wiki/Artwork_wanted#). We are currently improving the base structures, see [NewBaseStructures](https://github.com/Warzone2100/old-trac-import/wiki/NewBaseStructures).
+Visit the [Artwork](https://github.com/Warzone2100/old-trac-import/wiki/Artwork#) page for more information.
 
 ## Translations
 Warzone can be [translated](https://github.com/Warzone2100/old-trac-import/wiki/Translation#) into every language. We don't speak all of those, so we need your help.
