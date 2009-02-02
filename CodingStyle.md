@@ -1,3 +1,5 @@
+# Coding Style
+
 We are trying to follow the coding style that is predominant in the old Warzone code. Please use this style in your patches.
 
 This means your code should look like this (note spaces, braces and line endings):
