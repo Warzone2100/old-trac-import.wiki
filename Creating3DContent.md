@@ -20,17 +20,6 @@ In my opinion unwrapping the UV-Mesh is the most time consuming and boring part 
  * You don't have to have only triangles, i mostly work with quadrangles. The exporter will automatically triangle it for us later. In my opinion, it's easier to work with quadrangles.
  * Try to keep the polygon count down on a reasonable level. To check the Polygon count go in edit mode, select all vertices with A, triangle the whole mesh with [STRG]-T and look at top-right. After you've seen the polygon count, undo with [STRG]-Z to get your quadrangles again.
 
-### Suggested Polycounts
- * Base structures up to 1000
- * Defenses up to 120
- * Bodies around 60
- * Propulsions around 60 (left and right)
- * Turrets and Weapons: around 20
-Note: This is my result of playing dice. Perhaps it's too high already..
-Imagine 50 tanks with a total polygon count of 50*(60+60+20+20) = 8000 seems much in my eyes.
-But getting rid of detail is always easier (and faster) than adding detail.
-This is a topic i'm not sure what the average warzone computer's able to do due to my lack of knowledge with OpenGL.
-
 ### Unwrap the UV-Mesh
 Blender has some excellent features for this. Select some vertices and press 'U'. I mostly use 'Project From View' so to not stretch it unnecesary
 
