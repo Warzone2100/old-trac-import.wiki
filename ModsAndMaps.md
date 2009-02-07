@@ -15,6 +15,6 @@ Mods also come in .wz-files, but which files are contained in the .wz-file is hi
  * Research Topics
  * Game Play
 
-To activate a mod you have to use [Command Line Options ](https://github.com/Warzone2100/old-trac-import/wiki/Command_Line_Options#).
+To activate a mod you have to use [Command Line Options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#).
 
 [Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
