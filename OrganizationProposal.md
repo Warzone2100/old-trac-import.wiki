@@ -405,7 +405,7 @@ _ Modinfo for: My Example Mod
 
 This is/should be a file, each map delivers inside the root of their *.wzmap package. This file contains basic information about the map:
 
-[{
+```
 #!js
 _ ----------------------------------------
 _ Mapinfo for: My Example Map
@@ -438,6 +438,7 @@ _ Mapinfo for: My Example Map
     // Some additional information.
     "maxplayers":      8 
 }
+```
 
 ### Colour support
 This is a proposal for adding basic colour support, so those colours are shown ingame in description texts or whatever. These specification may also be used in-game for different colours of a text-message (e. g. in AI scripts, to have a light red "HELP!!!!").
