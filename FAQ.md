@@ -19,7 +19,7 @@ Several things could be wrong:
 
 ## How do I change the screen resolution?
 
-### In 2.1.x (Windows and Linux)
+### In 2.1.x (Windows, Mac OS X, and Linux)
 
 Starting from 2.1.x, the resolution can be changed in game by using the options menu:
 
