@@ -49,7 +49,7 @@ Remember to change the path to match you current installation.
 ## Can I play the cut-scenes/Full Motion Videos from the CDs?
 No, as of right now, the cut-scenes may not be played from the CDs.
 
-But since 2008-06-11 17:53 CET, [WarzoneForum:1818 all Warzone 2100 data is free]. Video playback support will very probably be included in the upcoming 2.2 release.
+But since 2008-06-11 17:53 CET, [WarzoneForum:1818 all Warzone 2100 data is free]. Video playback support will be included in the upcoming 2.2 release.
 
 ## Internet/LAN multiplayer doesn't work!
 
@@ -63,6 +63,7 @@ Some useful links:
 Also try searching Google for terms like 'port forwarding' or 'open ports firewall'. You could also include the type of your router to get more specific results. For a more detailed description and more troubleshooting please see the [Multiplayer ](https://github.com/Warzone2100/old-trac-import/wiki/Multiplayer#) page.
 
 ## I'm a developer/graphics artist. May I contribute to the project?
+
 Yes, we highly appreciate contributions. Before doing duplicate work you should talk with the community and/or the developers. Best ways to do so are the [mailing list](https://gna.org/mail/?group=warzone), the [forums](http://forums.wz2100.net/) and the [irc://irc.freenode.net/warzone2100 IRC channel #warzone2100 on Freenode]. Check out [Development](https://github.com/Warzone2100/old-trac-import/wiki/Development#) for more information.
 
 ## I want to work on the source code; how can I submit my changes?
@@ -73,7 +74,9 @@ Separate separate changes. Means: Don't create a 2MB patch with all your work in
 
 After you have finished your work, you right click on the directory you checked out. Choose “Subversion” from the menu, then “Create patch”. This will open a dialog where you can check your changes again give the filename of the patch. Then send us the created file.
 
-How to send it? You can send it to warzone-dev at gna org. This is a moderated (for non members) mailing list. Your email will be accepted if it can be identified as not being spam. Your other option is to write to contact at wz2100 net or post it on the forums. (You can attach the patch file to your post.)
+How to send it? You should [create a ticket in Trac](http://developer.wz2100.net/newticket) and attach your patch.
+
+You can also send it to warzone-dev at gna org. This is a moderated (for non members) mailing list. Your email will be accepted if it can be identified as not being spam. Other options include writing to contact at wz2100 net or posting it on the forums. (You can attach the patch file to your post.)
 
 A patch will only contain the files that are explicitly added to the SVN repository. Means: Only changes to those files will be included, which (the files) are already on the server or you requested SVN explicitly to add them to the repository.
 
