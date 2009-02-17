@@ -76,7 +76,7 @@ After you have finished your work, you right click on the directory you checked 
 
 How to send it? You should [create a ticket in Trac](http://developer.wz2100.net/newticket) and attach your patch.
 
-You can also send it to warzone-dev at gna org. This is a moderated (for non members) mailing list. Your email will be accepted if it can be identified as not being spam. Other options include writing to contact at wz2100 net or posting it on the forums. (You can attach the patch file to your post.)
+You can also send it to warzone-dev at gna org. This is a moderated (for non members) mailing list. Your email will be accepted if it can be identified as not being spam.
 
 A patch will only contain the files that are explicitly added to the SVN repository. Means: Only changes to those files will be included, which (the files) are already on the server or you requested SVN explicitly to add them to the repository.
 
