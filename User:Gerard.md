@@ -5,17 +5,13 @@ System used for development:
 
 Personal TODO list:
  * Finish the script conversion to Lua (80%)
- * Finish the new terrain renderer (80%)
-  * Fog
-  * Compatibility
-  * Make all map height code use floats
+ * Finish the new terrain renderer (90%)
+  * Compatibility with weird (Intel etc.) graphics cards.
  * Remove all warnings for --enable-debug=relaxed
  * Make the mouse buttons configurable (W3 vs AOE controls)
- * Add music to the introduction movie
+ * Add music to the introduction movie / redo the narrative
  * Make Warzone have a real authoritative server
  * Fix the lobby server mess (it's still one big hack)
 
 Cool ideas:
- * Training facility to level your droids without engaging the enemy. This facitlity could produce hostile droids with a zero damage weapon.
-
---[Gerard ](https://github.com/Warzone2100/old-trac-import/wiki/User:Gerard#) 16:51, 27 December 2008 (CET)
+ * Training facility to level your droids without engaging the enemy. This facility could produce hostile droids with a zero damage weapon.
