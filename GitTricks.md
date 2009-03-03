@@ -10,6 +10,7 @@ Note: This command is *very* slow.
 #### find_lost_stash.sh
 ```
 #!sh
+#!/bin/sh
 if [ -z "$1" ] ; then
 	echo "Usage: $0 [--unnamed] <branch> [message]"
 	exit 1
@@ -38,6 +39,7 @@ Expects the name of the patch file as argument.
 #### git2svn_diff.sh
 ```
 #!sh
+#!/bin/sh
 if [ -z $1 ] ; then
 	echo "Usage: $0 <patch file>"
 	exit 1
@@ -94,6 +96,7 @@ Thanks to *doener* on *#git* for helping with this.
 #### clone_svn.sh
 ```
 #!sh
+#!/bin/sh
 if [ -z "$1" -o -z "$2" ] ; then
 	echo "Usage: $0 <git repos> <svn repos> [<use svnsync>]"
 	echo "Sample: $0 /path/to/git/repos/ svn://host/repos/ yes"
