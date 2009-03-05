@@ -10,7 +10,7 @@ The source code can be built in two ways:
  * The second is using static makefiles with “make -f Makefile.raw”
    * You need edit makerules/confik.mk(.tmpl) for this to work!
 
-## Ubuntu 7.10
+## Ubuntu 8.10
 
 ### Installation of necessary packages
 
@@ -18,12 +18,17 @@ The source code can be built in two ways:
 #!sh
 apt-get install subversion build-essential automake flex bison \
  libpopt-dev libpng12-dev libsdl1.2-dev libsdl-net1.2-dev \
- libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev 
+ libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev \
+ libsqlite3-dev
 ```
 
 ### Building of QuesoGLC
 
-[Instructions for installing QuesoGLC ](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#) can be found on a dedicated page.
+QuesoGLC is part of Ubuntu and can be installed with command:
+```
+apt-get install libglc-dev
+```
+If you are using an older version of Ubuntu without the package see [Instructions for installing QuesoGLC ](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#)
 
 ### Building of Warzone 2100
 
