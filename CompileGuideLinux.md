@@ -26,6 +26,7 @@ apt-get install subversion build-essential automake flex bison \
 
 QuesoGLC is part of Ubuntu and can be installed with command:
 ```
+#!sh
 apt-get install libglc-dev
 ```
 If you are using an older version of Ubuntu without the package see [Instructions for installing QuesoGLC ](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#)
