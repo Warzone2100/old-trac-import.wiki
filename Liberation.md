@@ -95,7 +95,7 @@ Direct Games Online:
 We thank you for your time and consideration.
 
 Sincerely,
-The Undersigned
+The Undersigned (Pumpkin-2)
 
 The Free Warzone 2100 Petition to Eidos Interactive was created by Pumpkin-2 and
 written by Mark Sprague (rbl4nik8r).
