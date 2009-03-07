@@ -3,7 +3,7 @@ Different operating systems have different compile guides:
  * [Windows Compile Guide (MinGW) ](https://github.com/Warzone2100/old-trac-import/wiki/Windows_Compile_Guide_(MinGW)#)
  * [Linux Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/LinuxCompileGuide#)
  * [FreeBSD Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/FreeBSD_Compile_Guide#)
- * [Mac OS X Compile Guide (2.1) ](https://github.com/Warzone2100/old-trac-import/wiki/Mac_OS_X_Compile_Guide_(2.1)#) (guide for Warzone 2.1 betas)
+ * [Mac OS X Compile Guide (2.1) ](https://github.com/Warzone2100/old-trac-import/wiki/Mac_OS_X_Compile_Guide_(2.1)#)
 
 ## Runtime Dependencies
  * [SDL](http://libsdl.org/)
