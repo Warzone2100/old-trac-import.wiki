@@ -29,21 +29,36 @@ You will need [7-Zip](http://www.7-zip.org/) (a legally free archiving utility) 
 
 
 In the directory where you extracted the Warzone 2100 sources to, copy makerules\config.mk.tmpl to makerules\config.mk and open the new file for editing (notepad will do just fine). Now uncomment this line:
+```
+#!sh
  MODE=debug
+```
 (Removing the hash '#' sign will uncomment it).
 
 Now set the DEVDIR line to the path where you extracted the developer's package (replace all backslashes by forward slashes, e.g. '\' should be '/'), and if you encounter any spaces in the path prefix those spaces with a backslash like this '\ '. So with the above path you'd have to use this line:
+```
+#!sh
  DEVDIR=C:/devpkg
+```
 
 If you would have extracted the developer's package to "C:\Program Files\Warzone developer package" then your line would have to look like this instead:
+```
+#!sh
  DEVDIR=C:/Program\ Files/Warzone\ developer\ package
+```
 
 # Lets compile
 Now open a command console ("Start" -> "Run" -> "cmd.exe" -> "OK"). Go to the directory where you downloaded the source code
+```
+#!sh
  cd /d "X:\directory\where\the warzone source\is found"
+```
 
 In that directory type the following to start compiling:
+```
+#!sh
  mingw32-make -f makefile.win32
+```
 
 When this command finishes without error you should have a warzone2100.exe in the "src" directory which you can execute.
 
@@ -51,6 +66,7 @@ When this command finishes without error you should have a warzone2100.exe in th
 You could now try to update to the latest version of warzone by right clicking on the warzone source directory and selecting "SVN Update". When that's finished you can recompile warzone according to the above section.
 
 Sometimes you need to execute this command to make sure that the source tree is cleaned up properly before rebuilding/recompiling:
+```
+#!sh
  mingw32-make -f makefile.win32 clean
-
-[Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
+```
