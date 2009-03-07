@@ -4,6 +4,7 @@ Test whether the game actually works on these platforms. In both single- and mul
 
 Have a look at the [Testing](https://github.com/Warzone2100/old-trac-import/wiki/Testing#) page for a detailed rundown.
 
+
 ## Bump version numbers
 The following files need editing to have the correct version.
 
@@ -48,18 +49,19 @@ Modify the PACKAGE_STRING macro to "Warzone 2100 <version>", the PACKAGE_VERSION
 #define VERSION "2.0.8"
 ```
 
+
 ## Add new version to the Bug Tracker
 Make sure to create a new version in the Bug Tracker so people can submit bug-reports for it.
 
-## Pull translations from Launchpad
-Do not forget to [download translations from Launchpad](https://translations.launchpad.net/warzone2100/2.1/+pots/warzone2100/).
 
-## Update trunk change logs
+## Sync trunk
+
 ### Update trunk ChangeLog
 Copy the newly created ChangeLog entry over to the trunk's ChangeLog (other branches don't matter, but trunk does). (svn merge helps)
 
 ### Update trunk debian/changelog
 Copy the newly created changelog section over to trunk's Debian changelog. Make sure to keep the correct order of versions though (i.e. the "highest" version number needs to be on top). (svn merge helps)
+
 
 ## Tag the release in SVN
 Make sure to create a new tag for this release in the Subversion repository.
@@ -71,14 +73,20 @@ wc_uri=tags/<tagname>
 ```
 Here <tagname> should be the directory name of the tag in Subversion
 
+
 ## Create a source tarball
 Don't forget to run ./autogen.sh
 
+
 ## Create an AutoPackage / MojoSetup
+ * Use the just created source tarball to test whether it actually works!
  * Do it on a Debian system, so the deps are correct!
  * Link PhysFS statically!
 
 ## Create an NSIS installer and updater
+ * Use the just created source tarball to test whether it actually works!
+ * Bump the devpkg if necessary!
+
 Installer is easiest created using the [__BUILD_SCRIPT](https://github.com/Warzone2100/warzone2100/tree/master/__BUILD_SCRIPT) (adapt __BUILD_CONFIG before).
 
 For the updater you need to create the necessary patchfiles with GenPat.
@@ -89,14 +97,17 @@ This works as follows:
 GenPat /some/where/old_version /some/where/else/new_version file.vpatch
 ```
 
+
 ## Wait
 Wait a few days between tagging and actually announcing the release publicly, because nearly always some mistakes creep in, and it is troublesome to sort them out after people started installing/downloading broken versions.
 
 By waiting a bit you increase the chances that someone (you, another dev, a quick user, ...) notices your mistakes and you are able to correct them before the actual release.
 
+
 ## Wiki: Releases-article and front page
  * Make sure to list the new release in the [Releases](https://github.com/Warzone2100/old-trac-import/wiki/Releases#)-article.
  * Update the current stable/testing release on the [front page](https://github.com/Warzone2100/old-trac-import/wiki/Start#).
+
 
 ## Announce the release
  * Forum
