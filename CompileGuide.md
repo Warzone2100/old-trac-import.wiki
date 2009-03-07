@@ -13,6 +13,7 @@ Different operating systems have different compile guides:
  * [OpenGLC](http://opengl.org/) -- We use the [QuesoGLC ](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#) implementation
  * [GNU gettext](http://gnu.org/software/gettext/)
  * [DejaVu Fonts](http://dejavu.sourceforge.net/)
+ * [PhysicsFS](http://icculus.org/physfs/)
 
 ## Buildtime Dependencies
  * [Bison](http://gnu.org/software/bison/)
