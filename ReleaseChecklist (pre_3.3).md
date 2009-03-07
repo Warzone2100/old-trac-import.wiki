@@ -28,7 +28,7 @@ Then secondly in the version table modify the "FileVersion" and "ProductVersion"
 			VALUE "ProductVersion", "2.0.8"
 ```
 
-### [debian/changelog](https://github.com/Warzone2100/warzone2100/blob/master/debian/changelog)
+### [Debian ChangeLog](https://github.com/Warzone2100/warzone2100/blob/master/pkg/dpkg/changelog)
 You will need to add a new entry to the changelog (at the top of the file). This probably is the easiest to do by using the "dch" command line tool; use it like this:
 ```
 #!sh
@@ -59,7 +59,7 @@ Make sure to create a new version in the Bug Tracker so people can submit bug-re
 ### Update trunk ChangeLog
 Copy the newly created ChangeLog entry over to the trunk's ChangeLog (other branches don't matter, but trunk does). (svn merge helps)
 
-### Update trunk debian/changelog
+### Update trunk Debian ChangeLog
 Copy the newly created changelog section over to trunk's Debian changelog. Make sure to keep the correct order of versions though (i.e. the "highest" version number needs to be on top). (svn merge helps)
 
 
@@ -78,13 +78,15 @@ Here <tagname> should be the directory name of the tag in Subversion
 Don't forget to run ./autogen.sh
 
 
-## Create an AutoPackage / MojoSetup
+## Create binary packages
  * Use the just created source tarball to test whether it actually works!
+ * Use --with-distributor="wz2100.net" to configure!
+
+### Create an AutoPackage / MojoSetup
  * Do it on a Debian system, so the deps are correct!
  * Link PhysFS statically!
 
-## Create an NSIS installer and updater
- * Use the just created source tarball to test whether it actually works!
+### Create an NSIS installer and updater
  * Bump the devpkg if necessary!
 
 Installer is easiest created using the [__BUILD_SCRIPT](https://github.com/Warzone2100/warzone2100/tree/master/__BUILD_SCRIPT) (adapt __BUILD_CONFIG before).
