@@ -8,12 +8,12 @@ If you want to take a look to our past or if you need an older release, you can 
 
 ## Latest releases
 
-### Stable / 2.1.1 / 2009-01-11
+### Stable / 2.1.2 / 2009-03-07
 
-| [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.1.exe) ([Debug](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.1-debug.exe)) | ~42 MiB |
+| [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.2-1.exe) | ~42 MiB |
 | --- | --- |
-| [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.1.dmg) | ~46 MiB |
-| [Source code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.1.tar.bz2) | ~43 MiB |
+| [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.2.dmg) | ~46 MiB |
+| [Source code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.2.tar.bz2) | ~43 MiB |
 
 #### Note for OS X
 
