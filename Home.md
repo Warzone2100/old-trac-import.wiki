@@ -38,6 +38,7 @@ Please make sure that you follow the following points, depending on your operati
 
 ## Useful links
 
+ * [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide)
  * [/timeline?daysback=5&wiki=on Wiki timeline]
  * [/timeline?daysback=5&ticket=on Ticket timeline]
  * [/timeline?daysback=5&changeset=on Checkin timeline]
