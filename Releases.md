@@ -5,6 +5,15 @@
 The Warzone 2100 Resurrection Project is releasing new versions of Warzone 2100 since July 2006 and to easily keep track of the different versions this page is providing an overview of the releases by the Warzone 2100 Resurrection Project. If you cannot find a package here, it could be that it is [maintained by a third party ](https://github.com/Warzone2100/old-trac-import/wiki/3rdPartyPackages#).
 
 ## Version 2.1.x
+### Version 2.1.2
+Release date: 7th March 2009 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.1.2/ChangeLog))
+
+Highlights: Fix crash on 7th player joining game, fix some other crashes
+
+ * [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.2-1.exe) (~41.9 MiB, created with [NSIS](http://nsis.sourceforge.net/))
+ * [Mac OSX Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.2.dmg) (~45.6 MiB, for 10.4/Tiger or 10.5/Leopard)
+ * [Source Code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.2.tar.bz2) (~42.7 MiB, tar.bz2)
+
 ### Version 2.1.1
 Release date: 11th January 2009 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.1.1/ChangeLog))
 
