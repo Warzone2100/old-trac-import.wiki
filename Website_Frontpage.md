@@ -39,7 +39,7 @@ I'm sorry that it did took that long but, we're back again and I think that is w
 ### *2009 Feb 27* - [WarzoneBlog:2009:2:23:february-2009 Commit Digest - February 2009]
 *DevUrandom* - Blog
 
-The infamous “flamer-bug” was fixed. Antialiased and recoloured cursors. Terrain branch was merged into trunk. Multiplayer experience was improved. Huge amount of balancing changes in trunk. Lots of bugfixes (including several crashes). Version 2.2 is branched for release preparations. Version 2.1.2 is about to be released.
+The latest activities in Warzone 2100's SVN repository. Recent development summarised for our users.
 
 [WarzoneBlog:2009:2:23:february-2009 Read more...]
 
