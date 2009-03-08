@@ -8,7 +8,7 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 #!div style="text-align: center;"
 [[span(**[wiki:Features Game features]**, id=game-features, class=icon)]] - 
 [[span(**[wiki:About About the project]**, id=about-project, class=icon)]] - 
-[[span(**[wiki:Download Download latest release] (2.1.1)**, id=download-release, class=icon)]]
+[[span(**[wiki:Download Download latest release] (2.1.2)**, id=download-release, class=icon)]]
 
 ----
 
