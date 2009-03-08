@@ -25,6 +25,7 @@ Legend: **B**log, **N**ews
 
  * (2009-03-07 - N) [WarzoneForum:2710 Warzone 2100 version 2.1.2 released]
  * (2009-03-02 - N) [WarzoneForum:2694 Website back to normal]
+ * (2009-02-27 - B) [WarzoneBlog:2009:2:23:february-2009 Commit Digest - February 2009]
  * (2009-02-20 - N) [WarzoneForum:2683 Expected server maintenance tomorrow (2009-02-21)]
  * (2009-01-12 - N) [WarzoneForum:2577 Warzone 2100 version 2.1.1 released]
  * (2009-01-08 - B) [WarzoneBlog:2009:1:8:the-new-terrain-renderer The new terrain renderer]
