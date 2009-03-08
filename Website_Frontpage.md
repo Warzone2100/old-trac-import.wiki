@@ -23,20 +23,33 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 ## Latest happenings
 Legend: **B**log, **N**ews
 
- * (2009-03-07 - N) [WarzoneForum:2710 Warzone 2100 version 2.1.2 released] - Zarel
-  * This version offers a fix for the crash that happens when a 7th player joins a game, and a fix for several other crashes. You'll notice we haven't fixed the oil drum issue. That'll be in 2.1.3, folks. :|
- * (2009-03-02 - N) [WarzoneForum:2694 Website back to normal] - Kamaze
-  * I'm sorry that it did took that long but, we're back again and I think that is what counts.
- * (2009-02-27 - B) [WarzoneBlog:2009:2:23:february-2009 Commit Digest - February 2009] - DevUrandom
-  * The infamous “flamer-bug” was fixed. Antialiased and recoloured cursors. Terrain branch was merged into trunk. Multiplayer experience was improved. Huge amount of balancing changes in trunk. Lots of bugfixes (including several crashes). Version 2.2 is branched for release preparations. Version 2.1.2 is about to be released.
- * (2009-02-20 - N) [WarzoneForum:2683 Expected server maintenance tomorrow (2009-02-21)]
- * (2009-01-12 - N) [WarzoneForum:2577 Warzone 2100 version 2.1.1 released]
- * (2009-01-08 - B) [WarzoneBlog:2009:1:8:the-new-terrain-renderer The new terrain renderer]
- * (2009-01-01 - N) [WarzoneForum:2536 Happy New Year and Welcome to our updated Website]
- * (2008-12-21 - N) [WarzoneForum:2481 Warzone 2100 version 2.1 final released]
- * (2008-11-30 - N) [WarzoneForum:2416 Warzone 2100 version 2.1 RC 2 released]
- * (2008-11-09 - N) [WarzoneForum:2346 Warzone 2100 version 2.1 RC 1 released]
- * (2008-09-28 - N) [WarzoneForum:2214 Warzone 2100 version 2.1 beta 5 released]
+### *2009 Mar 7* - [WarzoneForum:2710 Warzone 2100 version 2.1.2 released]
+
+*Zarel* - News
+
+This version offers a fix for the crash that happens when a 7th player joins a game, and a fix for several other crashes. You'll notice we haven't fixed the oil drum issue. That'll be in 2.1.3, folks. :|
+
+[WarzoneForum:2710 Read more...]
+
+### *2009 Mar 2* - [WarzoneForum:2694 Website back to normal]
+
+*Kamaze* - News
+
+I'm sorry that it did took that long but, we're back again and I think that is what counts.
+
+[WarzoneForum:2694 Read more...]
+
+### *2009 Feb 27* - [WarzoneBlog:2009:2:23:february-2009 Commit Digest - February 2009]
+
+*DevUrandom* - Blog
+
+The infamous “flamer-bug” was fixed. Antialiased and recoloured cursors. Terrain branch was merged into trunk. Multiplayer experience was improved. Huge amount of balancing changes in trunk. Lots of bugfixes (including several crashes). Version 2.2 is branched for release preparations. Version 2.1.2 is about to be released.
+
+[WarzoneBlog:2009:2:23:february-2009 Read more...]
+
+### *2009 Feb 20* - [WarzoneForum:2683 Expected server maintenance tomorrow (2009-02-21)]
+### *2009 Jan 12* - [WarzoneForum:2577 Warzone 2100 version 2.1.1 released]
+### *2009 Jan 8* - [WarzoneBlog:2009:1:8:the-new-terrain-renderer The new terrain renderer]
 
 All news and announcements can be found in our [news and announcements forum](http://forums.wz2100.net/viewforum.php?f=1).# Attachments
 
