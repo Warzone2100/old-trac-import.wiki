@@ -24,15 +24,15 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 
 ### *2009 Mar 7* - [WarzoneForum:2710 Warzone 2100 version 2.1.2 released]
 This version offers a fix for the crash that happens when a 7th player joins a game, and a fix for several other crashes.
- by *Zarel* in *News*, [WarzoneForum:2710 Read more...]
+ by *Zarel* in *News* - [WarzoneForum:2710 Read more...]
 
 ### *2009 Mar 2* - [WarzoneForum:2694 Website back to normal]
 I'm sorry that it did took that long but, we're back again and I think that is what counts.
- by *Kamaze* in *News*, [WarzoneForum:2694 Read more...]
+ by *Kamaze* in *News* - [WarzoneForum:2694 Read more...]
 
 ### *2009 Feb 27* - [WarzoneBlog:2009:2:23:february-2009 Commit Digest - February 2009]
 The latest activities in Warzone 2100's SVN repository. Recent development summarised for our users.
- by *DevUrandom* in *Blog*, [WarzoneBlog:2009:2:23:february-2009 Read more...]
+ by *DevUrandom* in *Blog* - [WarzoneBlog:2009:2:23:february-2009 Read more...]
 
 ### *2009 Feb 20* - [WarzoneForum:2683 Expected server maintenance tomorrow (2009-02-21)]
 ### *2009 Jan 12* - [WarzoneForum:2577 Warzone 2100 version 2.1.1 released]
