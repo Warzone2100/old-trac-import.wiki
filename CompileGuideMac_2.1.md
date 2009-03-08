@@ -55,17 +55,12 @@ A prompt on whether or not to accept the repository's SSL certificate will be di
 
 >
 
->1. Run xcodebuild (using the command line) until you come to the QuesoGLC. It will prompt for the certificate, but refuse to respond to any input.
+>1. Using the command line, run:
 
->2. Kill the build script with Ctrl+C.
+> svn co https://quesoglc.svn.sourceforge.net/svnroot/quesoglc
+>2. Press 'p' at this point.
 
->3. Look at the script it ran. It should look something like:
-
-> ./build/Warzone.build/Release/QuesoGLC.build/Script-0223BBDD0CFE3E290056EF85.sh
-
->4. Run this manually. This time, it should successfully prompt for the certificate, so you can press 'p' at this point.
-
->5. Run xcodebuild again (either command line or GUI will work).
+>3. Build Warzone normally (either command line or Xcode GUI will work).
 
 
 
