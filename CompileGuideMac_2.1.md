@@ -55,7 +55,7 @@ A prompt on whether or not to accept the repository's SSL certificate will be di
 
 >
 
->1. Run xcodebuild until you come to the QuesoGLC. It will prompt for the certificate, but refuse to respond to any input.
+>1. Run xcodebuild (using the command line) until you come to the QuesoGLC. It will prompt for the certificate, but refuse to respond to any input.
 
 >2. Kill the build script with Ctrl+C.
 
@@ -65,7 +65,7 @@ A prompt on whether or not to accept the repository's SSL certificate will be di
 
 >4. Run this manually. This time, it should successfully prompt for the certificate, so you can press 'p' at this point.
 
->5. Run xcodebuild again.
+>5. Run xcodebuild again (either command line or GUI will work).
 
 
 
