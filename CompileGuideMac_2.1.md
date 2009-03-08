@@ -57,7 +57,7 @@ A prompt on whether or not to accept the repository's SSL certificate will be di
 
 >1. Using the command line, run:
 
-> svn co https://quesoglc.svn.sourceforge.net/svnroot/quesoglc
+> `svn co https://quesoglc.svn.sourceforge.net/svnroot/quesoglc` 
 
 >2. Press 'p' at this point.
 
