@@ -49,6 +49,24 @@ Obtain Warzone 2.1 source from http://wz2100.net/download or from the Warzone SV
 A prompt on whether or not to accept the repository's SSL certificate will be displayed. Enter 'p' to accept the certificate permanently, 't' to accept the certificate temporarily, or 'd' to reject the certificate (required build data will not be downloaded).
 
 
+
+
+>*Zarel notes:* Pressing 'p', 't', 'd', or anything else appears to do nothing, so I'm not sure where the above advice comes from. I managed to get it to work by:
+
+>1. Run xcodebuild until you come to the QuesoGLC. It will prompt for the certificate, but refuse to respond to any input.
+
+>2. Kill the build script with Ctrl+C.
+
+>3. Look at the script it ran. It should look something like:
+
+> ./build/Warzone.build/Release/QuesoGLC.build/Script-0223BBDD0CFE3E290056EF85.sh
+
+>4. Run this manually. This time, it should successfully prompt for the certificate, so you can press 'p' at this point.
+
+>5. Run xcodebuild again.
+
+
+
 If there are any errors during the build, try to build the code a second time (this sometimes rectifies the problem). The outputted .app file will be "*/warzone_src_directory/macosx/build/Release/Warzone.app*" (or "*/warzone_src_directory/macosx/build/Debug/Warzone.app*" if the debug version was built).
 
 If you get the error:
