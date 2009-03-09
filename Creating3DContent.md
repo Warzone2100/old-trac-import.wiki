@@ -2,16 +2,11 @@
 [[TOC]]
 
 ## Introduction
-This Text is a help for people who want to create new high-quality models and textures for the game. It isn't a noob tutorial. I intend we use three programs.
+This Text is a help for people who want to create new high-quality models and textures for the game. It isn't a noob tutorial. We're going to use [Wikipedia:Blender], and [Wikipedia:GIMP]
 I presume that you've already know them a bit. If not, then there are excellent tutorials available on the internet.
 
-[Wikipedia:Blender], [Wikipedia:Inkscape] and [Wikipedia:GIMP]
-
-Note for Blender: You only need to know how to edit models and unwrapping an UV-Mesh. No Lighting, no Scene settings, no Animating, no Rendering etc.. I don't know either^^
-
 ### Process overview
-![process-overview.png](/Creating3DContent/process-overview.png)
-We use [Wikipedia:Blender] for modeling and unwrap the UV-Mesh. Then we export the UV-Mesh to a Scalable Vector Graphic (SVG) which we can open up in [Wikipedia:Inkscape]. After we finished the shading we proceed over to [Wikipedia:GIMP] and finish the texture. After that I show you a way how to use your models in Warzone 2100 (unfortunately without team-colours)
+We use [Wikipedia:Blender] for modeling and unwrapping the UV-Mesh and baking ambient occlusion onto a texture. Then proceed over to [Wikipedia:GIMP] and add wall, teamcolours, mud etc to the texture.
 
 In my opinion unwrapping the UV-Mesh is the most time consuming and boring part of all. But after that it goes very quickly.
 
@@ -21,13 +16,21 @@ In my opinion unwrapping the UV-Mesh is the most time consuming and boring part 
  * Try to keep the polygon count down on a reasonable level. To check the Polygon count go in edit mode, select all vertices with A, triangle the whole mesh with [STRG]-T and look at top-right. After you've seen the polygon count, undo with [STRG]-Z to get your quadrangles again.
 
 ### Unwrap the UV-Mesh
-Blender has some excellent features for this. Select some vertices and press 'U'. I mostly use 'Project From View' so to not stretch it unnecesary
+Blender has some excellent features for this. I mostly use 'Project From View' so to not stretch it unnecesary.
 
-### Get the UV-Mesh into Inkscape
-Go in the UV/Image-Editor -> UVs -> Scripts -> Save UV-Face layout
-Save it as SVG and open it in Inkscape
+[Blender Documentation about UV-Unwrapping](http://wiki.blender.org/index.php/Doc:Manual/Textures/UV/Unwrapping_a_Mesh)
 
-# Attachments
+![mesh.png](/Creating3DContent/mesh.png)
+
+### Bake ambient occlusion
+[Blender Documentation about Ambient Occlusion](http://wiki.blender.org/index.php/Doc:Manual/Lighting/Ambient_Occlusion)
+
+Take also a look at [Blender Documentation about Baking](http://wiki.blender.org/index.php/Doc:Manual/Render/Bake)
+
+![ambient.png](/Creating3DContent/ambient.png)
+
+### Finish in GIMP
+![texture.jpg](/Creating3DContent/texture.jpg)# Attachments
 
 - [ambient.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Creating3DContent/ambient.png)
 - [grid.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Creating3DContent/grid.jpg)
