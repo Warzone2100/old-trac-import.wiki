@@ -26,7 +26,6 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 We've just released version 2.1.2. This version offers:
  * A fix for the crash that happens when a 7th player joins a game.
  * Several other fixes for several other crashes.
-You'll notice we haven't fixed the oil drum issue. That'll be in 2.1.3, folks. :|
 
  by *Zarel* in *News* - [WarzoneForum:2710 Read more...]
 
