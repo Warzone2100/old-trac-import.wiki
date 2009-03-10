@@ -36,8 +36,6 @@ To temporarily disable a mod, move it out to:
 C:/Program Files/Warzone 2100/mods/global/
 ```
 
-In other platforms, mods must be enabled with [command-line options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#).
-
 NOTE: Mods must be in .wz files. If they are .wdg files, they must be converted manually.
 
 ## My Warzone is running very slowly, why? How can I fix it?
