@@ -26,11 +26,15 @@ NOTE: Maps must be in .wz files. If they are .wdg files, they must be converted.
 
 In Windows, the easiest way to install a mod is to move it into:
 
-`C:/Program Files/Warzone 2100/mods/global/autoload/`
+```
+C:/Program Files/Warzone 2100/mods/global/autoload/
+```
 
 To temporarily disable a mod, move it out to:
 
-`C:/Program Files/Warzone 2100/mods/global/`
+```
+C:/Program Files/Warzone 2100/mods/global/
+```
 
 In other platforms, mods must be enabled with [command-line options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#).
 
