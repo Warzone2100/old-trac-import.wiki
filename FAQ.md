@@ -8,6 +8,34 @@ First, make sure you are running the latest version of Warzone 2100. You can dow
 
 If you are stuck, and need an extra edge in the singleplayer campaign, take a look at [Cheats](https://github.com/Warzone2100/old-trac-import/wiki/Cheats#).
 
+## How do I install a map?
+
+To install a map, move it into:
+
+|Windows XP and older: |`My Documents/Warzone 2100 2.1/maps/`|
+| --- | --- |
+|Windows Vista and newer: |`Documents/Warzone 2100 2.1/maps/`|
+|Mac OS X: |`~/Library/Application Support/Warzone 2100/maps/`|
+|Linux: |`~/.warzone2100/maps/`|
+
+For how to install maps on platforms, see [Mods and Maps](https://github.com/Warzone2100/old-trac-import/wiki/Mods_and_Maps#).
+
+NOTE: Maps must be in .wz files. If they are .wdg files, they must be converted. They can be converted automatically using [Buginator's converter](http://forums.wz2100.net/viewtopic.php?f=5&t=2706).
+
+## How do I install a mod?
+
+In Windows, the easiest way to install a mod is to move it into:
+
+`C:/Program Files/Warzone 2100/mods/global/autoload/`
+
+To temporarily disable a mod, move it out to:
+
+`C:/Program Files/Warzone 2100/mods/global/`
+
+In other platforms, mods must be enabled with [command-line options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#).
+
+NOTE: Mods must be in .wz files. If they are .wdg files, they must be converted manually.
+
 ## My Warzone is running very slowly, why? How can I fix it?
 
 Several things could be wrong:
