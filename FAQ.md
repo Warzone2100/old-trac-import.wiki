@@ -47,9 +47,7 @@ Several things could be wrong:
 
 ## How do I change the screen resolution?
 
-### In 2.1.x (Windows, Mac OS X, and Linux)
-
-Starting from 2.1.x, the resolution can be changed in game by using the options menu:
+The resolution can be changed in game by using the options menu:
 
  1. Start Warzone 2100
  1. Choose the Options menu
@@ -58,23 +56,10 @@ Starting from 2.1.x, the resolution can be changed in game by using the options 
 
 Note: Changing the resolution in game will require you to restart Warzone.
 
-### In Linux (Pre 2.1.x)
-
-Changing the resolution can be done in a similar manner with the '--resolution' startup flag:
-```
-$ warzone2100 --resolution 1280x1024
-```
-
-### In Windows (Pre 2.1.x)
-
-Change your shortcut to Warzone to something like this:
-```
-"C:\Program Files\Warzone 2100\warzone2100.exe" --resolution 1280x1024
-```
-
-Remember to change the path to match you current installation.
+Note: Changing the screen resolution must be done with [command-line options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#) in versions of Warzone earlier than 2.1.
 
 ## Can I play the cut-scenes/Full Motion Videos from the CDs?
+
 No, as of right now, the cut-scenes may not be played from the CDs.
 
 But since 2008-06-11 17:53 CET, [WarzoneForum:1818 all Warzone 2100 data is free]. Video playback support will be included in the upcoming 2.2 release.
