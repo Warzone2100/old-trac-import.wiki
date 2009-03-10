@@ -18,8 +18,6 @@ To install a map, move it into:
 |Mac OS X: |`~/Library/Application Support/Warzone 2100/maps/`|
 |Linux: |`~/.warzone2100/maps/`|
 
-For how to install maps on platforms, see [Mods and Maps](https://github.com/Warzone2100/old-trac-import/wiki/Mods_and_Maps#).
-
 NOTE: Maps must be in .wz files. If they are .wdg files, they must be converted. They can be converted automatically using [Buginator's converter](http://forums.wz2100.net/viewtopic.php?f=5&t=2706).
 
 ## How do I install a mod?
@@ -35,6 +33,8 @@ To temporarily disable a mod, move it out to:
 ```
 C:/Program Files/Warzone 2100/mods/global/
 ```
+
+In other platforms, mods must be enabled with [command-line options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#).
 
 NOTE: Mods must be in .wz files. If they are .wdg files, they must be converted manually.
 
