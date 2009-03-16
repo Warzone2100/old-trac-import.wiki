@@ -141,6 +141,7 @@ git svn init --stdlayout --rewrite-root=${svn_repos} ${svn_ssh_repos}
 
 Before you start using it do:
 ```
+#!sh
 git checkout master -b master_old
 git checkout master
 ```
@@ -148,8 +149,8 @@ Then pull changes from others and run the script.
 
 The script (replace git-svn with the remote trunk branch (like svn/trunk):
 ```
+#!sh
 #!/bin/bash
-
 # svn -> git
 
 set -e
