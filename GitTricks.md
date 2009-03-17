@@ -139,51 +139,9 @@ git svn init --stdlayout --rewrite-root=${svn_repos} ${svn_ssh_repos}
 
 **Work in progress! Use at your own risk! **
 
-Before you start using it do:
-```
-#!sh
-git checkout master -b master_old
-git checkout master
-```
-Then pull changes from others and run the script.
+The script is attached as `gitsvngateway`.
 
-The script (replace git-svn with the remote trunk branch (like svn/trunk):
-```
-#!sh
-#!/bin/bash
-# svn -> git
-
-set -e
-
-git checkout master -b master_new
-
-echo get the changes from svn
-git checkout git-svn -b git-svn_old || echo FIXME
-git svn fetch
-echo put them on top of the git branch
-git rebase --onto master git-svn_old git-svn
-git branch -D git-svn_old
-git branch -D master
-git checkout -b master
-
-# git -> svn
-
-echo put the changes from git on the svn branch
-git rebase --onto git-svn master_old master_new
-
-git branch -D master_old
-
-echo commit to svn
-git svn dcommit
-git checkout master
-git branch -D master_new
-
-echo push the changes
-echo git push origin master
-
-git checkout master -b master_old
-git checkout master
-```# Attachments
+Run it without arguments for a short description.# Attachments
 
 - [git2svn_diff.sh](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/GitTricks/git2svn_diff.sh)
 - [gitsvngateway](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/GitTricks/gitsvngateway)
