@@ -1,0 +1,41 @@
+Plans:
+
+* More balancing
+* Add spectating
+* Fix the order/action code some more
+* Fix structure targeting AI some more
+* Update some more UI graphics
+* Fix some decals for terrain engine
+
+Done:
+
+* Lots of balancing
+* Mouse button configuration
+* Some decals for terrain engine
+* Fix structure targeting AI
+* Update some UI graphics
+
+Dev machine:
+
+* Core 2 Quad Q6600
+* 6 GB RAM
+* GeForce 8800 GT
+
+Dev platform/software:
+
+* Windows Vista Business 32bit
+* Notepad2
+* MinGW
+* TortoiseSVN
+
+Other machine:
+
+* mid-2008 MacBook
+* Core 2 Duo T8100
+* 4 GB RAM
+* GMA X3100
+
+Other machine platform/software:
+
+* Leopard
+* Xcode
