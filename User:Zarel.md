@@ -37,5 +37,5 @@ Other machine:
 
 Other machine platform/software:
 
- * Leopard
+ * OS X Leopard
  * Xcode
