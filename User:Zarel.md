@@ -1,3 +1,5 @@
+## Plans
+
 Short-term plans:
 
  * More balancing
@@ -18,6 +20,8 @@ Done:
  * Some decals for terrain engine
  * Fix structure targeting AI
  * Update some UI graphics
+
+## Dev machines
 
 Dev machine:
 
