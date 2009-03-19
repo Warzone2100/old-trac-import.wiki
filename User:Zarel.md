@@ -1,11 +1,15 @@
-Plans:
+Short-term plans:
 
  * More balancing
  * Add spectating
+ * Fix some decals for terrain engine
+
+Long-term plans:
+
+ * Hardware support for colored cursors
  * Fix the order/action code some more
  * Fix structure targeting AI some more
  * Update some more UI graphics
- * Fix some decals for terrain engine
 
 Done:
 
