@@ -27,4 +27,4 @@ Making a mod often involves [TxtEditing](https://github.com/Warzone2100/old-trac
 If you want to improve the AI, it is best to start with the [AI_Tutorial](https://github.com/Warzone2100/old-trac-import/wiki/AI_Tutorial#).
 
 ## The Source
-If you want to contribute, first [compile the game from source](https://github.com/Warzone2100/old-trac-import/wiki/Compile_Guide#). Then take a look at [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) for how to proceed.
+If you want to contribute, first [compile the game from source](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide#). Then take a look at [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) for how to proceed.
