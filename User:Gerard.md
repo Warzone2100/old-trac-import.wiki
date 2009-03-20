@@ -11,11 +11,10 @@ Personal TODO list:
  * Make Warzone have a real authoritative server (30 hours)
  * Fix the lobby server mess (it's still one big hack) (10 hours)
  * Random map (main influence: AOE) (30%) (41 hours)
-   * One random map type works (Arizona, Continental, T1, no bases). Goals:
+   * One random map type works (Arizona, Land, T1/2/3, no bases):
      * Every random map type should be available for Arizona, Urban and Rockies (5 hours)
-     * Random map types: Continental (relatively open, play with land units), Islands (play with water units), Rivers (play with both) (20 hours)
+     * Random map types: Land (relatively open, play with land units), Water (play with water units), Rivers (play with both) (20 hours)
      * Support the No Bases, Bases and Advanced Bases start options. (5 hours)
-     * Support T1, T2 and T3 (1 hours)
    * Loading a saved random map game does not work (savegame format does not support the new terrain) (5 hours)
    * Multiplayer does not work (5 hours)
 
