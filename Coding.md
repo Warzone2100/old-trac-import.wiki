@@ -41,12 +41,8 @@ If you want to get a feel of how Warzone works, you may want to start looking at
 
 The network code needs a major overhaul. Details in the [Netcode](https://github.com/Warzone2100/old-trac-import/wiki/Netcode#) page.
 
-### Music
-
-Not a game without an audible theme, to solve this, some community members have made [Music proposals](https://github.com/Warzone2100/old-trac-import/wiki/Music_proposals#).
-
 ## Todo
-See the [TODO](https://github.com/Warzone2100/warzone2100/tree/master/TODO) file, and the task list on the gna.org project site. Warzone is a complete and mature game, but it still has great potential for improvement. The source code also needs cleaning. A good place to start is by writing some patches to eliminate compiler warnings, specialy 64bit pointer<->int casting warnings.
+See the [TODO](https://github.com/Warzone2100/warzone2100/tree/master/TODO) file, and the task list on the gna.org project site. Warzone is a complete and mature game, but it still has great potential for improvement.
 
 ## Release check-list
 [Release checklist](https://github.com/Warzone2100/old-trac-import/wiki/Release_checklist#)
@@ -91,8 +87,8 @@ Some info about branching: (the why)
  * the [WikiPedia:Branching_(software) Wikipedia article about branching]
  * a paper on branching and its reasons: [Streamed Lines: Branching Patterns for Parallel Software](http://www.cmcrossroads.com/bradapp/acme/branching/)
 
-The /trunk/ is already extremely different from /branches/2.0/(and thus 2.0.6) when it comes to the code. That's also what makes backports more difficult. Not all of those changes are visible to the user.
+The /trunk/ is already different from /branches/2.1/ when it comes to the code. Not all of those changes are visible to the user.
 
-What will go into 2.0(.x)? Bugfixes. Tiny features which are strongly requested and possible without breaking anything. The Changelog contains the current changes.
+What will go into 2.1(.x)? Bugfixes. Tiny features which are strongly requested and possible without breaking anything. The Changelog contains the current changes.
 
-What should wait until 2.1? What currently is in /trunk/ will not appear before 2.1. What will go into the /trunk/? Anything that involves bigger changes (measured in lines of code) or might break something (including backwards compatibility). This includes any new features.
+What should wait until 2.3? What currently is in /trunk/ will not appear before 2.3. What will go into the /trunk/? Anything that involves bigger changes (measured in lines of code) or might break something (including backwards compatibility). This includes any new features.
