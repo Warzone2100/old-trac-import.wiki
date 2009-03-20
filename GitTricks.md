@@ -139,9 +139,10 @@ git svn init --stdlayout --rewrite-root=${svn_repos} ${svn_ssh_repos}
 
 **Work in progress! Use at your own risk! **
 
-The script is attached as `gitsvngateway`.
+This script is currently being used to keep SVN/the Mainline repository at Gitorious in sync (running on Devurandoms server).
+It is not an automatic script, any merge conflicts will still have to be resolved.
 
-Run it without arguments for a short description.# Attachments
+The latest (development) version can be found at http://gitorious.org/projects/warzone2100/repos/gerard_/blobs/master/tools/gitsvngateway/gitsvngateway# Attachments
 
 - [git2svn_diff.sh](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/GitTricks/git2svn_diff.sh)
 - [gitsvngateway](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/GitTricks/gitsvngateway)
