@@ -14,8 +14,8 @@ Personal [ToDo](https://github.com/Warzone2100/old-trac-import/wiki/ToDo) list:
    * This currently works (Arizona, Land, T1/2/3, 2/4/8 players, no bases).
      [ToDo](https://github.com/Warzone2100/old-trac-import/wiki/ToDo):
      * Every random map type should be available for Arizona, Urban and Rockies (5 hours)
-     * Random map types: Land (relatively open, play with land units), Water (play with water units), Rivers (play with both) (20 hours)
-     * Support the No Bases, Bases and Advanced Bases start options. (5 hours)
+     * Random map types: Water (play with water units), Rivers (play with both) (20 hours)
+     * Support the Bases and Advanced Bases start options. (5 hours)
    * Loading a saved random map game does not work (savegame format does not support the new terrain) (5 hours)
    * Multiplayer does not work (5 hours)
 
