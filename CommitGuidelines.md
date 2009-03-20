@@ -15,6 +15,7 @@
  * AI: Troman
  * Projectiles: Devurandom [on hiatus]
  * Rendering engine: Per
+ * Terrain renderer: Gerard
  * Path-finding:
  * Betawidget: EvilGuru
  * Network: EvilGuru
