@@ -13,6 +13,7 @@
 ## Current subsystem maintainers
  * Scripting: Troman
  * AI: Troman
+ * Stats/Balance: Zarel
  * Projectiles: Devurandom [on hiatus]
  * Rendering engine: Per
  * Terrain renderer: Gerard
