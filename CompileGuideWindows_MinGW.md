@@ -1,4 +1,8 @@
-# Required software
+# Windows Compile Guide (MinGW)
+
+[[TOC]]
+
+## Required software
 First, we'll need to start by installing all of the required software. The first of these is the compiler, which in this case is GCC for Windows, also known as MinGW. You can download it and install it manually by collecting the right packages from the [MinGW download page](http://www.mingw.org/download.shtml). It will probably be easier to use the [automated installer](http://sourceforge.net/project/showfiles.php?group_id=2435&package_id=240780) though.
 
 Then we'll need to install [Bison](http://gnuwin32.sourceforge.net/packages/bison.htm) and [Flex](http://gnuwin32.sourceforge.net/packages/flex.htm). Just choose *“Complete package, except sources”* downloads for both of those, unless you have a particular reason to choose others.
@@ -16,12 +20,12 @@ In order for `mingw32-make` to work fine, you will need to add some directories 
 ```
 
 
-# Getting the source code
+## Getting the source code
 You will now need to get the Warzone source code. For this install [TortoiseSVN](http://tortoisesvn.net/downloads) or the [Subversion command line client](http://subversion.tigris.org/project_packages.html) (I'll explain TortoiseSVN here, using the command line client is explained [here](https://gna.org/svn/?group=warzone)).
 
 Now, after installing TortoiseSVN, create an empty directory where you want the source code to be downloaded into. Right click that directory and select "SVN Checkout...". In the window that appears enter this for "URL of repository": "http://svn.gna.org/svn/warzone/trunk" (you can replace "http" with "svn" if you wish). Now click "OK" and the source code starts downloading, I suggest you grab a cup of coffee around now (as this might take about 5-10 minutes depending on the quality of your and gna.org's connection).
 
-# Setting things up to get ready for compiling
+## Setting things up to get ready for compiling
 Now download the [developer's package](http://download.gna.org/warzone/development/devpkg/2.1/mingw32/), make sure to choose the most recent one that has "mingw32" and "2.1" in its name.
 If you want to build the translations (not required) you want the *"extras"* variant. Otherwise just take the smaller normal file.
 
@@ -47,7 +51,7 @@ If you would have extracted the developer's package to "C:\Program Files\Warzone
  DEVDIR=C:/Program\ Files/Warzone\ developer\ package
 ```
 
-# Lets compile
+## Lets compile
 Now open a command console ("Start" -> "Run" -> "cmd.exe" -> "OK"). Go to the directory where you downloaded the source code
 ```
 #!sh
@@ -62,7 +66,7 @@ In that directory type the following to start compiling:
 
 When this command finishes without error you should have a warzone2100.exe in the "src" directory which you can execute.
 
-# Updating to the latest version
+## Updating to the latest version
 You could now try to update to the latest version of warzone by right clicking on the warzone source directory and selecting "SVN Update". When that's finished you can recompile warzone according to the above section.
 
 Sometimes you need to execute this command to make sure that the source tree is cleaned up properly before rebuilding/recompiling:
