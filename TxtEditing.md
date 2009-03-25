@@ -1,4 +1,7 @@
 ## Location of Txt Files
+
+[[TOC]]
+
 #### Windows:
  C:\Program Files\Warzone 2100\mp.wz
 
