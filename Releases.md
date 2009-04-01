@@ -11,7 +11,8 @@ Release date: 1st April 2009 ([ChangeLog](https://github.com/Warzone2100/warzone
 
 Highlights: Full-motion campaign video support, original music is back, faster path-finding, improved minimap, rebalancing
 
- * [Source Code](http://download.gna.org/warzone/releases/warzone2100-2.2_beta1.tar.bz2) (~54 MiB, tar.bz2)
+ * [Fedora 10 RPM](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1-3.fc10.x86_64.rpm) (~54 MiB, rpm)
+ * [Source Code](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1.tar.bz2) (~54 MiB, tar.bz2)
 
 ## Version 2.1
 ### Version 2.1.3
@@ -19,7 +20,8 @@ Release date: 1st April 2009 ([ChangeLog](https://github.com/Warzone2100/warzone
 
 Highlights: Fix vital network play issues, fix some crashes, new map
 
- * [Source Code](http://download.gna.org/warzone/releases/warzone2100-2.1.2.tar.bz2) (~42.7 MiB, tar.bz2)
+ * [Fedora 10 RPM](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.3-2.fc10.x86_64.rpm) (~43 MiB, rpm)
+ * [Source Code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.3.tar.bz2) (~43 MiB, tar.bz2)
 
 ### Version 2.1.2
 Release date: 7th March 2009 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.1.2/ChangeLog))
