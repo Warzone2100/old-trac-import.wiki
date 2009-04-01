@@ -66,16 +66,19 @@ Copy the newly created changelog section over to trunk's Debian changelog. Make 
 ## Tag the release in SVN
 Make sure to create a new tag for this release in the Subversion repository.
 
-### Modify [autorevision.conf](https://github.com/Warzone2100/warzone2100/tree/master/autorevision.conf)
-Also in that tag make sure to modify autorevision.conf:
+
+## Create a source tarball
+* Check out the tag.
+* Modify and commit autorevision.conf:
 ```
 wc_uri=tags/<tagname>
 ```
 Here <tagname> should be the directory name of the tag in Subversion
-
-
-## Create a source tarball
-Don't forget to run ./autogen.sh
+* Run "svn export . ../warzone2100-2.X.Y"
+* Run "./autogen.sh" on exported sources
+* Create tarball with "tar cjvf warzone2100-2.X.Y.tar.bz2 warzone2100-2.X.Y"
+* Sign the tarball with "gpg --detach warzone2100-2.X.Y.tar.bz2"
+* Copy to gna.org download area with "scp warzone2100-2.X.Y.tar.bz2* USER@download.gna.org:/upload/warzone/releases/"
 
 
 ## Create binary packages
