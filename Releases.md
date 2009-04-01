@@ -4,7 +4,23 @@
 
 The Warzone 2100 Resurrection Project is releasing new versions of Warzone 2100 since July 2006 and to easily keep track of the different versions this page is providing an overview of the releases by the Warzone 2100 Resurrection Project. If you cannot find a package here, it could be that it is [maintained by a third party ](https://github.com/Warzone2100/old-trac-import/wiki/3rdPartyPackages#).
 
-## Version 2.1.x
+
+## Version 2.2
+### Version 2.2_beta1
+Release date: 1st April 2009 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.2_beta1/ChangeLog))
+
+Highlights: Full-motion campaign video support, original music is back, faster path-finding, improved minimap, rebalancing
+
+ * [Source Code](http://download.gna.org/warzone/releases/warzone2100-2.2_beta1.tar.bz2) (~54 MiB, tar.bz2)
+
+## Version 2.1
+### Version 2.1.3
+Release date: 1st April 2009 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.1.3/ChangeLog))
+
+Highlights: Fix vital network play issues, fix some crashes, new map
+
+ * [Source Code](http://download.gna.org/warzone/releases/warzone2100-2.1.2.tar.bz2) (~42.7 MiB, tar.bz2)
+
 ### Version 2.1.2
 Release date: 7th March 2009 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.1.2/ChangeLog))
 
@@ -93,7 +109,7 @@ Highlights: Internationalisation support, 64bit support, multi-turrets for units
  * [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta1.dmg) (~42.3 MiB, for 10.4/Tiger or 10.5/Leopard)
  * [Source Code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1_beta1.tar.bz2) (~32.4 MiB, tar.bz2)
 
-## Version 2.0.x
+## Version 2.0
 ### Version 2.0.10
 Release date: 29th December 2007 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.0.10/ChangeLog))
 
