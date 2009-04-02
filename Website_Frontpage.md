@@ -31,8 +31,8 @@ We've just released version 2.1.3. This is an important bugfix release for those
 
  by *Per* in *News* - [WarzoneForum:2811 Read more...]
 
-### *2009 Apr 1* - [WarzoneForum:2811 Warzone 2100 version 2.2 Beta 1 released]
-We've also just released version 2.2 Beta 1 for those who want to experiment. This version offers:
+### *2009 Apr 1* - [WarzoneForum:2811 Warzone 2100 version 2.2 beta 1 released]
+We've also just released version 2.2 beta 1 for those who want to experiment. This version offers:
  * Playing of Ogg Theora full motion videos are now supported
  * Multi-threaded path-finding should make path-finding faster
  * The radar minimap now shows the entire map, can be scaled and rotate to ease navigation
