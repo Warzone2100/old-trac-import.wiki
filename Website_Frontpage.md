@@ -8,7 +8,7 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 #!div style="text-align: center;"
 [[span(**[wiki:Features Game features]**, id=game-features, class=icon)]] - 
 [[span(**[wiki:About About the project]**, id=about-project, class=icon)]] - 
-[[span(**[wiki:Download Download latest release] (2.1.2)**, id=download-release, class=icon)]]
+[[span(**[wiki:Download Download latest release] (2.1.3)**, id=download-release, class=icon)]]
 
 ----
 
@@ -34,9 +34,9 @@ We've just released version 2.1.3. This is an important bugfix release for those
 ### *2009 Apr 1* - [WarzoneForum:2811 Warzone 2100 version 2.2_beta1 released]
 We've also just released version 2.2_beta1 for those who want to experiment. This version offers:
  * Playing of Ogg Theora full motion videos are now supported
- * Original sound tracks added
  * Multi-threaded path-finding should make path-finding faster
  * The radar minimap now shows the entire map, can be scaled and rotate to ease navigation
+ * The game balance has been adjusted - many more weapons and strategies are now usable
  * And much more...
 
  by *Per* in *News* - [WarzoneForum:2811 Read more...]
