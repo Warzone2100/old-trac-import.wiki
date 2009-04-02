@@ -12,7 +12,7 @@ Release date: 1st April 2009 ([ChangeLog](https://github.com/Warzone2100/warzone
 Highlights: Full-motion campaign video support, original music is back, faster path-finding, improved minimap, rebalancing
 
  * [Windows with FMVs](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1-fmv-debug.exe) (~204 MiB, exe)
- * [no FMVs](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1-debug.exe) (~52 MiB, exe)
+ * [Windows no FMVs](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1-debug.exe) (~52 MiB, exe)
  * [MacOSX 10.4/10.5](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1_nofmv.dmg) (~59 MiB, dmg)
  * [Fedora 10 RPM](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1-3.fc10.x86_64.rpm) (~54 MiB, rpm)
  * [Source Code](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1.tar.bz2) (~54 MiB, tar.bz2)
