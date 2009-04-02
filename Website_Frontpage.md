@@ -22,21 +22,24 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 
 ## Latest happenings
 
-### *2009 Apr 1* - Warzone 2100 version 2.1.3 released
+### *2009 Apr 1* - [WarzoneForum:2811 Warzone 2100 version 2.1.3 released]
 We've just released version 2.1.3. This is an important bugfix release for those playing multiplayer:
    * Fixed issue that prevented information about enemy research to be shared between hosts
    * Fixed crashes in netlog code, path-finding, pregame chat, and burning scavengers
    * Players no longer drop from game after too much data has been sent, usually happens in long games
    * New map 4c-Urban-Chaos and water tiles on little egypt map fixed
 
+ by *Per* in *News* - [WarzoneForum:2811 Read more...]
 
-### *2009 Apr 1* - Warzone 2100 version 2.2_beta1 released
+### *2009 Apr 1* - [WarzoneForum:2811 Warzone 2100 version 2.2_beta1 released]
 We've also just released version 2.2_beta1 for those who want to experiment. This version offers:
  * Playing of Ogg Theora full motion videos are now supported
  * Original sound tracks added
  * Multi-threaded path-finding should make path-finding faster
  * The radar minimap now shows the entire map, can be scaled and rotate to ease navigation
  * And much more...
+
+ by *Per* in *News* - [WarzoneForum:2811 Read more...]
 
 ### *2009 Mar 7* - [WarzoneForum:2710 Warzone 2100 version 2.1.2 released]
 We've just released version 2.1.2. This version offers:
