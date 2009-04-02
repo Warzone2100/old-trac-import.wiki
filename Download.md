@@ -14,16 +14,17 @@ If you want to take a look to our past or if you need an older release, you can 
 | --- | --- |
 | [Source code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.3.tar.bz2) | ~43 MiB |
 
-### Stable / 2.1.2 / 2009-03-07
-
-| [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.2-1.exe) | ~42 MiB |
-| --- | --- |
-
 #### Note for OS X
 
  1. We are aware of several issues for OS X which should hopefully be resolved for 2.2
  1. If you're on 10.4 you need X11 installed, which can be found on the install DVD 
 
+### Stable / 2.1.2 / 2009-03-07
+
+| [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.2-1.exe) | ~42 MiB |
+| --- | --- |
+
+A Windows installer for 2.1.3 will be released as soon as possible.
 
 ## Older releases
 
