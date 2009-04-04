@@ -22,6 +22,8 @@ Different operating systems have different compile guides:
  * [FreeBSD Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/FreeBSD_Compile_Guide#)
  * [Mac OS X Compile Guide (2.1) ](https://github.com/Warzone2100/old-trac-import/wiki/Mac_OS_X_Compile_Guide_(2.1)#)
 
+ * WindowsCrossCompileGuide
+
 ## Runtime Dependencies
 You might also need these:
  * [SDL](http://libsdl.org/)
