@@ -31,7 +31,7 @@ A Windows installer for 2.1.3 will be released as soon as possible.
 | [Windows Installer](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1-fmv-debug.exe) | ~204 MiB |
 | --- | --- |
 | [Mac OS X Universal Binary (No FMVs)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1_nofmv.dmg) | ~59 MiB |
-| [http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1.tar.bz2 Source code (No FMVs) | 54 MiB |
+| [Source code (No FMVs)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1.tar.bz2) | 54 MiB |
 
 ## Older releases
 
