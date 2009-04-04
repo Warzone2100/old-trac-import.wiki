@@ -19,7 +19,7 @@ PREFIX="${HOME}/svn/warzone/devpkg-2.1"
 CROSSCOMPILETARGET=i586-mingw32msvc
 ```
 
-The first line, `PREFIX`, tells our cross compile build scripts where it can find the developer package enabled for cross compiling.
+The first line, `PREFIX`, tells our cross compile build scripts where it can find the [attachment:devpkg-2.1.crosswin.tar.lzma developer package enabled for cross compiling].
 
 The second line, `CROSSCOMPILETARGET`, then tells the scripts which target system (aka ./configure --host) to build for. This should be the so called "host triplet", this is the prefix to your cross compiler. E.g. on my system my Windows C cross compiler is known as `i586-mingw32msvc-gcc`, while the C++ compiler is known as `i586-mingw32msvc-g++`. It is this prefix that is used for the both of them (without the last dash) that you should use as `CROSSCOMPILETARGET`.
 
