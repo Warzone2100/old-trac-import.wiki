@@ -26,6 +26,13 @@ If you want to take a look to our past or if you need an older release, you can 
 
 A Windows installer for 2.1.3 will be released as soon as possible.
 
+### Beta / 2.2 beta 1 / 2009-04-01
+
+| [Windows Installer](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1-fmv-debug.exe) | ~204 MiB |
+| --- | --- |
+| [Mac OS X Universal Binary (No FMVs)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1_nofmv.dmg) | ~59 MiB |
+| [http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1.tar.bz2 Source code (No FMVs) | 54 MiB |
+
 ## Older releases
 
 Older release can be found on the [releases page](https://github.com/Warzone2100/old-trac-import/wiki/Releases#).
