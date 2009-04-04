@@ -23,6 +23,8 @@ Release date: 1st April 2009 ([ChangeLog](https://github.com/Warzone2100/warzone
 
 Highlights: Fix vital network play issues, fix some crashes, new map
 
+ * [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.3.exe) (~41.8 MiB, created with [NSIS](http://nsis.sourceforge.net/))
+ * [Windows Debug Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.3-debug.exe) (~41.9 MiB, created with [NSIS](http://nsis.sourceforge.net/))
  * [MacOSX 10.4/10.5](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.3.dmg) (~47 MiB, dmg)
  * [Fedora 10 RPM](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.3-2.fc10.x86_64.rpm) (~43 MiB, rpm)
  * [Source Code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.3.tar.bz2) (~43 MiB, tar.bz2)
