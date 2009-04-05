@@ -17,27 +17,38 @@ Fields( From Left To Right in comma separated file ):-
 ```
 BodyName, techLevel, size, buildPower, buildPoints, weight, bodyPoints, gfxFile, systemPoints, weaponSlots, powerOutput, front_kinetic_armor(*), front_thermal_armor(*), rear_kinetic_armor(*), rear_thermal_armor(*), left_kinetic_armor(*), left_thermal_armor(*), right_kinetic_armor(*), right_thermal_armor(*), top_kinetic_armor(*), top_thermal_armor(*), bottom_kinetic_armor(*), bottom_thermal_armor(*), otherGfxFile, designable
 ```
-; BodyName : The name of the body(internal), to assign in-game name you need to assign the internal name a string in names.txt
+| BodyName | Internal Name. In-game name is in names.txt |
+| --- | --- |
 
-; buildPower : The costs of the body, nuff said.
+| buildPower | The price of the body. |
+| --- | --- |
 
-; buildPoints : The buildpoints of a weapon, affects time to build. Buildtime = buildpoints/factory buildpoints per second
+| buildPoints | The buildpoints of a weapon, affects time to build. Buildtime = buildpoints/factory buildpoints per second |
+| --- | --- |
 
-; weight : Weight of weapon, may affect droid speed.
+| weight | Weight of weapon; may affect droid speed. |
+| --- | --- |
 
-; bodyPoints : HP of the body.
+| bodyPoints | HP of the body. |
+| --- | --- |
 
-; systemPoints : Space required, unused/obsolete in source.
+| systemPoints | *unused* |
+| --- | --- |
 
-; weaponSlots : Maximum number of weapons that can be installed on this body, current MAX is 3.
+| weaponSlots | Maximum number of weapons that can be installed on this body, can currently be up to 3. |
+| --- | --- |
 
-; powerOutput : Power output of the engine, may affect droid speed.
+| powerOutput | Power output of the engine, may affect droid speed. |
+| --- | --- |
 
-; [directional]_kinetic_armor : the kinetic armor of [directional], anything but flame/laser is kinetic weapon and damages kinetic damage.
+| [directional]_kinetic_armor | the kinetic armor of [directional], anything but flame/laser/incendiary/firebomb/lassat is kinetic weapon and damages kinetic damage. |
+| --- | --- |
 
-; [directional]_thermal_armor : the thermal armor of [directional], flame/laser is thermal weapon and damages thermal damage.
+| [directional]_thermal_armor | the thermal armor of [directional]. |
+| --- | --- |
 
-; designable : Whether displays the weapon in design screen or not.
+| designable | 1 # Weapon appears in design screen. 0 It doesn't. |
+| --- | --- |
 
 (*) SVN data only in 2.0.x there is only one kinetic armor field and one thermal armor field.
 Note:To make 2.0.x body.txt compatible with SVN, you need to duplicate the kinetic armor and the thermal armor fields 5 times to cope with SVN's 6 hit sides(front, rear, left, right, top, bottom) changes.
@@ -65,109 +76,161 @@ Fields( From Left To Right in comma separated file ):-
 ```
 WeaponName, techLevel, buildPower, buildPoints, weight, hitPoints, systemPoints, body, GfxFile, MountGfx, muzzleGfx, flightGfx, hitGfx, missGfx, waterGfx, trailGfx, shortRange, longRange, shortHit, longHit, firePause, numExplosions, numRounds, reloadTime, damage, radius, radiusHit, radiusDamage, incenTime, incenDamage, incenRadius, directLife, radiusLife, flightSpeed, indirectHeight, fireOnMove, weaponClass, weaponSubClass, movement, weaponEffect, rotate, maxElevation, minElevation, facePlayer, faceInFlight, recoilValue, minRange, LightWorld, effectSize, surfaceToAir, numAttackRuns, designable, penetrate(*)
 ```
-; WeaponName : The name of the weapon(internal), to assign in-game name you need to assign the internal name a string in names.txt
+| WeaponName | Internal Name. In-game name is in names.txt |
+| --- | --- |
 
-; TechLevel : Tech Level of weapon, T2 T3 games.
+| TechLevel | *unused* |
+| --- | --- |
 
-; buildPower : The costs of the weapon, nuff said.
+| buildPower | The price of the weapon. |
+| --- | --- |
 
-; buildPoints : The buildpoints of a weapon, affects time to build.Buildtime = buildpoints/factory buildpoints per second
+| buildPoints | The build points of a weapon; affects time to build. Buildtime = buildpoints/factory buildpoints per second |
+| --- | --- |
 
-; weight : Weight of weapon, may affect droid speed.
+| weight | Weight of weapon; may affect droid speed. |
+| --- | --- |
 
-; hitPoints : HP of 'destroyable' component, unused/obsolete in source.
+| hitPoints | *unused* |
+| --- | --- |
 
-; systemPoints : Space required, unused/obsolete in source.
+| systemPoints | *unused* |
+| --- | --- |
 
-; body : HP bonus from weapon totalHP = body HP + propulsion HP + turret(s) HP propulsion HP is proportional to body
+| body | HP of the weapon. total HP = 1 + body HP x (100+propulsion HP)/100 + turret(s) HP |
+| --- | --- |
 
-; GfxFile : Pie model of weapon body.
+| GfxFile | Pie model of weapon body. |
+| --- | --- |
 
-; MountGfx : Pie model of weapon barrel.
+| MountGfx | Pie model of weapon barrel. |
+| --- | --- |
 
-; muzzleGfx : Muzzle flash pie model displayed upon firing.
+| muzzleGfx | Muzzle flash pie model displayed upon firing. |
+| --- | --- |
 
-; flightGfx : Projectile pie model used by weapon.
+| flightGfx | Projectile pie model used by weapon. |
+| --- | --- |
 
-; hitGfx : Impact pie model when hit objects.
+| hitGfx | Impact pie model when it hits objects. |
+| --- | --- |
 
-; missGfx : Miss pie model when miss objects/hit ground.
+| missGfx | Miss pie model when it misses and hits ground. |
+| --- | --- |
 
-; waterGfx : Water pie model when hit water.
+| waterGfx | Water pie model when it misses and hits water. |
+| --- | --- |
 
-; trailGfx : Weapon trail pie model during flight.
+| trailGfx | Weapon trail pie model during flight. |
+| --- | --- |
 
-; shortRange : Range of weapon without accuracy penalties.
+| shortRange | Range of weapon to use short-range accuracy (1/128 tiles). |
+| --- | --- |
 
-; longRange : Maximum Range of weapon with accuracy penalties.
+| longRange | Range of weapon to use long-range accuracy (1/128 tiles). |
+| --- | --- |
 
-; shortHit : Hit chance of shortRange shots.
+| shortHit | Hit chance of shortRange shots. |
+| --- | --- |
 
-; longHit : Hit chance of longRange shots.
+| longHit | Hit chance of longRange shots. |
+| --- | --- |
 
-; firePause : Pause between shots, it's in '10-sec' according to Kreuvf.
+| firePause | Pause between shots (1/10 seconds). |
+| --- | --- |
 
-; numExplosions : The number of explosions to show per shot, no effect on damage
+| numExplosions | *unused* |
+| --- | --- |
 
-; numRounds : The number of rounds of a salvo weapon.(Ripple, angel etc)
+| numRounds | The number of rounds of a salvo weapon. (Ripple, angel etc). 0 = not a salvo weapon |
+| --- | --- |
 
-; reloadTime : Time required to fully reload a salvo weapon.
+| reloadTime | Time required to fully reload a salvo weapon. For non-salvo weapons, see firePause. |
+| --- | --- |
 
-; damage : Damage of a weapon.
+| damage | Weapon damage. |
+| --- | --- |
 
-; radius : The splash radius of weapon.
+| radius | The splash radius of weapon. |
+| --- | --- |
 
-; radiusHit : Chance to do splash.
+| radiusHit | Chance to do splash damage. |
+| --- | --- |
 
-; radiusDamage : Splash damage.
+| radiusDamage | Splash damage. |
+| --- | --- |
 
-; incenTime : Incendiary time.
+| incenTime | Time the target stays on fire (1/10 seconds). |
+| --- | --- |
 
-; incenDamage : Incendiary/thermal damage per second being incinerated.
+| incenDamage | Incendiary damage per second target takes while being on fire. |
+| --- | --- |
 
-; incenRadius : Splash radius of incendiary weapon.
+| incenRadius | Splash radius of on-fire effect. |
+| --- | --- |
 
-; directLife : Time to live after impact(flame weapon projectile)
+| directLife | Time to live after impact (flame weapon projectile) |
+| --- | --- |
 
-; radiusLife : Splash's time to live after impact(flame weapon)
+| radiusLife | Splash's time to live after impact (flame weapon) |
+| --- | --- |
 
-; flightSpeed: Velocity of weapon project per second.
+| flightSpeed | Velocity of weapon project (1/128 tiles per 1/10 second). |
+| --- | --- |
 
-; indirectHeight: Seems to be indirect weapon flight height.
+| indirectHeight | Indirect weapon flight height. |
+| --- | --- |
 
-; fireOnMove : YES # fire on move without accuracy penalties NO impossible to fire on move PARTIAL = fire on move with accuracy penalties
+| fireOnMove | YES # fire on move without accuracy penalties; NO impossible to fire on move; PARTIAL = fire on move with accuracy penalties |
+| --- | --- |
 
-; weaponClass : Main classification of weapon.
+| weaponClass | Weapon class. HEAT or KINETIC. Controls which armor type the damage is reduced by. |
+| --- | --- |
 
-; weaponSubClass : Sub classification of weapon.movement.
+| weaponSubClass | Weapon subclass. Controls which upgrades the weapon is affected by. |
+| --- | --- |
 
-; weaponEffect : Weapon warhead type/damage bonus/penalty vs different propulsion and structure type.
+| weaponEffect | Weapon type. Controls what targets it's effective against (modifiers). |
+| --- | --- |
 
-; rotate : Turret rotation limits of weapon.
+| rotate | Turret rotation limits of weapon. |
+| --- | --- |
 
-; maxElevation : Max pitch of turret.
+| maxElevation | Max pitch of turret. |
+| --- | --- |
 
-; minElevation : Min pitch of turret.
+| minElevation | Min pitch of turret. |
+| --- | --- |
 
-; facePlayer : YES # projectile always face player view NO projectile always not face player view
+| facePlayer | YES # projectile always face player view; NO projectile always not face player view |
+| --- | --- |
 
-; faceInFlight : similar to facePlayer
+| faceInFlight | similar to facePlayer? |
+| --- | --- |
 
-; recoilValue : Recoil value of turret.
+| recoilValue | Recoil value of turret. |
+| --- | --- |
 
-; minRange : Minimal range of indirect weapon.
+| minRange | Minimal range of indirect weapon. |
+| --- | --- |
 
-; LightWorld : Light the terrain or not.(color bytes).
+| LightWorld | 1 = Lights up terrain around where it hits |
+| --- | --- |
 
-; effectSize : Size(scale) of special/particle effects of weapon.
+| effectSize | Size(scale) of special/particle effects of weapon. |
+| --- | --- |
 
-; surfaceToAir : 0 # ground only 1 air only 100 = both
+| surfaceToAir | 0 # ground only; 1 air only; 100 = both |
+| --- | --- |
 
-; numAttackRuns : Number of attack runs of vtol.
+| numAttackRuns | Number of attack runs of vtol. |
+| --- | --- |
 
-; designable : Whether displays the weapon in design screen or not.
+| designable | Whether weapon appears in design screen. |
+| --- | --- |
 
-; penetrate(*) : Whether penetrates target or not.
+| penetrate(*) | 1 = Projectile goes through target and can continue and damage objects behind it. |
+| --- | --- |
 
 (*) SVN data only.
 Note:To make 2.0.x weapons.txt compatible with SVN, just add a ',0'(not penetrate) to the end of each line.
@@ -177,29 +240,41 @@ Fields( From Left To Right in comma separated file):-
 ```
 templateName, templateID, compBody, compBrain, compConstruct, compECM, playerId, compPropulsion, compRepair, type, compSensor, numWeapons
 ```
-; templateName : Internal name of the template.
+| templateName | Internal name of the template. |
+| --- | --- |
 
-; templateID : Template ID, only used by specific scripting functions it seems.Needs to be unique?
+| templateID | Template ID, only used by specific scripting functions it seems. Needs to be unique? |
+| --- | --- |
 
-; compBody : The internal name of body used by this template.
+| compBody | The internal name of body used by this template. |
+| --- | --- |
 
-; compBrain : The internal name of brain(commander turret) used by this template.NULL if not commander template.
+| compBrain | The internal name of the commander turret used by this template. NULL if not commander template. |
+| --- | --- |
 
-; compConstruct : The internal name of construct(truck turret) used by this template.NULL if not truck template.
+| compConstruct | The internal name of the truck turret used by this template. NULL if not truck template. |
+| --- | --- |
 
-; compECM : The internal name of ECM(ECM turret) used by this template.Currently NULL/used in source.
+| compECM | The internal name of the ECM turret used by this template. NULL if not ECM. |
+| --- | --- |
 
-; playerId : The fixed player/faction Id for this template, only used by SP campaign.
+| playerId | The fixed player/faction Id for this template, only used in the SP campaign. |
+| --- | --- |
 
-; compPropulsion : The internal name of propulsion used by this template.
+| compPropulsion | The internal name of propulsion used by this template. |
+| --- | --- |
 
-; compRepair : The internal name of repair(repair turret) used by this template.NULL if not repair template.
+| compRepair | The internal name of the repair turret used by this template. NULL if not repair template. |
+| --- | --- |
 
-; type : Type of the template, DROID OR PERSON(tank or cyborg/baba ppl)
+| type | Type of the template, DROID or PERSON (tank or cyborg/scavenger) |
+| --- | --- |
 
-; compSensor : The internal name of sensor(visibility radius) used by this template.
+| compSensor | The internal name of the sensor used by this template. Controls visibility radius for non-sensor-turret units. |
+| --- | --- |
 
-; numWeapons : The number of weapons of this template, needs to correspond assignweapons.txt's weapon assignments.
+| numWeapons | The number of weapons of this template, needs to correspond assignweapons.txt's weapon assignments. |
+| --- | --- |
 
 
 ## Assignweapons.txt
@@ -207,15 +282,20 @@ Fields( From Left To Right in comma separated file ):-
 ```
 TemplateName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), player
 ```
-; TemplateName : The internal name of template to assign weapon(s) to.The template must exist in templates.txt.
+| TemplateName | The internal name of template to assign weapon(s) to. The template must exist in templates.txt. |
+| --- | --- |
 
-; Weapon1Name : The internal name of the 1st weapon.
+| Weapon1Name | The internal name of the 1st weapon. |
+| --- | --- |
 
-; Weapon2Name : The internal name of the 2nd weapon.
+| Weapon2Name | The internal name of the 2nd weapon. |
+| --- | --- |
 
-; Weapon3Name : The internal name of the 3rd weapon.
+| Weapon3Name | The internal name of the 3rd weapon. |
+| --- | --- |
 
-; player : The player/faction id of the template(same as templates.txt's),but it's obsolete in MP/Skirmish.
+| player | The player/faction id of the template (same as in templates.txt), but it's obsolete in MP/Skirmish. |
+| --- | --- |
 
 (*)SVN data only Note:To make 2.0.x mod compatible with SVN, you need to add 'ZNULLWEAPON, ZNULLWEAPON,' after the first and the only weapon internal name in 2.0.x.
 
@@ -225,55 +305,80 @@ Fields( From Left To Right in comma separated file ):-
 ```
 StructureName, type, techLevel, strength, terrainType, baseWidth, baseBreadth, foundation, buildPoints, height, armourValue, bodyPoints, repairSystem, powerToBuild, dummyVal1, resistance, dummyVal2, sizeModifier, ecmType, sensorType, weapSlots, GfxFile, baseIMD, numFuncs, numWeaps
 ```
-; StructureName : The internal name of the structure.
+| StructureName | The internal name of the structure. |
+| --- | --- |
 
-; type : Type of the structure,DEFEND, FACTORY, POWER GENERATOR, WALL, CORNER etc.
+| type | Type of the structure: DEFEND, FACTORY, POWER GENERATOR, WALL, CORNER etc. |
+| --- | --- |
 
-; techLevel : Tech Level of weapon, T2 T3 games.
+| techLevel | *unused* |
+| --- | --- |
 
-; strength : Armor type of the structure, SOFT, MEDIUM, HARD, BUNKER.
+| strength | Armor type of the structure, SOFT, MEDIUM, HARD, BUNKER. Controls which weapon types it's effective against. |
+| --- | --- |
 
-; terrainType : FIXME I honestly don't know what this does.
+| terrainType | ??? |
+| --- | --- |
 
-; baseWidth : Number of Y tiles used by this structure. Size on map = baseWidth * baseHeight
+| baseWidth | Number of Y tiles used by this structure. Size on map = baseWidth * baseHeight |
+| --- | --- |
 
-; baseBreadth : Number of X tiles used by this structure. Size on map = baseWidth * baseHeight
+| baseBreadth | Number of X tiles used by this structure. Size on map = baseWidth * baseHeight |
+| --- | --- |
 
-; foundation : Foundation type.
+| foundation | *unused* |
+| --- | --- |
 
-; buildPoints : The buildpoints of a weapon, affects time to build.Buildtime = buildpoints/factory buildpoints per second
+| buildPoints | The build points of a weapon; affects time to build. Buildtime = buildpoints/factory buildpoints per second |
+| --- | --- |
 
-; height : The height of the structure.
+| height | The height of the structure. Affects whether or not it can fire over walls. |
+| --- | --- |
 
-; armourValue : Armor threshold against both kinetic and thermal weapons.
+| armourValue | Armor against both kinetic and thermal weapons. |
+| --- | --- |
 
-; bodyPoints : HP of the structure.
+| bodyPoints | HP of the structure. |
+| --- | --- |
 
-; repairSystem : The internal name of repair turret.NULL if not repair facility.
+| repairSystem | The internal name of repair turret. NULL if not repair facility. |
+| --- | --- |
 
-; powerToBuild : The power costs of this structure.
+| powerToBuild | Price of this structure. |
+| --- | --- |
 
-; dummyVal1 : Unused/obsolete value, can be whatever integer you want.
+| dummyVal1 | *unused* |
+| --- | --- |
 
-; resistance : Resistance points to NEXUS convert/capture weapons.
+| resistance | Resistance points to NEXUS convert/capture weapons. |
+| --- | --- |
 
-; dummyVal2 : Unused/obsolete value, can be whatever integer you want.
+| dummyVal2 | *unused* |
+| --- | --- |
 
-; sizeModifier : Seems to be the size/scale of structure.
+| sizeModifier | Seems to be the size/scale of structure. |
+| --- | --- |
 
-; ecmType : The internal name of ECM turret.Unused/NULL in source.
+| ecmType | The internal name of ECM turret. NULL if not ECM tower. |
+| --- | --- |
 
-; sensorType : The internal name of sensor(visibility radius) component.
+| sensorType | The internal name of sensor component. Affects visibility range; can be sensor turret. |
+| --- | --- |
 
-; weapSlots : The number of weapons that can be installed on this structure, current MAX is 4.Might be obsoleted by numWeaps.
+| weapSlots | The number of weapons that can be installed on this structure, current MAX is 4. Might be obsoleted by numWeaps. |
+| --- | --- |
 
-; GfxFile : The pie model name used by this structure.
+| GfxFile | The pie model name used by this structure. |
+| --- | --- |
 
-; baseIMD : The base pie/texture below the structure.
+| baseIMD | The base pie/texture below the structure. |
+| --- | --- |
 
-; numFuncs : The number of functionalities of a structure.
+| numFuncs | The number of functionalities of a structure. |
+| --- | --- |
 
-; numWeaps : The number of weapons that can be installed on this structure, current MAX is 4.
+| numWeaps | The number of weapons that can be installed on this structure, current MAX is 4. |
+| --- | --- |
 
 
 ## structureweapons.txt
@@ -281,135 +386,194 @@ Fields( From Left To Right in comma separated file ):-
 ```
 StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dummyValue
 ```
-; StructureName : The internal name of structureto assign weapon(s) to. The structure must exist in structures.txt.
+| StructureName | The internal name of structure to assign weapon(s) to. The structure must exist in structures.txt. |
+| --- | --- |
 
-; Weapon1Name : The internal name of the 1st weapon.
+| Weapon1Name | The internal name of the 1st weapon. |
+| --- | --- |
 
-; Weapon2Name : The internal name of the 2nd weapon.
+| Weapon2Name | The internal name of the 2nd weapon. |
+| --- | --- |
 
-; Weapon3Name : The internal name of the 3rd weapon.
+| Weapon3Name | The internal name of the 3rd weapon. |
+| --- | --- |
 
-; Weapon4Name : The internal name of the 4th weapon.
+| Weapon4Name | The internal name of the 4th weapon. |
+| --- | --- |
 
-; dummyValue : Unused/obsolete value.
+| dummyValue | *unused* |
+| --- | --- |
 
 (*)SVN data only Note:To make 2.0.x mod compatible with SVN, you need to add 'ZNULLWEAPON, ZNULLWEAPON, ZNULLWEAPON,' after the first and the only weapon internal name in 2.0.x. 
 [Category:Modding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Modding#)
 
 ## research.txt
 
-; Name : The name of the researcht topic (looked up in string list)
+| Name | The internal name of the research topic |
+| --- | --- |
 
-; Tech level : Tech level of research topic
+| Tech level | *unused* |
+| --- | --- |
 
-; Tech Code : Zero if major tech, one if minor tech.
+| Subgroup icon ID | Left research icon |
+| --- | --- |
 
-; Subgroup icon ID : ??
+| Tech Code | Zero if major tech, one if minor tech. Affects whether or not "Major research completed" is played, and whether or not it appears in Intelligence. |
+| --- | --- |
 
-; Icon ID : Which icon to display for tech.
+| Icon ID | Right research icon. |
+| --- | --- |
 
-; IMD name : First IMD to display for tech
+| IMD name | IMD to display for tech |
+| --- | --- |
 
-; IMD2 name : Second IMD to display for tech ?
+| IMD2 name | *unused* |
+| --- | --- |
 
-; msgName : Message for tech; must be zero for minor techs
+| msgName | Message in Intelligence screen for tech; must be zero for minor techs |
+| --- | --- |
 
-; struct name : if non-zero, use this for research graphics
+| struct name | if non-zero, use this for research graphics |
+| --- | --- |
 
-; comp name : if non-zero, use this for research graphics
+| comp name | if non-zero, use this for research graphics |
+| --- | --- |
 
-; comp type : if previous was non-zero, indicate what type of component it s
+| comp type | if previous was non-zero, indicate what type of component it s |
+| --- | --- |
 
-; Research points : Points cost to research it
+| Research points | Points cost to research it (price = points/32) |
+| --- | --- |
 
-; keyTopic : Is it a key topic? Visual effect only.
+| keyTopic | Is it a key topic? Visual effect only. |
+| --- | --- |
 
-; PR required : Number of prerequisites required
+| PR required | Number of prerequisites required |
+| --- | --- |
 
-; Functions : Number of functions associated with it
+| Function results | Number of functions associated with it |
+| --- | --- |
 
-; Structures : Number of structures that are prerequisites for this tech
+| Structures | Number of structures that are prerequisites for this tech |
+| --- | --- |
 
-; Redundant structures : Number of structures that are made redundant as a result
+| Redundant structures | Number of structures that are made redundant as a result |
+| --- | --- |
 
-; Structure results : Number of structures that are made available to build as a result
+| Structure results | Number of structures that are made available to build as a result |
+| --- | --- |
 
-; Redundant components : Numbber of components that are made redundant as a result
+| Redundant components | Numbber of components that are made redundant as a result |
+| --- | --- |
 
-; Components results : Number of components that are made available for design as a result
+| Components results | Number of components that are made available for design as a result |
+| --- | --- |
 
 ## propulsion.txt
 
-; Propulsion name
+| Propulsion name | Internal name |
+| --- | --- |
 
-; Ignored
+| Ignored | *unused* |
+| --- | --- |
 
-; Build power
+| Build power | Price |
+| --- | --- |
 
-; Build points : Affects time to build. Build time = build points / factory build points per second
+| Build points | Affects time to build. Build time = build points / factory build points per second |
+| --- | --- |
 
-; Weight
+| Weight | Affects speed |
+| --- | --- |
 
-; Ignored
+| Ignored | *unused* |
+| --- | --- |
 
-; Ignored
+| Ignored | *unused* |
+| --- | --- |
 
-; Body points : How much it adds to droid endurance
+| Body points | Percentage of body HP added to droid HP |
+| --- | --- |
 
-; IMD name
+| IMD name | IMD in design/research list |
+| --- | --- |
 
-; Propulsion type : One of Half-Tracked, Hover, Wheeled, Tracked, Legged, Lift, or Jump
+| Propulsion type | One of Half-Tracked, Hover, Wheeled, Tracked, Legged, Lift, or Jump |
+| --- | --- |
 
-; Max speed
+| Max speed | Maximum speed |
+| --- | --- |
 
-; Can it be designed?
+| Designable | Can it be designed? |
+| --- | --- |
 
 ## bodypropulsionimd.txt
 
 This file matches bodies to propulsion graphics. This is necessary because some bodies need larger propulsion graphics than others.
 
-; Body name : From body.txt
+| Body name | From body.txt |
+| --- | --- |
 
-; Propulsion name : From propulsion.txt
+| Propulsion name | From propulsion.txt |
+| --- | --- |
 
-; Left IMD
+| Left IMD | IMD of left side |
+| --- | --- |
 
-; Right IMD : Optional, if not present, left is used instead.
+| Right IMD | Optional; if not present, left is used instead. |
+| --- | --- |
 
-; Ignored
+| Ignored | *unused* |
+| --- | --- |
 
 ## sensors.txt
 
 This file matches sensors to objects.
 
-; sensor name
+| sensor name | Internal name |
+| --- | --- |
 
-; unused
+| Ignored | *unused* |
+| --- | --- |
 
-; build power
+| build power | Price |
+| --- | --- |
 
-; build points
+| build points | Time to build/manufacture |
+| --- | --- |
 
-; weight
+| weight | Affects speed |
+| --- | --- |
 
-; unused
+| Ignored | *unused* |
+| --- | --- |
 
-; unused
+| Ignored | *unused* |
+| --- | --- |
 
-; body points
+| body points | HP |
+| --- | --- |
 
-; model graphics file
+| model graphics file | Graphics |
+| --- | --- |
 
-; mount graphics file
+| mount graphics file | Graphics |
+| --- | --- |
 
-; range
+| range | View range (1/128 tiles) |
+| --- | --- |
 
-; location, one of TURRET (add-on) or DEFAULT (built-in)
+| location | one of TURRET (add-on) or DEFAULT (built-in) |
+| --- | --- |
 
-; type, one of STANDARD, INDIRECT CB, VTOL CB, VTOL INTERCEPT, or SUPER
+| type | one of STANDARD, INDIRECT CB, VTOL CB, VTOL INTERCEPT, or SUPER |
+| --- | --- |
 
-; unused
+| Ignored | *unused* |
+| --- | --- |
 
-; sensor power
+| sensor power | Sensor power. How much ECM power it can overcome. |
+| --- | --- |
 
-; designable?
+| designable? | ??? |
+| --- | --- |
