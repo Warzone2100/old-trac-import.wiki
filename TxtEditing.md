@@ -406,8 +406,8 @@ This file matches sensors to objects.
 
 ; type, one of STANDARD, INDIRECT CB, VTOL CB, VTOL INTERCEPT, or SUPER
 
-; time
+; unused
 
-; power
+; sensor power
 
 ; designable?
