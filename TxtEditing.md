@@ -328,7 +328,7 @@ StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dumm
 
 ; Functions : Number of functions associated with it
 
-; Structures : Number of structures ??
+; Structures : Number of structures that are prerequisites for this tech
 
 ; Redundant structures : Number of structures that are made redundant as a result
 
