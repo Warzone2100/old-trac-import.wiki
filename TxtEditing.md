@@ -375,3 +375,39 @@ This file matches bodies to propulsion graphics. This is necessary because some 
 ; Right IMD : Optional, if not present, left is used instead.
 
 ; Ignored
+
+## sensors.txt
+
+This file matches sensors to objects.
+
+; sensor name
+
+; unused
+
+; build power
+
+; build points
+
+; weight
+
+; unused
+
+; unused
+
+; body points
+
+; model graphics file
+
+; mount graphics file
+
+; range
+
+; location, one of TURRET (add-on) or DEFAULT (built-in)
+
+; type, one of STANDARD, INDIRECT CB, VTOL CB, VTOL INTERCEPT, or SUPER
+
+; time
+
+; power
+
+; designable?
