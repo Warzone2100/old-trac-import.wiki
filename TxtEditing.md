@@ -314,9 +314,11 @@ StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dumm
 
 ; msgName : Message for tech; must be zero for minor techs
 
-; struct name : ?
+; struct name : if non-zero, use this for research graphics
 
-; comp name : ?
+; comp name : if non-zero, use this for research graphics
+
+; comp type : if previous was non-zero, indicate what type of component it s
 
 ; Research points : Points cost to research it
 
