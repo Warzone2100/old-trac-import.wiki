@@ -20,8 +20,6 @@ If you want to take a look to our past or if you need an older release, you can 
  1. We are aware of several issues for OS X which should hopefully be resolved for 2.2
  1. If you're on 10.4 you need X11 installed, which can be found on the install DVD 
 
-A Windows installer for 2.1.3 will be released as soon as possible.
-
 ## Unstable Releases
 
 ### Beta / 2.2 beta 1 / 2009-04-01
