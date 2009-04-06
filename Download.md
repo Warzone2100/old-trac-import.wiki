@@ -31,7 +31,7 @@ If you want to take a look to our past or if you need an older release, you can 
 
 ## Older releases
 
-Older release can be found on the [releases page](https://github.com/Warzone2100/old-trac-import/wiki/Releases#).
+Older releases and debug versions of stable releases can be found on the [releases page](https://github.com/Warzone2100/old-trac-import/wiki/Releases#).
 
 ## For developers
 
