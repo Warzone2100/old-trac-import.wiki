@@ -38,7 +38,17 @@ We follow the C89 standard since we want the code to be compilable with C++ comp
 
 More things to do:
 
- * Avoid reserved C++ keywords (try, catch, throw, template, class, etc.).
+ * Avoid reserved C++ keywords:
+  - try, catch, throw
+  - const_cast, dynamic_cast, reinterpret_cast, static_cast
+  - new, delete
+  - class, template, typename, typeid
+  - friend, private, protected, public
+  - export, mutable
+  - explicit, virtual, operator
+  - namespace, using
+  - this
+  - All other C++ keywords are either C keywords too, or we use macros/functions to provide them ourselves (e.g. bool, true and false)
  * Put variables at the beginning of declarations.
  * Comment always why you do something if this is not obvious.
  * Comment how you do it if it may be difficult to follow.
