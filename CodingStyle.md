@@ -48,6 +48,7 @@ More things to do:
   - explicit, virtual, operator
   - namespace, using
   - this
+  - and, and_eq, bitand, bitor, compl, not, not_eq, or, or_eq, xor, xor_eq
   - All other C++ keywords are either C keywords too, or we use macros/functions to provide them ourselves (e.g. bool, true and false)
  * Put variables at the beginning of declarations.
  * Comment always why you do something if this is not obvious.
