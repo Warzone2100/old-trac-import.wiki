@@ -15,6 +15,8 @@ Structure for the game-directory itself. Example places:
  * Lin: "/opt/games/warzone2100"
  * Mac: ???
 
+
+```
 \---Application-Dir
     |   dbghelp.dll
     |   oalinst.exe
@@ -96,6 +98,8 @@ Structure for the game-directory itself. Example places:
     |   \---singleplayer
     |       \---autoload
     \---tools
+```
+
 
 **The following changes are made:**
 
@@ -115,6 +119,8 @@ Structure for the per-user profile directory. Example places:
  * Lin: "~/.warzone2100"
  * Mac: ???
 
+
+```
 \---User-Dir
     |   config.cfg
     |   keymap.map
@@ -142,6 +148,8 @@ Structure for the per-user profile directory. Example places:
     +---music
     +---savegame
     \---screenshots
+```
+
 
 **The following changes are made:**
 
@@ -467,70 +475,44 @@ A colour is *intensive* if it can be read better with the current theme.
 
 The actual colours shown on screen depend on the GUI theme. <!-- Sorry for the abusive use of divs and spans -->
 
+
+```
+#!html
 <div style="background: #101010; color: #FFFFFF; font-weight: 700">Dark theme:
-<span style="color: #880000">\r for red</span>
-
-<span style="color: #888800">\r\g for yellow</span>
-
-<span style="color: #880088">\r\b for purple</span>
-
-<span style="color: #008800">\g for green</span>
-
-<span style="color: #008888">\g\b for teal</span>
-
-<span style="color: #000088">\b for blue</span>
-
-<span style="color: #888888">\r\g\b for gray</span>
-
-
-<span style="color: #EF4040">\R for intensive red</span>
-
-<span style="color: #EFEF40">\R\G for intensive yellow</span>
-
-<span style="color: #EF40EF">\R\B for intensive purple</span>
-
-<span style="color: #40EF40">\G for intensive green</span>
-
-<span style="color: #40EFEF">\G\B for intensive teal</span>
-
-<span style="color: #4040EF">\B for intensive blue</span>
-
-<span style="color: #EFEFEF">\R\G\B for almost white</span>
-
-</div>
-
+<span style="color: #880000">\r for red</span><br />
+<span style="color: #888800">\r\g for yellow</span><br />
+<span style="color: #880088">\r\b for purple</span><br />
+<span style="color: #008800">\g for green</span><br />
+<span style="color: #008888">\g\b for teal</span><br />
+<span style="color: #000088">\b for blue</span><br />
+<span style="color: #888888">\r\g\b for gray</span><br />
+<br />
+<span style="color: #EF4040">\R for intensive red</span><br />
+<span style="color: #EFEF40">\R\G for intensive yellow</span><br />
+<span style="color: #EF40EF">\R\B for intensive purple</span><br />
+<span style="color: #40EF40">\G for intensive green</span><br />
+<span style="color: #40EFEF">\G\B for intensive teal</span><br />
+<span style="color: #4040EF">\B for intensive blue</span><br />
+<span style="color: #EFEFEF">\R\G\B for almost white</span><br />
+</div><br />
 <div style="background: #EFEFEF; color: #000000; font-weight: 700">Light theme:
-<span style="color: #5F0000">\r for red</span>
-
-<span style="color: #5F5F00">\r\g for yellow</span>
-
-<span style="color: #5F005F">\r\b for purple</span>
-
-<span style="color: #005F00">\g for green</span>
-
-<span style="color: #005F5F">\g\b for teal</span>
-
-<span style="color: #00005F">\b for blue</span>
-
-<span style="color: #5F5F5F">\r\g\b for gray</span>
-
-
-<span style="color: #880000">\R for intensive red</span>
-
-<span style="color: #888800">\R\G for intensive yellow</span>
-
-<span style="color: #880088">\R\B for intensive purple</span>
-
-<span style="color: #008800">\G for intensive green</span>
-
-<span style="color: #008888">\G\B for intensive teal</span>
-
-<span style="color: #000088">\B for intensive blue</span>
-
-<span style="color: #303030">\R\G\B for almost black</span>
-
-
+<span style="color: #5F0000">\r for red</span><br />
+<span style="color: #5F5F00">\r\g for yellow</span><br />
+<span style="color: #5F005F">\r\b for purple</span><br />
+<span style="color: #005F00">\g for green</span><br />
+<span style="color: #005F5F">\g\b for teal</span><br />
+<span style="color: #00005F">\b for blue</span><br />
+<span style="color: #5F5F5F">\r\g\b for gray</span><br />
+<br />
+<span style="color: #880000">\R for intensive red</span><br />
+<span style="color: #888800">\R\G for intensive yellow</span><br />
+<span style="color: #880088">\R\B for intensive purple</span><br />
+<span style="color: #008800">\G for intensive green</span><br />
+<span style="color: #008888">\G\B for intensive teal</span><br />
+<span style="color: #000088">\B for intensive blue</span><br />
+<span style="color: #303030">\R\G\B for almost black</span><br />
 </div>
+```
 
 It should be noted that a specific colour has a different appearance on another background.
 
