@@ -2,25 +2,29 @@
  
 StringSize = 64
 
- // Available game storage... JUST FOR REFERENCE!
- typedef struct {
- SDWORD 		dwSize;
- SDWORD 		dwFlags;
- char 		host[16];	// host ip address
- SDWORD 		dwMaxPlayers;
- SDWORD 		dwCurrentPlayers;
- SDWORD 		dwUser1;
- SDWORD 		dwUser2;
- SDWORD 		dwUser3;
- SDWORD 		dwUser4;
- } SESSIONDESC;
+
+```
+// Available game storage... JUST FOR REFERENCE!
+typedef struct {
+SDWORD 		dwSize;
+SDWORD 		dwFlags;
+char 		host[16];	// host ip address
+SDWORD 		dwMaxPlayers;
+SDWORD 		dwCurrentPlayers;
+SDWORD 		dwUser1;
+SDWORD 		dwUser2;
+SDWORD 		dwUser3;
+SDWORD 		dwUser4;
+} SESSIONDESC;
  
  
- // Games Storage Structures
- typedef struct {
- char		name[StringSize];
- SESSIONDESC	desc;
- } GAMESTRUCT;
+// Games Storage Structures
+typedef struct {
+char		name[StringSize];
+SESSIONDESC	desc;
+} GAMESTRUCT;
+```
+
 
 ### Masterserver routine
 
@@ -35,25 +39,36 @@ StringSize = 64
 
 Register a game:
 
+```
  TCP >> "addg"
  TCP >> GAMESTRUCT
+```
+
 
 Update a registered game:
 
+```
  TCP disconnect
  TCP >> "addg"
  TCP >> GAMESTRUCT
+```
+
 
 A registered game starts or gets deleted:
 
+```
  TCP disconnect
+```
 
 Request a gamelist:
 
+```
  TCP >> "list"
  TCP << little big 32bit unsigned int count (amount of games)
  TCP << GAMESTRUCT[count]
  TCP disconnect
+```
+
 
 ## Proposals for a new protocol
 
@@ -61,6 +76,7 @@ Request a gamelist:
 
 A prototype was created that could to conversations like this one ('>' ## client msg, '<' server msg):
 
+```
  > LIST *
  < COUNT 3
  // ip, port, game-name, map-name, max-players, status
@@ -73,6 +89,8 @@ A prototype was created that could to conversations like this one ('>' ## client
  < DONE
  > CLOSEGAME    9999    The Winning Commander
  < DONE
+```
+
 
 This is a synchronous, stateless text protocol where the client has the initiative. The text encoding is UTF-8, and the protocol specifies one command per line. The first word of these command line is the actual command, and the rest of the line is the parameter string. Each part of the line is seperated by tab characters.
 
@@ -88,6 +106,7 @@ it...
 
 Perhaps there can be a "machine" mode with one byte commands and everything else of a known size? Perhaps like this:
 
+```
  - 1 byte : command
  - 1 byte : size
  - size bytes : message
@@ -97,6 +116,7 @@ Perhaps there can be a "machine" mode with one byte commands and everything else
  - 1 byte : payload 2 size
  - size bytes : payload 2
  ...
+```
 
 ### Text (JSON) Protocol
 
