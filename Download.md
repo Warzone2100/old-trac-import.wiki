@@ -1,4 +1,5 @@
 
+
 # Download
 
 We'll only list the latest Versions here. 
@@ -24,10 +25,14 @@ If you want to take a look to our past or if you need an older release, you can 
 
 ### Beta / 2.2 beta 1 / 2009-04-01
 
+<!--
 | [Windows Installer](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1-fmv-debug.exe) | ~204 MiB |
 | --- | --- |
 | [Mac OS X Universal Binary (No FMVs)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1_nofmv.dmg) | ~59 MiB |
 | [Source code (No FMVs)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta1.tar.bz2) | 54 MiB |
+
+-->
+The download for 2.2 beta 1 has been removed due to problems with the lobby server. Users of 2.2 beta 1 are advised to wait until 2.2 beta 2 before playing 2.2 in multiplayer.
 
 ## Older releases
 
