@@ -2,99 +2,54 @@
 
 This page documents the default keyboard shortcuts that may be used inside Warzone 2100. The page is based on the default keyboard shortcuts in a Warzone 2100 2.1 prerelease (svn [4797]).
 
-{|border="1"
-|+ Table with keyboard shortcuts in the order they appear in Warzone 2100's keyboard mapping dialog
-!width=140|Command
-!width=140|Keyboard shortcut
-!width=140|Command
-!width=140|Keyboard shortcut
-!width=140|Command
-!width=140|Keyboard shortcut
-|-
-| Assign Group 0 || **left ctrl** + **0** || Return Fire || **e** || Send Text Message || **return**
-|-
-| Assign Group 1 || **left ctrl** + **1** || Return For Repair || **r** || Sensor display Off || **z**
-|-
-| Assign Group 2 || **left ctrl** + **2** || Return For Recycling || **left ctrl** + **r** || Sensor display On || **z**
-|-
-| Assign Group 3 || **left ctrl** + **3** || Return to HQ || **h** || Short Range || **o**
-|-
-| Assign Group 4 || **left ctrl** + **4** || Rotate Left || **keypad 4** || Snap View to North || **backspace**
-|-
-| Assign Group 5 || **left ctrl** + **5** || Rotate Right || **keypad 6** || Start Multiplayer Audio || **keypad .**
-|-
-| Assign Group 6 || **left ctrl** + **6** || Select Commander 0 || **left alt** + **0** || Stop Multiplayer Audio || **keypad .**
-|-
-| Assign Group 7 || **left ctrl** + **7** || Select Commander 1 || **left alt** + **1** || Take Screen Shot || **f10**
-|-
-| Assign Group 8 || **left ctrl** + **8** || Select Commander 2 || **left alt** + **2** || Toggle Console Display || **f8**
-|-
-| Assign Group 9 || **left ctrl** + **9** || Select Commander 3 || **left alt** + **3** || Toggle Damage Bars On/Off || **f9**
-|-
-| Build || **f3** || Select Commander 4 || **left alt** + **4** || Toggle Formation Speed Limiting || **f11**
-|-
-| Center View on HQ || **b** || Select Commander 5 || **left alt** + **5** || Toggle Overlays || **tab**
-|-
-| Commanders || **f6** || Select Commander 6 || **left alt** + **6** || Toggle Radar || **f7**
-|-
-| Console On/Off || **`** || Select Commander 7 || **left alt** + **7** || Toggle Sensor display || **left shift** + **f12**
-|-
-| Decrease Game Speed || **left ctrl** + **-** || Select Commander 8 || **left alt** + **8** || Toggle Tracking Camera || **space**
-|-
-| Design || **f4** || Select Commander 9 || **left alt** + **9** || Toggle ally-enemy radar view || **left shift** + **tab**
-|-
-| Display In-Game Options || **escape** || Select EVERY unit || **left ctrl** + **u** || Toggle radar terrain || **left ctrl** + **tab**
-|-
-| Do or Die! || **/** || Select Group 0 || **0** || Toggle reopening the build menu || N/A
-|-
-| Drop a beacon || **left alt** + **h** || Select Group 1 || **1** || Toggle shadows || **left alt** + **s**
-|-
-| Fire at Will || **f** || Select Group 2 || **2** || View East || **left ctrl** + **left**
-|-
-!Command
-!Keyboard shortcut
-!Command
-!Keyboard shortcut
-!Command
-!Keyboard shortcut
-|-
-| Hold Fire || **c** || Select Group 3 || **3** || View Location of Previous Message || **f12**
-|-
-| Hold Position || **s** || Select Group 4 || **4** || View North || **left ctrl** + **up**
-|-
-| Increase Game Speed || **left ctrl** + **=** || Select Group 5 || **5** || View South || **left ctrl** + **down**
-|-
-| Intelligence Display || **f5** || Select Group 6 || **6** || View Unassigned Units || **d**
-|-
-| Long Range || **u** || Select Group 7 || **7** || View West || **left ctrl** + **right**
-|-
-| Lower Gamma || **left alt** + **keypad -** || Select Group 8 || **8** || View next Commander || N/A
-|-
-| Manufacture || **f1** || Select Group 9 || **9** || View next Oil Derrick || **keypad ***
-|-
-| Multiplayer Options || **enter** || Select all Combat Units || **left ctrl** + **a** || View next Repair Unit || N/A
-|-
-| Optimum Range || **i** || Select all Half-tracks || **left ctrl** + **f** || View next Sensor Unit || N/A
-|-
-| Orders Menu || **keypad 0** || Select all Heavily Damaged Units || **left ctrl** + **d** || View next Truck || N/A
-|-
-| Patrol || **q** || Select all Hovers || **left ctrl** + **h** || Zoom In || **keypad -**
-|-
-| Pitch Back || **keypad 8** || Select all Similiar Units || **left ctrl** + **z** || Zoom Out || **keypad +**
-|-
-| Pitch Forward || **keypad 2** || Select all Tracks || **left ctrl** + **t** || Zoom Radar In || **=**
-|-
-| Pursue || **p** || Select all Units on Screen || **left ctrl** + **s** || Zoom Radar Out || **-**
-|-
-| Raise Gamma || **left alt** + **keypad +** || Select all VTOLs || **left ctrl** + **v**
-|-
-| Research || **f2** || Select all Wheels || **left ctrl** + **w**
-|-
-| Reset Game Set || **left ctrl** + **backspace** || Select next Cyborg Factory || N/A
-|-
-| Reset Pitch || **keypad 5** || Select next Factory || N/A
-|-
-| Retreat at Heavy Damage || **.** || Select next Power Generator || N/A
-|-
-| Retreat at Medium Damage || **,** || Select next Research Facility || N/A
-|}
+Table with keyboard shortcuts in the order they appear in Warzone 2100's keyboard mapping dialog
+
+|*Command* |*Keyboard shortcut* |*Command* |*Keyboard shortcut* |*Command* |*Keyboard shortcut* |
+| --- | --- | --- | --- | --- | --- |
+
+| Assign Group 0 | **left ctrl** + **0** | Return Fire | **e** | Send Text Message | **return** |
+| --- | --- | --- | --- | --- | --- |
+| Assign Group 1 | **left ctrl** + **1** | Return For Repair | **r** | Sensor display Off | **z** |
+| Assign Group 2 | **left ctrl** + **2** | Return For Recycling | **left ctrl** + **r** | Sensor display On | **z** |
+| Assign Group 3 | **left ctrl** + **3** | Return to HQ | **h** | Short Range | **o** |
+| Assign Group 4 | **left ctrl** + **4** | Rotate Left | **keypad 4** | Snap View to North | **backspace** |
+| Assign Group 5 | **left ctrl** + **5** | Rotate Right | **keypad 6** | Start Multiplayer Audio | **keypad .** |
+| Assign Group 6 | **left ctrl** + **6** | Select Commander 0 | **left alt** + **0** | Stop Multiplayer Audio | **keypad .** |
+| Assign Group 7 | **left ctrl** + **7** | Select Commander 1 | **left alt** + **1** | Take Screen Shot | **f10** |
+| Assign Group 8 | **left ctrl** + **8** | Select Commander 2 | **left alt** + **2** | Toggle Console Display | **f8** |
+| Assign Group 9 | **left ctrl** + **9** | Select Commander 3 | **left alt** + **3** | Toggle Damage Bars On/Off | **f9** |
+| Build | **f3** | Select Commander 4 | **left alt** + **4** | Toggle Formation Speed Limiting | **f11** |
+| Center View on HQ | **b** | Select Commander 5 | **left alt** + **5** | Toggle Overlays | **tab** |
+| Commanders | **f6** | Select Commander 6 | **left alt** + **6** | Toggle Radar | **f7** |
+| Console On/Off | **`** | Select Commander 7 | **left alt** + **7** | Toggle Sensor display | **left shift** + **f12** |
+| Decrease Game Speed | **left ctrl** + **-** | Select Commander 8 | **left alt** + **8** | Toggle Tracking Camera | **space** |
+| Design | **f4** | Select Commander 9 | **left alt** + **9** | Toggle ally-enemy radar view | **left shift** + **tab** |
+| Display In-Game Options | **escape** | Select EVERY unit | **left ctrl** + **u** | Toggle radar terrain | **left ctrl** + **tab** |
+| Do or Die! | **/** | Select Group 0 | **0** | Toggle reopening the build menu | N/A |
+| Drop a beacon | **left alt** + **h** | Select Group 1 | **1** | Toggle shadows | **left alt** + **s** |
+| Fire at Will | **f** | Select Group 2 | **2** | View East | **left ctrl** + **left** |
+
+|*Command* |*Keyboard shortcut* |*Command* |*Keyboard shortcut* |*Command* |*Keyboard shortcut* |
+| --- | --- | --- | --- | --- | --- |
+
+| Hold Fire | **c** | Select Group 3 | **3** | View Location of Previous Message | **f12** |
+| --- | --- | --- | --- | --- | --- |
+| Hold Position | **s** | Select Group 4 | **4** | View North | **left ctrl** + **up** |
+| Increase Game Speed | **left ctrl** + **=** | Select Group 5 | **5** | View South | **left ctrl** + **down** |
+| Intelligence Display | **f5** | Select Group 6 | **6** | View Unassigned Units | **d** |
+| Long Range | **u** | Select Group 7 | **7** | View West | **left ctrl** + **right** |
+| Lower Gamma | **left alt** + **keypad -** | Select Group 8 | **8** | View next Commander | N/A |
+| Manufacture | **f1** | Select Group 9 | **9** | View next Oil Derrick | **keypad *** |
+| Multiplayer Options | **enter** | Select all Combat Units | **left ctrl** + **a** | View next Repair Unit | N/A |
+| Optimum Range | **i** | Select all Half-tracks | **left ctrl** + **f** | View next Sensor Unit | N/A |
+| Orders Menu | **keypad 0** | Select all Heavily Damaged Units | **left ctrl** + **d** | View next Truck | N/A |
+| Patrol | **q** | Select all Hovers | **left ctrl** + **h** | Zoom In | **keypad -** |
+| Pitch Back | **keypad 8** | Select all Similiar Units | **left ctrl** + **z** | Zoom Out | **keypad +** |
+| Pitch Forward | **keypad 2** | Select all Tracks | **left ctrl** + **t** | Zoom Radar In | **=** |
+| Pursue | **p** | Select all Units on Screen | **left ctrl** + **s** | Zoom Radar Out | **-** |
+| Raise Gamma | **left alt** + **keypad +** | Select all VTOLs | **left ctrl** + **v** |
+| Research | **f2** | Select all Wheels | **left ctrl** + **w** |
+| Reset Game Set | **left ctrl** + **backspace** | Select next Cyborg Factory | N/A |
+| Reset Pitch | **keypad 5** | Select next Factory | N/A |
+| Retreat at Heavy Damage | **.** | Select next Power Generator | N/A |
+| Retreat at Medium Damage | **,** | Select next Research Facility | N/A |
