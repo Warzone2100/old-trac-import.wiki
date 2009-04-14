@@ -40,7 +40,7 @@ Older releases and debug versions of stable releases can be found on the [releas
 
 ## For developers
 
- * [SVN Repository](https://gna.org/svn/?group=warzone)
+ * [SVN Repository](https://sourceforge.net/scm/?type=svn&group_id=142032)
  * [Browse SVN Repository (HTTP)](https://github.com/Warzone2100/warzone2100/tree/master)
  * [Daily Trunk Snapshoot](http://svn.gna.org/daily/warzone-snapshot.tar.gz)
 
