@@ -111,7 +111,7 @@ Also keep in mind that a lot of suggestions are given over, and over again. We h
 
 Additionally, due to the scarcity of our time, please do your homework and work out your suggestion to a reasonable amount of detail. Otherwise your suggestion might be very difficult to discuss due to it being too vague.
 
-## You should port Warzone to language XYZ (or 3D engine ABC)!
+## You should port Warzone to language XYZ (or 3D engine ABC, or make it into an MMO)!
 
 You should realize that Warzone is a huge codebase, and porting to some other language or engine will be a enormous job (think years, if not more). We wish to improve the existing code and engine piecemeal, since we believe that is the only realistic way of going about it. We hear requests to port the game to some other language or engine very often, and it can quickly get tiring.
 
