@@ -10,7 +10,12 @@ For building from source, consult the [Compile Guide ](https://github.com/Warzon
 
 ## Playing Warzone 2100
 If you want to get up to speed quickly, we suggest you play the in-game **Tutorial**.
-For an overview of all weapons and technologies, take a look at [Zarel's Warzone 2100 Guide](http://guide.wz2100.net). Information based on the retail version of Warzone 2100 can be found at the [Warzone 2100 Documents Project](http://docs.wz2100.net). There is also information on [activating mods](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#specifyingmodules).
+
+A user guide can be found at:
+
+ * **[The Warzone 2100 User Guide](http://guide.wz2100.net)**
+
+Information based on older versions of Warzone 2100 can be found at the [Warzone 2100 Documents Project](http://docs.wz2100.net). There is also information on [activating mods](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#specifyingmodules).
 
 ## Developing Warzone 2100 
 Possible contributions include coding, translating, making new models and other artwork, etc. Everyone can help! See [Development](https://github.com/Warzone2100/old-trac-import/wiki/Development#) for more information.
