@@ -39,7 +39,7 @@ cd ~
 mkdir warzone
 cd warzone
 
-svn co svn://svn.gna.org/svn/warzone/trunk/ .
+svn co https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk/ .
 
 ./autogen.sh
 ./configure
