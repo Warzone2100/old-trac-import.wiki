@@ -1,12 +1,9 @@
-
 # User Guide
 
 Did you read the [FAQ](https://github.com/Warzone2100/old-trac-import/wiki/FAQ#)? As the name reveals, the most frequently asked questions are answered there.
-## Obtaining and Installing Warzone 2100
-You can download Warzone from http://wz2100.net/download. When running Linux/BSD, Warzone might be available from your distributions package repository.
 
-Installing Warzone 2100 using the provided installers should be trivial. If this fails, you might try to build Warzone from source.
-For building from source, consult the [Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/Compile_Guide#).
+## Obtaining and Installing Warzone 2100
+You can download Warzone from http://wz2100.net/download. When running Linux or BSD, Warzone might be available from your distributions package repository. Otherwise, you might try to [build Warzone from source](https://github.com/Warzone2100/old-trac-import/wiki/Compile_Guide#).
 
 ## Playing Warzone 2100
 If you want to get up to speed quickly, we suggest you play the in-game **Tutorial**.
