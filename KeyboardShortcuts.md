@@ -1,11 +1,14 @@
 [Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
 
 This page documents the default keyboard shortcuts that may be used inside Warzone 2100. 
+These can be modified at the start of wz2100 but **not** during the game.
 
-
+```
+#!div class=important style="border: 2pt solid; text-align: center"
 The first tables are based on the default keyboard shortcuts in a Warzone 2100 2.1 prerelease (svn [4797]).
+```
 
-Table with keyboard shortcuts in the order they appear in Warzone 2100's keyboard mapping dialog.
+## Table with keyboard shortcuts in the order they appear in Warzone 2100's keyboard mapping dialog
 
 |***Command*** |***Keyboard shortcut*** | | ***Command*** |***Keyboard shortcut***| |***Command*** |***Keyboard shortcut*** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -57,3 +60,31 @@ Table with keyboard shortcuts in the order they appear in Warzone 2100's keyboar
 | Reset Pitch | **keypad 5** | | Select next Factory | N/A |
 | Retreat at Heavy Damage | **.** | | Select next Power Generator | N/A |
 | Retreat at Medium Damage | **,** | | Select next Research Facility | N/A |
+
+
+----
+## Keyboard shortcuts - grouped
+
+For those of you who want to steer quite professionaly here is a systematic compilation of the keyboard shortcuts.
+
+### Selecting and assigning units
+| ***Action*** | keyboard shortcut | suggestion |
+| --- | --- | --- |
+| Select Commander 0 | **left alt** + **0** |  |
+| Select Commander 1 | **left alt** + **1** |  |
+| Select Commander 2 | **left alt** + **2** |  |
+| Select Commander 3 | **left alt** + **3** |  |
+| Assign Group 0 | **left ctrl** + **0** |  |
+| Assign Group 1 | **left ctrl** + **1** |  |
+| Assign Group 2 | **left ctrl** + **2** |  |
+| Assign Group 3 | **left ctrl** + **3** |  |
+| Assign Group 4 | **left ctrl** + **4** |  |
+| Assign Group 5 | **left ctrl** + **5** |  |
+| Assign Group 6 | **left ctrl** + **6** |  |
+| Assign Group 7 | **left ctrl** + **7** |  |
+| Assign Group 8 | **left ctrl** + **8** |  |
+| Assign Group 9 | **left ctrl** + **9** |  |
+
+### Give commands to units
+
+...more to come...
