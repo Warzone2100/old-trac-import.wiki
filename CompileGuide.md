@@ -1,9 +1,9 @@
 ## Obtaining the source
 The source as we are working on it can be obtained from our official SVN repository or from a git-svn clone from it.
 ### SVN
-The SVN repository can be accessed using `svn://svn.gna.org/svn/warzone/`. The main development branch is `trunk` (as is normally the case with SVN). If you use the command line SVN client you can check out a copy of `trunk` like this:
+The SVN repository can be accessed using `https://warzone2100.svn.sourceforge.net/svnroot/warzone2100`. The main development branch is `trunk` (as is normally the case with SVN). If you use the command line SVN client you can check out a copy of `trunk` like this:
 ```
-svn co svn://svn.gna.org/svn/warzone/trunk warzone
+svn co https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk warzone
 ```
 Some more information on how to obtain the source from SVN may be available from the compile guides below.
 
