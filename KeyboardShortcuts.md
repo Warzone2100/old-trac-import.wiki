@@ -1,14 +1,12 @@
 [Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
 
-This page documents the default keyboard shortcuts that may be used inside Warzone 2100. 
-These can be modified at the start of wz2100 but **not** during the game.
+See [Warzone Guide: Keyboard shortcuts](http://guide.wz2100.net/keyboard)
 
-```
-#!div class=important style="border: 2pt solid; text-align: center"
-The first tables are based on the default keyboard shortcuts in a Warzone 2100 2.1 prerelease (svn [4797]).
-```
+This page documents the default keyboard shortcuts in Warzone 2100 2.1 and later. If you have customized your shortcuts, they may differ.
 
-## Table with keyboard shortcuts in the order they appear in Warzone 2100's keyboard mapping dialog
+These can be modified using Options in the Main Menu, but not during the game.
+
+## Shortcuts in the order they appear in Warzone 2100's keyboard mapping dialog
 
 |***Command*** |***Keyboard shortcut*** | | ***Command*** |***Keyboard shortcut***| |***Command*** |***Keyboard shortcut*** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -54,90 +52,87 @@ The first tables are based on the default keyboard shortcuts in a Warzone 2100 2
 | Pitch Back | **keypad 8** | | Select all Similiar Units | **left ctrl** + **z** | | Zoom Out | **keypad +** |
 | Pitch Forward | **keypad 2** | | Select all Tracks | **left ctrl** + **t** | | Zoom Radar In | **=** |
 | Pursue | **p** | | Select all Units on Screen | **left ctrl** + **s** | | Zoom Radar Out | **-** |
-| Raise Gamma | **left alt** + **keypad +** | | Select all VTOLs | **left ctrl** + **v** |
-| Research | **f2** | | Select all Wheels | **left ctrl** + **w** |
-| Reset Game Set | **left ctrl** + **backspace** | | Select next Cyborg Factory | N/A |
-| Reset Pitch | **keypad 5** | | Select next Factory | N/A |
-| Retreat at Heavy Damage | **.** | | Select next Power Generator | N/A |
-| Retreat at Medium Damage | **,** | | Select next Research Facility | N/A |
+| Raise Gamma | **left alt** + **keypad +** | | Select all VTOLs | **left ctrl** + **v**  | | | |
+| Research | **f2** | | Select all Wheels | **left ctrl** + **w**  | | | |
+| Reset Game Set | **left ctrl** + **backspace** | | Select next Cyborg Factory | N/A  | | | |
+| Reset Pitch | **keypad 5** | | Select next Factory | N/A  | | | |
+| Retreat at Heavy Damage | **.** | | Select next Power Generator | N/A  | | | |
+| Retreat at Medium Damage | **,** | | Select next Research Facility | N/A  | | | |
 
 
-----
 ## Keyboard shortcuts - grouped
 
-For those of you who want to steer quite professionaly here is a systematic compilation of the keyboard shortcuts.
-
 ### Selecting and assigning units
-| ***Action*** | keyboard shortcut | suggestion |  |***Action*** | keyboard shortcut | suggestion |
-| --- | --- | --- | --- | --- | --- | --- |
-| Select Commander 0 | **left alt** + **0** |   |  |Select all Combat Units | **left ctrl** + **a**  |   |  |
-| Select Commander 1 | **left alt** + **1** |   |  |Select all Half-tracks | **left ctrl** + **f**  |   |  |
-| Select Commander 2 | **left alt** + **2** |   |  |Select all Heavily Damaged Units | **left ctrl** + **d** |   |  |
-| Select Commander 3 | **left alt** + **3** |   |  |Select all Hovers | **left ctrl** + **h**  |   |  |
-| Select Commander 4 | **left alt** + **4** |   |  |Select all Similiar Units | **left ctrl** + **z**  |   |  |
-| Select Commander 5 | **left alt** + **5** |   |  |Select all Tracks | **left ctrl** + **t**  |   |  |
-| Select Commander 6 | **left alt** + **6** |   |  |Select all Units on Screen | **left ctrl** + **s**  |   |  |
-| Select Commander 7 | **left alt** + **7** |   |  |Select all VTOLs | **left ctrl** + **v** |   |  |
-| Select Commander 8 | **left alt** + **8** |   |  |Select all Wheels | **left ctrl** + **w** |   |  |
-| Select Commander 9 | **left alt** + **9** |   |  |Select EVERY unit | **left ctrl** + **u**  |   |  |
-| Assign Group 0 | **left ctrl** + **0** |  |   | Select Group 0 | **0**  |   |  |
-| Assign Group 1 | **left ctrl** + **1** |  |   | Select Group 1 | **1**  |   |  |
-| Assign Group 2 | **left ctrl** + **2** |  |   | Select Group 2 | **2**  |   |  |
-| Assign Group 3 | **left ctrl** + **3** |  |   | Select Group 3 | **3**  |   |  |
-| Assign Group 4 | **left ctrl** + **4** |  |   | Select Group 4 | **4**  |   |  |
-| Assign Group 5 | **left ctrl** + **5** |  |   | Select Group 5 | **5**  |   |  |
-| Assign Group 6 | **left ctrl** + **6** |  |   | Select Group 6 | **6**  |   |  |
-| Assign Group 7 | **left ctrl** + **7** |  |   | Select Group 7 | **7**  |   |  |
-| Assign Group 8 | **left ctrl** + **8** |  |   | Select Group 8 | **8**  |   |  |
-| Assign Group 9 | **left ctrl** + **9** |  |   | Select Group 9 | **9**  |   |  |
+| ***Action*** | keyboard shortcut |  |***Action*** | keyboard shortcut |
+| --- | --- | --- | --- | --- |
+| Select Commander 0 | **left alt** + **0** | | Select all Combat Units | **left ctrl** + **a**  |
+| Select Commander 1 | **left alt** + **1** | | Select all Half-tracks | **left ctrl** + **f**  |
+| Select Commander 2 | **left alt** + **2** | | Select all Heavily Damaged Units | **left ctrl** + **d** |
+| Select Commander 3 | **left alt** + **3** | | Select all Hovers | **left ctrl** + **h**  |
+| Select Commander 4 | **left alt** + **4** | | Select all Similiar Units | **left ctrl** + **z**  |
+| Select Commander 5 | **left alt** + **5** | | Select all Tracks | **left ctrl** + **t**  |
+| Select Commander 6 | **left alt** + **6** | | Select all Units on Screen | **left ctrl** + **s**  |
+| Select Commander 7 | **left alt** + **7** | | Select all VTOLs | **left ctrl** + **v** |
+| Select Commander 8 | **left alt** + **8** | | Select all Wheels | **left ctrl** + **w** |
+| Select Commander 9 | **left alt** + **9** | | Select EVERY unit | **left ctrl** + **u**  |
+| Assign Group 0 | **left ctrl** + **0** | | Select Group 0 | **0** |  |
+| Assign Group 1 | **left ctrl** + **1** | | Select Group 1 | **1** |  |
+| Assign Group 2 | **left ctrl** + **2** | | Select Group 2 | **2** |  |
+| Assign Group 3 | **left ctrl** + **3** | | Select Group 3 | **3** |  |
+| Assign Group 4 | **left ctrl** + **4** | | Select Group 4 | **4** |  |
+| Assign Group 5 | **left ctrl** + **5** | | Select Group 5 | **5** |  |
+| Assign Group 6 | **left ctrl** + **6** | | Select Group 6 | **6** |  |
+| Assign Group 7 | **left ctrl** + **7** | | Select Group 7 | **7** |  |
+| Assign Group 8 | **left ctrl** + **8** | | Select Group 8 | **8** |  |
+| Assign Group 9 | **left ctrl** + **9** | | Select Group 9 | **9** |  |
 
 ### Give commands to units
-| ***Action*** | keyboard shortcut | suggestion | | ***Action*** | keyboard shortcut | suggestion |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Fire at Will | **f**  |  |  | Hold Position | **s**  |  |  |
-| Hold Fire | **c**  |  |     | Drop a beacon | **left alt** + **h**  |  |  |
-| Return Fire | **e**  |  |   | Do or Die! | **/**  |  |  |
-| Long Range | **u**  |  |    | Retreat at Heavy Damage | **.**  |  |  |
-| Optimum Range | **i**  |  | | Retreat at Medium Damage | **,**  |  |  |
-| Short Range | **o**  |  |   | Return For Repair | **r**  |  |  |
-| Patrol | **q**  |  |        | Return For Recycling | **left ctrl** + **r**  |  |  |
-| Pursue | **p**  |  |        | Return to HQ | **h**  |  |  |
+| ***Action*** | keyboard shortcut | | ***Action*** | keyboard shortcut |  |
+| --- | --- | --- | --- | --- | --- |
+| Fire at Will | **f**  |  | Hold Position | **s**  |  |
+| Hold Fire | **c**  |     | Drop a beacon | **left alt** + **h**  |  |
+| Return Fire | **e**  |   | Do or Die! | **/**  |  |
+| Long Range | **u**  |    | Retreat at Heavy Damage | **.**  |  |
+| Optimum Range | **i**  | | Retreat at Medium Damage | **,**  |  |
+| Short Range | **o**  |   | Return For Repair | **r**  |  |
+| Patrol | **q**  |        | Return For Recycling | **left ctrl** + **r**  |  |
+| Pursue | **p**  |        | Return to HQ | **h**  |  |
 
 
 ### Game view
-| ***Action*** | keyboard shortcut | suggestion | | ***Action*** | keyboard shortcut | suggestion |     |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Toggle ally-enemy radar view | **left shift** + **tab** |  | | Reset Game Set | **left ctrl** + **backspace**  |  |  |
-| Toggle Console Display | **f8** |  |                           | Pitch Back | **keypad 8**  |  |  |
-| Toggle Damage Bars On/Off | **f9** |  |                        | Pitch Forward | **keypad 2**  |  |  |
-| Toggle Formation Speed Limiting | **f11** |  |                 | Reset Pitch | **keypad 5**  |  |  |
-| Toggle Overlays | **tab** |  |                                 | Lower Gamma | **left alt** + **keypad -**  |  |  |
-| Toggle Radar | **f7** |  |                                     | Raise Gamma | **left alt** + **keypad +**  |  |  |
-| Toggle radar terrain | **left ctrl** + **tab** |  |          | Center View on HQ | **b**  |  |  |
-| Toggle reopening the build menu | N/A | **left alt** + f3 |    | Snap View to North | **backspace** |  |  |
-| Toggle shadows | **left alt** + **s** |  |                   | View North | **left ctrl** + **up** |  |  |
-| Toggle Tracking Camera | **space** |  |                        | View South | **left ctrl** + **down** |  |  |
-| Toggle Sensor display | **left shift** + **f12** |  |        | View East | **left ctrl** + **left** |  |  |
-| Sensor display Off | **z** |  |                                | View West | **left ctrl** + **right** |  |  |
-| Sensor display On | **z** |  |                                 | Zoom In | **keypad -** |  |  |
-| View Location of Previous Message | **f12** |  |               | Zoom Out | **keypad +** |  |  |
-| View next Commander | N/A | **left alt** + c |                 | Zoom Radar In | **=** |  |  |
-| View next Oil Derrick | **keypad *** |  |                      | Zoom Radar Out | **-** |  |  |
-| View next Repair Unit | N/A | **left alt** + r |               | Rotate Left | **keypad 4**  |  |  |
-| View next Sensor Unit | N/A | **left alt** + s |               | Rotate Right | **keypad 6**  |  |  |
-| View next Truck | N/A | **left alt** + t |                     | Take Screen Shot | **f10**  |  |  |
-| View Unassigned Units | **d** |  |  |
+| ***Action*** | keyboard shortcut | | ***Action*** | keyboard shortcut |     |
+| --- | --- | --- | --- | --- | --- |
+| Toggle ally-enemy radar view | **left shift** + **tab** | | Reset Game Set | **left ctrl** + **backspace**  |  |
+| Toggle Console Display | **f8** |                           | Pitch Back | **keypad 8**  |  |
+| Toggle Damage Bars On/Off | **f9** |                        | Pitch Forward | **keypad 2**  |  |
+| Toggle Formation Speed Limiting | **f11** |                 | Reset Pitch | **keypad 5**  |  |
+| Toggle Overlays | **tab** |                                 | Lower Gamma | **left alt** + **keypad -**  |  |
+| Toggle Radar | **f7** |                                     | Raise Gamma | **left alt** + **keypad +**  |  |
+| Toggle radar terrain | **left ctrl** + **tab** |          | Center View on HQ | **b**  |  |
+| Toggle reopening the build menu | N/A |                       | Snap View to North | **backspace** |  |
+| Toggle shadows | **left alt** + **s** |                   | View North | **left ctrl** + **up** |  |
+| Toggle Tracking Camera | **space** |                        | View South | **left ctrl** + **down** |  |
+| Toggle Sensor display | **left shift** + **f12** |        | View East | **left ctrl** + **left** |  |
+| Sensor display Off | **z** |                                | View West | **left ctrl** + **right** |  |
+| Sensor display On | **z** |                                 | Zoom In | **keypad -** |  |
+| View Location of Previous Message | **f12** |               | Zoom Out | **keypad +** |  |
+| View next Commander | N/A |                                   | Zoom Radar In | **=** |  |
+| View next Oil Derrick | **keypad *** |                      | Zoom Radar Out | **-** |  |
+| View next Repair Unit | N/A |                                 | Rotate Left | **keypad 4**  |  |
+| View next Sensor Unit | N/A |                                 | Rotate Right | **keypad 6**  |  |
+| View next Truck | N/A |                                       | Take Screen Shot | **f10**  |  |
+| View Unassigned Units | **d** |  | | |
 
 ### Other keyboard shortcuts
-| ***Action*** | keyboard shortcut | suggestion | | ***Action*** | keyboard shortcut | suggestion |     |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Manufacture | **f1**   |  |                          | Multiplayer Options | **enter**   |  |  |
-| Research | **f2**   |  |                             | Orders Menu | **keypad 0**   |  |  |
-| Build | **f3**   |  |                                | Select next Cyborg Factory | N/A  |  |  |
-| Design | **f4**   |  |                               | Select next Factory | N/A  |  |  |
-| Intelligence Display | **f5**   |  |                 | Select next Power Generator | N/A  |  |  |
-| Commanders | **f6**   |  |                           | Select next Research Facility | N/A  |  |  |
-| Console On/Off | **`**   |  |                        | Send Text Message | **return**  |  |  |
-| Decrease Game Speed | **left ctrl** + **-**   |  | | Start Multiplayer Audio | **keypad .**  |  |  |
-| Display In-Game Options | **escape**   |  |          | Stop Multiplayer Audio | **keypad .**  |  |  |
-| Increase Game Speed | **left ctrl** + **=**   |  |  |
+| ***Action*** | keyboard shortcut | | ***Action*** | keyboard shortcut |     |
+| --- | --- | --- | --- | --- | --- |
+| Manufacture | **f1**   |                          | Multiplayer Options | **enter**   |  |
+| Research | **f2**   |                             | Orders Menu | **keypad 0**   |  |
+| Build | **f3**   |                                | Select next Cyborg Factory | N/A  |  |
+| Design | **f4**   |                               | Select next Factory | N/A  |  |
+| Intelligence Display | **f5**   |                 | Select next Power Generator | N/A  |  |
+| Commanders | **f6**   |                           | Select next Research Facility | N/A  |  |
+| Console On/Off | **`**   |                        | Send Text Message | **return**  |  |
+| Decrease Game Speed | **left ctrl** + **-**   | | Start Multiplayer Audio | **keypad .**  |  |
+| Display In-Game Options | **escape**   |          | Stop Multiplayer Audio | **keypad .**  |  |
+| Increase Game Speed | **left ctrl** + **=**   | | | |
