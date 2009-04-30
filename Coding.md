@@ -4,9 +4,9 @@ All development activity goes through our [Gna! project page](https://gna.org/pr
 
 The source code can be built in several ways. You can use the standard GNU Compiler toolchain with ”./autogen.sh && ./configure && make” (you can skip the ./autogen.sh part if you download a snapshot or release tarball). You can also use static makefiles with “make -f Makefile.raw”. Finally there are build projects for MSVC, Code::Blocks and Xcode.
 
- * [Coding Style ](https://github.com/Warzone2100/old-trac-import/wiki/Coding_Style#)
- * [Commit guidelines ](https://github.com/Warzone2100/old-trac-import/wiki/Commit_guidelines#)
- * [Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/Compile_Guide#)
+ * [Coding Style ](https://github.com/Warzone2100/old-trac-import/wiki/CodingStyle#)
+ * [Commit guidelines ](https://github.com/Warzone2100/old-trac-import/wiki/CommitGuidelines#)
+ * [Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide#)
  * [The ".wz" files ](https://github.com/Warzone2100/old-trac-import/wiki/.WZ_Files#)
  * [Code Documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Code_Documentation#)
 
