@@ -70,11 +70,11 @@ As for branches, we should really distinguish between two distinct kinds of bran
  * release branches
  * development branches
 
-Release branches are branches meant to stabilize the codebase, so these should only receive bug fixes, and at rare occasions small feature expansions. (E.g. the 2.0.x branch is a release branch in this respect, /branches/2.0/)
+Release branches are branches meant to stabilize the codebase, so these should only receive bug fixes, and at rare occasions small feature expansions. (E.g. the 2.1.x branch is a release branch in this respect, /branches/2.1/)
 
 Development branches are branches for certain lines of development which will most likely cause a severe destabilization of the regular codebase. So to prevent severe destabilization of the trunk they're moved into an isolated area (the respective dev branch), so they don't cause problems for people working on the trunk. (E.g. the sound branch is a development branch by this definition, /branches/sound/)
 
-The revision is a versioning number SVN provides for the whole source. It is not specific for stable or development version. From a simple revision number you can not immediately see whether it was a change to the /trunk/ or to /branches/2.0/.
+The revision is a versioning number SVN provides for the whole source. It is not specific for stable or development version. From a simple revision number you can not immediately see whether it was a change to the /trunk/ or to /branches/2.1/.
 
 This number is not updated by us, but by SVN when we “upload” code into the repository. It can _not_ be seen as a release. It merely is something for developers so they know about which change to the sourcecode someone is talking.
 
@@ -87,8 +87,8 @@ Some info about branching: (the why)
  * the [WikiPedia:Branching_(software) Wikipedia article about branching]
  * a paper on branching and its reasons: [Streamed Lines: Branching Patterns for Parallel Software](http://www.cmcrossroads.com/bradapp/acme/branching/)
 
-The /trunk/ is already different from /branches/2.1/ when it comes to the code. Not all of those changes are visible to the user.
+The /trunk/ is already different from /branches/2.2/ when it comes to the code. Not all of those changes are visible to the user.
 
-What will go into 2.1(.x)? Bugfixes. Tiny features which are strongly requested and possible without breaking anything. The Changelog contains the current changes.
+What will go into 2.2(.x)? Bugfixes. Tiny features which are strongly requested and possible without breaking anything. The Changelog contains the current changes.
 
 What should wait until 2.3? What currently is in /trunk/ will not appear before 2.3. What will go into the /trunk/? Anything that involves bigger changes (measured in lines of code) or might break something (including backwards compatibility). This includes any new features.
