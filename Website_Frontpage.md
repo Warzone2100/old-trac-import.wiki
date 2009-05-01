@@ -22,7 +22,7 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 
 ## Latest happenings
 
-### *2009 Apr 30* - [WarzoneForum:2948 Warzone 2100 version 2.2 beta 2 released]
+### *2009 May 1* - [WarzoneForum:2948 Warzone 2100 version 2.2 beta 2 released]
 2.2 beta 2 is out! Help us test the newest version of Warzone 2100 2.2:
    * Rebalance 0.4.2
    * Radar detector turret
