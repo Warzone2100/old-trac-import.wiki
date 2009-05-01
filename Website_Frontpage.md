@@ -42,30 +42,9 @@ We've just released version 2.1.3. This is an important bugfix release for those
  by *Per* in *News* - [WarzoneForum:2811 Read more...]
 
 ### *2009 Apr 1* - [WarzoneForum:2811 Warzone 2100 version 2.2 beta 1 released]
-We've also just released version 2.2 beta 1 for those who want to experiment. This version offers:
- * Playing of Ogg Theora full motion videos are now supported
- * Multi-threaded path-finding should make path-finding faster
- * The radar minimap now shows the entire map, can be scaled and rotate to ease navigation
- * The game balance has been adjusted - many more weapons and strategies are now usable
- * And much more...
-
- by *Per* in *News* - [WarzoneForum:2811 Read more...]
-
 ### *2009 Mar 7* - [WarzoneForum:2710 Warzone 2100 version 2.1.2 released]
-We've just released version 2.1.2. This version offers:
- * A fix for the crash that happens when a 7th player joins a game.
- * Several other fixes for several other crashes.
-
- by *Zarel* in *News* - [WarzoneForum:2710 Read more...]
-
 ### *2009 Mar 2* - [WarzoneForum:2694 Website back to normal]
-I won't start to make excuses, since it's no secret that we (read: guys which use this server) had some organisation problems in the last week. However, I think nobody got hurt and we made a (as it seems) successful migration from Debian Etch with Xen to Debian Lenny with KVM on our host machine, in a pretty good time of 1 1/2 days.
- by *Kamaze* in *News* - [WarzoneForum:2694 Read more...]
-
 ### *2009 Feb 27* - [WarzoneBlog:2009:2:23:february-2009 Commit Digest - February 2009]
-I thought it might be interesting to the reader what is currently going on in Warzone 2100 development, which sub-projects exist and where the project is heading in general. What could be better than summarising the commits of the last month for the part of the community which is not eating it for breakfast?
- by *DevUrandom* in *Blog* - [WarzoneBlog:2009:2:23:february-2009 Read more...]
-
 ### *2009 Feb 20* - [WarzoneForum:2683 Expected server maintenance tomorrow (2009-02-21)]
 ### *2009 Jan 12* - [WarzoneForum:2577 Warzone 2100 version 2.1.1 released]
 ### *2009 Jan 8* - [WarzoneBlog:2009:1:8:the-new-terrain-renderer The new terrain renderer]
