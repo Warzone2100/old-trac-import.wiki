@@ -22,6 +22,16 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 
 ## Latest happenings
 
+### *2009 Apr 1* - [WarzoneForum:2948 Warzone 2100 version 2.2 beta 2 released]
+2.2 beta 2 is out! Help us test the newest and improvedest version of Warzone 2100 2.2:
+   * Rebalance 0.4.2
+   * Radar detector turret
+   * FMV playback supported on more computers
+   * Version checking added; game now runs on port 2100 (and will not conflict with 2.1.3)
+   * Games can now be password protected
+
+ by *Zarel* in *News* - [WarzoneForum:2948 Read more...]
+
 ### *2009 Apr 1* - [WarzoneForum:2811 Warzone 2100 version 2.1.3 released]
 We've just released version 2.1.3. This is an important bugfix release for those playing multiplayer:
    * Fixed issue that prevented information about enemy research to be shared between hosts
