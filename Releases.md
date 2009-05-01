@@ -5,6 +5,15 @@
 The Warzone 2100 Resurrection Project is releasing new versions of Warzone 2100 since July 2006 and to easily keep track of the different versions this page is providing an overview of the releases by the Warzone 2100 Resurrection Project. If you cannot find a package here, it could be that it is [maintained by a third party ](https://github.com/Warzone2100/old-trac-import/wiki/3rdPartyPackages#).
 
 
+### Version 2.2_beta2
+Release date: 29th April 2009 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.2_beta2/ChangeLog))
+
+Highlights: rebalancing
+
+ * [Windows no FMVs](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta2-nofmv-debug.exe) (~51 MiB, exe)
+ * [MacOSX 10.4/10.5 no FMVs](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta2_nofmv.dmg) (~57 MiB, dmg)
+ * [Source Code](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta2.tar.bz2) (~53 MiB, tar.bz2)
+
 ## Version 2.2
 ### Version 2.2_beta1
 Release date: 1st April 2009 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.2_beta1/ChangeLog))
