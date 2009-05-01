@@ -25,10 +25,10 @@ If you want to take a look to our past or if you need an older release, you can 
 
 ### Beta / 2.2 beta 2 / 2009-04-29
 
-| [Windows Installer (No FMVs)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta2-nofmv-debug.exe) | ~51 MiB |
+| [Windows Installer (No Videos)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta2-nofmv-debug.exe) | ~51 MiB |
 | --- | --- |
-| [Mac OS X Universal Binary (No FMVs)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta2_nofmv.dmg) | ~57 MiB |
-| [Source code (No FMVs)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta2.tar.bz2) | ~53 MiB |
+| [Mac OS X Universal Binary (No Videos)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta2_nofmv.dmg) | ~57 MiB |
+| [Source code (No Videos)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_beta2.tar.bz2) | ~53 MiB |
 
 ## Older releases
 
