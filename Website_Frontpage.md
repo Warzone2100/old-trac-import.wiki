@@ -29,7 +29,7 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
    * FMV playback supported on more computers
    * Version checking added; game now runs on port 2100 (and will not conflict with 2.1.3)
    * Games can now be password protected
-   * Note: We have changed ports!  9990 is the master server (lobby port), and 2100 is the game server port.  Both are TCP.
+   * **Note: We have changed ports!**  9990 is the master server (lobby port), and 2100 is the game server port.  Both are TCP.
 
  by *Zarel* in *News* - [WarzoneForum:2948 Read more...]
 
