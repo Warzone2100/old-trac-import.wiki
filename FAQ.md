@@ -4,10 +4,6 @@ First, make sure you are running the latest version of Warzone 2100. You can dow
 
 [[TOC]]
 
-## How do I enable Cheats?
-
-If you are stuck, and need an extra edge in the singleplayer campaign, take a look at [Cheats](https://github.com/Warzone2100/old-trac-import/wiki/Cheats#).
-
 ## How do I install a map?
 
 To install a map, move it into:
@@ -41,6 +37,10 @@ In other platforms, mods must be enabled with [command-line options](https://git
 Mods can be downloaded from [the Showcase forum](http://forums.wz2100.net/viewforum.php?f=10).
 
 NOTE: Mods must be in .wz files. If they are .wdg files, they must be converted manually.
+
+## How do I enable Cheats?
+
+If you are stuck, and need an extra edge in the singleplayer campaign, take a look at [Cheats](https://github.com/Warzone2100/old-trac-import/wiki/Cheats#).
 
 ## My Warzone is running very slowly, why? How can I fix it?
 
