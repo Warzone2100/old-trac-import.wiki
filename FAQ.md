@@ -64,7 +64,7 @@ Note: Changing the resolution in game will require you to restart Warzone.
 
 Note: Changing the screen resolution must be done with [command-line options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#) in versions of Warzone earlier than 2.1.
 
-## Can I play the cut-scenes/music from the CDs?
+## Can I play the cut-scenes (FMVs)/music from the CDs?
 
 While the Warzone data is free (which wasn't clarified until [2008-06-11](http://forums.wz2100.net/viewtopic.php?t=1818)), the codec needed to play the original cutscenes (also called FMV, or Full Motion Video) is not. That lead to video playback taking a long time to be integrated, which was finally done for 2.2.
 
