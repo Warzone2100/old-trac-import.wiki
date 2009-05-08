@@ -44,12 +44,15 @@ If you are stuck, and need an extra edge in the singleplayer campaign, take a lo
 
 ## My Warzone is running very slowly, why? How can I fix it?
 
-Several things could be wrong:
+First make sure your system is set up correctly for OpenGL games. That means especially to use the most recent drivers for your graphics card (though if you already have those, sometimes those have new bugs, and downgrading to an older version might work), and on Linux perhaps the non-free binary drivers instead of the open-source ones.
 
- 1. OpenGL is running in software fall-back mode (if the main-menu is slow too).
-  * Get the latest and greatest driver for your video card. On Linux, you might have to install the non-free driver for your card.
- 2. You are running with shadows turned on, and your computer can't handle it.
-  * Press alt+s in-game or start warzone with the '--noshadows' flag to turn off shadows.
+There are a few settings you can change to increase the speed:
+ * Disable shadows (in the graphics options, or alt-s in game).
+ * Reduce the texture size (video options). Some (mostly onboard) GPUs claim to support large textures (Warzone uses the largest texture size the driver supports), but fall back to software mode for that. Unfortunately there is no way to autodetect that, so you have to reduce the texture size manually.
+ * If you have coloured cursors enabled, disable them (mouse options, though on OS X this might not work).
+ * Reducing the screen resolution (see next question) can also help.
+
+If even the main menu is running slow, OpenGL is probably running in software mode. That means your driver/hardware doesn't support some needed feature, and if a driver up/downgrade doesn't help, you need a better graphics card.
 
 ## How do I change the screen resolution?
 
