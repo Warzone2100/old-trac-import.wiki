@@ -64,11 +64,13 @@ Note: Changing the resolution in game will require you to restart Warzone.
 
 Note: Changing the screen resolution must be done with [command-line options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#) in versions of Warzone earlier than 2.1.
 
-## Can I play the cut-scenes/Full Motion Videos from the CDs?
+## Can I play the cut-scenes/music from the CDs?
 
-No, as of right now, the cut-scenes may not be played from the CDs.
+While the Warzone data is free (which wasn't clarified until [2008-06-11](http://forums.wz2100.net/viewtopic.php?t=1818)), the codec needed to play the original cutscenes is not. That lead to video playback taking a long time to be integrated, which was finally done for 2.2.
 
-But since 2008-06-11 17:53 CET, [WarzoneForum:1818 all Warzone 2100 data is free]. Video playback support will be included in the upcoming 2.2 release.
+The code in 2.2 uses the Theora/Vorbis codecs, so it cannot use the original video files directly. As there is no ready-made tool to convert the videos from the CDs, we only provide our re-encoded files to download.
+
+Music playback was also changed to use Vorbis instead of playing directly from CD, and, similar to the videos, we only provide the encoded music files.
 
 ## Internet/LAN multiplayer doesn't work!
 
