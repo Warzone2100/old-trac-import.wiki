@@ -66,7 +66,7 @@ Note: Changing the screen resolution must be done with [command-line options](ht
 
 ## Can I play the cut-scenes/music from the CDs?
 
-While the Warzone data is free (which wasn't clarified until [2008-06-11](http://forums.wz2100.net/viewtopic.php?t=1818)), the codec needed to play the original cutscenes is not. That lead to video playback taking a long time to be integrated, which was finally done for 2.2.
+While the Warzone data is free (which wasn't clarified until [2008-06-11](http://forums.wz2100.net/viewtopic.php?t=1818)), the codec needed to play the original cutscenes (also called FMV, or Full Motion Video) is not. That lead to video playback taking a long time to be integrated, which was finally done for 2.2.
 
 The code in 2.2 uses the Theora/Vorbis codecs, so it cannot use the original video files directly. As there is no ready-made tool to convert the videos from the CDs, we only provide our re-encoded files to download.
 
