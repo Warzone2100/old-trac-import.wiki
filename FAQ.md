@@ -16,7 +16,7 @@ To install a map, move it into:
 
 Maps can be downloaded from [the Showcase forum](http://forums.wz2100.net/viewforum.php?f=10).
 
-NOTE: Maps must be in .wz files. If they are .wdg files, they must be converted. They can be converted automatically using [Buginator's converter](http://forums.wz2100.net/viewtopic.php?f=5&t=2706).
+NOTE: Maps must be in .wz files. If they are .wdg files, they are incompatible with this version of Warzone and must be converted. If you are using Windows, they can be converted automatically using [the map converter](http://forums.wz2100.net/viewtopic.php?f=5&t=2706).
 
 ## How do I install a mod?
 
@@ -36,7 +36,7 @@ In other platforms, mods must be enabled with [command-line options](https://git
 
 Mods can be downloaded from [the Showcase forum](http://forums.wz2100.net/viewforum.php?f=10).
 
-NOTE: Mods must be in .wz files. If they are .wdg files, they must be converted manually.
+NOTE: Mods must be in .wz files. If they are .wdg files, they are incompatible with this version of Warzone, and you must [find a modder](http://forums.wz2100.net/viewforum.php?f=5) to convert them manually.
 
 ## How do I enable Cheats?
 
