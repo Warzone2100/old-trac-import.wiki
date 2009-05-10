@@ -4,6 +4,14 @@ First, make sure you are running the latest version of Warzone 2100. You can dow
 
 [[TOC]]
 
+## Where do I find people to play multiplayer?
+
+The most popular method is to use the IRC channel #warzone2100-games on irc.freenode.net.
+
+Users without an IRC client may visit:
+
+ * [#warzone2100-games on Freenode (using Mibbit)](http://widget.mibbit.com/?settings=4cf06e823fd3799b63949fd83c3156e0&server=irc.freenode.net&channel=%23warzone2100-games&noServerMotd=true&autoConnect=true)
+
 ## How do I install a map?
 
 To install a map, move it into:
@@ -47,10 +55,11 @@ If you are stuck, and need an extra edge in the singleplayer campaign, take a lo
 First make sure your system is set up correctly for OpenGL games. That means especially to use the most recent drivers for your graphics card (though if you already have those, sometimes those have new bugs, and downgrading to an older version might work), and on Linux perhaps the non-free binary drivers instead of the open-source ones.
 
 There are a few settings you can change to increase the speed:
- * Disable shadows (in the graphics options, or alt-s in game).
+ * Disable shadows (graphics options, or alt-s in game).
  * Reduce the texture size (video options). Some (mostly onboard) GPUs claim to support large textures (Warzone uses the largest texture size the driver supports), but fall back to software mode for that. Unfortunately there is no way to autodetect that, so you have to reduce the texture size manually.
  * If you have coloured cursors enabled, disable them (mouse options, though on OS X this might not work).
- * Reducing the screen resolution (see next question) can also help.
+ * Reducing the screen resolution (video options; see next question) can also help.
+ * Turn off Compiz (on Linux)
 
 If even the main menu is running slow, OpenGL is probably running in software mode. That means your driver/hardware doesn't support some needed feature, and if a driver up/downgrade doesn't help, you need a better graphics card.
 
@@ -67,13 +76,13 @@ Note: Changing the resolution in game will require you to restart Warzone.
 
 Note: Changing the screen resolution must be done with [command-line options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#) in versions of Warzone earlier than 2.1.
 
-## Can I play the cut-scenes (FMVs)/music from the CDs?
+## Can I play the cut-scene videos (FMVs) or music from the CDs?
 
-While the Warzone data is free (which wasn't clarified until [2008-06-11](http://forums.wz2100.net/viewtopic.php?t=1818)), the codec needed to play the original cutscenes (also called FMV, or Full Motion Video) is not. That lead to video playback taking a long time to be integrated, which was finally done for 2.2.
+Yes, the videos and music are available in versions 2.2 and later. (Video is not available in version 2.1, but music is.)
 
-The code in 2.2 uses the Theora/Vorbis codecs, so it cannot use the original video files directly. As there is no ready-made tool to convert the videos from the CDs, we only provide our re-encoded files to download.
+The code in 2.2 uses the Theora/Vorbis codecs instead of the original RPL codec, so it cannot use the original video files directly. As there is no ready-made tool to convert the videos from the original Eidos CDs, you must download our video files to play the videos in-game.
 
-Music playback was also changed to use Vorbis instead of playing directly from CD, and, similar to the videos, we only provide the encoded music files.
+Music playback was also changed to use Vorbis instead of the original format, and, similarly to the videos, we only provide the encoded music files.
 
 ## Internet/LAN multiplayer doesn't work!
 
@@ -84,11 +93,16 @@ Some useful links:
  * http://www.portforward.com/
  * http://www.canyouseeme.org/
 
-Also try searching Google for terms like 'port forwarding' or 'open ports firewall'. You could also include the type of your router to get more specific results. For a more detailed description and more troubleshooting please see the [Multiplayer ](https://github.com/Warzone2100/old-trac-import/wiki/Multiplayer#) page.
+Also try searching Google for terms like 'port forwarding' or 'open ports firewall'. If you are playing version 2.2 or later, you will need to open port 2100 instead.
 
 ## I'm a developer/graphics artist. May I contribute to the project?
 
 Yes, we highly appreciate contributions. Before doing duplicate work you should talk with the community and/or the developers. Best ways to do so are the [mailing list](https://gna.org/mail/?group=warzone), the [forums](http://forums.wz2100.net/) and the [irc://irc.freenode.net/warzone2100 IRC channel #warzone2100 on Freenode]. Check out [Development](https://github.com/Warzone2100/old-trac-import/wiki/Development#) for more information.
+
+Users without an IRC client who wish to join the IRC channel may visit:
+
+ * [#warzone2100 on Freenode (using Mibbit)](http://widget.mibbit.com/?settings=4cf06e823fd3799b63949fd83c3156e0&server=irc.freenode.net&channel=%23warzone2100&noServerMotd=true&autoConnect=true)
+
 
 ## I want to work on the source code; how can I submit my changes?
 
