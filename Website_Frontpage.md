@@ -22,6 +22,15 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 
 ## Latest happenings
 
+### *2009 May 10* - [WarzoneForum:3005 Warzone 2100 version 2.2 release candidate 1]
+2.2 release candidate is now out!  Please help us test the newest version of Warzone 2100 2.2!
+   * Biggest change is, you will not see anymore asserts!
+   * For the full list of all the changes / fixes, please see [WarzoneForum:3005 Change & fixes to this version]
+   * **Note: We have changed ports!  9990 is the master server (lobby port), and 2100 is the game server port.  Both are TCP.** 
+
+by *Buginator* in *News* [WarzoneForum:3005 Read more...]
+
+
 ### *2009 Apr 30* - [WarzoneForum:2948 Warzone 2100 version 2.2 beta 2 released]
 2.2 beta 2 is out! Help us test the newest version of Warzone 2100 2.2:
    * Rebalance 0.4.2
