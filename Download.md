@@ -25,10 +25,13 @@ If you want to take a look to our past or if you need an older release, you can 
 
 ### Beta / 2.2 Release Candidate 1 / 2009-05-10
 
-| [Windows Installer](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_rc1.exe) | ~48MiB! |
+| [Windows Installer](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_rc1.exe) | ~48MiB |
 | --- | --- |
 | [Mac OS X Universal Binary]  | Coming soon! |
 | [Source code (No Videos)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_rc1.tar.bz2) | ~48.3 MiB |
+| [Fedora AMD64 RPM](http://sourceforge.net/project/downloading.php?group_id=142032&filename=warzone2100-2.2_rc1-1.fc10.x86_64.rpm)  | ~50MiB  |
+| [Mirror for our project](http://sourceforge.net/project/showfiles.php?group_id=142032&package_id=155940)  |  |
+
 
 ## Older releases
 
