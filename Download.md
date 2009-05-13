@@ -11,7 +11,7 @@ If you want to take a look to our past or if you need an older release, you can 
 
 ### Stable / 2.1.3 / 2009-04-01
 
-| [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.3.exe) | ~42 MiB |
+| [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.3.exe)  | ~42 MiB |
 | --- | --- |
 | [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.3.dmg) | ~47 MiB |
 | [Source code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.3.tar.bz2) | ~43 MiB |
@@ -25,7 +25,7 @@ If you want to take a look to our past or if you need an older release, you can 
 
 ### Beta / 2.2 Release Candidate 1 / 2009-05-10
 
-| [Windows Installer](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_rc1.exe) | ~48MiB |
+| [Windows Installer](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_rc1.exe) [Windows Installer (mirror)](http://sourceforge.net/project/downloading.php?group_id=142032&filename=warzone2100-2.2_rc1.exe)| ~48MiB |
 | --- | --- |
 | [Mac OS X Universal Binary]  | Coming soon! |
 | [Source code (No Videos)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_rc1.tar.bz2) | ~48.3 MiB |
