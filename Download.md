@@ -25,7 +25,7 @@ If you want to take a look to our past or if you need an older release, you can 
 
 ### Beta / 2.2 Release Candidate 1 / 2009-05-10
 
-| [Windows Installer] | Coming soon! |
+| [Windows Installer](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_rc1.exe) | ~48MiB! |
 | --- | --- |
 | [Mac OS X Universal Binary]  | Coming soon! |
 | [Source code (No Videos)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_rc1.tar.bz2) | ~48.3 MiB |
