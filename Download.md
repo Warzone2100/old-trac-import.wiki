@@ -23,7 +23,7 @@ If you want to take a look to our past or if you need an older release, you can 
 
 ## Unstable Releases
 
-### Beta / 2.2 Release Candidate 1 / 2009-05-10
+### RC / 2.2 Release Candidate 1 / 2009-05-10
 
 | [Windows Installer](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_rc1.exe) | ~48MiB |
 | --- | --- |
