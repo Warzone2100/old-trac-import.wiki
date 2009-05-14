@@ -50,6 +50,10 @@ NOTE: Mods must be in .wz files. If they are .wdg files, they are incompatible w
 
 If you are stuck, and need an extra edge in the singleplayer campaign, take a look at [Cheats](https://github.com/Warzone2100/old-trac-import/wiki/Cheats#).
 
+## What is Mayhem mode?
+
+In the multiplayer options, there are two modes, 'Skirmish' and 'Mayhem'. The only difference between the two is that in Mayhem mode, in some maps, there will be scavengers.
+
 ## My Warzone is running very slowly, why? How can I fix it?
 
 First make sure your system is set up correctly for OpenGL games. That means especially to use the most recent drivers for your graphics card (though if you already have those, sometimes those have new bugs, and downgrading to an older version might work), and on Linux perhaps the non-free binary drivers instead of the open-source ones.
