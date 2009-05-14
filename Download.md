@@ -32,7 +32,7 @@ If you want to take a look to our past or if you need an older release, you can 
 | [Source code (No Videos)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_rc1.tar.bz2) | ~48.3 MiB |
 | [Fedora AMD64 RPM](http://sourceforge.net/project/downloading.php?group_id=142032&filename=warzone2100-2.2_rc1-1.fc10.x86_64.rpm)  | ~50MiB  |
 
-Warzone 2100 2.2 RC1 can also be downloaded from [[http://sourceforge.net/project/showfiles.php?group_id=142032&package_id=155940 our Sourceforge mirror].
+Warzone 2100 2.2 RC1 can also be downloaded from [our Sourceforge mirror](http://sourceforge.net/project/showfiles.php?group_id=142032&package_id=155940).
 
 ## Older releases
 
