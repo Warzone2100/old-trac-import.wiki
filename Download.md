@@ -21,9 +21,9 @@ If you want to take a look to our past or if you need an older release, you can 
  1. We are aware of several issues for OS X which should hopefully be resolved for 2.2
  1. If you're on 10.4 you need X11 installed, which can be found on the install DVD 
 
-## Unstable Releases
+## Release Candidate
 
-### RC / 2.2 Release Candidate 1 / 2009-05-10
+### 2.2 Release Candidate 1 / 2009-05-10
 
 | [Windows Installer](http://sourceforge.net/project/downloading.php?group_id=142032&filename=warzone2100-2.2_rc1.exe) [*] | ~48MiB |
 | --- | --- |
