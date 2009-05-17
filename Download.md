@@ -1,11 +1,4 @@
-
-
 # Download
-
-We'll only list the latest Versions here. 
-
-If you want to take a look to our past or if you need an older release, you can find them at: [Releases](https://github.com/Warzone2100/old-trac-import/wiki/Releases#)
-
 
 ## Latest releases
 
@@ -37,7 +30,7 @@ Warzone 2100 2.2 RC1 is available from [our Sourceforge mirror](http://sourcefor
 
 ## Older releases
 
-Older releases and debug versions of stable releases can be found on the [releases page](https://github.com/Warzone2100/old-trac-import/wiki/Releases#).
+Older releases and debug versions of stable releases can be found on the [older releases page](https://github.com/Warzone2100/old-trac-import/wiki/Releases#).
 
 ## For developers
 
