@@ -34,7 +34,7 @@ The easiest way to install a mod is to move it into:
 C:/Program Files/Warzone 2100/mods/global/
 ```
 
-Then you **must alter your shortcut, or enter use the command line**.
+Then you **must alter your shortcut, or use the command line**.
 
 For MP games:
 ```
