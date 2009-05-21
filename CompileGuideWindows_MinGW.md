@@ -22,7 +22,7 @@ C:\WINDOWS\system32;C:\Windows;C:\MinGW\bin;C:\Program Files\GnuWin32\bin
 ## Getting the source code
 You will now need to get the Warzone source code. For this install [TortoiseSVN](http://tortoisesvn.net/downloads) or the [Subversion command line client](http://subversion.tigris.org/project_packages.html) (I'll explain TortoiseSVN here, using the command line client is explained [here](https://gna.org/svn/?group=warzone)).
 
-Now, after installing TortoiseSVN, create an empty directory where you want the source code to be downloaded into. Right click that directory and select "SVN Checkout...". In the window that appears enter this for "URL of repository": "http://svn.gna.org/svn/warzone/trunk" (you can replace "http" with "svn" if you wish). Now click "OK" and the source code starts downloading, I suggest you grab a cup of coffee around now (as this might take about 5-10 minutes depending on the quality of your and gna.org's connection).
+Now, after installing TortoiseSVN, create an empty directory where you want the source code to be downloaded into. Right click that directory and select "SVN Checkout...". In the window that appears enter this for "URL of repository": "https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk". Now click "OK" and the source code starts downloading, I suggest you grab a cup of coffee around now (as this might take about 5-10 minutes depending on the quality of your and gna.org's connection).
 
 ## Setting things up to get ready for compiling
 Now download the [developer's package](http://download.gna.org/warzone/development/devpkg/2.1/mingw32/), make sure to choose the most recent one that has "mingw32" and "2.1" in its name.
