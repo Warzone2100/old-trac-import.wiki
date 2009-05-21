@@ -90,8 +90,6 @@ The mod is searched in the *mods/global/* subdirectory of:
 
 Where '.' represents the location of the binary and **not** the current working directory.
 
-Any files (or directories) in mods/global/autoload/ are always loaded.
-
 ### Example for NTW Mod v1.6.5 (Windows)
  * NTW_Mod_v1.6.5.wz has to placed in: `\Warzone 2100\mods\multiplay\`
  * Add *--mod_mp NTW_Mod_v1.6.5.wz* to the target of a shortcut to the warzone2100.exe.
