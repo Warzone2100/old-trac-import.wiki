@@ -17,7 +17,7 @@ This will guide you through the steps necessary to compile Warzone on Windows us
 
 #Create a directory where you want to store the Warzone sourcecode. You will need the path to the sourcecode, so remember it's location!
 #Right-click on it and choose “SVN Checkout…”
-#Set “URL of repository” to svn://svn.gna.org/warzone/trunk, leave everything else as is and click OK
+#Set “URL of repository” to https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk, leave everything else as is and click OK
 #TortoiseSVN will now checkout the current sourcecode from our SVN repository. This may take a while, especially on slow internet connections
 
 ## Preparing
