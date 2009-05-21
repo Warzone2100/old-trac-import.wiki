@@ -28,19 +28,29 @@ NOTE: Maps must be in .wz files. If they are .wdg files, they are incompatible w
 
 ## How do I install a mod?
 
-In Windows, the easiest way to install a mod is to move it into:
-
-```
-C:/Program Files/Warzone 2100/mods/global/autoload/
-```
-
-To temporarily disable a mod, move it out to:
+The easiest way to install a mod is to move it into:
 
 ```
 C:/Program Files/Warzone 2100/mods/global/
 ```
 
-In other platforms, mods must be enabled with [command-line options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#).
+Then you **must alter your shortcut, or enter use the command line**.
+
+For MP games:
+```
+"C:/Program Files/Warzone 2100/warzone2100.exe" --mod_mp whatevermod.wz
+on linux:
+./warzone2100 --mod_mp whatevermod.wz
+```
+
+For Campaign games:
+```
+"C:/Program Files/Warzone 2100/warzone2100.exe" --mod_sp whatevermod.wz
+on linux:
+./warzone2100 --mod_sp whatevermod.wz
+```
+
+see: [command-line options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#).
 
 Mods can be downloaded from [the Showcase forum](http://forums.wz2100.net/viewforum.php?f=10).
 
