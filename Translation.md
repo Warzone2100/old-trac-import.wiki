@@ -15,7 +15,7 @@ The other way to translate is just editing the translation file in a basic text 
 Yet another way is to [register at Launchpad](https://launchpad.net/+login) and [edit the translations](https://translations.launchpad.net/warzone2100/2.1/) there.
 
 ## Getting Started
-To start translating, download the latest version of the translation file either from the [project trunk](http://svn.gna.org/svn/warzone/trunk/po/) or from the branch dedicated to the [current release of warzone](http://svn.gna.org/svn/warzone/branches/2.1/po/) (currently 2.1) 
+To start translating, download the latest version of the translation file either from the [project trunk](https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk/po/) or from the branch dedicated to the [current release of warzone](https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/branches/2.2/po/) (will be 2.2) 
 The files are named according to the common two letter abbreviation for the language (fr for French, de for German/Deutsch, etc.)
 
 Open the file you have downloaded either with Poedit or with a text editor. Please note that you must use a text editor instead of a document formating program such as Microsoft Word or Publisher. They will add all kinds of useless gunk to the file you are trying to work on. Also, you text editor must support uft-8 text encoding. *Windows Notepad does not.*
