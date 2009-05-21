@@ -39,7 +39,7 @@ Xcode 2.5 uses the version of Bison in "*/Developer/usr/bin/*". To backup the ol
 Leopard already comes with a compatible version of Bison so this step can be skipped.
 
 ## Obtain/Build Warzone 2.1 Source
-Obtain Warzone 2.1 source from http://wz2100.net/download or from the Warzone SVN repository at http://svn.gna.org/svn/warzone (use either the trunk or branches/2.1). To build Warzone, run:
+Obtain Warzone 2.1 source from http://wz2100.net/download or from the Warzone SVN repository at https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/ (use either the trunk or branches/2.2). To build Warzone, run:
  cd /warzone_src_directory/macosx
  xcodebuild -project Warzone.xcodeproj -target Warzone -configuration Release
  *Make sure to replace warzone_src_directory with the path to the Warzone source
