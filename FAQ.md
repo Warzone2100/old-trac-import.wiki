@@ -34,21 +34,19 @@ The easiest way to install a mod is to move it into:
 C:/Program Files/Warzone 2100/mods/global/
 ```
 
-Then you **must alter your shortcut, or use the command line**.
+Then you **must alter your shortcut, or use the command line**:
 
-For MP games:
 ```
-"C:/Program Files/Warzone 2100/warzone2100.exe" --mod_mp whatevermod.wz
+"C:/Program Files/Warzone 2100/warzone2100.exe" --mod whatevermod.wz
+```
 on linux:
-./warzone2100 --mod_mp whatevermod.wz
+```
+./warzone2100 --mod whatevermod.wz
 ```
 
-For Campaign games:
-```
-"C:/Program Files/Warzone 2100/warzone2100.exe" --mod_sp whatevermod.wz
-on linux:
-./warzone2100 --mod_sp whatevermod.wz
-```
+For skirmish-only mods, move the mod into "`mods/multiplay/`" instead of "`mods/global/`", and use "--`mod_mp`" in the command line instead of "`--mod`".
+
+For campaign-only mods, move the mod into "`mods/campaign/`" instead of "`mods/global/`", and use "--`mod_ca`" in the command line instead of "`--mod`".
 
 see: [command-line options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#).
 
