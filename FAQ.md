@@ -16,11 +16,11 @@ Users without an IRC client may visit:
 
 To install a map, move it into:
 
-|Windows XP and older: |`My Documents/Warzone 2100 2.1/maps/`|
+|Windows XP and older: |`My Documents/Warzone 2100 2.2/maps/`|
 | --- | --- |
-|Windows Vista and newer: |`Documents/Warzone 2100 2.1/maps/`|
-|Mac OS X: |`~/Library/Application Support/Warzone 2100/maps/`|
-|Linux: |`~/.warzone2100/maps/`|
+|Windows Vista and newer: |`Documents/Warzone 2100 2.2/maps/`|
+|Mac OS X: |`~/Library/Application Support/Warzone 2100 2.2/maps/`|
+|Linux: |`~/.warzone2100-2.2/maps/`|
 
 Maps can be downloaded from [the Showcase forum](http://forums.wz2100.net/viewforum.php?f=10).
 
@@ -98,14 +98,14 @@ Music playback was also changed to use Vorbis instead of the original format, an
 
 ## Internet/LAN multiplayer doesn't work!
 
-Try opening up for TCP port 9999 on your NAT routers and firewalls. If you have no clue how to do this, refer to a specialized website.
+Try opening up for TCP port 9990 & 2100 on your NAT routers and firewalls for hosting. If you have no clue how to do this, refer to a specialized website.
 
 Some useful links:
 
  * http://www.portforward.com/
  * http://www.canyouseeme.org/
 
-Also try searching Google for terms like 'port forwarding' or 'open ports firewall'. If you are playing version 2.2 or later, you will need to open port 2100 instead.
+Also try searching Google for terms like 'port forwarding' or 'open ports firewall'. 
 
 ## I'm a developer/graphics artist. May I contribute to the project?
 
