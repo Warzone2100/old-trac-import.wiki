@@ -2,7 +2,7 @@
 
 ## Latest releases
 
-### Stable / 2.2 / 2009-06-01
+### Stable / 2.2 / 2009-05-31
 
 | [Windows Installer [*] ]  | Coming soon! |
 | --- | --- |
@@ -10,8 +10,12 @@
 | [Mac OS X Universal Binary (no videos] | Coming soon!|
 | [Source code] | Coming soon! |
 | [Fedora AMD64 RPM (no videos)]  | Coming soon! |
-| [(FMV/video file)] | Coming soon! |
+| [sequences-2.2.wz (FMV/video file)**](http://download.gna.org/warzone/videos/sequences-2.2.wz) | 162 MB |
 [*] The Windows installer will download the FMVs (video files) if you choose that option, when you run the installer.
+
+
+[**]If you get sequences-2.2.wz, it must be renamed to **sequences.wz** before Warzone can use it.  Stick it in the same directory as base.wz & mp.wz
+
 
 Warzone 2100 2.2 will be available from [our Sourceforge mirror](http://sourceforge.net/project/showfiles.php?group_id=142032&package_id=155940) and [our GNA site](http://download.gna.org/warzone/releases/2.2/) shortly.
 
