@@ -8,7 +8,7 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 #!div style="text-align: center;"
 [[span(**[wiki:Features Game features]**, id=game-features, class=icon)]] - 
 [[span(**[wiki:About About the project]**, id=about-project, class=icon)]] - 
-[[span(**[wiki:Download Download latest release] (2.1.3)**, id=download-release, class=icon)]]
+[[span(**[wiki:Download Download latest release] (2.2--coming soon!)**, id=download-release, class=icon)]]
 
 ----
 
@@ -22,36 +22,24 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 
 ## Latest happenings
 
+### *2009 May 31* - [WarzoneForum:3005 Warzone 2100 version 2.2 Final] 
+ 	2.2 will soon be out! 
+        This release finally brings back the original FMVs from the original game!  A big thanks to Jay Walker of Eidos!
+ 
+	   * There have been lots of fixes & some changes from 2.1.3 until now, for the full changelog [WarzoneForum:3100 click me]
+ 
+ 	   * **Note: We have changed ports!  9990 is the master server (lobby port), and 2100 is the game server port.  Both are TCP.**  
+	 	 
+ 	by *Buginator* in *News* [WarzoneForum:3100 Read more...] 
+
+
+
+
 ### *2009 May 10* - [WarzoneForum:3005 Warzone 2100 version 2.2 release candidate 1]
-2.2 release candidate is now out!  Please help us test the newest version of Warzone 2100 2.2!
-   * Biggest change is, you will not see anymore asserts!
-   * For the full list of all the changes / fixes, please see [WarzoneForum:3005 Change & fixes to this version]
-   * **Note: We have changed ports!  9990 is the master server (lobby port), and 2100 is the game server port.  Both are TCP.** 
-
-by *Buginator* in *News* [WarzoneForum:3005 Read more...]
-
-
 ### *2009 Apr 30* - [WarzoneForum:2948 Warzone 2100 version 2.2 beta 2 released]
-2.2 beta 2 is out! Help us test the newest version of Warzone 2100 2.2:
-   * Rebalance 0.4.2
-   * Radar detector turret
-   * FMV playback supported on more computers
-   * Version checking added; game now runs on port 2100 (and will not conflict with 2.1.3)
-   * Games can now be password protected
-   * **Note: We have changed ports!  9990 is the master server (lobby port), and 2100 is the game server port.  Both are TCP.**
-
- by *Zarel* in *News* - [WarzoneForum:2948 Read more...]
-
 ### *2009 Apr 1* - [WarzoneForum:2811 Warzone 2100 version 2.1.3 released]
-We've just released version 2.1.3. This is an important bugfix release for those playing multiplayer:
-   * Fixed issue that prevented information about enemy research to be shared between hosts
-   * Fixed crashes in netlog code, path-finding, pregame chat, and burning scavengers
-   * Players no longer drop from game after too much data has been sent, usually happens in long games
-   * New map 4c-Urban-Chaos and water tiles on little egypt map fixed
-
- by *Per* in *News* - [WarzoneForum:2811 Read more...]
-
 ### *2009 Apr 1* - [WarzoneForum:2811 Warzone 2100 version 2.2 beta 1 released]
+### *2009 Apr 1* - [WarzoneForum:2811 Warzone 2100 version 2.1.3 released]
 ### *2009 Mar 7* - [WarzoneForum:2710 Warzone 2100 version 2.1.2 released]
 ### *2009 Mar 2* - [WarzoneForum:2694 Website back to normal]
 ### *2009 Feb 27* - [WarzoneBlog:2009:2:23:february-2009 Commit Digest - February 2009]
