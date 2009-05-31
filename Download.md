@@ -2,32 +2,26 @@
 
 ## Latest releases
 
-### Stable / 2.1.3 / 2009-04-01
+### Stable / 2.2 / 2009-06-01
 
-| [Windows Installer](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.3.exe)  | ~42 MiB |
+| [Windows Installer [*] ]  | Coming soon! |
 | --- | --- |
-| [Mac OS X Universal Binary](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.3.dmg) | ~47 MiB |
-| [Source code](http://download.gna.org/warzone/releases/2.1/warzone2100-2.1.3.tar.bz2) | ~43 MiB |
+| [Mac OS X Universal Binary (w/videos)] | Coming soon!|
+| [Mac OS X Universal Binary (no videos] | Coming soon!|
+| [Source code] | Coming soon! |
+| [Fedora AMD64 RPM (no videos)]  | Coming soon! |
+| [(FMV/video file)] | Coming soon! |
+[*] The Windows installer will download the FMVs (video files) if you choose that option, when you run the installer.
+
+Warzone 2100 2.2 will be available from [our Sourceforge mirror](http://sourceforge.net/project/showfiles.php?group_id=142032&package_id=155940) and [our GNA site](http://download.gna.org/warzone/releases/2.2/) shortly.
+
 
 #### Note for OS X
 
- 1. We are aware of several issues for OS X which should hopefully be resolved for 2.2
  1. If you're on 10.4 you need X11 installed, which can be found on the install DVD 
+ 2. If you have a Nvidia based Mac on 10.5.7, there is a Apple bug that doesn't allow textures to be shown.  Please report the issue to Apple!
 
-## Release Candidate
 
-### 2.2 Release Candidate 1 / 2009-05-10
-
-| [Windows Installer](http://sourceforge.net/project/downloading.php?group_id=142032&filename=warzone2100-2.2_rc1.exe) [*] | ~48MiB |
-| --- | --- |
-| [Mac OS X Universal Binary (w/videos)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_rc1-fmv.dmg)  | ~220 MiB |
-| [Mac OS X Universal Binary (no videos)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_rc1-nofmv.dmg)  | ~52.7 MiB |
-| [Source code + data only](http://sourceforge.net/project/downloading.php?group_id=142032&filename=warzone2100-2.2_rc1.tar.bz2) | ~48.3 MiB |
-| [Fedora AMD64 RPM (no videos)](http://sourceforge.net/project/downloading.php?group_id=142032&filename=warzone2100-2.2_rc1-1.fc10.x86_64.rpm)  | ~50MiB  |
-| [sequences.wz (FMV/video file)](http://download.gna.org/warzone/videos/sequences.wz) | ~162Mib |
-[*] The Windows installer will download the FMVs (video files) if you choose that option, when you run the installer.
-
-Warzone 2100 2.2 RC1 is available from [our Sourceforge mirror](http://sourceforge.net/project/showfiles.php?group_id=142032&package_id=155940) and [our GNA site](http://download.gna.org/warzone/releases/2.2/).
 
 ## Older releases
 
