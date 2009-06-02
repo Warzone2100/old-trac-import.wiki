@@ -28,7 +28,9 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
  
 	   * There have been lots of fixes & some changes from 2.1.3 until now, for the full changelog [WarzoneForum:3100 click me]
  
- 	   * **Note: We have changed ports!  9990 is the master server (lobby port), and 2100 is the game server port.  Both are TCP.**  
+ 	   * **Note: We have changed ports!  9990 is the master server (lobby port), and 2100 is the game server port.  Both are TCP.** 
+
+           * **Update (2009-06-02):** Our server is back on line! Sorry, we had some trouble with the routing. 
 	 	 
  	by *Buginator* in *News* [WarzoneForum:3100 Read more...] 
 
