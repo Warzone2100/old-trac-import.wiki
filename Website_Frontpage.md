@@ -8,7 +8,7 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 #!div style="text-align: center;"
 [[span(**[wiki:Features Game features]**, id=game-features, class=icon)]] - 
 [[span(**[wiki:About About the project]**, id=about-project, class=icon)]] - 
-[[span(**[wiki:Download Download latest release] (2.2--coming soon!)**, id=download-release, class=icon)]]
+[[span(**[wiki:Download Download latest release] (2.2.0)**, id=download-release, class=icon)]]
 
 ----
 
@@ -23,7 +23,7 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
 ## Latest happenings
 
 ### *2009 May 31* - [WarzoneForum:3005 Warzone 2100 version 2.2 Final] 
- 	2.2 will soon be out! 
+ 	2.2.0 is out! 
         This release finally brings back the original FMVs from the original game!  A big thanks to Jay Walker of Eidos!
  
 	   * There have been lots of fixes & some changes from 2.1.3 until now, for the full changelog [WarzoneForum:3100 click me]
