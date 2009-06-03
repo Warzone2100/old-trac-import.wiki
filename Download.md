@@ -9,7 +9,7 @@
 | [Mac OS X Universal Binary (w/videos)] | Coming soon!|
 | [Mac OS X Universal Binary (no videos] | Coming soon!|
 | [Source code](http://sourceforge.net/project/downloading.php?group_id=142032&filename=warzone2100-2.2.0.tar.bz2&a=53273037) | ~48 MB |
-| [Fedora AMD64 RPM (no videos)]  | Coming soon! |
+| [Fedora AMD64 RPM (no videos)](http://sourceforge.net/project/downloading.php?group_id=142032&filename=warzone2100-2.2.0-2.fc10.x86_64.rpm&a=95578531)  | ~47 MB |
 | [sequences-2.2.wz (FMV/video file)](http://download.gna.org/warzone/videos/sequences-2.2.wz) [**] | 162 MB |
 [*] The Windows installer will download the FMVs (video files) if you choose that option, when you run the installer.
 
