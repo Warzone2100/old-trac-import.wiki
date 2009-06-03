@@ -14,7 +14,7 @@
 [*] The Windows installer will download the FMVs (video files) if you choose that option, when you run the installer.
 
 
-[**]If you get sequences-2.2.wz, it must be renamed to **sequences.wz** before Warzone can use it.  Stick it in the same directory as base.wz & mp.wz
+[**]If you get sequences-2.2.wz, it must be renamed to **sequences.wz** before Warzone can use it.  Stick it in the same directory as base.wz & mp.wz, (should be /usr/local/share/warzone2100) or if you run it from source, then stick in in the data directory.
 
 
 
