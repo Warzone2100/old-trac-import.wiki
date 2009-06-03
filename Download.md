@@ -16,7 +16,7 @@
 
 [**]If you get sequences-2.2.wz, it must be renamed to **sequences.wz** before Warzone can use it.
 
-Stick **sequences.wz** in your **~/.warzone2100-2.2** directory.
+Stick **sequences.wz** in your **~/.warzone2100-2.2** directory (for linux).
 
 Warzone 2100 2.2.0 will be available from [our Sourceforge mirror](http://sourceforge.net/project/showfiles.php?group_id=142032&package_id=155940) and [our GNA site](http://download.gna.org/warzone/releases/2.2/) shortly.
 
