@@ -2,7 +2,7 @@
 
  * [2.1 - The multiplayer release](https://github.com/Warzone2100/old-trac-import/wiki/Milestone_2.1#)
  * [2.2 - The campaign restoration release](https://github.com/Warzone2100/old-trac-import/wiki/Milestone_2.2#)
- * [2.3 - The complete overhaul release](https://github.com/Warzone2100/old-trac-import/wiki/Milestone_2.3#)
+ * [2.3 - The new rendering engine release](https://github.com/Warzone2100/old-trac-import/wiki/Milestone_2.3#)
 
 NOTE: These pages link to the Trac wiki for one simple reason: these wikipages are "reused" by Trac to generate the milestone descriptions.
 
