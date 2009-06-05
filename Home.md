@@ -53,6 +53,13 @@ If you want to improve the AI, it is best to start with the [AI_Tutorial](https:
 
 If you want to contribute, first [compile the game from source](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide#). Then take a look at [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) for how to proceed.
 
+Our SVN repository is at:
+
+```
+svn co https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk warzone
+```
+
+
 ## Creating & Editing Wiki pages
 
  * You need to [/login log in with your forum account] before you can edit pages
