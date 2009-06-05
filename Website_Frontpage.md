@@ -2,7 +2,9 @@
 
 **Welcome to the Warzone 2100 Resurrection Project.**
 
-In Warzone 2100 you command the forces of "The Project" in a battle to rebuild the world after mankind has almost been destroyed by nuclear missiles. The game offers campaign, tutorial, multi-player and single-player skirmish modes. An extensive tech tree with over 400 different technologies, combined with the unit design system, allows for a wide variety of possible units and tactics. Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and is currently developed by the Warzone 2100 Resurrection Project.
+In Warzone 2100, you command the forces of "The Project" in a battle to rebuild the world after mankind has almost been destroyed by nuclear missiles. The game offers campaign, multi-player and single-player skirmish modes. An extensive tech tree with over 400 different technologies, combined with the unit design system, allows for a wide variety of possible units and tactics.
+
+Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and is currently developed by the Warzone 2100 Resurrection Project.
 
 ```
 #!div style="text-align: center;"
@@ -26,28 +28,15 @@ In Warzone 2100 you command the forces of "The Project" in a battle to rebuild t
  	2.2.0 is out! 
         This release finally brings back the original FMVs from the original game!  A big thanks to Jay Walker of Eidos!
  
-	   * There have been lots of fixes & some changes from 2.1.3 until now, for the full changelog [WarzoneForum:3100 click me]
- 
+	   * There have been lots of fixes & some changes from 2.1.3 until now - see the [WarzoneForum:3100 full changelog]
  	   * **Note: We have changed ports!  9990 is the master server (lobby port), and 2100 is the game server port.  Both are TCP.** 
-
            * **Update (2009-06-02):** Our server is back on line! Sorry, we had some trouble with our routing. 
 	 	 
  	by *Buginator* in *News* [WarzoneForum:3100 Read more...] 
 
-
-
-
 ### *2009 May 10* - [WarzoneForum:3005 Warzone 2100 version 2.2 release candidate 1]
 ### *2009 Apr 30* - [WarzoneForum:2948 Warzone 2100 version 2.2 beta 2 released]
 ### *2009 Apr 1* - [WarzoneForum:2811 Warzone 2100 version 2.1.3 released]
-### *2009 Apr 1* - [WarzoneForum:2811 Warzone 2100 version 2.2 beta 1 released]
-### *2009 Apr 1* - [WarzoneForum:2811 Warzone 2100 version 2.1.3 released]
-### *2009 Mar 7* - [WarzoneForum:2710 Warzone 2100 version 2.1.2 released]
-### *2009 Mar 2* - [WarzoneForum:2694 Website back to normal]
-### *2009 Feb 27* - [WarzoneBlog:2009:2:23:february-2009 Commit Digest - February 2009]
-### *2009 Feb 20* - [WarzoneForum:2683 Expected server maintenance tomorrow (2009-02-21)]
-### *2009 Jan 12* - [WarzoneForum:2577 Warzone 2100 version 2.1.1 released]
-### *2009 Jan 8* - [WarzoneBlog:2009:1:8:the-new-terrain-renderer The new terrain renderer]
 
 All news and announcements can be found in our [news and announcements forum](http://forums.wz2100.net/viewforum.php?f=1).# Attachments
 
