@@ -24,15 +24,25 @@ Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and 
 
 ## Latest happenings
 
+### *2009 June 2* - Website back online 
+
+ After a brief outage due to trouble with our routing, our website is back online.
+
+    by *Kamaze*
+
 ### *2009 May 31* - [WarzoneForum:3005 Warzone 2100 version 2.2 Final] 
 
- 2.2.0 is out! This release finally brings back the original FMVs from the original game. A big thanks to Jay Walker of Eidos!
+ 2.2.0 is out! This release finally brings back the original FMVs from the original game. A big thanks to Jay Walker of Eidos! New in 2.2 (from 2.1.3):
  
-   * There have been lots of fixes & some changes from 2.1.3 until now - see the [WarzoneForum:3100 full changelog]
-   * **Note: We have changed ports!  9990 is the master server (lobby port), and 2100 is the game server port.  Both are TCP.** 
-   * **Update (2009-06-02):** Our server is back on line! Sorry, we had some trouble with our routing. 
-	 	 
- by *Buginator* in *News* [WarzoneForum:3100 Read more...] 
+  * Many multiplayer balance changes, including new uses for old weapons and a new Radar Detector turret
+  * Videos from the original game
+  * Multiplayer games can be password-protected
+  * A new logo and icon
+  * **Note: We have changed ports!  9990 is the master server (lobby port), and 2100 is the game server port.  Both are TCP.** 
+
+ There have been lots of other fixes and changes since 2.1.3 - see the [WarzoneForum:3100 full changelog] for more details.
+
+    by *Buginator* in *News* [WarzoneForum:3100 Read more...] 
 
 ### *2009 May 10* - [WarzoneForum:3005 Warzone 2100 version 2.2 release candidate 1]
 ### *2009 Apr 30* - [WarzoneForum:2948 Warzone 2100 version 2.2 beta 2 released]
