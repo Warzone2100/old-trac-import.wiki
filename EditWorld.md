@@ -7,7 +7,7 @@ It currently is a 32 bit [WikiPedia:Windows Windows] application which is being 
 
 Using EditWorld, you can create your own maps for use in the Skirmish and Multiplayer game modes.
 
-A Warzone 2100 map is made up of a height map, a tile map, gateway information, some structures and some optional features. All of these can be edited in [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld).
+A Warzone 2100 map is made up of a height map, a tile map, gateway information, some structures and some optional features. All of these can be edited in EditWorld.
  * The height map is a grid of height values. At one end of the scale is sea level, and at the other the top of the highest mountain in the game.
  * The tile map is a grid of textures. These textures are stretched over the height map so as to provide graphical detail. Using the textures you can create areas of grass, mud, concrete, sand or snow, and then run roads through them.
  * There are three sets of tiles or textures, known as datasets. One dataset exists for each Campaign in the single player game mode. These are not to be confused with technology sets, which are independent of the map on which they appear.
