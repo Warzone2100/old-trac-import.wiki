@@ -42,7 +42,7 @@ Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and 
 
  There have been lots of other fixes and changes since 2.1.3 - see the [WarzoneForum:3100 full changelog] for more details.
 
-    by *Buginator* in *News* [WarzoneForum:3100 Read more...] 
+    by *Buginator* in *News* - [WarzoneForum:3100 Read more...] 
 
 ### *2009 May 10* - [WarzoneForum:3005 Warzone 2100 version 2.2 release candidate 1]
 ### *2009 Apr 30* - [WarzoneForum:2948 Warzone 2100 version 2.2 beta 2 released]
