@@ -18,8 +18,4 @@ Bugs are different kinds of errors and glitches that sometimes can even lead to 
 
 You should know [how to report bugs effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html) and you might want to read a further article on [how to ask questions the smart way](http://www.catb.org/~esr/faqs/smart-questions.html) or [getting answers](http://mikeash.com/getting_answers.html).
 
-## SSL validation errors on Gna
-
-(This section is outdated)
-
-In case you get "invalid certificate" errors from your browser while attempting to access [gna.org](https://gna.org/), you might want to take a look at our page about [SSL validation errors on Gna](https://github.com/Warzone2100/old-trac-import/wiki/SSL_validation_errors_on_Gna#).
+Now that you know all this, [/newticket create a bug report!]
