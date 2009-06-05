@@ -3,7 +3,7 @@
 ## Description
 [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) is the map editor for [WarzoneWiki:Warzone_2100 Warzone 2100].
 
-It currently is a 32 bit [WikiPedia:Windows] application which is being ported by Giel (aka muggenhor) to the [WikiPedia:wxWidgets] and [WikiPedia:OpenGL] libraries to make it run on [WikiPedia:GNU/Linux] and [WikiPedia:Mac_OS_X Mac OS X] as well. A modified version of it was used in creating all the levels for the original game.
+It currently is a 32 bit [WikiPedia:Windows Windows] application which is being ported by Giel (aka muggenhor) to the [WikiPedia:wxWidgets wzWidgets] and [WikiPedia:OpenGL OpenGL] libraries to make it run on [WikiPedia:GNU/Linux Linux] and [WikiPedia:Mac_OS_X Mac OS X] as well. A modified version of it was used in creating all the levels for the original game.
 
 Using [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) you can create your own maps for use in the Skirmish and Multiplayer game modes.
 
