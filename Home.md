@@ -2,30 +2,60 @@
 
 [[TOC]]
 
-Trac is the project management system we use, to keep track of source changes, bug reports, documentation (source & wiki) and a lot more.
+Useful links:
 
-## Using trac
+[CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide) | [/timeline?daysback=5&wiki=on Wiki timeline] | [/timeline?daysback=5&ticket=on Ticket timeline] | [/timeline?daysback=5&changeset=on Checkin timeline]
 
-As anonymous user you have read-access on our whole Trac and you can [/newticket create a new ticket].
+Interested in contributing to Warzone? Here's how you can help:
 
-But make sure that you'd read the guideline -below this paragraph- **before**!
-
-If you have a [community account](http://forums.wz2100.net/), you can [/login login] (case sensitive!) with the same data. This gives you the ability to create new Wiki pages and edit most of the existing ones. As an authenticated user, your e-mail address is automatically set in your Trac preferences, so you'll be automatically informed about the progress of [report:7 your tickets].
-
-## Guidelines
-
-Please make sure that you follow the following points, depending on your operation.
-
-### Ticket creation
+## Submitting a bug report
 
  * [/search?ticket=on Search] if an existing ticket already handles your problem, to avoid creating duplicates.
- * As anonymous user, use the [/prefs preferences link] at the top of this page to let us know your email address.
+ * If you have a forum account, [/login log in] to Trac with the same username and password. This will e-mail you when we follow up on your bug report, and allow you to [report:7 look at your filed reports].
+ * Otherwise, as an anonymous user, use the [/prefs preferences link] at the top of this page to let us know your email address.
 
    Otherwise we won't be able to follow up with you about your bug report.
  * Make sure that you read [how to report bugs](https://github.com/Warzone2100/old-trac-import/wiki/BugReporting#), if you want to create a bug report.
 
-### Creating & Editing Wiki pages
+Got all that? Now [/newticket create a bug report].
 
+## Maps
+
+Maps can be edited using [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld). If you have old maps for the retail version you can [convert](https://github.com/Warzone2100/old-trac-import/wiki/Converting_Old_Maps#) them.
+
+## Artwork/Models
+
+Visit the [Artwork](https://github.com/Warzone2100/old-trac-import/wiki/Artwork#) page for more information.
+
+## Mods
+
+A mod is just a set of files that will replace the default ones. 
+Mods come in .wz-files, but which files are contained in the .wz-file is highly dependent on what the mod does. With a mod wide areas of the game can be changed:
+ * Graphics (Textures)
+ * Units
+ * Buildings
+ * Sounds
+ * Research Tree
+ * Research Topics
+ * Game Play
+
+Making a mod often involves [TxtEditing](https://github.com/Warzone2100/old-trac-import/wiki/TxtEditing) and [scripting](https://github.com/Warzone2100/old-trac-import/wiki/ScriptingIntroduction#). To activate a mod you have to use [Command Line Options ](https://github.com/Warzone2100/old-trac-import/wiki/Command_Line_Options#).
+
+## Translations
+
+Warzone can be [translated](https://github.com/Warzone2100/old-trac-import/wiki/Translation#) into every language. We don't speak all of those, so we need your help.
+
+## AI
+
+If you want to improve the AI, it is best to start with the [AI_Tutorial](https://github.com/Warzone2100/old-trac-import/wiki/AI_Tutorial#).
+
+## Programming
+
+If you want to contribute, first [compile the game from source](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide#). Then take a look at [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) for how to proceed.
+
+## Creating & Editing Wiki pages
+
+ * You need to [/login log in with your forum account] before you can edit pages
  * **Before** creating new pages, please [/search?wiki=on search] if such a page doesn't already exist.
  * Make use of the [wiki markup](https://github.com/Warzone2100/old-trac-import/wiki/WikiFormatting#) where it is necessary and useful.
  * **Always** write a change information, when editing or creating a Wiki page.
@@ -35,10 +65,3 @@ Please make sure that you follow the following points, depending on your operati
 
  * If you can't edit or create a wiki page, make sure that you're [/login logged in].
  * If you're logged in but there is no "Edit this page" button at the bottom, check if you're trying to edit one of our [RestrictedWikiPages](https://github.com/Warzone2100/old-trac-import/wiki/RestrictedWikiPages).
-
-## Useful links
-
- * [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide)
- * [/timeline?daysback=5&wiki=on Wiki timeline]
- * [/timeline?daysback=5&ticket=on Ticket timeline]
- * [/timeline?daysback=5&changeset=on Checkin timeline]
