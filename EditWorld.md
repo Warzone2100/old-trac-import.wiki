@@ -1,11 +1,11 @@
 [[PageOutline]]
 # Warzone 2100 Map Editor
 ## Description
-[EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) is the map editor for [WarzoneWiki:Warzone_2100 Warzone 2100].
+EditWorld is the map editor for [WarzoneWiki:Warzone_2100 Warzone 2100].
 
 It currently is a 32 bit [WikiPedia:Windows Windows] application which is being ported by Giel (aka muggenhor) to the [WikiPedia:wxWidgets wzWidgets] and [WikiPedia:OpenGL OpenGL] libraries to make it run on [WikiPedia:GNU/Linux Linux] and [WikiPedia:Mac_OS_X Mac OS X] as well. A modified version of it was used in creating all the levels for the original game.
 
-Using [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) you can create your own maps for use in the Skirmish and Multiplayer game modes.
+Using EditWorld, you can create your own maps for use in the Skirmish and Multiplayer game modes.
 
 A Warzone 2100 map is made up of a height map, a tile map, gateway information, some structures and some optional features. All of these can be edited in [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld).
  * The height map is a grid of height values. At one end of the scale is sea level, and at the other the top of the highest mountain in the game.
