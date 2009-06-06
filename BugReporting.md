@@ -14,6 +14,7 @@ Bugs are different kinds of errors and glitches that sometimes can even lead to 
  1. State which operating system and version of it you are running. This includes the service pack under Windows and the distribution on Linux.
  1. Information about the game options you chose and the drivers (video/audio) you use and your hardware is very useful to us.
  1. Additionally you could provide backtraces, logfiles, screenshots and other additional information you can get as an attachment. (Backtraces in pastebins ("nopaste") or on upload sites are *NOT* useful.)
+ 1. **Savegames that can reproduce the issue are very much welcomed! ** Package the savegamename.gam, savegamename.es (if exists), and everything in the savegamename folder as well in a zip file.
  1. If you can, please attach the crash mini dump file to your bug report. If you are using an executable you compiled yourself, please attach the executable as well, so that the developers can use it to extract information from the dump file.
 
 You should know [how to report bugs effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html) and you might want to read a further article on [how to ask questions the smart way](http://www.catb.org/~esr/faqs/smart-questions.html) or [getting answers](http://mikeash.com/getting_answers.html).
