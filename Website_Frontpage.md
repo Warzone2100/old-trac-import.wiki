@@ -30,7 +30,7 @@ Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and 
 
     by *Kamaze*
 
-### *2009 May 31* - [WarzoneForum:3005 Warzone 2100 version 2.2 Final] 
+### *2009 May 31* - [WarzoneForum:3100 Warzone 2100 version 2.2 Final] 
 
  2.2.0 is out! This release finally brings back the original FMVs from the original game. A big thanks to Jay Walker of Eidos! New in 2.2 (from 2.1.3):
  
