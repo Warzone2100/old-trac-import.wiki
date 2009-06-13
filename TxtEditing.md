@@ -71,6 +71,9 @@ Note:To make 2.0.x body.txt compatible with SVN, you need to duplicate the kinet
 ; Retribution: BODY7MBT
 ; Vengeance: BODY10MBT
 
+; Wyvern: BODY13SUP
+; Dragon: BODY14SUP
+
 ## Weapons.txt
 Fields( From Left To Right in comma separated file ):-
 ```
