@@ -8,15 +8,6 @@ Useful links:
 
 Interested in contributing to Warzone? Here's how you can help:
 
-## Submitting a bug report
-
- * [/search?ticket=on Search] if an existing ticket already handles your problem, to avoid creating duplicates.
- * If you have a forum account, [/login log in] to Trac with the same username and password. This will e-mail you when we follow up on your bug report, and allow you to [report:7 look at your filed reports].
- * Otherwise, as an anonymous user, use the [/prefs preferences link] at the top of this page to let us know your email address. We won't be able to follow up with you about your bug report if you don't.
- * Make sure that you read [how to report bugs](https://github.com/Warzone2100/old-trac-import/wiki/BugReporting#).
-
-Got all that? Now [/newticket create a bug report].
-
 ## Maps
 
 Maps can be edited using [[EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld#)(https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)]. If you have old maps for the retail version you can [convert](https://github.com/Warzone2100/old-trac-import/wiki/Converting_Old_Maps#) them.
@@ -46,6 +37,15 @@ Warzone can be [translated](https://github.com/Warzone2100/old-trac-import/wiki/
 ## AI
 
 If you want to improve the AI, it is best to start with the [AI_Tutorial](https://github.com/Warzone2100/old-trac-import/wiki/AI_Tutorial#).
+
+## Submitting a bug report
+
+ * [/search?ticket=on Search] if an existing ticket already handles your problem, to avoid creating duplicates.
+ * If you have a forum account, [/login log in] to Trac with the same username and password. This will e-mail you when we follow up on your bug report, and allow you to [report:7 look at your filed reports].
+ * Otherwise, as an anonymous user, use the [/prefs preferences link] at the top of this page to let us know your email address. We won't be able to follow up with you about your bug report if you don't.
+ * Make sure that you read [how to report bugs](https://github.com/Warzone2100/old-trac-import/wiki/BugReporting#).
+
+Got all that? Now [/newticket create a bug report].
 
 ## Programming
 
