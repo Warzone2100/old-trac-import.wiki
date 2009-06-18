@@ -1846,7 +1846,7 @@ These are used in the place of a trigger and are for events that are to be calle
 
 ----
 
-  * Author: [Warzone 2100 Resurrection Project](http://wz2100.net/)
+  * Author: [Warzone 2100 Project](http://wz2100.net/)
   * Original author: Pumpkin Studios, 1999
   * Original title: Warzone2100. Script language notes.
   * Original note from Pumpkin Studios: making any modifications to Warzone 2100 will void any technical support open to you. We will not answer questions or help you in any way if you have modified Warzone 2100. Pumpkin Studios and Eidos will not take responsibility for any damage resulting from modifcation of Warzone 2100.
