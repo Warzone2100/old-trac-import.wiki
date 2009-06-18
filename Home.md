@@ -1,4 +1,4 @@
-# Welcome to the Warzone 2100 Trac
+= Welcome to the Warzone 2100 Trac and Wiki=
 
 [[TOC]]
 
