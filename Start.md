@@ -3,31 +3,30 @@ __NOTOC__
 
 -->
 
-{|class="wikitable" style="width:100%;"
 
-|style="width:70%;"|
-<div>Current stable release: **[2.1.0](http://wz2100.net/download)** ([all releases ](https://github.com/Warzone2100/old-trac-import/wiki/Releases#))</div>
-<div>Current testing release: **[None/trunk](http://download.gna.org/warzone/snapshots/)** ([all releases ](https://github.com/Warzone2100/old-trac-import/wiki/Releases#))</div>
-<div>This wiki currently has [[NUMBEROFARTICLES] ](https://github.com/Warzone2100/old-trac-import/wiki/Special:Statistics#) articles.</div>
+Current stable release: **[2.2.0](http://wz2100.net/download)** ([all releases ](https://github.com/Warzone2100/old-trac-import/wiki/Releases#))
 
-|style="width:30%;"|
+Current testing release: **[None/trunk](http://download.gna.org/warzone/snapshots/)** ([all releases ](https://github.com/Warzone2100/old-trac-import/wiki/Releases#))
+
+This wiki currently has [[NUMBEROFARTICLES] ](https://github.com/Warzone2100/old-trac-import/wiki/Special:Statistics#) articles.
 
  * [Editing guidelines ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Editing_guidelines#)
-<!--* [Common editing problems ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Common_problems#)-->
  * [Wiki todo list ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Things_todo#)
  * [Coding/Scripting tasks ](https://github.com/Warzone2100/old-trac-import/wiki/Tasks#)
  * [Testing procedures ](https://github.com/Warzone2100/old-trac-import/wiki/Testing#)
 
-|}
-
-Welcome to the wiki of the Warzone 2100 Resurrection Project.
+Welcome to the wiki of the Warzone 2100 Project.
 The wiki is our major knowledge base and you are invited to help us improving it or bringing in your knowledge about the game.
 
-If you are bored and do not know what you can do to help us with the wiki, you may take a look at our [todo list for this wiki ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Things_todo#) or just review - and correct - pages. To be able to do so, you need to have a community account. Login with the data used in our forums or [sign up](http://forums.wz2100.net/ucp.php?mode=register) to get an account.<!--
+If you are bored and do not know what you can do to help us with the wiki, you may take a look at our [todo list for this wiki ](https://github.com/Warzone2100/old-trac-import/wiki/:WarzoneWiki:Things_todo#) or just review - and correct - pages. To be able to do so, you need to have a community account. Login with the data used in our forums or [sign up](http://forums.wz2100.net/ucp.php?mode=register) to get an account.
+
+<!--
 We also offer to get a dump of this wiki in 2 versions:
  * A ... which includes all revisions.
  * And a ... of the current article revisions in MediaWikis xml format. 
-(Currently not available...)-->
+(Currently not available...)
+
+-->
 
 ## General information
 
