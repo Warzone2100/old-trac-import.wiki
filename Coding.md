@@ -1,4 +1,4 @@
-Warzone Resurrection is written in C and uses the SDL (input and graphics context), OpenGL (graphics), OpenAL (sound) and PhysicsFS (filesystem) libraries.
+Warzone 2100 is written in C and uses the SDL (input and graphics context), OpenGL (graphics), OpenAL (sound) and PhysicsFS (filesystem) libraries.
 
 All development activity goes through our [Gna! project page](https://gna.org/projects/warzone). If you want to contribute, then first add yourself to our mailing lists. You can find us on the [freenode irc network](http://freenode.org/), channel [irc://irc.freenode.org/warzone2100 #warzone2100] as well.
 
@@ -49,7 +49,7 @@ See the [TODO](https://github.com/Warzone2100/warzone2100/tree/master/TODO) file
 
 ## Naming Conventions
 
- * Project: Warzone Resurrection Project
+ * Project: Warzone 2100 Project
    * Title case
  * Product: Warzone 2100
    * With a capital 'W'
