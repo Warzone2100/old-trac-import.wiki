@@ -8,7 +8,7 @@
 | --- | --- |
 | [Mac OS X Universal Binary (w/videos)] | Coming soon!|
 | [Mac OS X Universal Binary (no videos] | Coming soon!|
-| [Source code](https://sourceforge.net/project/downloading.php?group_id=142032&filename=warzone2100-2.2.1.tar.bz2&a=89985485) | ~48MB |
+| [Source code (.bz2)](https://sourceforge.net/project/downloading.php?group_id=142032&filename=warzone2100-2.2.1.tar.bz2&a=89985485) | ~48MB |
 | [ Fedora AMD64 RPM (no videos)]  | Coming soon! |
 | [ Fedora AMD64 RPM (debug symbols)]  | Coming soon! |
 | [sequences.wz (video file)](http://guide.wz2100.net/files/sequences.wz)^[2]^ | 162 MB |
