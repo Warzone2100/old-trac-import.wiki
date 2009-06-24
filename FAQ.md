@@ -10,7 +10,7 @@ The most popular method is to use the IRC channel #warzone2100-games on irc.free
 
 Users without an IRC client may visit:
 
- * [#warzone2100-games on Freenode (using Mibbit)](http://widget.mibbit.com/?settings=4cf06e823fd3799b63949fd83c3156e0&server=irc.freenode.net&channel=%23warzone2100-games&noServerMotd=true&autoConnect=true)
+ * [#warzone2100-games on Freenode (using Freenode Webchat)](http://webchat.freenode.net/?channels=warzone2100-games)
 
 ## How do I install a map?
 
@@ -113,7 +113,7 @@ Yes, we highly appreciate contributions. Before doing duplicate work you should 
 
 Users without an IRC client who wish to join the IRC channel may visit:
 
- * [#warzone2100 on Freenode (using Mibbit)](http://widget.mibbit.com/?settings=4cf06e823fd3799b63949fd83c3156e0&server=irc.freenode.net&channel=%23warzone2100&noServerMotd=true&autoConnect=true)
+ * [#warzone2100 on Freenode (using Freenode Webchat)](http://webchat.freenode.net/?channels=warzone2100)
 
 
 ## I want to work on the source code; how can I submit my changes?
