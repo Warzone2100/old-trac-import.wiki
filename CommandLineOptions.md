@@ -30,7 +30,7 @@ Start Warzone2100 with
 
 The target could look like
 ```
-C:\Program Files\Warzone 2100\warzone2100.exe [flags]
+"C:\Program Files\Warzone 2100\warzone2100.exe" [flags]
 ```
 
 ### Mac OS X
