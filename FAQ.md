@@ -16,11 +16,10 @@ Users without an IRC client may visit:
 
 To install a map, move it into:
 
-|Windows XP and older: |`My Documents/Warzone 2100 2.2/maps/`|
+| Windows: | `My Documents/Warzone 2100 2.2/maps/` |
 | --- | --- |
-|Windows Vista and newer: |`Documents/Warzone 2100 2.2/maps/`|
-|Mac OS X: |`~/Library/Application Support/Warzone 2100 2.2/maps/`|
-|Linux: |`~/.warzone2100-2.2/maps/`|
+| Mac OS X: | `~/Library/Application Support/Warzone 2100 2.2/maps/` |
+| Linux: | `~/.warzone2100-2.2/maps/` |
 
 Maps can be downloaded from [the Showcase forum](http://forums.wz2100.net/viewforum.php?f=10).
 
@@ -28,21 +27,21 @@ NOTE: Maps must be in .wz files. If they are .wdg files, they are incompatible w
 
 ## How do I install a mod?
 
-The easiest way to install a mod is to move it into:
+There is no longer an easy way to install a mod. In the future, there will be.
 
-```
-C:/Program Files/Warzone 2100/mods/global/
-```
+For now, mods have to be installed using a relatively complicated sequence, starting with moving the mod to:
+
+| Windows: | `C:/Program Files/Warzone 2100/mods/global/` |
+| --- | --- |
+| Mac OS X: | `~/Library/Application Support/Warzone 2100 2.2/mods/global/` |
+| Linux: | `~/.warzone2100-2.2/mods/global/` |
 
 Then you **must alter your shortcut, or use the command line**:
 
-```
-"C:/Program Files/Warzone 2100/warzone2100.exe" --mod whatevermod.wz
-```
-on linux:
-```
-./warzone2100 --mod whatevermod.wz
-```
+| Windows: | `"C:/Program Files/Warzone 2100/warzone2100.exe" --mod whatevermod.wz` |
+| --- | --- |
+| Mac OS X: | `/Applications/Warzone.app/Contents/MacOS/Warzone --mod whatevermod.wz` |
+| Linux: | `./warzone2100 --mod whatevermod.wz` |
 
 For skirmish-only mods, move the mod into "`mods/multiplay/`" instead of "`mods/global/`", and use "--`mod_mp`" in the command line instead of "`--mod`".
 
