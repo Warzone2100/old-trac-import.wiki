@@ -47,7 +47,7 @@ For skirmish-only mods, move the mod into "`mods/multiplay/`" instead of "`mods/
 
 For campaign-only mods, move the mod into "`mods/campaign/`" instead of "`mods/global/`", and use "--`mod_ca`" in the command line instead of "`--mod`".
 
-see: [command-line options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#).
+For more information, see [CommandLineOptions](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions).
 
 Mods can be downloaded from [the Showcase forum](http://forums.wz2100.net/viewforum.php?f=10).
 
