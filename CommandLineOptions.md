@@ -20,7 +20,7 @@ Preamble: [flags] is a placeholder for the *optional* flags. If you put a comman
 ### GNU/Linux
 Start Warzone2100 with
 ```
-warzone2100 [flags]
+./warzone2100 [flags]
 ```
 
 ### Windows
@@ -35,13 +35,10 @@ C:\Program Files\Warzone 2100\warzone2100.exe [flags]
 
 ### Mac OS X
 
- * Ctrl-click "Warzone 2100" in the Finder and choose "show package contents". Then double-click "Contents", then "MacOS". There should be a file named "warzone2100.sh". Open this file in TextEdit and change the last line to:
- exec `"./warzone2100 --datadir ../Resources/data [flags]"`
-
- * Open a new Terminal window and change to `"Warzone 2100.app/Contents/MacOS"`, e.g. enter `"cd /Applications/Warzone\ 2100.app/Contents/MacOS"`. Start Warzone2100 with
+ * Open a new Terminal window and start Warzone 2100 with
 
 ```
-./warzone2100 --datadir ../Resources/data [flags]
+/Applications/Warzone.app/Contents/MacOS/Warzone [flags]
 ```
 
 ## Supported Flags
