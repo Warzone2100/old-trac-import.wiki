@@ -27,9 +27,11 @@
 				correct final dimensions. Don't forget to save the map in the .PNG file format.
 				The heightmap I made for my map called <FONT COLOR="#000099">ValleyForge</FONT>
 				is shown at the right.</FONT></B></TD> 
-			 <TD> 
+			 
+![tn_image008.jpg](/EditWorldTutorial02/tn_image008.jpg)
+<TD> 
 				<P ALIGN="center"><B><FONT FACE="Century Gothic" SIZE="2">
-				  <IMG SRC="tn_image008.jpg" WIDTH="100" HEIGHT="100" ALIGN="top"
+				  <IMG SRC="" WIDTH="100" HEIGHT="100" ALIGN="top"
 					ALT="valley forge height map" BORDER="0" HSPACE="0"></FONT></B></P></TD> 
 		  </TR> 
 		  <TR> 
