@@ -1,6 +1,6 @@
 ```
 #!html
-<TABLE BORDER="2" CELLPADDING="2" BGCOLOR="#D5D0C0" WIDTH="100%"> 
+<TABLE BORDER="2" CELLPADDING="2" BGCOLOR="#D5D0C0" WIDTH="98%"> 
 		<TR> 
 		  <TD WIDTH="641" COLSPAN="2"> 
 			 <P ALIGN="center"><SPAN STYLE="Font-Weight : Bold">
