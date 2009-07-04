@@ -12,6 +12,6 @@ And after you have digested these basic pointers, Dr John's detailed guide will 
 
 [http://developer.wz2100.net/wiki/EditWorldTutorial02](http://developer.wz2100.net/wiki/EditWorldTutorial02)
 
-Last is *RBL-4NiK8ron begining map making* which adds some useful tips:
+Last is *RBL-4NiK8r on begining map making* which adds some useful tips:
 
 [http://developer.wz2100.net/wiki/EditWorldTutorial03](http://developer.wz2100.net/wiki/EditWorldTutorial03)
