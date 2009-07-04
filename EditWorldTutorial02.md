@@ -81,7 +81,8 @@ Save your [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWo
 You can go on to RBL-4NiK8ron's begining map making from here:
 
 http://developer.wz2100.net/wiki/EditWorldTutorial03 
-# Attachments
+
+-----# Attachments
 
 - [tn_ariza tile set.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/EditWorldTutorial02/tn_ariza tile set.jpg)
 - [tn_edge brush menu.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/EditWorldTutorial02/tn_edge brush menu.jpg)
