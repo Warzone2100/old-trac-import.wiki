@@ -8,3 +8,5 @@ The best one to start with is lav_coyote25's graphic tutorial, specifically desi
 [http://developer.wz2100.net/wiki/EdirWorldTutorial01](http://developer.wz2100.net/wiki/EdirWorldTutorial01)
 
 [http://developer.wz2100.net/wiki/EditWorldTutorial02](http://developer.wz2100.net/wiki/EditWorldTutorial02)
+
+[http://developer.wz2100.net/wiki/EditWorldTutorial03](http://developer.wz2100.net/wiki/EditWorldTutorial03)
