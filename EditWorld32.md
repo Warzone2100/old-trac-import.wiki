@@ -17,7 +17,7 @@ A Warzone 2100 map is made up of a height map, a tile map, gateway information, 
     * Some of the 3D objects that appear in the game world are known as structures. A good example would be a player building or defensive building (e.g. a heavy cannon hardpoint or wall).
     * Other, non-player 3D objects, such as boulders, buildings, artifacts are known as features. 
 
-You can access the **EditWorld32 Manual** here:[http://developer.wz2100.net/wiki/EditWorld32beta](http://developer.wz2100.net/wiki/EditWorld32beta)
+You can access the **EditWorld32 Manual** here:[http://developer.wz2100.net/wiki/EditWorld32Manual](http://developer.wz2100.net/wiki/EditWorld32Manual)
 
 And useful **Map Making Tutorials** can be accessed through this page:[http://developer.wz2100.net/wiki/EditWorldTutorials](http://developer.wz2100.net/wiki/EditWorldTutorials)
 
