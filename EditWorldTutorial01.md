@@ -48,7 +48,10 @@ You can use this link to carry on to Dr John's detailed text guide:
 
 *Adapted from "How to make a new map" by lav_coyote25, with permission.*
 
-zydonk  July 2009# Attachments
+zydonk  July 2009
+
+------
+# Attachments
 
 - [step1.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/EditWorldTutorial01/step1.jpg)
 - [step10.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/EditWorldTutorial01/step10.jpg)
