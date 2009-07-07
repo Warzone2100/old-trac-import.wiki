@@ -132,3 +132,10 @@
 		 
 	 </TABLE>
 ```
+
+-----
+*html layout by lav_coyote25 and used with his permission*
+
+zydonk July 2009
+
+-----
