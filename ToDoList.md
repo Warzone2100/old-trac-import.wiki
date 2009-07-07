@@ -1,0 +1,8 @@
+# To-Do List
+
+This will be a list of things that are on our to-do list, that we will eventually do:
+
+Notice that "eventually" can be anywhere from "in a few months" to "we're probably never going to do this, but we do think it's a good idea."
+
+ * Designing structures the same way units are designed
+ * Choosing from AIs on the game start screen
