@@ -5,7 +5,7 @@
 		  <TD WIDTH="641" COLSPAN="2"> 
 			 <P ALIGN="center"><SPAN STYLE="Font-Weight : Bold">
 				<FONT SIZE="2" COLOR="#0000FF" FACE="Century Gothic">
-				<A NAME="RBL-4NiK8r_on_begining_map_making">
+				<A NAME="RBL-4NiK8r_on_beginning_map_making">
 				RBL-4NiK8r_on_begining_map_making</A></FONT></SPAN></P></TD> 
 		   
 		</TR> 
