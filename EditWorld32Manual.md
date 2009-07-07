@@ -730,16 +730,15 @@ Some of the* **Drop Down Menu Options and Icons** *have keyboard shortcuts.  See
 7.	If you select (using the pipette) a tile texture that has been flipped or rotated, and that flip or rotation is not reflected in the tile’s Texture Flags (see **The [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Display**, Tile Texture Display), you will find yourself painting with the original version of the tile.  The pipette ought to pick up tile textures with flipping and rotation information intact.
 -----
 
-
-
-
------
 *This is an updated version of the original WarZone manual.*
 
-zydonk (with thanks to lav_coyote25 for letting me draw upon his invaluable Tutorial).
+-----
+
+*with thanks to lav_coyote25 for letting me draw upon his invaluable Tutorial*
  
-June 2009
-'''# Attachments
+zydonk June 2009
+
+-----# Attachments
 
 - [map preferences 128 128.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/EditWorld32Manual/map preferences 128 128.jpg)
 - [tn_copy and paste tools.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/EditWorld32Manual/tn_copy and paste tools.jpg)
