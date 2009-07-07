@@ -38,10 +38,13 @@
 
 And that's it.
 
+------
+
 You can use this link to carry on to Dr John's detailed text guide:
 
 [http://developer.wz2100.net/wiki/EditWorldTutorial02](http://developer.wz2100.net/wiki/EditWorldTutorial02)
 
+------
 
 *Adapted from "How to make a new map" by lav_coyote25, with permission.*
 
