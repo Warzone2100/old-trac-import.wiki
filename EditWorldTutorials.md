@@ -8,8 +8,6 @@ The best one to start with is lav_coyote25's graphic tutorial, specifically desi
 
 [http://developer.wz2100.net/wiki/EditWorldTutorial01](http://developer.wz2100.net/wiki/EditWorldTutorial01)
 
-[http://developer.wz2100.net/wiki/EdirWorldTutorial01](http://developer.wz2100.net/wiki/EdirWorldTutorial01)
-
 And after you have digested these basic pointers, Dr John's detailed guide will flesh out the details:
 
 [http://developer.wz2100.net/wiki/EditWorldTutorial02](http://developer.wz2100.net/wiki/EditWorldTutorial02)
@@ -17,3 +15,10 @@ And after you have digested these basic pointers, Dr John's detailed guide will 
 Last is *RBL-4NiK8r's* on beginning map making which adds some useful tips:
 
 [http://developer.wz2100.net/wiki/EditWorldTutorial03](http://developer.wz2100.net/wiki/EditWorldTutorial03)
+
+------
+
+zydonk June 2009
+
+
+-----
