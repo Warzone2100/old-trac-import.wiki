@@ -1,6 +1,6 @@
 # To-Do List
 
-This will be a list of things that are on our to-do list but that we haven't gotten around to yet, but that we hope to eventually do.
+This will be a list of things that are on our to-do list that we haven't gotten around to yet, but that we hope to eventually do.
 
 Notice that "eventually" can be anywhere from "in a few months" to "we're probably never going to do this, but we do think it's a good idea." Feel free to help out!
 
