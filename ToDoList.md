@@ -6,3 +6,5 @@ Notice that "eventually" can be anywhere from "in a few months" to "we're probab
 
  * Designing structures the same way units are designed
  * Choosing from AIs on the game start screen
+ * Better sensor/ECM system
+ * Bridges!
