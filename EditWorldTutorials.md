@@ -1,24 +1,16 @@
-
-## **Edit World32 - Map Making Tutorials**
+## Edit World32 - Map Making Tutorials
 
 
 There are three tutorials available that can be used with this version of Warzone 2100 Map Editor.
 
 The best one to start with is lav_coyote25's graphic tutorial, specifically designed for use with the 32bit version of the Editor:
 
-[http://developer.wz2100.net/wiki/EditWorldTutorial01](http://developer.wz2100.net/wiki/EditWorldTutorial01)
+[[EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorldTutorial01#)(https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Tutorial #1]
 
 And after you have digested these basic pointers, Dr John's detailed guide will flesh out the details:
 
-[http://developer.wz2100.net/wiki/EditWorldTutorial02](http://developer.wz2100.net/wiki/EditWorldTutorial02)
+[[EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorldTutorial01#)(https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Tutorial #2]
 
 Last is *RBL-4NiK8r's* on beginning map making which adds some useful tips:
 
-[http://developer.wz2100.net/wiki/EditWorldTutorial03](http://developer.wz2100.net/wiki/EditWorldTutorial03)
-
-------
-
-zydonk June 2009
-
-
------
+[[EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorldTutorial01#)(https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Tutorial #3]
