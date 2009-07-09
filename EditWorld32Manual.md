@@ -188,9 +188,9 @@ You are now ready to export the map.  Click on the “File” menu’s “Export
 
 **Note:** You can access more detailed **Map Making Tutorials** here: [http://developer.wz2100.net/wiki/EditWorldTutorials](http://developer.wz2100.net/wiki/EditWorldTutorials)
 
-**Drop Down Menu Options – Available menu options, keyboard shortcuts and descriptions**
+## Drop Down Menu Options – Available menu options, keyboard shortcuts and descriptions
 
-**File Menu:**
+### File Menu
 
 ![tn_drop down file menu.jpg](/EditWorld32Manual/tn_drop down file menu.jpg)
 
@@ -250,7 +250,7 @@ Exit
 
 This gives you the option to save your work as a .lnd (map and dataset) file before closing [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld).
 
-**Map Menu:**
+### Map Menu
 
 ![tn_drop down map menu.jpg](/EditWorld32Manual/tn_drop down map menu.jpg)
 
@@ -272,7 +272,7 @@ Map Size:
 
 *The maximum map size is limited to 250 * 250, as this is the largest the game, and specifically the gateway system, can safely handle.*
 
-Tile Size:
+#### Tile Size
 
 Tile Texture Size
 
@@ -284,7 +284,7 @@ Tile Size
 
     This value has been set for Warzone 2100.  Changing it may cause [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) or Warzone 2100 to function incorrectly.
 
-Misc:
+#### Misc
 
 Sea Level
 
@@ -320,7 +320,7 @@ Refresh Zones
 
 This refreshes the routing gateway numbers on the 2d map display.  For more information on routing gateways, see **Icons**, Create Routing Gateway.
 
-**View Menu:**
+### View Menu
 
 ![tn_drop down view menu.jpg](/EditWorld32Manual/tn_drop down view menu.jpg)
 
@@ -364,7 +364,7 @@ Heights
 
    This allows you to choose a height for the brush.  When this option is switched on, the height you have chosen (either that shown by the slider bar or sea level) will be pasted into the height map wherever the brush is pasted.  Using this option you can quickly create areas of raised ground or water.
 
-**Options Menu:**
+### Options Menu
 
 ![tn_drop down options me.jpg](/EditWorld32Manual/tn_drop down options me.jpg)
 
@@ -416,13 +416,13 @@ Large Scale
 
     This toggles between showing large and small locator maps in the 2d and 3d map displays.
 
-Help Menu:
+### Help Menu
 
 About [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)
 
     This brings up a dialog box showing which version and build of [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) is running.
 
-**Icons – Individual icon descriptions**
+## Icons – Individual icon descriptions
 
 ![tn_new_open_save_undo_r.jpg](/EditWorld32Manual/tn_new_open_save_undo_r.jpg)
 
@@ -715,21 +715,22 @@ Rotates the map around the camera in the 3d map display.
 
 Some of the* **Drop Down Menu Options and Icons** *have keyboard shortcuts.  See the sections on these features for more information.''
 
-**Known Bugs and Problems – Descriptions of known bugs and problems within [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)**
+## Known Bugs and Problems – Descriptions of known bugs and problems within [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)
 
-1.	The tile co-ordinates do not update when you scroll using the cursor keys.
+ 1.	The tile co-ordinates do not update when you scroll using the cursor keys.
 
-2.	Selecting New from the File Menu does not clear the current .lnd filename, so that selecting save afterwards can save over a previously edited .lnd file.
+ 2.	Selecting New from the File Menu does not clear the current .lnd filename, so that selecting save afterwards can save over a previously edited .lnd file.
 
-3.	The export functions do not currently check for buildings being on top of each other.
+ 3.	The export functions do not currently check for buildings being on top of each other.
 
-4.	The Save Map Segment option from the File Menu crashes if you attempt to save a map segment not within the bounds of your map.
+ 4.	The Save Map Segment option from the File Menu crashes if you attempt to save a map segment not within the bounds of your map.
 
-5.	The Recently Accessed .lnd Filenames List on the File Menu has a pitfall in that you are not given the option of saving your changes when you click on another .lnd file to load.
+ 5.	The Recently Accessed .lnd Filenames List on the File Menu has a pitfall in that you are not given the option of saving your changes when you click on another .lnd file to load.
 
-6.	If you start [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld), load a map and use the pipette straight away you end up painting with a crate object rather than the texture you have selected.
+ 6.	If you start [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld), load a map and use the pipette straight away you end up painting with a crate object rather than the texture you have selected.
 
-7.	If you select (using the pipette) a tile texture that has been flipped or rotated, and that flip or rotation is not reflected in the tile’s Texture Flags (see **The [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Display**, Tile Texture Display), you will find yourself painting with the original version of the tile.  The pipette ought to pick up tile textures with flipping and rotation information intact.
+ 7.	If you select (using the pipette) a tile texture that has been flipped or rotated, and that flip or rotation is not reflected in the tile’s Texture Flags (see **The [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Display**, Tile Texture Display), you will find yourself painting with the original version of the tile.  The pipette ought to pick up tile textures with flipping and rotation information intact.
+
 -----
 
 *This is an updated version of the original Warzone manual.*
