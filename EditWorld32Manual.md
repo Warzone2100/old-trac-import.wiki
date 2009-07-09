@@ -1,6 +1,8 @@
-**EditWorld32 – from original Printable Manual** 
+# EditWorld32
 
-**Disclaimer**
+*(From Pumpkin's original Printable Manual)*
+
+## Disclaimer
 
 Eidos Interactive and Pumpkin Studios make NO warranties or guarantees expressed or implied regarding the functionality, usability, or stability of this product.  It is provided 'as is' and the user accepts all risk and responsibility if it is used.  Eidos Interactive and Pumpkin Studios will provide NO technical or user support on this title.
 
@@ -14,7 +16,7 @@ Eidos Interactive and Pumpkin Studios make NO warranties or guarantees expressed
  
 
 
-**Overview and General Principles – What does [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) do and how does it work?**
+## Overview and General Principles – What does [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) do and how does it work?
 
 [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) is the map editor for Warzone 2100.  It exists as a 32 bit Windows application.  A modified version of it was used in creating all the levels for the original game.  Using [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) you can create your own maps for use in the Skirmish and Multiplayer game modes.
 
@@ -30,13 +32,13 @@ Some of the 3D objects that appear in the game world are known as structures.  A
 
 Other, non-player 3D objects, such as boulders, are known as features.
 
-**Installation**
+## Installation
 
 [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)32 will install itself by default in the C:\Program Files folder. 
 
  
 
-'''File Types – Descriptions of file types used by [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)
+## File Types – Descriptions of file types used by [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)
 
 .lnd
 
@@ -61,23 +63,23 @@ This is the [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/Edit
 
 [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) exports maps in the .wdg format for use in the game.
 
-**The [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Display**
+## The [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Display
 
 When you run [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) you are presented with the [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) display.
 
-The Title Bar
+### The Title Bar
 
 At the top of the screen is the title bar, which shows the name of the .lnd (map) file that you are currently editing.  On the right hand side of this bar are the standard Windows minimize, restore and close buttons.
 
-The Drop Down Menu Bar
+### The Drop Down Menu Bar
 
 The next line down is the drop down menu title bar.  See the section entitled **Drop Down Menu Options** for more information on this.  
 
-Icon Bars
+### Icon Bars
 
 Below the drop down menu title bar are the two icon bars.  For a complete description of each icon and it’s function see the section entitled **Icons**.  Tool tips, activated by holding the mouse pointer over an icon, are available for a quick reminder of an icon’s function.  It is also possible to drag and drop rows of icons so as to rearrange the icon bar display.  Some people find it useful to only have one icon bar line (thus freeing up screen space for the map and tile displays).  You can achieve this by dragging the bottom row of icons over the top row of icons. 
 
-Player Selection and Enable Buttons
+### Player Selection and Enable Buttons
 
 Moving down the screen, the left edge of the display features the player selection and enable buttons.  Those buttons marked e[number] (e.g. e5) toggle the display of structures belonging to that player in the map views.  Those buttons marked P[number] (e.g. P4) allow you to select a player to edit.  All structures and vehicles that you paste on the map will belong to the player selected at the time of placement.
 
@@ -87,7 +89,7 @@ Moving down the screen, the left edge of the display features the player selecti
   
 Note: to use scavengers in the game requires a script or they will not appear.
 
-Tile Texture Display 
+### Tile Texture Display
 
 ![tn_image004.jpg](/EditWorld32Manual/tn_image004.jpg)
 
@@ -99,27 +101,27 @@ Double clicking on a tile texture will bring up the Paint Orientation dialog box
 
 ![tn_double click- terrain tile orientation.jpg](/EditWorld32Manual/tn_double click- terrain tile orientation.jpg)
 
-Rotation Angle
+### Rotation Angle
 
     Choose a tile texture rotation from 0 Degrees, 90 Degrees, 180 Degrees or 270 Degrees.  You can then paint using the rotated version of the tile texture.  The rotation is stored as part of the tile’s Texture Flags.  See also **Drop Down Menu Options**, Map Menu, Reset Texture Flags.
 
-X Flip
+### X Flip
 
     Tick this box to flip the tile texture horizontally.  You can then paint using the flipped version of the tile texture.  The flip is stored as part of the tile’s Texture Flags. See also **Drop Down Menu Options**, Map Menu, Reset Texture Flags.
 
-Y Flip
+### Y Flip
 
     Tick this box to flip the tile texture vertically.  You can then paint using the flipped version of the tile texture.  The flip is stored as part of the tile’s Texture Flags. See also **Drop Down Menu Options**, Map Menu, Reset Texture Flags.
 
-Random Rotate
+### Random Rotate
 
     Tick this box to rotate the tile texture randomly. You can then paint using randomly rotated versions of the tile texture.  The rotation is stored as part of the tile’s Texture Flags.  See also **Drop Down Menu Options**, Map Menu, Reset Texture Flags.
 
-Random X Flip
+### Random X Flip
 
     Tick this box to randomly flip the tile texture horizontally. You can then paint using randomly flipped versions of the tile texture.  The random flip is stored as part of the tile’s Texture Flags.  See also **Drop Down Menu Options**, Map Menu, Reset Texture Flags.
 
-Random Y Flip
+### Random Y Flip
 
     Tick this box to randomly flip the tile texture vertically. You can then paint using randomly flipped versions of the tile texture.  The random flip is stored as part of the tile’s Texture Flags.  See also **Drop Down Menu Options**, Map Menu, Reset Texture Flags.
 
@@ -128,7 +130,7 @@ Random Y Flip
 *The above options all edit the tile’s Texture Flags.  These are displayed in text form on the tile in the Tile Texture Display.*  
 
 
-3D Map Display
+### 3D Map Display
 
 ![tn_image005.jpg](/EditWorld32Manual/tn_image005.jpg)
 
@@ -140,7 +142,7 @@ Use the cursor keys to move around the map.  You can rotate the 3d map display b
 
 There is an overlay on the top left corner of the 3d map display known as a locator map.  This shows the whole map in miniature.  The crosshair on this display shows the current camera position.  You can move it by clicking anywhere on the map.  See also **Drop Down Menu Options**, Options Menu, Locator Maps, Show Heights, Show Textures and Large Scale.
 
-2D Map Display
+### 2D Map Display
 
 The 2d map display exists as a section that can be dragged up over the 3d map display.  It shows a top down view of the map without any height information.
 
@@ -150,25 +152,25 @@ Again, the cursor keys can be used to move around the map.  You can also use the
 
 There is also a locator map overlay on the top left corner of the 2d map.  As in the 3d map display, this shows the whole map in miniature.  The crosshair on this display shows the current camera position.  You can move it by clicking anywhere on the map.  See also **Drop Down Menu Options**, Options Menu, Locator Maps, Show Heights, Show Textures and Large Scale.
 
-Information Bar
+### Information Bar
 
 At the bottom of the [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) window is the information bar.
 
 Hold the mouse over a menu option or icon and the left of the information bar will display a quick description of that option or icon’s purpose. 
 
-Position
+### Position
 
 This displays the current camera co-ordinates.
 
-Angle
+### Angle
 
 This displays the current camera angle.
 
-This 
+### This
 
 The current cursor position in tile (T) and world (W) co-ordinates is displayed on the far right of the information bar.
 
-**Creating a Map – How to create a map**
+## Creating a Map – How to create a map
 
 	
 To create a new map, click on the New tool bar button. You will be asked to specific which data set to use (Arizona, Urban or Rocky Mountains) and to specify the size of the new map. The map width and height can be any even number between 16 and 250 tiles.
@@ -730,7 +732,7 @@ Some of the* **Drop Down Menu Options and Icons** *have keyboard shortcuts.  See
 7.	If you select (using the pipette) a tile texture that has been flipped or rotated, and that flip or rotation is not reflected in the tile’s Texture Flags (see **The [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Display**, Tile Texture Display), you will find yourself painting with the original version of the tile.  The pipette ought to pick up tile textures with flipping and rotation information intact.
 -----
 
-*This is an updated version of the original WarZone manual.*
+*This is an updated version of the original Warzone manual.*
 
 -----
 
