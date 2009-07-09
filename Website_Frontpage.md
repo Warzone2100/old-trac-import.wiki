@@ -18,6 +18,8 @@ Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and 
 ![2_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](/2_thumb.jpg, with=160, height=120, link=wiki/Screenshots, alt="", title="")
 ![3_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](/3_thumb.jpg, with=160, height=120, link=wiki/Screenshots, alt="", title="")
 ![4_thumb.jpg, with=160, height=120, link=wiki:Screenshots, alt="", title=""](/4_thumb.jpg, with=160, height=120, link=wiki/Screenshots, alt="", title="")
+
+[More screenshots...](http://wz2100.net/screenshots)
 ```
 
 ----
