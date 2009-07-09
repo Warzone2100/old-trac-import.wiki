@@ -1,4 +1,4 @@
-# EditWorld32
+# EditWorld Manual
 
 *(From Pumpkin's original Printable Manual)*
 
@@ -16,11 +16,11 @@ Eidos Interactive and Pumpkin Studios make NO warranties or guarantees expressed
  
 
 
-## Overview and General Principles – What does [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) do and how does it work?
+## Overview and General Principles – What does EditWorld do and how does it work?
 
-[EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) is the map editor for Warzone 2100.  It exists as a 32 bit Windows application.  A modified version of it was used in creating all the levels for the original game.  Using [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) you can create your own maps for use in the Skirmish and Multiplayer game modes.
+[EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld#) is the map editor for Warzone 2100.  It exists as a 32 bit Windows application.  A modified version of it was used in creating all the levels for the original game.  Using EditWorld you can create your own maps for use in the Skirmish and Multiplayer game modes.
 
-A Warzone 2100 map is made up of a height map, a tile map, gateway information, some structures and some optional features.  All of these can be edited in [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld).
+A Warzone 2100 map is made up of a height map, a tile map, gateway information, some structures and some optional features.  All of these can be edited in EditWorld.
 
 The height map is a grid of height values.  At one end of the scale is sea level, and at the other the top of the highest mountain in the game.
 
@@ -34,34 +34,34 @@ Other, non-player 3D objects, such as boulders, are known as features.
 
 ## Installation
 
-[EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)32 will install itself by default in the C:\Program Files folder. 
+EditWorld32 will install itself by default in the C:\Program Files folder. 
 
  
 
-## File Types – Descriptions of file types used by [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)
+## File Types – Descriptions of file types used by EditWorld
 
  .lnd::
-   This is the [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) internal map storage format, for loading and saving work in progress maps.  Always keep a copy of your map in this format so that you can make changes to it in [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld).
+   This is the EditWorld internal map storage format, for loading and saving work in progress maps.  Always keep a copy of your map in this format so that you can make changes to it in EditWorld.
 
  .clp::
-   This is the [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) clipboard file format.  [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) can export and import clipboard contents, see **Drop Down Menu Options**, File Menu for more information.
+   This is the EditWorld clipboard file format.  EditWorld can export and import clipboard contents, see **Drop Down Menu Options**, File Menu for more information.
 
  .png::
-   This is a standard bitmap file format used for storing pictures. [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) can import and export tile and height maps as .png files (see Drop Down Menu Options, Map Menu). Most modern paint packages will load and save .png files. If you experience problems loading and saving .png files, be sure that your Paint Package supports a recent version of the .png standard,  Some packages allow you to choose which version of the .png standard to use. 
+   This is a standard bitmap file format used for storing pictures. EditWorld can import and export tile and height maps as .png files (see Drop Down Menu Options, Map Menu). Most modern paint packages will load and save .png files. If you experience problems loading and saving .png files, be sure that your Paint Package supports a recent version of the .png standard,  Some packages allow you to choose which version of the .png standard to use. 
    *Note: PCX is no longer used by the 32-bit World editor - nor by the New Warzone 2100 Revisions 2.0 xxx*
 
  .ebr::
-   This is the [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) edge brushes file format.  [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) can import and export sets of edge brushes (see **Drop Down Menu Options**, File Menu).
+   This is the EditWorld edge brushes file format.  EditWorld can import and export sets of edge brushes (see **Drop Down Menu Options**, File Menu).
 
  .ett::
-   This is the [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) tile properties file format.  [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) can import and export sets of tile properties (see **Drop Down Menu Options**, File Menu).
+   This is the EditWorld tile properties file format.  EditWorld can import and export sets of tile properties (see **Drop Down Menu Options**, File Menu).
 
  .wdg::
-   [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) exports maps in the .wdg format for use in the game.
+   EditWorld exports maps in the .wdg format for use in the game.
 
-## The [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Display
+## The EditWorld Display
 
-When you run [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) you are presented with the [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) display.
+When you run EditWorld you are presented with the EditWorld display.
 
 ### The Title Bar
 
@@ -142,7 +142,7 @@ There is also a locator map overlay on the top left corner of the 2d map.  As in
 
 ### Information Bar
 
-At the bottom of the [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) window is the information bar.
+At the bottom of the EditWorld window is the information bar.
 
 Hold the mouse over a menu option or icon and the left of the information bar will display a quick description of that option or icon’s purpose. 
 
@@ -158,7 +158,7 @@ Hold the mouse over a menu option or icon and the left of the information bar wi
 ## Creating a Map – How to create a map
 
 To create a new map, click on the New tool bar button. You will be asked to specific which data set to use (Arizona, Urban or Rocky Mountains) and to specify the size of the new map. The map width and height can be any even number between 16 and 250 tiles.
-You are now ready to edit the height map and tile map.  Read the whole of this document and familiarise yourself with [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)’s features as you progress.
+You are now ready to edit the height map and tile map.  Read the whole of this document and familiarise yourself with EditWorld’s features as you progress.
 
 Once you have done this, you need to provide a base for each player.  The only rule here is that every player must have a constructor vehicle within range of an oil derrick at the start of the game, otherwise the game may fail.  Bear in mind that you cannot guarantee which players will be human and which will be computer controlled.  Try to balance the contents of the bases against each other.
 
@@ -177,7 +177,7 @@ You are now ready to export the map.  Click on the “File” menu’s “Export
 ![tn_drop down file menu.jpg](/EditWorld32Manual/tn_drop down file menu.jpg)
 
  New::
-   This deletes the current map and tileset, allowing you to start again as if you had just run [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld).
+   This deletes the current map and tileset, allowing you to start again as if you had just run EditWorld.
 
  Open Project (Ctrl + O)::
    This brings up a file requestor allowing you to select a .lnd (map and dataset) file to load. See the **File Types**  section for more information on .lnd files.
@@ -207,16 +207,16 @@ You are now ready to export the map.  Click on the “File” menu’s “Export
    This brings up a file requestor allowing you to import a set of edge brushes from a .ebr file. See **Drop Down Menu Options**, View Menu, Edge Brushes for more information on edge brushes.
 
  Export Tile Types::
-   This brings up a file requestor allowing you to export the current set of tile properties as a .ett file. See **The [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Display**, Tile Texture Display for more information on tile properties.
+   This brings up a file requestor allowing you to export the current set of tile properties as a .ett file. See **The EditWorld Display**, Tile Texture Display for more information on tile properties.
 
  Import Tile Types::
-   This brings up a file requestor allowing you to import a set of tile properties as a .ett file. See **The [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Display**, Tile Texture Display for more information on tile properties.
+   This brings up a file requestor allowing you to import a set of tile properties as a .ett file. See **The EditWorld Display**, Tile Texture Display for more information on tile properties.
 
  Recently Accessed .lnd Filenames List::
    Selecting the current .lnd (map and dataset) file from this list does nothing.  Selecting any other .lnd file from this list will load that .lnd file.
 
  Exit::
-   This gives you the option to save your work as a .lnd (map and dataset) file before closing [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld).
+   This gives you the option to save your work as a .lnd (map and dataset) file before closing EditWorld.
 
 ### Map Menu
 
@@ -240,31 +240,31 @@ You are now ready to export the map.  Click on the “File” menu’s “Export
    ![map preferences 128 128.jpg](/EditWorld32Manual/map preferences 128 128.jpg)
 
  Tile Size::
-   This value has been set for Warzone 2100.  Changing it may cause [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) or Warzone 2100 to function incorrectly.
+   This value has been set for Warzone 2100.  Changing it may cause EditWorld or Warzone 2100 to function incorrectly.
 
 #### Misc
 
  Sea Level::
-   This value has been set for Warzone 2100. Changing it may cause [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) or Warzone 2100 to function incorrectly.
+   This value has been set for Warzone 2100. Changing it may cause EditWorld or Warzone 2100 to function incorrectly.
 
  Height Scale::
    This can be used to scale the height map up in size.  Values between 1 and 16 are legal.  Values higher than 4 are not recommended.
    ![tn_mappreferences.jpg](/EditWorld32Manual/tn_mappreferences.jpg)
 
  Import Height Map::
-   This brings up a file requestor allowing you to select a .pcx (bitmap) file to import as a height map.  The file you import must have pixel dimensions that match the tile dimensions of the current map.  White in the bitmap will translate to high ground in the map, and black in the bitmap will translate to low ground in the map.  This allows you to rough out a landscape in greyscale using your favourite paint package, and then import it into [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) to tweak the final result in 3D.
+   This brings up a file requestor allowing you to select a .pcx (bitmap) file to import as a height map.  The file you import must have pixel dimensions that match the tile dimensions of the current map.  White in the bitmap will translate to high ground in the map, and black in the bitmap will translate to low ground in the map.  This allows you to rough out a landscape in greyscale using your favourite paint package, and then import it into EditWorld to tweak the final result in 3D.
 
  Export Height Map::
-   This brings up a file requestor allowing you to export the current height map as a .pcx (bitmap) file.  You can then edit this bitmap in your favourite paint package, and use the Import Height Map option to import the changes back into [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld).
+   This brings up a file requestor allowing you to export the current height map as a .pcx (bitmap) file.  You can then edit this bitmap in your favourite paint package, and use the Import Height Map option to import the changes back into EditWorld.
 
  Import Tile Map::
-   This brings up a file requestor allowing you to select a .pcx (bitmap) file to import as a tile map.  The file you import must have pixel dimensions that match the tile dimensions of the current map.  Black in the bitmap will translate to the first tile in the current dataset, very dark grey (RGB : 1,1,1) to the second and so on.  This allows you to rough out large areas of tiles using your favourite paint package, and then import the result into [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) to tweak the transitions between different terrain types.  A good way to make sure that you are using the right shades of grey is to start with a tile map .pcx file that [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) has exported.
+   This brings up a file requestor allowing you to select a .pcx (bitmap) file to import as a tile map.  The file you import must have pixel dimensions that match the tile dimensions of the current map.  Black in the bitmap will translate to the first tile in the current dataset, very dark grey (RGB : 1,1,1) to the second and so on.  This allows you to rough out large areas of tiles using your favourite paint package, and then import the result into EditWorld to tweak the transitions between different terrain types.  A good way to make sure that you are using the right shades of grey is to start with a tile map .pcx file that EditWorld has exported.
 
  Export Tile Map::
-   This brings up a file requestor allowing you to export the current tile map as a greyscale .pcx (bitmap) file.  You can then edit this bitmap in your favourite paint package, and use the Import Height Map option to import the changes back into [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld).
+   This brings up a file requestor allowing you to export the current tile map as a greyscale .pcx (bitmap) file.  You can then edit this bitmap in your favourite paint package, and use the Import Height Map option to import the changes back into EditWorld.
 
  Reset Texture Flags::
-   This clears all of the texture flags, as shown in the texture selection window.  See **The [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Display**, Tile Texture Display section for information on texture flags.
+   This clears all of the texture flags, as shown in the texture selection window.  See **The EditWorld Display**, Tile Texture Display section for information on texture flags.
 
  Refresh Zones::
    This refreshes the routing gateway numbers on the 2d map display.  For more information on routing gateways, see **Icons**, Create Routing Gateway.
@@ -322,7 +322,7 @@ You are now ready to export the map.  Click on the “File” menu’s “Export
    This displays sea level on the 3d map view.
 
  Terrain Types::
-   When this is switched on [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) displays the terrain type of each tile texture as a square coloured overlay in the Tile Texture Display.  A tile’s terrain type determines which vehicles can travel over it.  For instance, only hover and VTOL vehicles may cross water tiles.
+   When this is switched on EditWorld displays the terrain type of each tile texture as a square coloured overlay in the Tile Texture Display.  A tile’s terrain type determines which vehicles can travel over it.  For instance, only hover and VTOL vehicles may cross water tiles.
 
  Objects::
    This toggles the display of objects on the 2d map display, the 3d map display and the locator maps on and off.
@@ -344,47 +344,47 @@ You are now ready to export the map.  Click on the “File” menu’s “Export
 
 ### Help Menu
 
- About [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)::
-   This brings up a dialog box showing which version and build of [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) is running.
+ About EditWorld::
+   This brings up a dialog box showing which version and build of EditWorld is running.
 
 ## Icons – Individual icon descriptions
 
 ![tn_new_open_save_undo_r.jpg](/EditWorld32Manual/tn_new_open_save_undo_r.jpg)
 
- New:::
+ New: ::
    See **Drop Down Menu Options**, File, New. 
 
- Open:::
+ Open: ::
    See **Drop Down Menu Options**, File, Open Project.
 
- Save:::
+ Save: ::
    See **Drop Down Menu Options**, File, Save.
 
- Undo (CTRL + U):::
+ Undo (CTRL + U): ::
    Undoes the last operation performed.  Note that this does not work with all operations.  An undo history is stored so that several operations can be undone, one at a time.  
 
- Redo:::
+ Redo: ::
    Redoes the last operation to have been undone.  An undo history is stored so that several operation can be redone, one at a time.
 
- Select (Esc):::
+ Select (Esc): ::
    Changes the mouse pointer to select mode. You can then select a feature or structure with the mouse in the 2d and 3d map displays.
 
- Move:::
+ Move: ::
    Changes the mouse pointer to move mode.  You can then click on a feature or structure to select it, and holding down the left mouse button drag it to a new location to move it.
 
- Rotate Object:::
+ Rotate Object: ::
    This changes the mouse pointer to rotate object mode.  Clicking on an object in the 2d or 3d map display will then rotate that object 90 degrees clockwise.  Be aware that although the object itself is rotated, its’ footprint is not.  It is not usually a good idea to rotate a rectangular object, as units will use the footprint for pathfinding and pass through the object in the game.  It is also worth noting that the game will not run a map if one footprint overlaps another. 
 
 ![tn_paint terrain or objects.jpg](/EditWorld32Manual/tn_paint terrain or objects.jpg) 
 
- Get Texture (CTRL + G):::
+ Get Texture (CTRL + G): ::
    This changes the mouse pointer to pipette mode.  Clicking on a tile texture in the 2d or 3d map display will then select that tile texture for painting with.
 
-*Note*: If you select a tile texture that has been flipped or rotated, and that flip or rotation is not reflected in the tile’s Texture Flags (see **The [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Display**, Tile Texture Display), you will find yourself painting with the original version of the tile.
+*Note*: If you select a tile texture that has been flipped or rotated, and that flip or rotation is not reflected in the tile’s Texture Flags (see **The EditWorld Display**, Tile Texture Display), you will find yourself painting with the original version of the tile.
 
- Paint Texture/Object (CTRL + B):::
-   This allows you to paint using the currently selected texture or object (see **The [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Display**, Tile Texture Display) in the 2d map display and the 3d map display.
-   When you have a texture selected you can hold down the left mouse button to paint large areas with the same texture.  A texture’s Texture Flags (see **The [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Display**, Tile Texture Display) are effective in this mode.
+ Paint Texture/Object (CTRL + B): ::
+   This allows you to paint using the currently selected texture or object (see **The EditWorld Display**, Tile Texture Display) in the 2d map display and the 3d map display.
+   When you have a texture selected you can hold down the left mouse button to paint large areas with the same texture.  A texture’s Texture Flags (see **The EditWorld Display**, Tile Texture Display) are effective in this mode.
    Objects must be placed individually by clicking the left mouse button on the map.  Once you have placed an object on the map you can right click on it to bring up the properties dialog, the contents of which are…
 
  Name (can’t be changed)::
@@ -408,16 +408,16 @@ You are now ready to export the map.  Click on the “File” menu’s “Export
  Game Position X, Y, Z (can’t be changed)::
    This shows the co-ordinate of the object that you are editing in world (W) co-ordinates.
 
- Fill Textures (CTRL + F):::
-   This allows you to flood fill areas with the selected texture object (see **The [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Display**, Tile Texture Display) by clicking in the 2d map display or the 3d map display.  A texture’s Texture Flags (see **The [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Display**, Tile Texture Display) are effective in this mode.
+ Fill Textures (CTRL + F): ::
+   This allows you to flood fill areas with the selected texture object (see **The EditWorld Display**, Tile Texture Display) by clicking in the 2d map display or the 3d map display.  A texture’s Texture Flags (see **The EditWorld Display**, Tile Texture Display) are effective in this mode.
 
- Paint With Edges (ALT + B):::
+ Paint With Edges (ALT + B): ::
    This allows you to paint using the currently selected edge brush.  See Drop **Down Menu Options**, View Menu, Edge Brushes for more information on edge brushes.
 
- Fill Using Edge Brush:::
+ Fill Using Edge Brush: ::
    This allows you to flood fill using the currently selected edge brush.  See Drop **Down Menu Options**, View Menu, Edge Brushes for more information on edge brushes.
 
- Create Routing Gateway:::
+ Create Routing Gateway: ::
    [*Refer to the tutorials on map making listed at [http://developer.wz2100.net/wiki/EditWorldTutorials] for further information.*]
    When you have this option selected routing gateways and the zones between them will be displayed in the 2d map view.  Each zone has it’s own number, and this number is displayed on every tile in a zone.
    Maps need to be broken up into zones to speed up routing (unit movement, also known as pathfinding) operations.  Zones are separated by routing gateways.  Create routing gateways by using the mouse to select **straight** lines of tiles that seal off one zone from another.  Gateways should not be more than 5 or 6 tiles in length. Use blocking tiles such as cliffs to break up the map into manageable sections, then place gateways at the entrances to these sections to create zones. Try to avoid having to many gateways as this may slow the game down. Note also that computer players build walls along gateways.
@@ -426,42 +426,42 @@ You are now ready to export the map.  Click on the “File” menu’s “Export
 ![tn_paint height.jpg](/EditWorld32Manual/tn_paint height.jpg)
 
   
- Apply To Tiles:::
+ Apply To Tiles: ::
    This changes the properties of the **Icons**, Drag Vertex option.
 
- Apply To Vertices:::
+ Apply To Vertices: ::
    This changes the properties of the **Icons**, Drag Vertex option.
 
- Get Height (Alt + G):::
+ Get Height (Alt + G): ::
    This changes the mouse pointer to pipette mode.  Clicking on a vertex in the 3d map display will then select the height of that vertex for painting with.
 
- Paint Height  (CTRL + H):::
+ Paint Height  (CTRL + H): ::
    This allows you to paint at the currently selected height (see **Icons**, Get Height).  Clicking on a vertex in the 3d map display will change the height of that vertex to the currently selected height.  You can also hold down the left mouse button and run the mouse over several vertices to change all of them in one action.
 
- Paint At Sea Level (ALT + H):::
+ Paint At Sea Level (ALT + H): ::
    This allows you to paint at sea level.  Clicking on a vertex in the 3d map display will change the height of that vertex to sea level.  You can also hold down the left mouse button and run the mouse over several vertices to change all of them in one action.
 
- Drag Vertex (CTRL + D):::
+ Drag Vertex (CTRL + D): ::
    This changes the mouse pointer to a pair of pliers.  Using this mode you can drag vertices up and down in the 3d map display, thus changing their height values.
 
- Mark Area (CTRL + A):::
+ Mark Area (CTRL + A): ::
    This allows you to drag a box over an area in the 3d map display or the 2d map display using the mouse.  The area you have selected can then be copied to the clipboard or flipped (see **Icons**, X Flip Marked Area, Y Flip Marked Area, Copy Marked Area To Clipboard).
 
- X Flip Marked Area:::
+ X Flip Marked Area: ::
    This flips the contents of the currently marked area (see **Icons**, Marked Area) horizontally.
 
- Y Flip Marked Area:::
+ Y Flip Marked Area: ::
    This flips the contents of the currently marked area (see **Icons**, Marked Area) vertically.
 
- Copy Marked Area To Clipboard (CTRL + C):::
+ Copy Marked Area To Clipboard (CTRL + C): ::
    This copies the contents of the currently marked area (see **Icons**, Marked Area) to the clipboard.
 
- Paste From Clipboard (CTRL + V):::
+ Paste From Clipboard (CTRL + V): ::
    This allows you to paste the contents of the clipboard (see Icons, Copy Marked Area To Clipboard) into the 2d map display or the 3d map display.  The current paste preferences (see Icons, Set Paste Preferences) are taken into account.
 
 ![tn_paste preferences menu.jpg](/EditWorld32Manual/tn_paste preferences menu.jpg)
 
- Set Paste Preferences:::
+ Set Paste Preferences: ::
    This brings up a dialog allowing you to edit the marked area paste preferences (see Icons, Paste From Clipboard)…
 
  Heights::
@@ -475,57 +475,57 @@ You are now ready to export the map.  Click on the “File” menu’s “Export
 
 ![tn_copy and paste tools.jpg](/EditWorld32Manual/tn_copy and paste tools.jpg)
 
- Export Clipboard:::
+ Export Clipboard: ::
    See **Drop Down Menu Options**, File Menu, Export Clipboard.
 
- Import Clipboard:::
+ Import Clipboard: ::
    See **Drop Down Menu Options**, File Menu, Import Clipboard.
 
 ![tn_rotation and terain icons.jpg](/EditWorld32Manual/tn_rotation and terain icons.jpg)
 
- Set Tri Direction 1 (CTRL + T):::
+ Set Tri Direction 1 (CTRL + T): ::
    This allows you to click on a tile in the 3d map display and change the direction of the triangle rendering on that tile’s surface.  Changing the triangle rendering direction can be useful in avoiding rendering errors in the Warzone 2100 game engine, especially at boundaries between land and sea.
 
- X Flip Tile:::
+ X Flip Tile: ::
    This allows you to click on a tile texture in either the 2d map display or the 3d map display and flip that tile texture horizontally.
 
- Y Flip Tile:::
+ Y Flip Tile: ::
    This allows you to click on a tile texture in either the 2d map display or the 3d map display and flip that tile texture vertically.
 
- Rotate Tile:::
+ Rotate Tile: ::
    This allows you to click on a tile texture in either the 2d map display or the 3d map display and rotate that tile texture 90 degrees clockwise.
 
- Sand:::
+ Sand: ::
    This changes the terrain type of any tile texture you select to Sand.  See also **Drop Down Menu Options**, Options Menu, Terrain Types.
 
- Green Mud:::
+ Green Mud: ::
    This changes the terrain type of any tile texture you select to Green Mud.  See also **Drop Down Menu Options**, Options Menu, Terrain Types.
 
- Water:::
+ Water: ::
    This changes the terrain type of any tile texture you select to Water.  See also **Drop Down Menu Options**, Options Menu, Terrain Types.
 
- Road:::
+ Road: ::
    This changes the terrain type of any tile texture you select to Road.  See also **Drop Down Menu Options**, Options Menu, Terrain Types.
 
- Baked Earth:::
+ Baked Earth: ::
    This changes the terrain type of any tile texture you select to Baked Earth.  See also **Drop Down Menu Options**, Options Menu, Terrain Types.
 
- Sandy Brush:::
+ Sandy Brush: ::
    This changes the terrain type of any tile texture you select to Sandy Brush.  See also **Drop Down Menu Options**, Options Menu, Terrain Types.
 
- Red Brush:::
+ Red Brush: ::
    This changes the terrain type of any tile texture you select to Red Brush.  See also **Drop Down Menu Options**, Options Menu, Terrain Types.
 
- Pink Rock:::
+ Pink Rock: ::
    This changes the terrain type of any tile texture you select to Pink Rock.  See also **Drop Down Menu Options**, Options Menu, Terrain Types.
 
- Sheet Ice:::
+ Sheet Ice: ::
    This changes the terrain type of any tile texture you select to Sheet Ice.  See also **Drop Down Menu Options**, Options Menu, Terrain Types.
 
- Slush:::
+ Slush: ::
    This changes the terrain type of any tile texture you select to Slush.  See also **Drop Down Menu Options**, Options Menu, Terrain Types.
 
- Cliff Face:::
+ Cliff Face: ::
    This changes the terrain type of any tile texture you select to Cliff Face.  See also **Drop Down Menu Options**, Options Menu, Terrain Types. Tiles with this type are treated as blocking tiles by the Gateway system and the game.
 
  Rubble: ::
@@ -568,7 +568,7 @@ You are now ready to export the map.  Click on the “File” menu’s “Export
 
 *Note*: Some of the **Drop Down Menu Options and Icons** have keyboard shortcuts.  See the sections on these features for more information.
 
-## Known Bugs and Problems – Descriptions of known bugs and problems within [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)
+## Known Bugs and Problems – Descriptions of known bugs and problems within EditWorld
 
  1.	The tile co-ordinates do not update when you scroll using the cursor keys.
 
@@ -580,9 +580,9 @@ You are now ready to export the map.  Click on the “File” menu’s “Export
 
  5.	The Recently Accessed .lnd Filenames List on the File Menu has a pitfall in that you are not given the option of saving your changes when you click on another .lnd file to load.
 
- 6.	If you start [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld), load a map and use the pipette straight away you end up painting with a crate object rather than the texture you have selected.
+ 6.	If you start EditWorld, load a map and use the pipette straight away you end up painting with a crate object rather than the texture you have selected.
 
- 7.	If you select (using the pipette) a tile texture that has been flipped or rotated, and that flip or rotation is not reflected in the tile’s Texture Flags (see **The [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Display**, Tile Texture Display), you will find yourself painting with the original version of the tile.  The pipette ought to pick up tile textures with flipping and rotation information intact.
+ 7.	If you select (using the pipette) a tile texture that has been flipped or rotated, and that flip or rotation is not reflected in the tile’s Texture Flags (see **The EditWorld Display**, Tile Texture Display), you will find yourself painting with the original version of the tile.  The pipette ought to pick up tile textures with flipping and rotation information intact.
 
 -----
 
