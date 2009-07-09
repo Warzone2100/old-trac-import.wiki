@@ -1,12 +1,6 @@
+## Map Making with Edit World 32
 
-## **Map Making with Edit World 32**
-
-
-
-**How to make a new map in 14 easy steps.**
-
-**Read over all the pictures here.** 
-
+How to make a new map in 14 easy steps:
 
 ![step1.jpg](/EditWorldTutorial01/step1.jpg)
 
@@ -40,18 +34,11 @@ And that's it.
 
 ------
 
-You can use this link to carry on to Dr John's detailed text guide:
-
-[http://developer.wz2100.net/wiki/EditWorldTutorial02](http://developer.wz2100.net/wiki/EditWorldTutorial02)
+Read on: [[EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorldTutorial02#)(https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Tutorial #2]
 
 ------
 
-*Adapted from "How to make a new map" by lav_coyote25, with permission.*
-
-zydonk  July 2009
-
-------
-# Attachments
+*Adapted from "How to make a new map" by lav_coyote25, with permission.*# Attachments
 
 - [step1.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/EditWorldTutorial01/step1.jpg)
 - [step10.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/EditWorldTutorial01/step10.jpg)
