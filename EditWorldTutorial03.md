@@ -32,12 +32,12 @@ Also I am not sure if you know this but I look at maps 2 ways either there good 
 
 Now I am not sure what maps from others you have seen or looked at but there are a lot of maps out there for WZ and some of them are great though you still have a lot that are not worth the room they take up on your HD.
 
-http://rbl.directgames.net/ This is my clan page and if you go to downloads and then maps you will find a lot of the maps out there for WZ.
+http://rbl.directgames.net/ - This is my clan page and if you go to downloads and then maps you will find a lot of the maps out there for WZ.
 
-www - aadclan - co - uk  - This was the home of D3MeNTia one of the few people out there that I feel has what it takes to make great maps. Now he has been MIA for the past few months but that has something to do with school and I am sure when he has time he will be back with some new maps for WZ. Also in the map area on this site there is a review that was started and never finished but it got a lot of great maps in there and to this day one of the best WZ sites out there.
+!http://aadclan.co.uk/ - This was the home of D3MeNTia one of the few people out there that I feel has what it takes to make great maps. Now he has been MIA for the past few months but that has something to do with school and I am sure when he has time he will be back with some new maps for WZ. Also in the map area on this site there is a review that was started and never finished but it got a lot of great maps in there and to this day one of the best WZ sites out there.
 
 I know there are a few other sites out there and given time I may get around to posting them but this should keep you busy with maps for WZ for sometime to come.
  
 
-Beta Tester Rule #1:
+Beta Tester Rule !#1:
   There is no easy way to trash something someone worked so hard on to get to the point it is now, so just tell it like it is, and hopefully they can deal with it. 4nE
