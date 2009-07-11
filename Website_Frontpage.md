@@ -2,7 +2,7 @@
 
 **Welcome to the Warzone 2100 Project.**
 
-In Warzone 2100, you command the forces of "The Project" in a battle to rebuild the world after mankind has almost been destroyed by nuclear missiles. The game offers campaign, multi-player and single-player skirmish modes. An extensive tech tree with over 400 different technologies, combined with the unit design system, allows for a wide variety of possible units and tactics.
+In Warzone 2100, you command the forces of "The Project" in a battle to rebuild the world after mankind has almost been destroyed by nuclear missiles. The game offers campaign, multi-player and single-player skirmish modes. An extensive tech tree with [over 400 different technologies](http://guide.wz2100.net/r/tech-tree), combined with the unit design system, allows for a wide variety of possible units and tactics.
 
 Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and is currently developed by the Warzone 2100 Project.
 
