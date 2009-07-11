@@ -29,6 +29,7 @@ Artists:
 
  * Bruce V. Edwards <cathuria> : 2D/3D Graphics
  * Elio Gubser <elio, ohyeh> : 2D Graphics
+ * -- <Mysteryem> : 3D Graphics
  * Guangcong Luo <Zarel> : Programming, Balancing, and Documentation
  * Garrett Wiens-Kind <Neuralize> : Logo
 
@@ -37,7 +38,6 @@ Documentation:
  * Steven Koenig <kreuvf> : Documentation, translation
  * Guangcong Luo <Zarel> : Programming, Balancing, and Documentation
  * Kim Metcalfe <lav-coyote25> : Documentation, Maps and Support
- * -- <Mysteryem> : 3D Graphics
 
 Former contributors:
 
