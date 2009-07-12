@@ -13,6 +13,7 @@ First start with the MinGW setup. Just select all the defaults until you encount
 
 Now we can install Flex and Bison, just install both of them wherever you want. The default directories will do just fine.
 
+##  Updating the %PATH%
 In order for `mingw32-make` to work fine, you will need to add some directories %PATH% environment variable. In Windows 2000 and later you do this by right clicking "My Computer" then select "Properties" -> "Advanced" -> "Environment variables". Now in the subbox called "System variables" you should select "PATH" (or "Path"), click "Edit" (or "Modify" ?) and at the end of that line add "`;C:\MinGW\bin;C:\Program Files\GnuWin32\bin`" (assuming you installed MinGW into "C:\MinGW" and Flex as well as Bison in "C:\Program Files\GnuWin32"). The final path will then look like this (note the absence of the "double quotes"):
 
 ```
