@@ -2,6 +2,11 @@
 
 [[TOC]]
 
+```
+#!div style="color: red; font-size: large; font-weight: bold;"
+Information: The information provided on this page is out of date and needs a major overhaul!
+```
+
 This will guide you through the steps necessary to compile Warzone on Windows using Microsoft Visual C++. Alternatively, there is a guide dedicated to compiling with MinGW, the [Windows Compile Guide (MinGW) ](https://github.com/Warzone2100/old-trac-import/wiki/Windows_Compile_Guide_(MinGW)#).
 
 ## Prerequesites
