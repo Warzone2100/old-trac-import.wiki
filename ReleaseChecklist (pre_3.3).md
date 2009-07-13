@@ -92,7 +92,7 @@ Here <tagname> should be the directory name of the tag in Subversion
 ### Create an NSIS installer and updater
  * Bump the devpkg if necessary!
 
-Installer is easiest created using the [__BUILD_SCRIPT](https://github.com/Warzone2100/warzone2100/tree/master/__BUILD_SCRIPT) (adapt __BUILD_CONFIG before).
+Installer is easiest created using the [__BUILD_SCRIPT](https://github.com/Warzone2100/warzone2100/tree/master/__BUILD_SCRIPT) (adapt `__BUILD_CONFIG` before).
 
 For the updater you need to create the necessary patchfiles with GenPat.
 
