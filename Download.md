@@ -27,6 +27,16 @@ Warzone 2100 2.2.1 is also available at [our Sourceforge mirror](http://sourcefo
 
 Older releases and debug versions of stable releases can be found on the [older releases page](https://github.com/Warzone2100/old-trac-import/wiki/Releases#).
 
+## Warzone on Linux
+
+Warzone can be found in many Linux distributions' repositories, although the versions in most repositories are older than the ones found here. Warzone can also be built by downloading the source and using the standard Linux method of:
+
+```
+./configure && make install
+```
+
+More advanced compiling instructions are available at the [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide).
+
 ## For developers
 
  * [SVN Repository](https://sourceforge.net/scm/?type=svn&group_id=142032)
