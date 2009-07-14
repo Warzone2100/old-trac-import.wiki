@@ -2,9 +2,6 @@
 
 Did you read the [FAQ](https://github.com/Warzone2100/old-trac-import/wiki/FAQ#)? As the name reveals, the most frequently asked questions are answered there.
 
-## Obtaining and Installing Warzone 2100
-You can download Warzone from http://wz2100.net/download. When running Linux or BSD, Warzone might be available from your distributions package repository. Otherwise, you might try to [build Warzone from source](https://github.com/Warzone2100/old-trac-import/wiki/Compile_Guide#).
-
 ## Playing Warzone 2100
 If you want to get up to speed quickly, we suggest you play the in-game **Tutorial**.
 
@@ -14,8 +11,5 @@ A user guide can be found at:
 
 Information based on older versions of Warzone 2100 can be found at the [Warzone 2100 Documents Project](http://docs.wz2100.net). There is also information on [activating mods](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#specifyingmodules).
 
-## Developing Warzone 2100 
-Possible contributions include coding, translating, making new models and other artwork, etc. Everyone can help! See [Development](https://github.com/Warzone2100/old-trac-import/wiki/Development#) for more information.
-
 ## Still got questions?
-If you can't find the information you are looking for, you can take a look at the [irc://irc.freenode.net/#warzone2100 Warzone 2100 IRC channel] at irc.freenode.net channel #warzone2100.
+If you can't find the information you are looking for, you can take a look at the forums, or the IRC channel at [#warzone2100 on irc.freenode.net (using Freenode Webchat)](http://webchat.freenode.net/?channels=warzone2100).
