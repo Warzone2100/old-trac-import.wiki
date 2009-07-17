@@ -40,7 +40,7 @@
 ![rockies-thumb.jpg, with=160, height=120, link=attachment:rockies.jpg, title="Mountain scene"](/rockies-thumb.jpg, with=160, height=120, link=attachment/rockies.jpg, title="Mountain scene")
 ![new-hq-and-powergen-thumb.jpeg, with=160, height=120, link=attachment:new-hq-and-powergen.jpeg, title="New Models and Terrain"](/new-hq-and-powergen-thumb.jpeg, with=160, height=120, link=attachment/new-hq-and-powergen.jpeg, title="New Models and Terrain")
 ![new-terrain-thumb.jpg, with=160, height=120, link=attachment:new-terrain.jpg, title="Scavenger Base"](/new-terrain-thumb.jpg, with=160, height=120, link=attachment/new-terrain.jpg, title="Scavenger Base")
-![higlands-thumb.jpg, with=160, height=120, link=attachment:highlands.jpg, title="The Urban Tileset"](/higlands-thumb.jpg, with=160, height=120, link=attachment/highlands.jpg, title="The Urban Tileset")
+![highlands-thumb.jpg, with=160, height=120, link=attachment:highlands.jpg, title="The Urban Tileset"](/highlands-thumb.jpg, with=160, height=120, link=attachment/highlands.jpg, title="The Urban Tileset")
 ```
 # Attachments
 
