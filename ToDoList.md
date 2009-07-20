@@ -9,3 +9,5 @@ Notice that "eventually" can be anywhere from "in a few months" to "we're probab
  * Better sensor/ECM system
  * Bridges!
  * Ability to limit (ie turn off) the lassat from the building limits dialog.
+ * Spectator mode
+ * Netcode that actually syncs properly
