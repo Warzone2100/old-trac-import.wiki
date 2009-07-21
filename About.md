@@ -10,10 +10,6 @@ The Warzone 2100 Project aims to continue the vision of Pumpkin studios started 
 
 # Project staff
 
-Webmaster:
-
- * Tim P. <kamaze> : Webmaster
-
 Developers:
 
  * -- <Buginator> : Programming
@@ -65,3 +61,7 @@ Former contributors:
  * Dmitri Shuralyov <shurcool> : Programming
  * Rodolphe Suescun <rodzilla> : Programming
  * -- <vs2k5> : Programming
+
+Webmaster:
+
+ * Tim P. <kamaze> : Webmaster
