@@ -117,6 +117,8 @@ Users without an IRC client who wish to join the IRC channel may visit:
 
 ## I want to work on the source code; how can I submit my changes?
 
+There exists a good article providing information on participating in open source projects in general. It is published in German on Heise under the title ["Totalitäre Open-Source-Entwicklung"](http://www.heise.de/open/artikel/142116).
+
 If you are not a member of the project, you can't commit directly via SVN. You checkout the latest revision from trunk (for larger changes) or branches/2.2 (for smaller fixes). Then do your changes and check if they do what you expected. (And don't crash anything or similar.)
 
 Separate separate changes. Means: Don't create a 2MB patch with all your work in it. Just put those features/changes in one patch which belong to each other or depend on each other, because we will review your patch and that is easier if it is small. And if we reject one part of the patch it wont happen that your whole patch get rejected, because we don't have time to separate the accepted parts from the others.
