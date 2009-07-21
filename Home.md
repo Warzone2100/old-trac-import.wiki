@@ -51,6 +51,8 @@ Got all that? Now [/newticket create a bug report].
 
 If you want to contribute to the code, first [compile the game from source](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide#). Then take a look at [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) for how to proceed.
 
+There exists a good article providing information on participating in open source projects in general. It is published in German on Heise under the title ["Totalitäre Open-Source-Entwicklung"](http://www.heise.de/open/artikel/142116).
+
 Our SVN repository is at:
 
 ```
