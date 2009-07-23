@@ -18,6 +18,14 @@
 
 Warzone 2100 2.2.1 is also available at [our Sourceforge mirror](http://sourceforge.net/project/showfiles.php?group_id=142032&package_id=155940) and [our GNA mirror](http://download.gna.org/warzone/releases/2.2/). Most of the above links use our Sourceforge mirror.
 
+#### System requirements
+
+Operating system - one of:
+
+ * Windows 2000 or higher
+ * Mac OS X 10.4 or higher
+ * Linux or BSD
+
 #### Note for OS X
 
  1. If you're on 10.4 you need X11 installed, which can be found on the install DVD 
