@@ -47,6 +47,26 @@ make
 sudo make install
 ```
 
+This installs the game into /usr/local. If you want keep all Warzone files neatly in one directory, you can also use [xstow](http://xstow.sourceforge.net/xstow.html) (in the following, replace "username" with your user name, and "version" with the version of Warzone you want to install).
+
+As root do (on Debian/Ubuntu):
+```
+apt-get install xstow
+mkdir /usr/local/stow
+chown username /usr/local/stow
+```
+
+Then in the Warzone source tree do:
+```
+./autogen.sh
+./configure --prefix=/usr/local/stow/warzone2100-version
+make
+make install
+sudo xstow /usr/local/stow/warzone2100-version
+```
+This installs symbolic links from /usr/local/stow/warzone2100-version to /usr/local/bin etc, so you can run the game with "warzone2100". To remove the symlinks, use the -D option to xstow, to recreate the links use -R (this makes sure all files are linked, and all links are valid, useful when you reinstall the game into the same directory).
+
+
 ## Problems and Solutions
 
 ### OpenGL libraries not found
