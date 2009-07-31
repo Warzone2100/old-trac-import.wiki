@@ -12,6 +12,25 @@ The source code can be built in two ways:
 
 ## Ubuntu 8.10
 
+### Using the svn install script "warzonecompile.sh"
+For automated compiling from SVN on Ubuntu (Hardy and newer), use the script at [http://www.zimmerfamily.net/michi/warzonecompile.sh](http://www.zimmerfamily.net/michi/warzonecompile.sh) (forum topic is [here](http://forums.wz2100.net/viewtopic.php?t=3397))
+
+After downloading the script to your $HOME directory, run:
+
+```
+#!sh
+cd
+chmod +rx warzonecompile.sh
+./warzonecompile.sh
+```
+It will tell you to run "sudo make install", but you dont have to.
+
+If you want to update later using "svn up&&make", you better don't run "make install"
+
+Oh and installing mods is also easier when it's not installed system-wide, because you can put them in "~/warzone/data/...".
+
+If you use the script, you don't have to use the following steps, the script will do that for you:
+
 ### Installation of necessary packages
 
 ```
