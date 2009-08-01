@@ -1,5 +1,3 @@
-{[[span(*Attention: The devpkg is under construction! Please wait...*, style=color: red; font-size: 120%)]]}
-
 # Windows Compile Guide (MSVC)
 
 [[TOC]]
@@ -8,10 +6,9 @@ This will guide you through the steps necessary to compile Warzone on Windows us
 
 ## Prerequesites
  * Current version of [TortoiseSVN](http://tortoisesvn.net/downloads)
- * [Flex](http://gnuwin32.sourceforge.net/packages/flex.htm) (Version [2.5.4a-1](http://sourceforge.net/projects/gnuwin32/files/flex/2.5.4a-1/flex-2.5.4a-1.exe/download)) and [Bison](http://gnuwin32.sourceforge.net/packages/bison.htm) (Version [2.1](http://sourceforge.net/projects/gnuwin32/files/bison/2.1/bison-2.1.exe/download) is required at least)
+ * GnuWin packages: [Flex](http://gnuwin32.sourceforge.net/packages/flex.htm) (version [2.5.4a-1](http://sourceforge.net/projects/gnuwin32/files/flex/2.5.4a-1/flex-2.5.4a-1.exe/download) will do the job), [Bison](http://gnuwin32.sourceforge.net/packages/bison.htm) (version [2.1](http://sourceforge.net/projects/gnuwin32/files/bison/2.1/bison-2.1.exe/download) is required at least), [GetText](http://gnuwin32.sourceforge.net/packages/gettext.htm) (version [0.14.4](http://sourceforge.net/projects/gnuwin32/files/gettext/0.14.4/gettext-0.14.4.exe/download) is good enough).
  * [Warzone Developer's Package](http://download.gna.org/warzone/development/devpkg/2.1/msvc80/)
  * [Microsoft Visual C++ 2008 Express Edtion](http://www.microsoft.com/express/vc/)
- * Additional GnuWin packages: GetText, PNG Lib, Ogg and Zlib. The easiest way to get all of these is to use the GetGnuWin32 intalled which will download and install all the latest GNU Win Packages.
  
 *Be Advised:* Many packages in GnuWin32 are badly out of date and you find may yourself updating them from a variety of sources as this project continues.
 
@@ -25,15 +22,14 @@ This will guide you through the steps necessary to compile Warzone on Windows us
 ## Preparing
 
  1. Extract the Developer's Package into the directory where you have the Warzone 2100 sourcecode, right where the src/ and data/ directories are.
- 1. Open the Solution “Warzone2100.sln” or the Project “Warzone2100.vcproj” (They were created using MSVC 2005, so a conversion will be required on newer MSVC)
- 1. Your environment PATH variable should include the “../GnuWin32/bin” directory. This should be where your bison.exe, flex.exe and gettext files were installed.
+ 1. Open the Solution “Warzone2100.sln” or the Project “Warzone2100.vcproj” (They were created using MSVC 2005, so a one-time conversion will be required on newer MSVC)
+ 1. Your environment PATH variable should include the “<path to GnuWin32>/bin” directory. This should be where your bison.exe, flex.exe and gettext files were installed.
  1. Under Properties –> Debugging –> Set your additional command line arguments. At a minimum you should specify the data directory using the --datadir commandline option
 
 ## Compile
 Choose “Build / Solution” from the menu.
 
 ## Final steps
- * Copy the “OpenAL32.dll”, “SDL.dll” and “wrap_oal.dll” files to the folder containing the exe.
  * You may have to point Warzone to the correct data files by adding the --datadir commandline option
  * Take a look at the [Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) section.# Attachments
 
