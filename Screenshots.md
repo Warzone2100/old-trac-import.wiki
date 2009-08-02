@@ -18,9 +18,9 @@
 #!div style="text-align: center;"
 ![hideandseek.jpg, with=160, height=120](/Screenshots/hideandseek.jpg, with=160, height=120)
 ![elite-force-thumb.png, with=160, height=120, link=attachment:elite-force.jpg, title="A high-ranked Commander group kills enemy tank"](/elite-force-thumb.png, with=160, height=120, link=attachment/elite-force.jpg, title="A high-ranked Commander group kills enemy tank")
-![artillery-and-sensors-thumb.jpeg, with=160, height=120, link=attachment:artillery-and-sensors.jpeg, title="Artillery will use sensors for better targeting"](/artillery-and-sensors-thumb.jpeg, with=160, height=120, link=attachment/artillery-and-sensors.jpeg, title="Artillery will use sensors for better targeting")
+![artillery-and-sensors-thumb.jpeg, with=160, height=120, link=attachment:artillery-and-sensors.jpg, title="Artillery will use sensors for better targeting"](/artillery-and-sensors-thumb.jpeg, with=160, height=120, link=attachment/artillery-and-sensors.jpg, title="Artillery will use sensors for better targeting")
 ![battles-thumb.jpeg, with=160, height=120, link=attachment:battles.jpeg, title="A battle between Mini-Rocket tanks"](/battles-thumb.jpeg, with=160, height=120, link=attachment/battles.jpeg, title="A battle between Mini-Rocket tanks")
-![artillery-from-sea-thumb.jpeg, with=160, height=120, link=attachment:artillery-from-sea.jpeg, title="Mortars attacking from sea-side"](/artillery-from-sea-thumb.jpeg, with=160, height=120, link=attachment/artillery-from-sea.jpeg, title="Mortars attacking from sea-side")
+![artillery-from-sea-thumb.jpeg, with=160, height=120, link=attachment:artillery-from-sea.jpg, title="Mortars attacking from sea-side"](/artillery-from-sea-thumb.jpeg, with=160, height=120, link=attachment/artillery-from-sea.jpg, title="Mortars attacking from sea-side")
 
 ![tankbuster-assault-thumb.jpg, with=160, height=120, link=attachment:tankbuster-assault.jpg, title="Tank-Buster VTOLs doing an attack"](/tankbuster-assault-thumb.jpg, with=160, height=120, link=attachment/tankbuster-assault.jpg, title="Tank-Buster VTOLs doing an attack")
 ![heavy-battle-thumb.jpg, with=160, height=120, link=attachment:heavy-battle.jpg, title="Forces attacking a base"](/heavy-battle-thumb.jpg, with=160, height=120, link=attachment/heavy-battle.jpg, title="Forces attacking a base")
