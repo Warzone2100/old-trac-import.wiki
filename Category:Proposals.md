@@ -6,11 +6,26 @@ It's not the chaos of a wish list thread and it's not the tidiness of needless a
 
 This is currently a prototype, feel free to completely sodomize my work if need be.
 
+### Idea: Multi-turret units
+
+Large chassis should be able to support multiple turrets.
+
+**Issues:** Hard to balance, looks ugly with some turret/body combinations.
+
+**Status:** Done, but not activated because of graphics and balance issues. People who wish to try them out can download the Rebalance Mod, which has them.
+
+### Idea: Naval units
+
+Add boats as an alternative to hovercraft, that can't travel on land. They would presumably be slower and more durable.
+
+**Issues:** Most Warzone maps not designed with naval warfare in mind; no "Naval Factory" models...
+
+**Status:** Propulsion done, factory/research not yet implemented. People who wish to try it out can use the "give all" cheat.
+
+## Other
 
 | Ideas | Description | Feasibility | Dependencies |
 | --- | --- | --- | --- |
-|**Multi-turreted designs**|Larger chassis such as the Wyvern should be able to support more than one weapon turret. Both weapons should be fully independent (aka, an AA gun would fire independently of whether a heavy cannon on the same body would be able to target an enemy VTOL|Being worked on|AI targeting issues|
-|**Naval units**|Boats such as cruisers, VTOL carriers|Met with approval, a lot of work to be done. Perhaps in the future.|Multi-turreted designs|
 |**Time indexed save list**|Make the saved game list be ordered according to the time the saved game file was created|Possible but not being worked on|None I can see|
 |**Environmental sounds**|Hear far away battles on the other side of the map, maybe even if you can't seem you'll be able to hear the faint sound of mgs being fired near an enemy's base|Complicated, not likely to be implemented soon|New sound engine?|
 |**Night and Day cycles**|Start the game in the morning and a set time later it'll be night-time|Possible but not being worked on|Perhaps a few touches to the Graphics engine|
