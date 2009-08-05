@@ -1,0 +1,13 @@
+
+## Proposals
+
+
+| Ideas | Description | Feasibility | Dependencies |
+| --- | --- | --- | --- |
+|**Multi-turreted designs**|Larger chassis such as the Wyvern should be able to support more than one weapon turret. Both weapons should be fully independent (aka, an AA gun would fire independently of wether a heavy cannon on the same body would be able to target an enemy vtol|Being worked on|Ai targetting issues|
+|**Naval units**|Boats such as cruisers, VTOL carriers|Met with approval, a lot of work to be done. Perhaps in the future.|Multi-turreted designs|
+|**Time indexed save list**|Make the saved game list be ordered according to the time the saved game file was created|Possible but not being worked on|None I can see|
+|**Environmental sounds**|Hear far away battles on the other side of the map, maybe even if you can't seem you'll be able to hear the faint sound of mgs being fired near an enemy's base|Complicated, not likely to be implemented soon|New sound engine?|
+|**Night and Day cycles**|Start the game in the morning and a set time later it'll be nightime|Possible but not being worked on|Perhaps a few touches to the Graphics engine|
+|**Realistic weapon animations**|See a howitzer arm another shell after firing, see a rotary cannon actually rotate. All this will be possible if this proposal is implemented|Complicated, not likely to be implemented soon. Would require a huge amount of work and dedicated animators. Engine would have to be modified to be able to use firing animations|Implement weapons animations|
+|**Tabs for buildings**|Tired of scrolling through 5 pages to find that Scourge hardpoint? No problem, just implement this proposal and all you'll need to do is click on a little "Defense Structures" button and now all you will see are defensive structures, making it much easier to spot the building you need|Complicated, not likely to be implemented soon|I hear the GUI part of the engine is hell|
