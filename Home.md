@@ -28,7 +28,9 @@ Mods come in .wz-files, but which files are contained in the .wz-file is highly 
  * Research Topics
  * Game Play
 
-Making a mod often involves [TxtEditing](https://github.com/Warzone2100/old-trac-import/wiki/TxtEditing) and [scripting](https://github.com/Warzone2100/old-trac-import/wiki/ScriptingIntroduction#). To activate a mod you have to use [Command Line Options ](https://github.com/Warzone2100/old-trac-import/wiki/Command_Line_Options#).
+Making a mod often involves [TxtEditing](https://github.com/Warzone2100/old-trac-import/wiki/TxtEditing) (using the CSV format) and [scripting](https://github.com/Warzone2100/old-trac-import/wiki/ScriptingIntroduction#) (using a custom C-like language called WZScript, soon to be replaced with Lua).
+
+To activate a mod, see the [FAQ](http://wz2100.net/faq).
 
 ## Translations
 
@@ -49,7 +51,7 @@ Got all that? Now [/newticket create a bug report].
 
 ## Programming
 
-If you want to contribute to the code, first [compile the game from source](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide#). Then take a look at [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) for how to proceed.
+Warzone is written in C. If you want to contribute to the code, first [compile the game from source](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide#). Then take a look at [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) for how to proceed.
 
 There exists a good article providing information on participating in open source projects in general. It is published in German on Heise under the title ["Totalitäre Open-Source-Entwicklung"](http://www.heise.de/open/artikel/142116).
 
