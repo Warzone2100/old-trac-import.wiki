@@ -12,6 +12,8 @@ warzone.wz or base.wz = Campaign
 
 mp.wz = Multiplayer
 
+All .txt files are in CSV format. This means that you can (and *should*) rename them to .csv files, then open them with a spreadsheet application such as Excel. Remember to rename them back to .txt when you are done.
+
 ## Body.txt
 
 Fields, from left to right in comma separated file:
