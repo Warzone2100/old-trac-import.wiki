@@ -176,7 +176,7 @@ Note: All time intervals are in 1/10 of a second.
 
 For example `every, 10` will trigger every second while `wait, 50` will only activate once: 5 seconds after the game has started. If an event has `inactive` assigned as a trigger this event will never execute unless its trigger is reassigned by some other event with `setEventTrigger(<event>, <trigger>)` function.
 
-Note: Complete lists of all script functions and script function callbacks can be found in the appendices [script functions ](https://github.com/Warzone2100/old-trac-import/wiki/script_functions#), [debugging script functions ](https://github.com/Warzone2100/old-trac-import/wiki/debugging_script_functions#) and [script function callbacks ](https://github.com/Warzone2100/old-trac-import/wiki/script_function_callbacks#).
+Note: Complete lists of all script functions and script function callbacks can be found in the appendices [script functions ](https://github.com/Warzone2100/old-trac-import/wiki/Script_functions#), [debugging script functions ](https://github.com/Warzone2100/old-trac-import/wiki/Debugging_script_functions#) and [script function callbacks ](https://github.com/Warzone2100/old-trac-import/wiki/Script_function_callbacks#).
 
 A few examples:
 ```
@@ -202,7 +202,7 @@ event droidBuilt(CALL_NEWDROID, 5, ref newDroid, ref myFactory)
 }
 ```
 
-In the last example the event `droidBuilt` will be triggered every time a factory belonging to player 5 produces a new droid. The variable `newDroid` refers to the new droid that was just built and `myFactory` to the factory that produced this droid. This example assumes that `newDroid` and `myFactory` were correctly defined in the variable declarations section. For more callbacks see [script function callbacks ](https://github.com/Warzone2100/old-trac-import/wiki/script_function_callbacks#).
+In the last example the event `droidBuilt` will be triggered every time a factory belonging to player 5 produces a new droid. The variable `newDroid` refers to the new droid that was just built and `myFactory` to the factory that produced this droid. This example assumes that `newDroid` and `myFactory` were correctly defined in the variable declarations section. For more callbacks see [script function callbacks ](https://github.com/Warzone2100/old-trac-import/wiki/Script_function_callbacks#).
 
 Note: The `ref` keyword means that a pointer to the provided variable is passed to the interpreter, so that a callback can modify the value of the variable.
 
