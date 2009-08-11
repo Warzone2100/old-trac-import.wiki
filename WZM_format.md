@@ -3,10 +3,10 @@
 WZM is a text based model format with multiple meshes, and supports both texture animation and "joint-less" bone animation ("bone heap" animation). All the following directives must be present in a WZM file.
 
 ```
-WZM 1
+WZM 2
 ```
 
-The format version. Shall be 1.
+The format version. Current version is 2.
 
 ```
 TEXTURE nonexisting.png
@@ -21,10 +21,12 @@ MESHES 1
 The number of separate meshes contained within this model.
 
 ```
-MESH 0
+MESH name
 ```
 
 This begins the first mesh. All the data below belongs to this first mesh until another MESH directive following a CONNECTORS list. What follows the directive itself shall be a unique string identifying the mesh, should no more than 20 letters long and only contain the characters [azAZ09_- ].
+
+In version 1 the string following the directive had to be a sequentially increasing number starting from zero.
 
 ```
 TEAMCOLOURS 1
@@ -87,10 +89,12 @@ Describes the animation frames for this mesh. Following the directive is the num
 
 ```
 CONNECTORS 1
-          13 21 2 0
+          WEAPON 13 21 2 0 0 0
 ```
 
-Specifies connection points on the mesh in a list of world space X, Y, Z coordinates.  The fourth number specifies a type of connector, but should currently always be zero for generic connector.  The number following the directive specifies the number of connectors in the list. There must be a CONNECTORS directive, even if the mesh has no connectors - just set the number following the directive to zero.
+Specifies connection points on the mesh. The first string is the type of connector - allowed values are WEAPON, PROPULSION, and CHASSIS. The three floating point numbers following is a list of world space X, Y, Z coordinates.  The following number specifies the initial rotation angle of the connector, followed in turn by rotation restrictions of the connected mesh, if applicable.  If not applicable, they shall be zero.  The number following the directive specifies the number of connectors in the list. There must be a CONNECTORS directive, even if the mesh has no connectors - just set the number following the directive to zero.
+
+In version 1 the lines started with the three coordinates, and was followed only by a constant zero.
 
 ## Example Model
 
