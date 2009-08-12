@@ -12,8 +12,6 @@ There's a simple little program called [PoEdit](http://www.poedit.net/) that can
 
 The other way to translate is just editing the translation file in a basic text editor (with UTF-8 support) such as [Notepad++](http://notepad-plus.sourceforge.net/) (for Windows) or TextEdit (for Mac OS X). On GNU/Linux, Kate and Gedit works fine. Here, the English and foreign translations are arranged vertically, and all the other, machine-readable stuff can be seen too.
 
-Yet another way is to [register at Launchpad](https://launchpad.net/+login) and [edit the translations](https://translations.launchpad.net/warzone2100/2.1/) there.
-
 ## Getting Started
 To start translating, download the latest version of the translation file either from the [project trunk](https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk/po/) or from the branch dedicated to the [current release of warzone](https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/branches/2.2/po/) (will be 2.2) 
 The files are named according to the common two letter abbreviation for the language (fr for French, de for German/Deutsch, etc.)
