@@ -54,8 +54,6 @@ Also note that the original strings in the source code may change with time, whi
 
 
 ## Current status
-
-As of [7966]:
 ```
 cs.po: 13.9486% done - 331 translated messages, 103 fuzzy translations, 1939 untranslated messages.
 da.po: 14.1593% done - 336 translated messages, 325 fuzzy translations, 1712 untranslated messages.
@@ -80,7 +78,7 @@ sl.po: 99.2415% done - 2355 translated messages, 13 fuzzy translations, 5 untran
 zh_CN.po: 18.3734% done - 436 translated messages, 117 fuzzy translations, 1820 untranslated messages.
 zh_TW.po: 94.901% done - 2252 translated messages, 77 fuzzy translations, 44 untranslated messages.
 ```
-
+Statistics for 2.2 as of [7966], done by running the following in po/:
 ```
 for i in *.po; do echo -n $i:\ ; msgfmt --statistics $i 2>&1 | awk 'ORS="% done - " {print 100*$1/($1+$4+$7)}'; msgfmt --statistics $i; done
 ```
