@@ -57,7 +57,7 @@ Also note that the original strings in the source code may change with time, whi
 ```
 cs.po: 13.9486% done - 331 translated messages, 103 fuzzy translations, 1939 untranslated messages.
 da.po: 14.1593% done - 336 translated messages, 325 fuzzy translations, 1712 untranslated messages.
-de.po: 99.6207% done - 2364 translated messages, 8 fuzzy translations, 1 untranslated message.
+de.po: 100% done - 2373 translated messages.
 en_GB.po: 86.8521% done - 2061 translated messages, 243 fuzzy translations, 69 untranslated messages.
 es.po: 86.9785% done - 2064 translated messages, 243 fuzzy translations, 66 untranslated messages.
 fi.po: 3.96123% done - 94 translated messages, 32 fuzzy translations, 2247 untranslated messages.
