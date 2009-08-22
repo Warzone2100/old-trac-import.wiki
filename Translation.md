@@ -6,7 +6,7 @@ This is a quick guide to translating Warzone 2100 into other languages. (Also se
 
 Translating Warzone is done by editing a small file that contains all the messages that would appear on screen if you were playing the game. 
 
-There are two main parts to the file: The English message that would appear on screen, and the message in the foreign language that you are trying to translate to. There's also some other information designed for the machine to read, but don't worry about that bit.
+There are two main parts to the file: The English message that would appear on screen, and the message in the foreign language that you are trying to translate to. There's also some other information designed for the machine to read, but don't worry about that bit (if you want to know more about it, have a look at http://www.gnu.org/software/gettext/manual/gettext.html).
 
 There's a simple little program called [PoEdit](http://www.poedit.net/) that can make it less difficult to translate, by comparing the English and foreign language side by side.
 
