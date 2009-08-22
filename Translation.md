@@ -1,6 +1,6 @@
 # Translation
 
-This is a quick guide to translating Warzone 2100 into other languages.
+This is a quick guide to translating Warzone 2100 into other languages. (Also see http://forums.wz2100.net/viewtopic.php?f=6&t=3023 until all the info is transferred here.)
 
 ## Introduction
 
