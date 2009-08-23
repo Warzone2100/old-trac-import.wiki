@@ -12,7 +12,21 @@ The following files need editing to have the correct version.
 Edit the ChangeLog to be in sync with the latest changes. Also make sure to put the correct date and version there (the date that you make the release of course).
 
 ### [configure.ac](https://github.com/Warzone2100/warzone2100/tree/master/configure.ac)
-Make sure to put the correct version number in the second parameter of AC_INIT. The AC_INIT directive should be somewhere at the top of the file. Make it default to release builds (where?).
+Make sure to put the correct version number in the second parameter of AC_INIT. The AC_INIT directive should be somewhere at the top of the file. Make it default to release builds.
+
+```
+# Add later for stricter checking: -Wextra -Wmissing-declarations -Wstrict-prototypes 
+AC_ARG_ENABLE([debug], 
+AS_HELP_STRING([--enable-debug[=yes/relaxed/profile/debugprofile/no]],[Compile debug version [yes]]), 
+[ enable_debug=${enableval} ], [ enable_debug=yes ])
+change it to: 
+[ enable_debug=${enableval} ], [ enable_debug=no ]) 
+...
+AC_MSG_CHECKING([whether to compile in debug mode]) 
+AC_MSG_RESULT([${enable_debug}])
+```
+ 
+
 
 ### [win32/warzone2100.rc](https://github.com/Warzone2100/warzone2100/tree/master/win32/warzone2100.rc)
 Put the correct version number after the FILEVERSION and PRODUCTVERSION directives. This *must* be four numbers separated by commas, for example, for 2.0.8 this would be:
