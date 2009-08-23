@@ -19,7 +19,9 @@ Make sure to put the correct version number in the second parameter of AC_INIT. 
 AC_ARG_ENABLE([debug], 
 AS_HELP_STRING([--enable-debug[=yes/relaxed/profile/debugprofile/no]],[Compile debug version [yes]]), 
 [ enable_debug=${enableval} ], [ enable_debug=yes ])
-**change it to:** 
+
+change it to:
+
 [ enable_debug=${enableval} ], [ enable_debug=no ]) 
 ...
 AC_MSG_CHECKING([whether to compile in debug mode]) 
