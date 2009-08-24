@@ -637,7 +637,7 @@ Fields, from left to right in comma separated file:
 | comp type | if previous was non-zero, indicate what type of component it s |
 | --- | --- |
 
-| Research points | Points cost to research it (price = points/32) |
+| Research points | Points cost to research it (price = points/32, capped at 450) |
 | --- | --- |
 
 | keyTopic | Is it a key topic? Visual effect only. |
