@@ -118,6 +118,9 @@ This works as follows:
 GenPat /some/where/old_version /some/where/else/new_version file.vpatch
 ```
 
+ * Test the installer, and also test the crash handler via the --crash command line option, to make sure it produces a good dump file!
+
+
 
 ## Wait
 Wait a few days between tagging and actually announcing the release publicly, because nearly always some mistakes creep in, and it is troublesome to sort them out after people started installing/downloading broken versions.
