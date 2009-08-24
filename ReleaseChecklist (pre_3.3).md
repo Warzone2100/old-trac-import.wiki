@@ -65,6 +65,13 @@ Modify the PACKAGE_STRING macro to "Warzone 2100 <version>", the PACKAGE_VERSION
 #define VERSION "2.0.8"
 ```
 
+In lib/netplay/netplay.c, if the network protocol has changed, do not forget to bump the version.
+
+```
+char VersionString[VersionStringSize] = "2.2";
+```
+
+
 
 ## Add new version to the Bug Tracker
 Make sure to create a new version in the Bug Tracker so people can submit bug-reports for it.
