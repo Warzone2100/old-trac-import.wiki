@@ -28,7 +28,7 @@ Until the newer version is released for these operation systems, please use the 
 | [Fedora AMD64 RPM (no videos)](https://sourceforge.net/project/downloading.php?group_id=142032&filename=warzone2100-2.2.1-1.fc10.x86_64.rpm&a=47719487) | ~47 MB  |  |
 | [Fedora AMD64 RPM (debug symbols)](https://sourceforge.net/project/downloading.php?group_id=142032&filename=warzone2100-debuginfo-2.2.1-1.fc10.x86_64.rpm&a=77007531)  | ~4 MB |  |
 
-#### System requirements
+### System requirements
 
 Operating system - one of:
 
@@ -36,7 +36,7 @@ Operating system - one of:
  * Mac OS X 10.4 or higher
  * Linux or BSD
 
-#### Note for OS X
+### Note for OS X
 
  1. If you're on 10.4 you need X11 installed, which can be found on the install DVD 
  2. If you have a Nvidia based Mac on 10.5.7, there is a Apple bug that doesn't allow textures to be shown.  Please report the issue to Apple!
