@@ -18,6 +18,16 @@
 
 Warzone 2100 2.2.2 is also available at [our Sourceforge mirror](http://sourceforge.net/project/showfiles.php?group_id=142032&package_id=155940) and [our GNA mirror](http://download.gna.org/warzone/releases/2.2/). Most of the above links use our Sourceforge mirror.
 
+### Stable / 2.2.1 / 2009-06-21
+
+Until the newer version is released for these operation systems, please use the previous version:
+
+| [Mac OS X Universal Binary (with videos)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2.1-fmv.dmg) | ~213 MB |  |
+| --- | --- | --- |
+| [Mac OS X Universal Binary (no videos)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2.1-nofmv.dmg) | ~50 MB |  |
+| [Fedora AMD64 RPM (no videos)](https://sourceforge.net/project/downloading.php?group_id=142032&filename=warzone2100-2.2.1-1.fc10.x86_64.rpm&a=47719487) | ~47 MB  |  |
+| [Fedora AMD64 RPM (debug symbols)](https://sourceforge.net/project/downloading.php?group_id=142032&filename=warzone2100-debuginfo-2.2.1-1.fc10.x86_64.rpm&a=77007531)  | ~4 MB |  |
+
 #### System requirements
 
 Operating system - one of:
