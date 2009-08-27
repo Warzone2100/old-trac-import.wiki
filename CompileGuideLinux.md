@@ -38,7 +38,7 @@ If you use the script, you don't have to use the following steps, the script wil
 apt-get install subversion build-essential automake flex bison \
  libpopt-dev libpng12-dev libsdl1.2-dev libsdl-net1.2-dev \
  libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev \
- libsqlite3-dev
+ libsqlite3-dev zip
 ```
 
 ### Building of QuesoGLC
