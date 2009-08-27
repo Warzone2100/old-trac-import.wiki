@@ -6,7 +6,11 @@ Useful links:
 
 [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide) | [/timeline?daysback=5&wiki=on Wiki timeline] | [/timeline?daysback=5&ticket=on Ticket timeline] | [/timeline?daysback=5&changeset=on Checkin timeline]
 
-Interested in contributing to Warzone? Here's how you can help:
+Interested in contributing to Warzone? Here's how you can help.
+
+## Feature requests
+
+Want to see Warzone improved in some way? Check if it is already on our [official to do list](https://github.com/Warzone2100/old-trac-import/wiki/ToDoList#). If it is not, feel free to suggest it in the forum. Please do not add feature requests to the bug tracker unless you have a working patch you want us to consider.
 
 ## Maps
 
