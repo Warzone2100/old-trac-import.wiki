@@ -8,6 +8,12 @@ Useful links:
 
 Interested in contributing to Warzone? Here's how you can help.
 
+## Communication
+
+Most developer communication happens in the issue tracker, on IRC and on the forums. There is also a low-volume email list that is used for important communications. All new tickets in the issue tracker are also sent to the email list.
+
+We use the Freenode IRC network. The IRC channel to frequent for gamers is #warzone2100, while the developer talk happens on #warzone2100-dev
+
 ## Feature requests
 
 Want to see Warzone improved in some way? Check if it is already on our [official to do list](https://github.com/Warzone2100/old-trac-import/wiki/ToDoList#). If it is not, feel free to suggest it in the forum. Please do not add feature requests to the bug tracker unless you have a working patch you want us to consider.
