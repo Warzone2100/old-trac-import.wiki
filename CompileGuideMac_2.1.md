@@ -40,10 +40,15 @@ Leopard already comes with a compatible version of Bison so this step can be ski
 
 ## Obtain/Build Warzone 2.1 Source
 Obtain Warzone 2.1 source from http://wz2100.net/download or from the Warzone SVN repository at https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/ (use either the trunk or branches/2.2). To build Warzone, run:
+
  cd /warzone_src_directory/macosx
  xcodebuild -project Warzone.xcodeproj -target Warzone -configuration Release
- *Make sure to replace warzone_src_directory with the path to the Warzone source
- *Replace "-configuration Release" with "-configuration Debug" for the debug version
+ * Make sure to replace warzone_src_directory with the path to the Warzone source
+ * Replace "-configuration Release" with "-configuration Debug" for the debug version
+ * you can do the equivalent of a "make clean" via:
+
+ xcodebuild clean
+
 
 
 A prompt on whether or not to accept the repository's SSL certificate will be displayed. Enter 'p' to accept the certificate permanently, 't' to accept the certificate temporarily, or 'd' to reject the certificate (required build data will not be downloaded).
@@ -78,5 +83,11 @@ when starting Warzone from the terminal (see [bug #11619](https://gna.org/bugs/?
  sudo ln -s /usr/X11R6/lib/libexpat.0.4.dylib      /usr/X11R6/lib/libexpat.0.dylib
 
 Be patient the first time you run Warzone; it may take a minute or two to start up (possibly due to config files, etc. being created?).
+
+The following command allows you to start Warzone in debug mode, assuming you compiled it that way, leaving a log file in your ~/Desktop. This is useful in finding bugs that crash Warzone and will help us fix them. You can set these in your shell startup as an alias.
+
+ /Applications/Warzone.app/Contents/MacOS/Warzone --debug all --debugfile ~/Desktop/warzone.log
+
+You would need to have compiled as above in Debug configuration.
 
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
