@@ -4,7 +4,7 @@ Bugs are different kinds of errors and glitches that sometimes can even lead to 
 
 ## How to report bugs
 
- 1. Use the [search](http://developer.wz2100.net/search) to find out, if your bug has not been reported yet.
+ 1. Use the [search](http://developer.wz2100.net/search) to find out if your problem has already been reported (also search the closed tickets, since the problem might be fixed already in SVN).
  1. If you did find it there and you have more information than was provided by the original reporter, add your information.
  1. If you did not find it, [submit a new bug report](http://developer.wz2100.net/newticket).
  1. Write something meaningful into the summary. Not just "I found a bug", but instead write "Crash when building units" (for example).
