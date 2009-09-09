@@ -8,14 +8,14 @@ Bugs are different kinds of errors and glitches that sometimes can even lead to 
  1. If you did find it there and you have more information than was provided by the original reporter, add your information.
  1. If you did not find it, [submit a new bug report](http://developer.wz2100.net/newticket).
  1. Write something meaningful into the summary. Not just "I found a bug", but instead write "Crash when building units" (for example).
- 1. Give a very detailed description of the bug and how to reproduce it. **This is the most important information! **
+ 1. Give a very detailed description of the bug and how to reproduce it. **This is the most important information! ** Also include your game options, if you changed them from the defaults.
+ 1. State which operating system and version of it you are running. This includes the service pack under Windows and the distribution on Linux.
+ 1. Information about your graphics/audio hardware/drivers is very useful to us.
  1. If you are using the trunk version from Subversion, be sure to add the used revision, too.
  1. If you are using a version from a package repository, be sure to add information on the package.
- 1. State which operating system and version of it you are running. This includes the service pack under Windows and the distribution on Linux.
- 1. Information about the game options you chose and the drivers (video/audio) you use and your hardware is very useful to us.
- 1. Additionally you could provide backtraces, logfiles, screenshots and other additional information you can get as an attachment (backtraces etc. in pastebins ("nopaste") or on upload sites are *NOT* useful). Don't compress text files, just attach them. If you include shorter logs in the description, please enclose them in ``` and ``` to preserve the formatting.
  1. **Savegames that can reproduce the issue are very much welcomed! ** Package the savegamename.gam, savegamename.es (if exists), and everything in the savegamename folder as well in a zip file.
- 1. If you can, please attach the crash mini dump file to your bug report. If you are using an executable you compiled yourself, please attach the executable as well, so that the developers can use it to extract information from the dump file.
+ 1. If you have one, please attach the crash mini dump file to your bug report. If you are using an executable you compiled yourself, please attach the executable as well, so that the developers can use it to extract information from the dump file.
+ 1. Additionally you could provide backtraces, logfiles, screenshots and other additional information you can get as an attachment (backtraces etc. in pastebins ("nopaste") or on upload sites are *NOT* useful). Don't compress text files, just attach them. If you include shorter logs in the description, please enclose them in ``` and ``` to preserve the formatting.
 
 You should know [how to report bugs effectively](http://www.chiark.greenend.org.uk/~sgtatham/bugs.html) and you might want to read a further article on [how to ask questions the smart way](http://www.catb.org/~esr/faqs/smart-questions.html) or [getting answers](http://mikeash.com/getting_answers.html).
 
