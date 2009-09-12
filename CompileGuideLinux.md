@@ -10,26 +10,9 @@ The source code can be built in two ways:
  * The second is using static makefiles with “make -f Makefile.raw”
    * You need edit makerules/confik.mk(.tmpl) for this to work!
 
-## Ubuntu 8.10
+## Example procedure for Debian-based systems
 
-### Using the svn install script "warzonecompile.sh"
-For automated compiling from SVN on Ubuntu (Hardy and newer), use the script at [http://www.zimmerfamily.net/michi/warzonecompile.sh](http://www.zimmerfamily.net/michi/warzonecompile.sh) (forum topic is [here](http://forums.wz2100.net/viewtopic.php?t=3397))
-
-After downloading the script to your $HOME directory, run:
-
-```
-#!sh
-cd
-chmod +rx warzonecompile.sh
-./warzonecompile.sh
-```
-It will tell you to run "sudo make install", but you dont have to.
-
-If you want to update later using "svn up&&make", you better don't run "make install"
-
-Oh and installing mods is also easier when it's not installed system-wide, because you can put them in "~/warzone/data/...".
-
-If you use the script, you don't have to use the following steps, the script will do that for you:
+Below is also a script to automate some of these steps.
 
 ### Installation of necessary packages
 
@@ -41,14 +24,7 @@ apt-get install subversion build-essential automake flex bison \
  libsqlite3-dev zip
 ```
 
-### Building of QuesoGLC
-
-QuesoGLC is part of Ubuntu and can be installed with command:
-```
-#!sh
-apt-get install libglc-dev
-```
-If you are using an older version of Ubuntu without the package see [Instructions for installing QuesoGLC ](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#)
+If you are using a really old distribution without libglc-dev, see [Instructions for installing QuesoGLC](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#).
 
 ### Building of Warzone 2100
 
@@ -62,28 +38,62 @@ svn co https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk/ .
 
 ./autogen.sh
 ./configure
+#or ./configure --prefix=/where/to/install/the/game
 make
-sudo make install
+```
+After this you can run the game, though you have to specify the path to the binary (like "src/warzone2100" when you are in the top of the source tree, or "~/warzone/src/warzone2100" when the source tree is in ~/warzone; a symbolic link doesn't work, the game doesn't find its data then). This should work for most cases, though translations only work when they are installed into /usr or /usr/local.
+
+
+### Installing
+
+```
+#!sh
+make install
 ```
 
-This installs the game into /usr/local. If you want keep all Warzone files neatly in one directory, you can also use [xstow](http://xstow.sourceforge.net/xstow.html) (in the following, replace "username" with your user name, and "version" with the version of Warzone you want to install).
+installs the game into /usr/local by default, or the directory you specified with the --prefix option to ./configure. Installing into /usr or /usr/local is not recommended, since you cannot keep track of the installed files that way, and when you install a newer version of Warzone over the old one, some old files might remain and break the game (and installing into /usr breaks your package management). As mentioned before, you don't have to install the game if you don't want to use a translation.
 
-As root do (on Debian/Ubuntu):
+To keep all Warzone files neatly in one directory, you can use [xstow](http://xstow.sourceforge.net/xstow.html) (in the following, replace "username" with your user name, and "version" with the version of Warzone you want to install).
+
+As root do:
 ```
+#!sh
 apt-get install xstow
 mkdir /usr/local/stow
 chown username /usr/local/stow
 ```
+This creates a directory /usr/local/stow writable by your own user account, so you can run "make install" without root access.
 
 Then in the Warzone source tree do:
 ```
+#!sh
 ./autogen.sh
 ./configure --prefix=/usr/local/stow/warzone2100-version
 make
 make install
-sudo xstow /usr/local/stow/warzone2100-version
+sudo cd /usr/local/stow
+sudo xstow warzone2100-version)
 ```
-This installs symbolic links from /usr/local/stow/warzone2100-version to /usr/local/bin etc, so you can run the game with "warzone2100". To remove the symlinks, use the -D option to xstow, to recreate the links use -R (this makes sure all files are linked, and all links are valid, useful when you reinstall the game into the same directory).
+This installs symbolic links from /usr/local/stow/warzone2100-version to /usr/local/bin etc, so you can run the game with "warzone2100". To remove the symlinks, use the -D option to xstow, to recreate the links use -R (this makes sure all files are linked, and all links are valid).
+
+To update the game, either install into a new directory, run "xstow -D" to remove the links for the old version, then run xstow on the new directory. Or if you want to use the same directory, remove it completely first (to make sure no old files are left), install again, and run "xstow -R" on it to update the symlinks.
+
+### Using the svn install script "warzonecompile.sh"
+
+For automated compiling from SVN on Ubuntu (Hardy and newer), you can use the script at [http://www.zimmerfamily.net/michi/warzonecompile.sh](http://www.zimmerfamily.net/michi/warzonecompile.sh) (forum topic is [here](http://forums.wz2100.net/viewtopic.php?t=3397))
+
+After downloading the script to your $HOME directory, run:
+
+```
+cd
+chmod +rx warzonecompile.sh
+./warzonecompile.sh
+```
+It will tell you to run "sudo make install", but you dont have to.
+
+If you want to update later using "svn up&&make", you better don't run "make install"
+
+Oh and installing mods is also easier when it's not installed system-wide, because you can put them in "~/warzone/data/...".
 
 
 ## Problems and Solutions
