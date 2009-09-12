@@ -6,7 +6,7 @@
 
 | [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.2/warzone2100-2.2.2.exe/download)^[1]^  | ~48 MB |
 | --- | --- |
-| [coming soon! Mac OS X Universal Binary (with videos)] | ~213 MB |
+| [Mac OS X Universal Binary (with videos)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2.2_fmv.dmg!) | ~213 MB |
 | [Mac OS X Universal Binary (no videos)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2.2_nofmv.dmg) | ~50 MB |
 | [Source code (.gz tarball)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.2/warzone2100-2.2.2.tar.gz/download) | ~48 MB |
 | [Fedora AMD64 RPM (no videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.2/warzone2100-2.2.2-1.fc10.x86_64.rpm/download) | ~45 MB  |
@@ -17,13 +17,6 @@
 ^[2]^ Place this file in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.2/sequences.wz` in Mac OS X, or `~/.warzone2100-2.2/sequences.wz` in Linux.
 
 Warzone 2100 2.2.2 is also available at [our Sourceforge mirror](http://sourceforge.net/project/showfiles.php?group_id=142032&package_id=155940) and [our GNA mirror](http://download.gna.org/warzone/releases/2.2/). Most of the above links use our Sourceforge mirror.
-
-### Stable / 2.2.1 / 2009-06-21
-
-Until the newer version is released for these operation systems, please use the previous version:
-
-| [Mac OS X Universal Binary (with videos)](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2.1-fmv.dmg) | ~213 MB |  |
-| --- | --- | --- |
 
 ### System requirements
 
