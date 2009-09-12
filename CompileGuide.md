@@ -12,7 +12,7 @@ We are not officially using Git, but we have a script that is supposed to keep t
 ```
 git clone git://gitorious.org/warzone2100/mainline.git
 ```
-Expect a sync with SVN every few days. The script that keeps the Git repository up-to-date can also commit changes back to SVN. So if you have cloned the repository and have some interesting commits, just ask for a merge on IRC (ask gerard_), Gitorious or the mailing list.
+~~Expect a sync with SVN every few days. The script that keeps the Git repository up-to-date can also commit changes back to SVN. So if you have cloned the repository and have some interesting commits, just ask for a merge on IRC (ask gerard_), Gitorious or the mailing list.~~ This is not updated currently.
 
 ## Compile Guides
 Different operating systems have different compile guides:
