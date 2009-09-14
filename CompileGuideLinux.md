@@ -4,11 +4,7 @@
 
 ## Instructions
 
-The source code can be built in two ways:
-
- * The first is using the standard GNU toolchain with “./configure && make”. (You need to call ./autogen.sh beforehand, if you downloaded from SVN.)
- * The second is using static makefiles with “make -f Makefile.raw”
-   * You need edit makerules/confik.mk(.tmpl) for this to work!
+The source code can be built using the standard GNU toolchain with “./configure && make”. (You need to call ./autogen.sh beforehand, if you downloaded from SVN.)
 
 ## Example procedure for Debian-based systems
 
