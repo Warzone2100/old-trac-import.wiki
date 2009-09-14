@@ -13,7 +13,7 @@
 | [soon!! Fedora AMD64 RPM (debug symbols)]  | ~4 MB |
 | [sequences.wz (low quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/lo/sequences.wz)^[2]^ | ~162 MB |
 | [sequences.wz (high quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/hi/sequences.wz)^[2]^ | ~545 MB |
-^[1]^ The Windows installer will download the high quality video files if you choose that option when you run the installer.
+^[1]^ The Windows installer will download the high quality video files if you choose that option when you run it.
 
 ^[2]^ Place it in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.2/sequences.wz` in Mac OS X, or `~/.warzone2100-2.2/sequences.wz` in Linux.
 
