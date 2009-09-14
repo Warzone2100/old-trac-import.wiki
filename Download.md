@@ -4,7 +4,7 @@
 
 ### Stable / 2.2.3 / 2009-09-13
 
-| [soon!! Windows Installer]^[1]^  | ~48 MB |
+| [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.3/warzone2100-2.2.3.exe/download)^[1]^  | ~48 MB |
 | --- | --- |
 | [soon!! Mac OS X Universal Binary (with low quality videos)] | ~213 MB |
 | [soon!! Mac OS X Universal Binary (no videos)] | ~50 MB |
