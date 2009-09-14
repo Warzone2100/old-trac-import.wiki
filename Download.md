@@ -9,7 +9,7 @@
 | [soon!! Mac OS X Universal Binary (with low quality videos)] | ~213 MB |
 | [soon!! Mac OS X Universal Binary (no videos)] | ~50 MB |
 | [Source code (.gz tarball)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.3/warzone2100-2.2.3.tar.gz/download) | ~48 MB |
-| [soon!! Fedora AMD64 RPM (no videos)] | ~45 MB  |
+| [Fedora AMD64 RPM (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.3/warzone2100-2.2.3-1.fc10.x86_64.rpm/download) | ~45 MB  |
 | [soon!! Fedora AMD64 RPM (debug symbols)]  | ~4 MB |
 | [sequences.wz (low quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/lo/sequences.wz)^[2]^ | ~162 MB |
 | [sequences.wz (high quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/hi/sequences.wz)^[2]^ | ~545 MB |
