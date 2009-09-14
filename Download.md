@@ -17,7 +17,7 @@
 
 ^[2]^ Place it in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.2/sequences.wz` in Mac OS X, or `~/.warzone2100-2.2/sequences.wz` in Linux.
 
-Warzone 2100 2.2.3 is also available at [our Sourceforge mirror](http://sourceforge.net/project/showfiles.php?group_id=142032&package_id=155940) and [our GNA mirror](https://sourceforge.net/projects/warzone2100/). Most of the above links use our Sourceforge mirror.
+Warzone 2100 2.2.3 is also available at [our Sourceforge mirror](http://sourceforge.net/project/showfiles.php?group_id=142032&package_id=155940) and [our GNA mirror](http://download.gna.org/warzone/releases/2.2/). Most of the above links use our Sourceforge mirror.
 
 ### System requirements
 
