@@ -11,11 +11,11 @@
 | [Source code (.gz tarball)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.2/warzone2100-2.2.2.tar.gz/download) | ~48 MB |
 | [Fedora AMD64 RPM (no videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.2/warzone2100-2.2.2-1.fc10.x86_64.rpm/download) | ~45 MB  |
 | [Fedora AMD64 RPM (debug symbols)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.2/warzone2100-debuginfo-2.2.2-1.fc10.x86_64.rpm/download)  | ~4 MB |
-| [sequences-en-lo-2.2-1.wz (low quality videos)](http://download.gna.org/warzone/videos/2.2/warzone2100-sequences-en-lo-2.2-1.wz)^[2]^ | ~162 MB |
+| [sequences.wz (low quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/lo/sequences.wz)^[2]^ | ~162 MB |
 | [sequences.wz (high quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/hi/sequences.wz)^[2]^ | ~545 MB |
 ^[1]^ The Windows installer will download the low quality video files if you choose that option when you run the installer.
 
-^[2]^ Rename this file (if needed) to sequences.wz and place it in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.2/sequences.wz` in Mac OS X, or `~/.warzone2100-2.2/sequences.wz` in Linux.
+^[2]^ Place it in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.2/sequences.wz` in Mac OS X, or `~/.warzone2100-2.2/sequences.wz` in Linux.
 
 Warzone 2100 2.2.2 is also available at [our Sourceforge mirror](http://sourceforge.net/project/showfiles.php?group_id=142032&package_id=155940) and [our GNA mirror](http://download.gna.org/warzone/releases/2.2/). Most of the above links use our Sourceforge mirror.
 
