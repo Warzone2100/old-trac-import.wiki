@@ -1,5 +1,3 @@
-**NOTE**: These are instructions for building Warzone 2.1 on OS X 10.4 (Tiger) and may not work on Leopard, although the steps may be similar.
-
 ## Obtain Xcode
 Obtain Xcode from an OS X installation CD or from the [Apple developer website](http://developer.apple.com/tools/xcode/) (account required).
 
