@@ -21,7 +21,7 @@ cd /bison_src_directory
 make                    # Compile the source
 sudo make install       # Install Bison (default directory is /usr/local/bin/).
 ```
- * Make sure to replace bison_src_directory with the path to the Bison source
+ * Make sure to replace `bison_src_directory` with the path to the Bison source
 
 ### If using Xcode 2.4.1
 Next modify your PATH environmental variable, if needed, so that Bison 2.3 is used instead of the default OS X Bison. If you installed Bison to the default directory, type:
@@ -55,8 +55,8 @@ cd /warzone_src_directory/macosx
 xcodebuild -project Warzone.xcodeproj -target Warzone -configuration Release
 ```
 
- * Make sure to replace warzone_src_directory with the path to the Warzone source
- * Replace "-configuration Release" with "-configuration Debug" for the debug version
+ * Make sure to replace `warzone_src_directory` with the path to the Warzone source
+ * Replace "`-configuration Release`" with "`-configuration Debug`" for the debug version
  * you can do the equivalent of a "make clean" via: `xcodebuild clean`
 
 
