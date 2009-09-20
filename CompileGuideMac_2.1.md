@@ -40,13 +40,14 @@ Leopard already comes with a compatible version of Bison so this step can be ski
 ## Obtain/Build Warzone 2.1 Source
 Obtain Warzone 2.1 source from http://wz2100.net/download or from the Warzone SVN repository at https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/ (use either the trunk or branches/2.2). To build Warzone, run:
 
- cd /warzone_src_directory/macosx
- xcodebuild -project Warzone.xcodeproj -target Warzone -configuration Release
+```
+cd /warzone_src_directory/macosx
+xcodebuild -project Warzone.xcodeproj -target Warzone -configuration Release
+```
+
  * Make sure to replace warzone_src_directory with the path to the Warzone source
  * Replace "-configuration Release" with "-configuration Debug" for the debug version
- * you can do the equivalent of a "make clean" via:
-
- xcodebuild clean
+ * you can do the equivalent of a "make clean" via: `xcodebuild clean`
 
 
 
@@ -69,23 +70,29 @@ A prompt on whether or not to accept the repository's SSL certificate will be di
 
 
 
-If there are any errors during the build, try to build the code a second time (this sometimes rectifies the problem). The outputted .app file will be "*/warzone_src_directory/macosx/build/Release/Warzone.app*" (or "*/warzone_src_directory/macosx/build/Debug/Warzone.app*" if the debug version was built).
+If there are any errors during the build, try to build the code a second time (this sometimes rectifies the problem). The outputted .app file will be "`/*warzone_src_directory*/macosx/build/Release/Warzone.app`" (or "`/*warzone_src_directory*/macosx/build/Debug/Warzone.app`" if the debug version was built).
 
 If you get the error:
- dyld: Library not loaded: /usr/X11R6/lib/libfontconfig.1.dylib
-  Referenced from: Warzone.app/Contents/MacOS/../Frameworks/QuesoGLC.framework/Versions/A/QuesoGLC
-  Reason: image not found 
+```
+dyld: Library not loaded: /usr/X11R6/lib/libfontconfig.1.dylib
+ Referenced from: Warzone.app/Contents/MacOS/../Frameworks/QuesoGLC.framework/Versions/A/QuesoGLC
+ Reason: image not found 
+```
 when starting Warzone from the terminal (see [bug #11619](https://gna.org/bugs/?11619)), run the following commands:
 
- sudo ln -s /usr/X11R6/lib/libfontconfig.1.0.dylib /usr/X11R6/lib/libfontconfig.1.dylib
- sudo ln -s /usr/X11R6/lib/libfreetype.6.3.dylib   /usr/X11R6/lib/libfreetype.6.dylib
- sudo ln -s /usr/X11R6/lib/libexpat.0.4.dylib      /usr/X11R6/lib/libexpat.0.dylib
+```
+sudo ln -s /usr/X11R6/lib/libfontconfig.1.0.dylib /usr/X11R6/lib/libfontconfig.1.dylib
+sudo ln -s /usr/X11R6/lib/libfreetype.6.3.dylib   /usr/X11R6/lib/libfreetype.6.dylib
+sudo ln -s /usr/X11R6/lib/libexpat.0.4.dylib      /usr/X11R6/lib/libexpat.0.dylib
+```
 
 Be patient the first time you run Warzone; it may take a minute or two to start up (possibly due to config files, etc. being created?).
 
 The following command allows you to start Warzone in debug mode, assuming you compiled it that way, leaving a log file in your ~/Desktop. This is useful in finding bugs that crash Warzone and will help us fix them. You can set these in your shell startup as an alias.
 
- /Applications/Warzone.app/Contents/MacOS/Warzone --debug all --debugfile ~/Desktop/warzone.log
+```
+/Applications/Warzone.app/Contents/MacOS/Warzone --debug all --debugfile ~/Desktop/warzone.log
+```
 
 Compiling a debug version instead of a release version will produce a more detailed debug log.
 
