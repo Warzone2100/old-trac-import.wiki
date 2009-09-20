@@ -5,13 +5,14 @@ Obtain Xcode from an OS X installation CD or from the [Apple developer website](
 
 You will need Xcode version:
 
- ***2.4.1** or **2.5** if using Tiger
- ***3.1** if using Leopard (3.0 will not work due to [this bug](http://developer.apple.com/qa/qa2007/qa1567.html), even with the workaround)
+ * **2.4.1** or **2.5** if using Tiger
+ * **3.1** if using Leopard (3.0 will not work due to [this bug](http://developer.apple.com/qa/qa2007/qa1567.html), even with the workaround)
+ * **3.2** if using Snow Leopard (install with 10.4 support)
 
 ## Obtain/Build Bison
 
 **NOTE**: Skip this section (all of "*Obtain/Build Bison*") if:
- * Building on Leopard (Leopard has a compatible version of Bison by default)
+ * Building on Leopard or newer (Leopard has a compatible version of Bison by default)
  * Using Warzone source code from SVN **trunk** revision 5887 (28 Aug 2008) or SVN **2.1 branch** revision 5921 (3 Sept 2008) or newer (Bison is handled automatically)
 
 
@@ -88,6 +89,6 @@ The following command allows you to start Warzone in debug mode, assuming you co
 
  /Applications/Warzone.app/Contents/MacOS/Warzone --debug all --debugfile ~/Desktop/warzone.log
 
-You would need to have compiled as above in Debug configuration.
+Compiling a debug version instead of a release version will produce a more detailed debug log.
 
 [Category:Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Coding#)
