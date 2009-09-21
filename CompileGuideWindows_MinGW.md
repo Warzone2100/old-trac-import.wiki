@@ -25,6 +25,8 @@ You will now need to get the Warzone source code. For this install [TortoiseSVN]
 
 Now, after installing TortoiseSVN, create an empty directory where you want the source code to be downloaded into. Right click that directory and select "SVN Checkout...". In the window that appears enter this for "URL of repository": "https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk". Now click "OK" and the source code starts downloading, I suggest you grab a cup of coffee around now (as this might take about 5-10 minutes depending on the quality of your and gna.org's connection).
 
+*Note: Compiling the trunk generates an exe file that is only playable in single player mode since it is very unlikely that is someone online hosting the a game with the latest revision of trunk. It is more probable that there are games online with the latest release version of wz2100. If you want to join these games with your self compiled exe you may not checkout the trunk but need to checkout i.e. /branches/2.2.3* 
+
 ## Setting things up to get ready for compiling
 Now download the [developer's package](http://download.gna.org/warzone/development/devpkg/2.1/mingw32/), make sure to choose the most recent one that has "mingw32" and "2.1" in its name.
 If you want to build the translations (not required) you want the *"extras"* variant. Otherwise just take the smaller normal file.
