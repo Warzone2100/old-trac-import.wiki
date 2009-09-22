@@ -7,7 +7,7 @@
 | [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.3/warzone2100-2.2.3.exe/download)^[1]^  | ~48 MB |
 | --- | --- |
 | [soon!! Mac OS X Universal Binary (with low quality videos)] | ~213 MB |
-| [soon!! Mac OS X Universal Binary (no videos)] | ~50 MB |
+| [Mac OS X Universal Binary (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.3/warzone2100-2.2.3-novideo.dmg/download) | ~52 MB |
 | [Source code (.gz tarball)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.3/warzone2100-2.2.3.tar.gz/download) | ~48 MB |
 | [Fedora AMD64 RPM (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.3/warzone2100-2.2.3-1.fc10.x86_64.rpm/download) | ~45 MB  |
 | [Fedora AMD64 RPM (debug symbols)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.3/warzone2100-debuginfo-2.2.3-1.fc10.x86_64.rpm/download)  | ~4 MB |
