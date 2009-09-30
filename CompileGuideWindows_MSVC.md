@@ -22,7 +22,7 @@ This will guide you through the steps necessary to compile Warzone on Windows us
 
 ## Preparing
 
- 1. Extract the Developer's Package into the directory where you have the Warzone 2100 sourcecode, right where the src/ and data/ directories are.
+ 1. Extract the Developer's Package into the directory where you have the Warzone 2100 sourcecode, right where the src/, data/, win32/ and other directories are. Note: You will find a "devpk" folder in the package, this will be a new folder in the root of the Warzone 2100 sourcecode folder.
  1. Open the Solution “Warzone2100.sln” or the Project “Warzone2100.vcproj” (They were created using MSVC 2005, so a one-time conversion will be required on newer MSVC)
  1. Your environment PATH variable should include the “<path to GnuWin32>/bin” directory. This should be where your bison.exe, flex.exe and gettext files were installed.
  1. Under Properties –> Debugging –> Set your additional command line arguments. At a minimum you should specify the data directory using the --datadir commandline option
