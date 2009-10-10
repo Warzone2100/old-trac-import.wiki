@@ -126,7 +126,11 @@ This works as follows:
 GenPat /some/where/old_version /some/where/else/new_version file.vpatch
 ```
 
- * Test the installer, and also test the crash handler via the --crash command line option, to make sure it produces a good dump file!
+## Do a crash handler test!
+ * Test the installer (windows only)  Test the .dmg (mac only)
+ * Test the crash handler via the --crash command line option, to make sure it produces a good dump file!
+ * You will see a assert() in debug builds, and we do NOT want to release debug builds.
+ * If you are testing the crash handler in debug builds, use --noassert to skip it.
 
 
 
