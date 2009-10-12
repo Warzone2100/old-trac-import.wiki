@@ -2,22 +2,22 @@
 
 ## Latest releases
 
-### Stable / 2.2.3 / 2009-09-13
+### Stable / 2.2.4 / 2009-10-11
 
-| [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.3/warzone2100-2.2.3.exe/download)^[1]^  | ~48 MB |
+| [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-2.2.4.exe/download)^[1]^  | ~48 MB |
 | --- | --- |
-| [Mac OS X Universal Binary (with low quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.3/warzone2100-2.2.3-lqvideo.dmg/download) | ~222 MB |
-| [Mac OS X Universal Binary (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.3/warzone2100-2.2.3-novideo.dmg/download) | ~52 MB |
-| [Source code (.gz tarball)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.3/warzone2100-2.2.3.tar.gz/download) | ~48 MB |
-| [Fedora AMD64 RPM (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.3/warzone2100-2.2.3-1.fc10.x86_64.rpm/download) | ~45 MB  |
-| [Fedora AMD64 RPM (debug symbols)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.3/warzone2100-debuginfo-2.2.3-1.fc10.x86_64.rpm/download)  | ~4 MB |
+| [Coming soon!] | ~222 MB |
+| [Coming soon!] | ~52 MB |
+| [Coming soon! | ~48 MB |
+| [Coming soon! Fedora AMD64 RPM (no videos)] | ~45 MB  |
+| [Coming soon! Fedora AMD64 RPM (debug symbols)]  | ~4 MB |
 | [sequences.wz (low quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/lo/sequences.wz)^[2]^ | ~162 MB |
 | [sequences.wz (high quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/hi/sequences.wz)^[2]^ | ~545 MB |
 ^[1]^ The Windows installer will download the high quality video files if you choose that option when you run it.
 
 ^[2]^ Place it in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.2/sequences.wz` in Mac OS X, or `~/.warzone2100-2.2/sequences.wz` in Linux.
 
-Warzone 2100 2.2.3 is also available at [our Sourceforge mirror](https://sourceforge.net/projects/warzone2100/) and [our GNA mirror](http://download.gna.org/warzone/releases/2.2/). Most of the above links use our Sourceforge mirror.
+Warzone 2100 2.2.4 is also available at [our Sourceforge mirror](https://sourceforge.net/projects/warzone2100/) and [our GNA mirror](http://download.gna.org/warzone/releases/2.2/). Most of the above links use our Sourceforge mirror.
 
 ### System requirements
 
