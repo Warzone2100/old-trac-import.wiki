@@ -9,8 +9,8 @@
 | [Coming soon!] | ~222 MB |
 | [Coming soon!] | ~52 MB |
 | [Source code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-2.2.4.tar.gz/download) | ~48 MB |
-| [Coming soon! Fedora AMD64 RPM (no videos)] | ~45 MB  |
-| [Coming soon! Fedora AMD64 RPM (debug symbols)]  | ~4 MB |
+| [Fedora AMD64 RPM (no videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-2.2.4-1.fc10.x86_64.rpm/download) | ~45 MB  |  |
+| [Fedora AMD64 RPM (debug symbols)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-debuginfo-2.2.4-1.fc10.x86_64.rpm/download)  | ~4 MB |
 | [sequences.wz (low quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/lo/sequences.wz)^[2]^ | ~162 MB |
 | [sequences.wz (high quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/hi/sequences.wz)^[2]^ | ~545 MB |
 ^[1]^ The Windows installer will download the high quality video files if you choose that option when you run it.
