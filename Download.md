@@ -8,7 +8,7 @@
 | --- | --- |
 | [Coming soon!] | ~222 MB |
 | [Coming soon!] | ~52 MB |
-| [Coming soon! | ~48 MB |
+| [Source code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-2.2.4.tar.gz/download) | ~48 MB |
 | [Coming soon! Fedora AMD64 RPM (no videos)] | ~45 MB  |
 | [Coming soon! Fedora AMD64 RPM (debug symbols)]  | ~4 MB |
 | [sequences.wz (low quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/lo/sequences.wz)^[2]^ | ~162 MB |
