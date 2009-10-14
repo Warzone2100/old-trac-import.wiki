@@ -69,11 +69,11 @@ Then in the Warzone source tree do:
 make
 make install
 sudo cd /usr/local/stow
-sudo xstow warzone2100-version)
+sudo xstow warzone2100-version
 ```
-This installs symbolic links from /usr/local/stow/warzone2100-version to /usr/local/bin etc, so you can run the game with "warzone2100". To remove the symlinks, use the -D option to xstow, to recreate the links use -R (this makes sure all files are linked, and all links are valid).
+This installs symbolic links from /usr/local/stow/warzone2100-version to /usr/local/bin etc, so you can run the game with "warzone2100". To remove the symlinks again, use the -D option to xstow.
 
-To update the game, either install into a new directory, run "xstow -D" to remove the links for the old version, then run xstow on the new directory. Or if you want to use the same directory, remove it completely first (to make sure no old files are left), install again, and run "xstow -R" on it to update the symlinks.
+To update the game, either install into a new directory, run "xstow -D warzone-old" to remove the links for the old version, then run xstow on the new directory. Or if you want to use the same directory, run "xstow -D" on it, remove it completely (to make sure no old files are left), install again, then run "xstow" on it to recreate the symlinks.
 
 ### Using the svn install script "warzonecompile.sh"
 
