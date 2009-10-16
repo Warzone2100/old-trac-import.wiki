@@ -38,12 +38,12 @@ Dev platform/software:
 
 Other machine:
 
- * mid-2008 MacBook
- * Core 2 Duo T8100
- * 4 GB RAM
- * GMA X3100
+ * mid-2009 MacBook Pro 13"
+ * 2.2GHz Core 2 Duo
+ * 2 GB RAM
+ * GeForce 9400M
 
 Other machine platform/software:
 
- * OS X Leopard
+ * OS X Snow Leopard
  * Xcode
