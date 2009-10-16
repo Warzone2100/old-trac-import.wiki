@@ -56,7 +56,8 @@ More things to do:
  * Do not comment out code you want to remove (just remove it, Subversion can always get it back).
  * Always add braces following conditionals (if).
  * Put curly braces on lines of their own
- * Use C99 fixed size types only where necessary. Otherwise use usual C types.
+ * Use C99 fixed size types (uint32_t etc.) only where necessary. Otherwise use usual C types (int etc.).
+ * Don't use Pumpkin's legacy types (UDWORD etc.) in new code!
 
 Make sure your patch does not add any new compiler warnings.
 
