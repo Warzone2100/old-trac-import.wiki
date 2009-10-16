@@ -16,6 +16,7 @@ Long-term plans:
 Done:
 
  * Lots of balancing
+ * New keyboard shortcut: [S] to temporary hold position
  * Mouse button configuration
  * Some decals for terrain engine
  * Fix structure targeting AI
