@@ -89,6 +89,10 @@ Note: Changing the resolution in game will require you to restart Warzone.
 
 Note: Changing the screen resolution must be done with [command-line options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#) in versions of Warzone earlier than 2.1.
 
+## Why doesn't the game support my screen resolution?
+
+The game can use any resolution that is at least 640x480. If your screen's resolution doesn't appear in the menu, the problem is your display driver or SDL. As a workaround, you can use the command line options --width and --height, or edit the width/height values in the config file to use the resolution you want.
+
 ## Can I play the cut-scene videos (FMVs) or music from the CDs?
 
 Yes, the videos and music are available in versions 2.2 and later. (Video is not available in version 2.1, but music is.)
