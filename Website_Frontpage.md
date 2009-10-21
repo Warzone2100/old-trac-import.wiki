@@ -26,6 +26,9 @@ Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and 
 
 ## Latest happenings
 
+### *2009 October 21* - [WarzoneForum:4011 Upcoming server movement ] 
+ Expect a small downtime at the end of this week!
+
 ### *2009 October 11* - [WarzoneForum:3931 Warzone 2100 version 2.2.4 ] 
  2.2.4 is now out! **This release is network incompatible with previous versions.** (You cannot play multiplayer games with previous versions of Warzone.)
  see [WarzoneForum:3931 changelog] for more details.
