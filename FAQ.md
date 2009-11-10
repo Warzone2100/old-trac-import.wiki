@@ -36,6 +36,8 @@ For now, mods have to be installed using a relatively complicated sequence, star
 | Mac OS X: | `~/Library/Application Support/Warzone 2100 2.2/mods/global/` |
 | Linux: | `~/.warzone2100-2.2/mods/global/` |
 
+(Create the directory if it does not exist.)
+
 Then you **must alter your shortcut, or use the command line**:
 
 | Windows: | `"C:/Program Files/Warzone 2100/warzone2100.exe" --mod whatevermod.wz` |
