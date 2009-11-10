@@ -38,7 +38,7 @@ For now, mods have to be installed using a relatively complicated sequence, star
 
 (Create the directory if it does not exist.)
 
-Then you **must alter your shortcut, or use the command line**:
+Then you **must alter your shortcut, or use the command line (terminal)**:
 
 | Windows: | `"C:/Program Files/Warzone 2100/warzone2100.exe" --mod whatevermod.wz` |
 | --- | --- |
