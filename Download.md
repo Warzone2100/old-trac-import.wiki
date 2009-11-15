@@ -1,7 +1,7 @@
 # Download
 
 ## Latest releases
-### Beta / 2.3_beta1 / 2009-14-11
+### Beta / 2.3_beta1 / 2009-11-14
 | [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta1/warzone2100-2.3_beta1.exe/download/download)^[1]^  | ~48 MB |
 | --- | --- |
 | [coming soon! Mac OS X Universal Binary (with low quality videos)] | ~212 MB |  |
