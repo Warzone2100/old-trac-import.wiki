@@ -12,7 +12,14 @@ The following files need editing to have the correct version.
 Edit the ChangeLog to be in sync with the latest changes. Also make sure to put the correct date and version there (the date that you make the release of course).
 
 ### [configure.ac](https://github.com/Warzone2100/warzone2100/tree/master/configure.ac)
-Make sure to put the correct version number in the second parameter of AC_INIT. The AC_INIT directive should be somewhere at the top of the file. Make it default to release builds.
+Make sure to put the correct version number in the second parameter of AC_INIT. The AC_INIT directive should be somewhere at the top of the file.
+
+```
+AC_INIT([Warzone 2100],[2.3_beta1],[http://wz2100.net/](http://wz2100.net/),[warzone2100])
+```
+
+
+Make it default to release builds.
 
 ```
 # Add later for stricter checking: -Wextra -Wmissing-declarations -Wstrict-prototypes 
