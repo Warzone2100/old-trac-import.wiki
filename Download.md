@@ -1,5 +1,7 @@
 # Download
 
+[[TOC]]
+
 ## Latest releases
 
 ### Stable / 2.2.4 / 2009-10-11
