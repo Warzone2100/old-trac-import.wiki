@@ -4,7 +4,45 @@
 
 The Warzone 2100 Project is releasing new versions of Warzone 2100 since July 2006 and to easily keep track of the different versions this page is providing an overview of the releases by the Warzone 2100 Project. If you cannot find a package here, it could be that it is [maintained by a third party ](https://github.com/Warzone2100/old-trac-import/wiki/3rdPartyPackages#).
 
+## Version 2.3
+
+### Version 2.3.0 beta 1
+Release date: 14th November 2009 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.3_beta1/ChangeLog))
+
+ * [Source Code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta1/warzone2100-2.3_beta1.tar.gz/download) (~51 MB, tar.gz)
+
 ## Version 2.2
+
+### Version 2.2.4
+Release date: 11th October 2009 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.2.4/ChangeLog))
+
+ * [Source Code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-2.2.4.tar.gz/download) (~51 MB, tar.gz)
+
+### Version 2.2.3
+Release date: 13th September 2009 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.2.3/ChangeLog))
+
+ * [Source Code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.3/warzone2100-2.2.3.tar.gz/download) (~50 MB, tar.gz)
+
+### Version 2.2.2
+Release date: 23rd August 2009 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.2.2/ChangeLog))
+
+ * [Source Code](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2.2.tar.gz) (~48 MB, tar.gz)
+
+### Version 2.2.1
+Release date: 21st June 2009 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.2.1/ChangeLog))
+
+ * [Source Code](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2.1.tar.bz2) (~46 MB, tar.bz2)
+
+### Version 2.2.0
+Release date: 31st May 2009 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.2.0/ChangeLog))
+
+ * [Source Code](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2.0.tar.bz2) (~46 MB, tar.bz2)
+
+### Version 2.2_rc1
+Release date: 10th May 2009 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.2_rc1/ChangeLog))
+
+
+ * [Source Code](http://download.gna.org/warzone/releases/2.2/warzone2100-2.2_rc1.tar.bz2) (~48 MB, tar.bz2)
 
 ### Version 2.2_beta2
 Release date: 29th April 2009 ([ChangeLog](https://github.com/Warzone2100/warzone2100/tree/2.2_beta2/ChangeLog))
