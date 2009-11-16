@@ -58,7 +58,7 @@ Warzone can be found in many Linux distributions' repositories, although the ver
 ./configure && make
 ```
 
-Then run the game with "src/warzone2100" from the source tree. For more detailed instructions see the [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide).
+Then run the game with "src/warzone2100" from the source tree. For more detailed instructions see the LinuxCompileGuide.
 
 ## For developers
 
