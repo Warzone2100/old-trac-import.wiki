@@ -64,7 +64,7 @@ Then run the game with "src/warzone2100" from the source tree. For more detailed
 
  * [SVN Repository](https://sourceforge.net/scm/?type=svn&group_id=142032)
  * [Browse SVN Repository (HTTP)](https://github.com/Warzone2100/warzone2100/tree/master)
- * [Daily Trunk Snapshoot](http://warzone2100.svn.sourceforge.net/viewvc/warzone2100/trunk.tar.gz?view=tar)
+ * [Current Trunk Snapshoot](http://warzone2100.svn.sourceforge.net/viewvc/warzone2100/trunk.tar.gz?view=tar)
 
 Developers may also interested in our
 
