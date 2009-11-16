@@ -48,17 +48,17 @@ Operating system - one of:
 
 Older releases and debug versions of stable releases can be found on the [older releases page](https://github.com/Warzone2100/old-trac-import/wiki/Releases#).
 
-Older versions of Warzone 2100 are also available at [our Sourceforge mirror](https://sourceforge.net/projects/warzone2100/files/) and [our GNA mirror](http://download.gna.org/warzone/releases/2.2/).
+Older versions of Warzone 2100 are also available at [our Sourceforge mirror](https://sourceforge.net/projects/warzone2100/files/) and [our GNA mirror](http://download.gna.org/warzone/releases/).
 
 ## Warzone on Linux
 
 Warzone can be found in many Linux distributions' repositories, although the versions in most repositories are older than the ones found here. Warzone can also be built by downloading the source and using the standard Linux method of:
 
 ```
-./configure && make && make install
+./configure && make
 ```
 
-For more detailed instructions see the [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide).
+Then run the game with "src/warzone2100" from the source tree. For more detailed instructions see the [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide).
 
 ## For developers
 
