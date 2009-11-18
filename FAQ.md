@@ -16,7 +16,7 @@ You can not play the videos/music from the CDs directly, since we use different 
 
 As the licensing regarding translated videos is a bit unclear, we currently only offer the English cutscenes, the German ones are available at [http://www.warzone2100.de](http://www.warzone2100.de).
 
-Since manual conversion is complicated, we recommend using our already converted files. If you really want to do it yourself, you need to compile [rpl2avi](http://download.gna.org/warzone/development/rpl2avi.tar.gz), convert the original RPL files into the AVI format, then encode those to Ogg/Theora/Vorbis. Music is also in Ogg/Vorbos format.
+Since manual conversion is complicated, we recommend using our already converted files. If you really want to do it yourself, you need to compile [rpl2avi](http://download.gna.org/warzone/development/rpl2avi.tar.gz), convert the original RPL files into the AVI format, then encode those to Ogg/Theora/Vorbis. Music is also in Ogg/Vorbis format.
 
 ### How do I install a map?
 
