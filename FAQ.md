@@ -12,7 +12,7 @@ It's a false positive (at least if you downloaded one of our files here). The in
 
 ### Can I play the cut-scene videos (FMVs) or music from the CDs?
 
-You can not play the videos/music from the CDs directly, since we use different (crossplatform) codecs in this version. But we provide both music and videos in a format suitable for the game. The original music is included since version 2.1, and since 2.2 video playback is implemented. The video files can be downloaded from the Windows installer or separately from our download page (see the instructions there where to put the file).
+You can not play the videos/music from the CDs directly, since we use different (crossplatform) codecs in this version. But we provide both music and videos in a format suitable for the game. The original music is included since version 2.1, and since 2.2 video playback is implemented. The video files can be downloaded by the Windows installer or separately from our download page (see the instructions there where to put the file).
 
 As the licensing regarding translated videos is a bit unclear, we currently only offer the English cutscenes, the German ones are available at [http://www.warzone2100.de](http://www.warzone2100.de).
 
