@@ -4,15 +4,21 @@ First, make sure you are running the latest version of Warzone 2100. You can dow
 
 [[TOC]]
 
-## Where do I find people to play multiplayer?
+## Installing
 
-The most popular method is to use the IRC channel #warzone2100-games on irc.freenode.net.
+### Why does my antivirus program say the installer has a virus/worm/...?
 
-Users without an IRC client may visit:
+It's a false positive (at least if you downloaded one of our files here). The installers are built on a Linux-system with a cross-compiler, there is virtually no way they can get infected by anything. Please point your antivirus maker to the file it complains about as a false positive, so they can fix their software.
 
- * [#warzone2100-games on Freenode (using Freenode Webchat)](http://webchat.freenode.net/?channels=warzone2100-games)
+### Can I play the cut-scene videos (FMVs) or music from the CDs?
 
-## How do I install a map?
+You can not play the videos/music from the CDs directly, since we use different (crossplatform) codecs in this version. But we provide both music and videos in a format suitable for the game. The original music is included since version 2.1, and since 2.2 video playback is implemented. The video files can be downloaded from the Windows installer or separately from our download page (see the instructions there where to put the file).
+
+As the licensing regarding translated videos is a bit unclear, we currently only offer the English cutscenes, the German ones are available at [http://www.warzone2100.de](http://www.warzone2100.de).
+
+Since manual conversion is complicated, we recommend using our already converted files. If you really want to do it yourself, you need to compile [rpl2avi](http://download.gna.org/warzone/development/rpl2avi.tar.gz), convert the original RPL files into the AVI format, then encode those to Ogg/Theora/Vorbis. Music is also in Ogg/Vorbos format.
+
+### How do I install a map?
 
 To install a map, move it into:
 
@@ -25,7 +31,7 @@ Maps can be downloaded from [the Showcase forum](http://forums.wz2100.net/viewfo
 
 NOTE: Maps must be in .wz files. If they are .wdg files, they are incompatible with this version of Warzone and must be converted. If you are using Windows, they can be converted automatically using [the map converter](http://forums.wz2100.net/viewtopic.php?f=5&t=2706).
 
-## How do I install a mod?
+### How do I install a mod?
 
 There is no longer an easy way to install a mod. In the future, there will be.
 
@@ -57,28 +63,9 @@ Mods can be downloaded from [the Showcase forum](http://forums.wz2100.net/viewfo
 
 NOTE: Mods must be in .wz files. If they are .wdg files, they are incompatible with this version of Warzone, and you must [find a modder](http://forums.wz2100.net/viewforum.php?f=5) to convert them manually.
 
-## How do I enable Cheats?
+## Setup
 
-If you are stuck, and need an extra edge in the singleplayer campaign, take a look at [Cheats](https://github.com/Warzone2100/old-trac-import/wiki/Cheats#).
-
-## What is Mayhem mode?
-
-In the multiplayer options, there are two modes, 'Skirmish' and 'Mayhem'. The only difference between the two is that in Mayhem mode, in some maps, there will be scavengers.
-
-## My Warzone is running very slowly, why? How can I fix it?
-
-First make sure your system is set up correctly for OpenGL games. That means especially to use the most recent drivers for your graphics card (though if you already have those, sometimes those have new bugs, and downgrading to an older version might work), and on Linux perhaps the non-free binary drivers instead of the open-source ones.
-
-There are a few settings you can change to increase the speed:
- * Disable shadows (graphics options, or alt-s in game).
- * Reduce the texture size (video options). Some (mostly onboard) GPUs claim to support large textures (Warzone uses the largest texture size the driver supports), but fall back to software mode for that. Unfortunately there is no way to autodetect that, so you have to reduce the texture size manually.
- * If you have coloured cursors enabled, disable them (mouse options, though on OS X this might not work).
- * Reducing the screen resolution (video options; see next question) can also help.
- * Turn off Compiz (on Linux)
-
-If even the main menu is running slow, OpenGL is probably running in software mode. That means your driver/hardware doesn't support some needed feature, and if a driver up/downgrade doesn't help, you need a better graphics card.
-
-## How do I change the screen resolution?
+### How do I change the screen resolution?
 
 The resolution can be changed in game by using the options menu:
 
@@ -91,19 +78,38 @@ Note: Changing the resolution in game will require you to restart Warzone.
 
 Note: Changing the screen resolution must be done with [command-line options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#) in versions of Warzone earlier than 2.1.
 
-## Why doesn't the game support my screen resolution?
+### Why doesn't the game support my screen resolution?
 
 The game can use any resolution that is at least 640x480. If your screen's resolution doesn't appear in the menu, the problem is your display driver or SDL. As a workaround, you can use the command line options --width and --height, or edit the width/height values in the config file to use the resolution you want.
 
-## Can I play the cut-scene videos (FMVs) or music from the CDs?
+### My Warzone is running very slowly, why? How can I fix it?
 
-Yes, the videos and music are available in versions 2.2 and later. (Video is not available in version 2.1, but music is.)
+First make sure your system is set up correctly for OpenGL games. That means especially to use the most recent drivers for your graphics card (though if you already have those, sometimes those have new bugs, and downgrading to an older version might work), and on Linux perhaps the non-free binary drivers instead of the open-source ones.
 
-The code in 2.2 uses the Theora/Vorbis codecs instead of the original RPL codec, so it cannot use the original video files directly. As there is no ready-made tool to convert the videos from the original Eidos CDs, you must download our video files to play the videos in-game.
+There are a few settings you can change to increase the speed:
+ * Disable shadows (graphics options, or alt-s in game).
+ * Reduce the texture size (video options). Some (mostly onboard) GPUs claim to support large textures (Warzone uses the largest texture size the driver supports), but fall back to software mode for that. Unfortunately there is no way to autodetect that, so you have to reduce the texture size manually.
+ * If you have coloured cursors enabled, disable them (mouse options, though on OS X this might not work).
+ * Reducing the screen resolution (video options; see next question) can also help.
+ * Turn off Compiz (on Linux)
 
-Music playback was also changed to use Vorbis instead of the original format, and, similarly to the videos, we only provide the encoded music files.
+If even the main menu is running slow, OpenGL is probably running in software mode. That means your driver/hardware doesn't support some needed feature, and if a driver up/downgrade doesn't help, you need a better graphics card.
 
-## Internet/LAN multiplayer doesn't work!
+### How do I enable Cheats?
+
+If you are stuck, and need an extra edge in the singleplayer campaign, take a look at [Cheats](https://github.com/Warzone2100/old-trac-import/wiki/Cheats#).
+
+## Multiplayer
+
+### Where do I find people to play multiplayer?
+
+The most popular method is to use the IRC channel #warzone2100-games on irc.freenode.net.
+
+Users without an IRC client may visit:
+
+ * [#warzone2100-games on Freenode (using Freenode Webchat)](http://webchat.freenode.net/?channels=warzone2100-games)
+
+### Internet/LAN multiplayer doesn't work!
 
 Try opening up for TCP port 9990 & 2100 on your NAT routers and firewalls for hosting. If you have no clue how to do this, refer to a specialized website.
 
@@ -114,7 +120,13 @@ Some useful links:
 
 Also try searching Google for terms like 'port forwarding' or 'open ports firewall'. 
 
-## I'm a developer/graphics artist. May I contribute to the project?
+### What is Mayhem mode?
+
+In the multiplayer options, there are two modes, 'Skirmish' and 'Mayhem'. The only difference between the two is that in Mayhem mode, in some maps, there will be scavengers.
+
+## Development
+
+### I'm a developer/graphics artist. May I contribute to the project?
 
 Yes, we highly appreciate contributions. Before doing duplicate work you should talk with the community and/or the developers. Best ways to do so are the [mailing list](https://gna.org/mail/?group=warzone), the [forums](http://forums.wz2100.net/) and the [irc://irc.freenode.net/warzone2100 IRC channel #warzone2100 on Freenode]. Check out [Development](https://github.com/Warzone2100/old-trac-import/wiki/Development#) for more information.
 
@@ -123,7 +135,7 @@ Users without an IRC client who wish to join the IRC channel may visit:
  * [#warzone2100 on Freenode (using Freenode Webchat)](http://webchat.freenode.net/?channels=warzone2100)
 
 
-## I want to work on the source code; how can I submit my changes?
+### I want to work on the source code; how can I submit my changes?
 
 There exists a good article providing information on participating in open source projects in general. It is published in German on Heise under the title ["Totalitäre Open-Source-Entwicklung"](http://www.heise.de/open/artikel/142116).
 
@@ -139,7 +151,7 @@ You can also send it to warzone-dev at gna org. This is a moderated (for non mem
 
 A patch will only contain the files that are explicitly added to the SVN repository. Means: Only changes to those files will be included, which (the files) are already on the server or you requested SVN explicitly to add them to the repository.
 
-## I think you do it wrongly
+### I think you do it wrongly
 
 We don't mind criticism, as long as it is constructive. There are some hot topics which easily lead to flame wars. We appreciate it if you would try to avoid creating flame wars.
 
@@ -151,7 +163,7 @@ Also keep in mind that a lot of suggestions are given over, and over again. We h
 
 Additionally, due to the scarcity of our time, please do your homework and work out your suggestion to a reasonable amount of detail. Otherwise your suggestion might be very difficult to discuss due to it being too vague.
 
-## You should port Warzone to language XYZ (or 3D engine ABC, or make it into an MMO)!
+### You should port Warzone to language XYZ (or 3D engine ABC, or make it into an MMO)!
 
 You should realize that Warzone is a huge codebase, and porting to some other language or engine will be a enormous job (think years, if not more). We wish to improve the existing code and engine piecemeal, since we believe that is the only realistic way of going about it. We hear requests to port the game to some other language or engine very often, and it can quickly get tiring.
 
