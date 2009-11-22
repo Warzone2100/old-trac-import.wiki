@@ -23,8 +23,7 @@
 
 | [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta2/warzone2100-2.3_beta2.exe/download)^[1]^  | ~50 MB |
 | --- | --- |
-| [coming soon! Mac OS X Universal Binary (with low quality videos)] | ~222 MB |  |
-| [coming soon! Mac OS X Universal Binary (no videos)] | ~53 MB |  |
+| 2.3 Beta 2 is incompatible with Mac OS X! | N/A |  |
 | [Source code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta2/warzone2100-2.3_beta2.tar.gz/download) | ~50 MB |
 | [Fedora AMD64 RPM (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta2/warzone2100-2.3_beta2-1.fc10.x86_64.rpm/download) | ~45 MB  |  |
 | [Fedora AMD64 RPM (debug symbols)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta2/warzone2100-debuginfo-2.3_beta2-1.fc10.x86_64.rpm/download)  | ~4 MB |
