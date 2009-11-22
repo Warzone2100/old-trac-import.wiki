@@ -2,6 +2,8 @@
 
 ## Latest releases
 
+## Please test the new Beta 2 build! Link is below
+
 ### Stable / 2.2.4 / 2009-10-11
 
 | [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-2.2.4.exe/download)^[1]^  | ~48 MB |
@@ -17,13 +19,13 @@
 
 ^[2]^ Place it in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.2/sequences.wz` in Mac OS X, or `~/.warzone2100-2.2/sequences.wz` in Linux.
 
-### Beta / 2.3_beta1 / 2009-11-14
+### Beta / 2.3_beta2 / 2009-11-21
 
-| [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta1/warzone2100-2.3_beta1.exe/download)^[1]^  | ~50 MB |
+| [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta2/warzone2100-2.3_beta2.exe/download)^[1]^  | ~50 MB |
 | --- | --- |
-| [Mac OS X Universal Binary (with low quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta1/warzone2100-2.3_beta1-lqvideo.dmg/download) | ~222 MB |  |
-| [Mac OS X Universal Binary (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta1/warzone2100-2.3_beta1-novideo.dmg/download) | ~53 MB |  |
-| [Source code](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta1/warzone2100-2.3_beta1.tar.gz/download) | ~50 MB |
+| [coming soon! Mac OS X Universal Binary (with low quality videos)] | ~222 MB |  |
+| [coming soon! Mac OS X Universal Binary (no videos)] | ~53 MB |  |
+| [Source code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta2/warzone2100-2.3_beta2.tar.gz/download) | ~50 MB |
 | [coming soon! Fedora AMD64 RPM (no videos)] | ~45 MB  |  |
 | [coming soon! Fedora AMD64 RPM (debug symbols)]  | ~4 MB |
 
