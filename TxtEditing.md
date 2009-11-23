@@ -451,7 +451,7 @@ templateName, templateID, compBody, compBrain, compConstruct, compECM, playerId,
 | compECM | The internal name of the ECM turret used by this template. NULL if not ECM. |
 | --- | --- |
 
-| playerId | The fixed player/faction Id for this template, only used in the SP campaign. |
+| playerId | The fixed player/faction Id for this template, in the SP campaign. In MP, player 5 contains the human player templates (should be nothing but truck); players 2, 4, 5, 6 contain the AI templates; and player 7 contains the scavenger templates. |
 | --- | --- |
 
 | compPropulsion | The internal name of propulsion used by this template. |
