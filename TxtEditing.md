@@ -451,7 +451,7 @@ templateName, templateID, compBody, compBrain, compConstruct, compECM, playerId,
 | compECM | The internal name of the ECM turret used by this template. NULL if not ECM. |
 | --- | --- |
 
-| playerId | The fixed player/faction Id for this template, in the SP campaign. In MP, player 5 contains the human player templates (should be nothing but truck); players 2, 4, 5, 6 contain the AI templates; and player 7 contains the scavenger templates. |
+| playerId | The fixed player/faction Id for this template, in the SP campaign. In MP, player 5 contains the human player templates (should be nothing but truck, cyborg transport and cyborgs); players 1, 2, 3, 4, 6 contain the AI templates; and player 7 contains the scavenger templates. |
 | --- | --- |
 
 | compPropulsion | The internal name of propulsion used by this template. |
@@ -460,7 +460,7 @@ templateName, templateID, compBody, compBrain, compConstruct, compECM, playerId,
 | compRepair | The internal name of the repair turret used by this template. NULL if not repair template. |
 | --- | --- |
 
-| type | Type of the template, DROID or PERSON (tank or cyborg/scavenger) |
+| type | Type of the template, DROID, CYBORG, TRANSPORTER or PERSON (tank, cyborg, transport or scavenger) |
 | --- | --- |
 
 | compSensor | The internal name of the sensor used by this template. Controls visibility radius for non-sensor-turret units. |
