@@ -15,9 +15,8 @@ Below is also a script to automate some of these steps.
 ```
 #!sh
 apt-get install subversion build-essential automake flex bison \
- libpopt-dev libpng12-dev libsdl1.2-dev libsdl-net1.2-dev \
- libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev \
- zip
+ libpopt-dev libpng12-dev libsdl1.2-dev libopenal-dev \
+ libphysfs-dev libvorbis-dev libtheora-dev libglc-dev zip
 ```
 
 If you are using a really old distribution without libglc-dev, see [Instructions for installing QuesoGLC](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#).
