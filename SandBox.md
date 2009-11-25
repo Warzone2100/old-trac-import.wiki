@@ -6,4 +6,4 @@ Go ahead, edit it freely.
 
 Trying to make help page for making mods...
 
-[in making Mods](http://developer.wz2100.net/wiki/Help)
+[http://developer.wz2100.net/wiki/ModdingTutorial](http://developer.wz2100.net/wiki/ModdingTutorial)
