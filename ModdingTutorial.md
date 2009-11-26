@@ -42,3 +42,11 @@ Search for it in "weapons.txt" file.
 Now, just increase damage value. It is 24th value,as is visible from [TxtEditing](https://github.com/Warzone2100/old-trac-import/wiki/TxtEditing). You need to count very carefuly and when you come to it,edit it.
 Now practice it on about 10 diffrent weapons.
 It's normal to have a headache now, so relax for hour or two before continueing.
+### Example 2-Changing range
+Let's move to other weapon. Pick one, find it's internal name in [TxtEditing](https://github.com/Warzone2100/old-trac-import/wiki/TxtEditing), find it in file.
+Now you want to change range of that weapon. There are 2 values: shortRange and longRange.
+They define at what range to use short or long range accuracy. To increase range, edit value longRange.
+Distances in game files aren't in tiles. 1 tile = 128. So you don't mean to change range to 10 tiles, but you change it to 10(That is less than 1 tile.),instead to 128*10=1280.
+There is value minRange. That value defines min distance that has to exist beetween weapon and target. That is usually used only on artillery weapons.
+### Example 3-Splash effects
+Splash damge is damage that is spreaded throught an area, so it damages both its target and everything that surrounds it. For splash effects there are 3 values: radius , radiusHit and radiusDamage. radius is radius on what splash damage will be done, radiusHit is chance to do damage, and radiusDamage is damage done on splash area. Now you should know how to do that so you can practice now.
