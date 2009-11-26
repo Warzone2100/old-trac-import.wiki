@@ -17,8 +17,28 @@ I recommend you to use archiver app like WinRar and to directly open and edit fi
 
 Almost every mod requires TXT file editing. In your mod,in "/stats" folder are TXT files. In beggining,you will only edit those files to do some simple changes.
 
-Meanings of almost every file in "/stats" folder are described here: [http://developer.wz2100.net/wiki/TxtEditing](http://developer.wz2100.net/wiki/TxtEditing) You will use data from that page very often, so it isn't a bad idea to print it.
+Meanings of almost every file in "/stats" folder are described here: [TxtEditing](https://github.com/Warzone2100/old-trac-import/wiki/TxtEditing) . You will use data from that page very often, so it isn't a bad idea to print it.
 
-Those TXT files are actually CSV files,so you can rename them to "*.csv" and open them with app like Excell for easyer editing.
+Those TXT files are actually CSV files,so you can rename them to "*.csv" and open them with app like Excell for easier editing.
 ----
 ## Let's start
+I'll start from simpliest things, then I'll go to harder ones.
+As you can see,everything you need is in [TxtEditing](https://github.com/Warzone2100/old-trac-import/wiki/TxtEditing). But this tutorial is to really understand meaning of each value and to avoid making common mistakes because of what some great mods won't work,and those mistakes are very hard to find once you make them. 
+### Beggining
+First, copy "mp.wz" from WZ install directory to your Desktop or My Documents.
+Rename it to name of your mod (f.e. "mymod.wz").
+Now open that file in archiver.
+If you open TXT file in archiver, temporary copy will be made and opened.
+When you finish editing, save that file in TXT editor.
+Archiver will ask you do you want to update file in archive.
+Anwser yes and repeat until you edit all files you wanted to edit.
+### Example 1-HMG
+Let's say you want to increase Heavy Machinegun damage.
+Open "weapons.txt" file.
+It's huge!!!
+Use find option (CTRL + F) to find HMG. But you need to search for internal name of it.
+Find it's internal name on [TxtEditing](https://github.com/Warzone2100/old-trac-import/wiki/TxtEditing). It is "MG3Mk1".
+Search for it in "weapons.txt" file.
+Now, just increase damage value. It is 24th value,as is visible from [TxtEditing](https://github.com/Warzone2100/old-trac-import/wiki/TxtEditing). You need to count very carefuly and when you come to it,edit it.
+Now practice it on about 10 diffrent weapons.
+It's normal to have a headache now, so relax for hour or two before continueing.
