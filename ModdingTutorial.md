@@ -50,3 +50,8 @@ Distances in game files aren't in tiles. 1 tile = 128. So you don't mean to chan
 There is value minRange. That value defines min distance that has to exist beetween weapon and target. That is usually used only on artillery weapons.
 ### Example 3-Splash effects
 Splash damge is damage that is spreaded throught an area, so it damages both its target and everything that surrounds it. For splash effects there are 3 values: radius , radiusHit and radiusDamage. radius is radius on what splash damage will be done, radiusHit is chance to do damage, and radiusDamage is damage done on splash area. Now you should know how to do that so you can practice now.
+### Example 4-Incendiary effects
+Incendiary effects are like splash effects, but they don't do area damage, they set all objects in radius on fire.
+Like splash, incendiary effects have 3 values: incenTime,incenDamage and incenRadius .
+incenTime is time the target stays on fire (BEWARE! 1 second=10),incenDamage is damage done to target in 1 second and incenRadius is radius on what incendiary effect is done.
+### Example 5-Other intresting values
