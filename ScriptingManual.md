@@ -1220,9 +1220,24 @@ if (myNewTemplate == NULLTEMPLATE)
    Clear all the console messages.
  `void console(string message)`::
    Outputs `message` to game console.
+
+### Chat
+
  `void msg(string message, int playerFrom, int playerTo)`::
    Sends a chat message from `playerFrom` to `playerTo`.
-
+ `void  processChatMsg( STRING string )`::
+  Process STRING string.
+ `string getChatCmdDescription( INT index )`::
+  Returns a string representing a certain chat command,
+  based on the command index provided.
+ `int getNumArgsInCmd`::
+  Returns number of command arguments for a certain
+  chat command that could be extracted.
+ `bool getChatCmdParam ( INT commandIndex, INT paramIndex )`::
+  Returns a certain parameter of a certain chat command.
+  Returns FALSE if failed.
+ `bool chatCmdIsPlayerAddressed ( INT commandIndex, INT player )`::
+  Returns true if a certain command was addressed to a certain player.
 
 ### Unsorted
 
@@ -1772,6 +1787,12 @@ These are used in the place of a trigger and are for events that are to be calle
 
 ### Callbacks with parameters
 
+ `CALL_AI_MSG, int player, ref sender, ref message`::
+   This is triggered when a chat message is received
+ `CALL_CONSOLE, ref sender, ref message`::
+   This is triggered console message is received
+ `CALL_BEACON, player, ref sender, ref x, ref y, ref message`::
+   This is triggered when a beacon is dropped
  `CALL_RESEARCHCOMPLETED, ref RESEARCHSTAT, ref STRUCTURE`::
    This is triggered when a research topic is complete - major or minor.. RESEARCHSTAt is the research topic that was complete, STRUCTURE is research facility that has completed research.
  `CALL_NEWDROID, player, ref DROID, ref STRUCTURE`::
