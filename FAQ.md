@@ -55,7 +55,7 @@ NOTE: Mods must be in .wz files. If they are .wdg files, they are incompatible w
 
 Antivirus programs aren't perfect; they can be wrong. When an antivirus program is thinks that a virus-free program has a virus, it's called a [false positive](http://en.wikipedia.org/wiki/Antivirus_software). The website [AV-Comparatives](http://www.av-comparatives.org/) describes the false positive rates of many antivirus programs.
 
-If you downloaded Warzone from our website, it is *impossible* for it to have a virus. The installers are created on a Linux-system with a cross-compiler, and hosted on Sourceforge's Linux servers. There is virtually no way they can get infected by anything. Please point your antivirus maker to the file it complains about as a false positive, so they can fix their software.
+If you downloaded Warzone from our website, it is *impossible* for it to have a virus. The installers are created on a Linux-system with a cross-compiler, and hosted on Sourceforge's Linux servers. There is virtually no way they can get infected by anything. Please point your antivirus maker to the file it complains about as a false positive, so they can update their software.
 
 If you didn't download Warzone from our website, well, then, don't do that. ;)
 
