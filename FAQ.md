@@ -6,14 +6,6 @@ First, make sure you are running the latest version of Warzone 2100. You can dow
 
 ## Installing
 
-### Can I play the cut-scene videos (FMVs) or music from the CDs?
-
-You can not play the videos/music from the CDs directly, since we use different (crossplatform) codecs in this version. But we provide both music and videos in a format suitable for the game. The original music is included since version 2.1, and since 2.2 video playback is implemented. The video files can be downloaded by the Windows installer or separately from our download page (see the instructions there where to put the file).
-
-As the licensing regarding translated videos is a bit unclear, we currently only offer the English cutscenes, the German ones are available at [http://www.warzone2100.de](http://www.warzone2100.de).
-
-Since manual conversion is complicated, we recommend using our already converted files. If you really want to do it yourself, you need to compile [rpl2avi](http://download.gna.org/warzone/development/rpl2avi.tar.gz), convert the original RPL files into the AVI format, then encode those to Ogg/Theora/Vorbis. Music is also in Ogg/Vorbis format.
-
 ### How do I install a map?
 
 To install a map, move it into:
@@ -68,6 +60,14 @@ If you downloaded Warzone from our website, it is *impossible* for it to have a 
 If you didn't download Warzone from our website, well, then, don't do that. ;)
 
 We also recommend a better antivirus program. [Microsoft Security Essentials](http://www.microsoft.com/Security_Essentials/) is free, and is as good as or better than all other antivirus programs, including paid ones, according to independent studies by AV-Comparatives.
+
+### Can I play the cut-scene videos (FMVs) or music from the CDs?
+
+You cannot play the videos/music from the CDs directly, since we use different (crossplatform) codecs in this version. But we provide both music and videos in a format suitable for the game. The video files can be downloaded by the Windows installer or separately from our download page (see the instructions there where to put the file).
+
+As the licensing regarding translated videos is a bit unclear, we currently only offer the English cutscenes; however, the German ones are available at [http://www.warzone2100.de](http://www.warzone2100.de).
+
+Since manual conversion is complicated, we recommend using our already converted files. If you really want to do it yourself, you need to compile [rpl2avi](http://download.gna.org/warzone/development/rpl2avi.tar.gz), convert the original RPL files into the AVI format, then encode those to Ogg/Theora/Vorbis. Music is also in Ogg/Vorbis format.
 
 ## Setup
 
