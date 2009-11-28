@@ -6,10 +6,6 @@ First, make sure you are running the latest version of Warzone 2100. You can dow
 
 ## Installing
 
-### Why does my antivirus program say the installer has a virus/worm/...?
-
-It's a false positive (at least if you downloaded one of our files here). The installers are built on a Linux-system with a cross-compiler, there is virtually no way they can get infected by anything. Please point your antivirus maker to the file it complains about as a false positive, so they can fix their software.
-
 ### Can I play the cut-scene videos (FMVs) or music from the CDs?
 
 You can not play the videos/music from the CDs directly, since we use different (crossplatform) codecs in this version. But we provide both music and videos in a format suitable for the game. The original music is included since version 2.1, and since 2.2 video playback is implemented. The video files can be downloaded by the Windows installer or separately from our download page (see the instructions there where to put the file).
@@ -62,6 +58,16 @@ For more information, see [CommandLineOptions](https://github.com/Warzone2100/ol
 Mods can be downloaded from [the Showcase forum](http://forums.wz2100.net/viewforum.php?f=10).
 
 NOTE: Mods must be in .wz files. If they are .wdg files, they are incompatible with this version of Warzone, and you must [find a modder](http://forums.wz2100.net/viewforum.php?f=5) to convert them manually.
+
+### Why does my antivirus program say the installer has a virus/worm/...?
+
+Antivirus programs aren't perfect; they can be wrong. When an antivirus program is thinks that a virus-free program has a virus, it's called a [false positive](http://en.wikipedia.org/wiki/Antivirus_software). The website [AV-Comparatives](http://www.av-comparatives.org/) describes the false positive rates of many antivirus programs.
+
+If you downloaded Warzone from our website, it is *impossible* for it to have a virus. The installers are created on a Linux-system with a cross-compiler, and hosted on Sourceforge's Linux servers. There is virtually no way they can get infected by anything. Please point your antivirus maker to the file it complains about as a false positive, so they can fix their software.
+
+If you didn't download Warzone from our website, well, then, don't do that. ;)
+
+We also recommend a better antivirus program. [Microsoft Security Essentials](http://www.microsoft.com/Security_Essentials/) is free, and is as good as or better than all other antivirus programs, including paid ones, according to independent studies by AV-Comparatives.
 
 ## Setup
 
