@@ -119,6 +119,8 @@ Users without an IRC client may visit:
 
 2100.
 
+Note that you only need to open ports for *hosting* games. You can join and play any games you want without configuring port forwarding.
+
 ### Internet/LAN multiplayer doesn't work!
 
 Make sure you open TCP port 2100 on your NAT routers and firewalls for hosting. If you have no clue how to do this, refer to a specialized website.
