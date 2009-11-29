@@ -115,20 +115,20 @@ Users without an IRC client may visit:
 
  * [#warzone2100-games on Freenode (using Freenode Webchat)](http://webchat.freenode.net/?channels=warzone2100-games)
 
+### Which ports does Warzone use for hosting?
+
+2100.
+
 ### Internet/LAN multiplayer doesn't work!
 
-Try opening up for TCP port 9990 & 2100 on your NAT routers and firewalls for hosting. If you have no clue how to do this, refer to a specialized website.
+Make sure you open TCP port 2100 on your NAT routers and firewalls for hosting. If you have no clue how to do this, refer to a specialized website.
 
 Some useful links:
 
  * http://www.portforward.com/
  * http://www.canyouseeme.org/
 
-Also try searching Google for terms like 'port forwarding' or 'open ports firewall'. 
-
-### What is Mayhem mode?
-
-In the multiplayer options, there are two modes, 'Skirmish' and 'Mayhem'. The only difference between the two is that in Mayhem mode, in some maps, there will be scavengers.
+Also try searching Google for terms like 'port forwarding' or 'open ports firewall'.
 
 ## Development
 
