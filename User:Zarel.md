@@ -44,7 +44,7 @@ Secondary dev machine:
 
 Secondary dev platform/software:
 
- * Windows Vista Business 32bit
+ * Windows 7 Professional 64-bit
  * Notepad2
  * MinGW
  * TortoiseSVN
