@@ -4,12 +4,10 @@ Short-term plans:
 
  * More balancing
  * Add spectating
- * Fix some decals for terrain engine
 
 Long-term plans:
 
- * Hardware support for colored cursors
- * Fix the order/action code some more
+ * Hardware support for colored cursors (waiting for SDL 1.3)
  * Fix structure targeting AI some more
  * Update some more UI graphics
 
@@ -21,6 +19,10 @@ Done:
  * Some decals for terrain engine
  * Fix structure targeting AI
  * Update some UI graphics
+ * Fix some decals for terrain engine
+ * Multiplayer cooperation
+ * Alt+click shortcut for disembark (transport), patrol (VTOL), attack-move (others)
+ * Multiplayer game setup screen fixes
 
 ## Dev machines
 
