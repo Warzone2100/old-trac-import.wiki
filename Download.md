@@ -2,7 +2,7 @@
 
 ## Latest releases
 
-## Please test the new Beta 2 build! Link is below
+## Please test the new Beta 3 build! Link is below
 
 ### Stable / 2.2.4 / 2009-10-11
 
@@ -19,18 +19,18 @@
 
 ^[2]^ Place it in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.2/sequences.wz` in Mac OS X, or `~/.warzone2100-2.2/sequences.wz` in Linux.
 
-### Beta / 2.3_beta2 / 2009-11-21
+### Beta / 2.3_beta3 / 2009-11-29
 
-| [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta2/warzone2100-2.3_beta2.exe/download)^[1]^  | ~50 MB |
+| [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta3/warzone2100-2.3_beta3.exe/download)^[1]^  | ~50 MB |
 | --- | --- |
-| 2.3 Beta 2 is incompatible with Mac OS X! | N/A |  |
-| [Source code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta2/warzone2100-2.3_beta2.tar.gz/download) | ~50 MB |
-| [Fedora AMD64 RPM (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta2/warzone2100-2.3_beta2-1.fc10.x86_64.rpm/download) | ~45 MB  |  |
-| [Fedora AMD64 RPM (debug symbols)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta2/warzone2100-debuginfo-2.3_beta2-1.fc10.x86_64.rpm/download)  | ~4 MB |
+| Coming soon! | N/A |  |
+| [Coming soon! Source code] | ~50 MB |
+| [Coming soon! Fedora AMD64 RPM (no videos)] | ~45 MB  |  |
+| [Coming soon! Fedora AMD64 RPM (debug symbols)]  | ~4 MB |
 | [sequences.wz (low quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/lo/sequences.wz)^[2]^ | ~162 MB |
 | [sequences.wz (high quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/hi/sequences.wz)^[2]^ | ~545 MB |
 
-^[1]^ The Windows installer will download the high quality video files if you choose that option when you run it.
+^[1]^ The Windows installer will download the high or low quality or German video files if you choose that option when you run it.
 
 ^[2]^ Place it in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.2/sequences.wz` in Mac OS X, or `~/.warzone2100-2.2/sequences.wz` in Linux.
 
