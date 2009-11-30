@@ -26,25 +26,25 @@ Done:
 
 Dev machine:
 
- * Core 2 Quad Q6600
- * 6 GB RAM
- * GeForce 8800 GT
-
-Dev platform/software:
-
- * Windows Vista Business 32bit
- * Notepad2
- * MinGW
- * TortoiseSVN
-
-Other machine:
-
  * mid-2009 MacBook Pro 13"
  * 2.2GHz Core 2 Duo
  * 2 GB RAM
  * GeForce 9400M
 
-Other machine platform/software:
+Dev machine platform/software:
 
  * OS X Snow Leopard
  * Xcode
+
+Secondary dev machine:
+
+ * Core 2 Quad Q6600
+ * 6 GB RAM
+ * GeForce 8800 GT
+
+Secondary dev platform/software:
+
+ * Windows Vista Business 32bit
+ * Notepad2
+ * MinGW
+ * TortoiseSVN
