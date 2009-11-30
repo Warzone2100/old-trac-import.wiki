@@ -21,6 +21,7 @@ Done:
  * Update some UI graphics
  * Fix some decals for terrain engine
  * Multiplayer cooperation
+ * Better cursor code
  * Alt+click shortcut for disembark (transport), patrol (VTOL), attack-move (others)
  * Multiplayer game setup screen fixes
 
