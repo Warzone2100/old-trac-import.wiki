@@ -24,7 +24,7 @@
 | [Windows Installer](http://download.sourceforge.net/warzone2100/warzone2100-2.3_beta3.exe)^[1] [alt](http://www.il.fontys.nl/~giel/warzone-releases/warzone2100-2.3_beta3.exe)^  | ~50 MB |
 | --- | --- |
 | [Coming soon! Mac OS X Universal Binary (with low quality videos)] | ~212 MB |  |
-| [Coming soon! Mac OS X Universal Binary (no videos)] | ~51 MB |  |
+| [Mac OS X Universal Binary (no videos)](http://guide.wz2100.net/files/builds/2.3/warzone2100-2.3_beta3-novideo.dmg) | ~51 MB |  |
 | [Coming soon! Source code] | ~50 MB |
 | [Coming soon! Fedora AMD64 RPM (no videos)] | ~45 MB  |  |
 | [Coming soon! Fedora AMD64 RPM (debug symbols)]  | ~4 MB |
