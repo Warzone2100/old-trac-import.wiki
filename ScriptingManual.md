@@ -888,9 +888,9 @@ if (myNewStructure == NULLOBJECT)
    This functions checks for when a player has seen a given object - either by unit or structure. OBJECT is any type of DROID, FEATURE, STRUCTURE. PLAYER is the id of the player to check for having seen.
  `bool selectDroidByID(DROIDID, PLAYER)`::
    This selects a unit defined by the ID since we cannot guarantee the name! Only the list of units belonging to PLAYER will be checked. This returns TRUE if the unit could be found - it will be worth checking it exists! DROIDID is a valid unit defined by ID.
- `void InitEnumDroids(int targetPlayer, int lookingPlayer)
-
- DROID EnumDroid()`::
+ `void InitEnumDroids(int targetPlayer, int lookingPlayer)`::
+   Initiate DROID enumeration. To be called before EnumDroid()
+ `DROID EnumDroid()`::
    Enumerate through all `targetPlayer`'s droids that are visible to `lookingPlayer`. Returns NULLOBJECT when no more exist.
  `anyDroidsLeft(PLAYER)`::
    checks the specified player for any units - returns TRUE if some exist, FALSE if they have all been destroyed.
