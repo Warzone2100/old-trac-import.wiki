@@ -9,8 +9,6 @@ I bought the millenium edition of Warzone 2100 back in the year 2000. I was sinc
 
 **Terrain:** 
 
-Re-index the terrain texpages to reduce their file size.
-
 Map each tile a texpage for a new way of choosing which terrain texpage to "splatter".
 
 **Maps:**
