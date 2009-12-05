@@ -65,7 +65,7 @@ We also recommend a better antivirus program. [Microsoft Security Essentials](ht
 
 You cannot play the videos/music from the CDs directly, since we use different (crossplatform) codecs in this version. But we provide both music and videos in a format suitable for the game. The video files can be downloaded by the Windows installer or separately from our download page (see the instructions there where to put the file).
 
-As the licensing regarding translated videos is a bit unclear, we currently only offer the English cutscenes; however, the German ones are available at [http://www.warzone2100.de](http://www.warzone2100.de).
+As the licensing regarding translated videos is a bit unclear, we currently only offer the English cutscenes; however, the German ones are available at [http://warzone2100.de/](http://warzone2100.de/).
 
 Since manual conversion is complicated, we recommend using our already converted files. If you really want to do it yourself, you need to compile [rpl2avi](http://download.gna.org/warzone/development/rpl2avi.tar.gz), convert the original RPL files into the AVI format, then encode those to Ogg/Theora/Vorbis. Music is also in Ogg/Vorbis format.
 
