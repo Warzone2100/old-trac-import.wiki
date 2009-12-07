@@ -26,6 +26,8 @@ Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and 
 
 ## Latest happenings
 
+### *2009 December 6*  - '''Happy Warzone 2100 Liberation Day!
+
 ### *2009 November 29* - [WarzoneForum:4208 Warzone 2100 version 2.3 Beta 3 ] 
  2.3 Beta 3 is now out!  We need everyone's help in testing this version!
 
