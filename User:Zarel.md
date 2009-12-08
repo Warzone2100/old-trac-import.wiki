@@ -24,6 +24,8 @@ Done:
  * Better cursor code
  * Alt+click shortcut for disembark (transport), patrol (VTOL), attack-move (others)
  * Multiplayer game setup screen fixes
+ * Improvements to Windows installer
+ * Improvements to Mac DMG
 
 ## Dev machines
 
