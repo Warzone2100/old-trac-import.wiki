@@ -19,7 +19,7 @@ apt-get install subversion build-essential automake flex bison \
  libphysfs-dev libvorbis-dev libtheora-dev libglc-dev zip
 ```
 
-If you are using a really old distribution without libglc-dev, see [Instructions for installing QuesoGLC](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#).
+For versions older than 2.3 you also need libsdl-net1.2-dev. If you are using a really old distribution without libglc-dev, see [Instructions for installing QuesoGLC](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#).
 
 ### Building of Warzone 2100
 
