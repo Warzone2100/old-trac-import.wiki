@@ -10,7 +10,7 @@ Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and 
 #!div style="text-align: center;"
 [[span(**[wiki:Features Game features]**, id=game-features, class=icon)]] - 
 [[span(**[wiki:About About the project]**, id=about-project, class=icon)]] - 
-[[span(**[wiki:Download Download latest release] (2.3 Beta 3)**, id=download-release, class=icon)]]
+[[span(**[wiki:Download Download latest release] (2.3 Beta 4)**, id=download-release, class=icon)]]
 
 ----
 
@@ -25,6 +25,16 @@ Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and 
 ----
 
 ## Latest happenings
+
+### *2009 December 13* - [WarzoneForum:4284 Warzone 2100 version 2.3 Beta 4 ] 
+ 2.3 Beta 4 is now out!  We need everyone's help in testing this version!
+
+ **This release is network incompatible with previous versions.** (You cannot play multiplayer games with previous versions of Warzone.)
+
+ '''Skirmish savegames from past games do NOT work on this release.
+
+ see [WarzoneForum:4284 changelog] for more details.
+
 
 ### *2009 December 6*  - '''Happy Warzone 2100 Liberation Day!
 
