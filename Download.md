@@ -19,7 +19,7 @@
 
 ^[2]^ Place it in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.2/sequences.wz` in Mac OS X, or `~/.warzone2100-2.2/sequences.wz` in Linux.
 
-### Beta / 2.3_beta3 / 2009-12-13
+### Beta / 2.3_beta4 / 2009-12-13
 
 | [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta4/warzone2100-2.3_beta4.exe/download)^[1] [alt]^  | ~50 MB |
 | --- | --- |
