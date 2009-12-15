@@ -52,7 +52,7 @@ Operating system - one of:
 
 Older releases and debug versions of stable releases can be found on the [older releases page](https://github.com/Warzone2100/old-trac-import/wiki/Releases#).
 
-Older versions of Warzone 2100 are also available at [our Sourceforge mirror](https://sourceforge.net/projects/warzone2100/files/) and [our GNA mirror](http://download.gna.org/warzone/releases/).
+Older versions of Warzone 2100 are also available at [our Sourceforge mirror](https://sourceforge.net/projects/warzone2100/files/) or [our GNA mirror](http://download.gna.org/warzone/releases/).
 
 ## Warzone on Linux
 
