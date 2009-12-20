@@ -50,7 +50,10 @@ When you are finished, or at least when you have made some progress and wish to 
 Make sure you are adding to the latest translation file, so that you aren't duplicating work that other people have already done.
 So after your changes got committed (or when there was a bigger amount of time between you last downloaded the translation file), you should redownload the file.
 
-Also note that the original strings in the source code may change with time, which requires updates, too.
+## Keeping translations up to date
+The original strings in the source code change with time, which requires updating the translations. From time to time we commit updated translation files to the repository (usually as "Updated translations"), you can see the logs at [http://developer.wz2100.net/log/branches/2.3/po](http://developer.wz2100.net/log/branches/2.3/po). That page also has an RSS feed you can add to your feed reader. On Linux, you can do the update yourself by running "make -Cpo update-po".
+
+In the updated translations strings may be marked as fuzzy ("#,fuzzy"). That means the original string changed and the translation needs to be checked, it keeps the old translations for reference. Strings marked as fuzzy are not used in the game, you need to fix the translation, or at least remove the fuzzy attribute if the change didn't change the meaning (typo fixes etc.).
 
 [Category:Development](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)# Attachments
 
