@@ -13,7 +13,7 @@ There's a simple little program called [PoEdit](http://www.poedit.net/) that can
 The other way to translate is just editing the translation file in a basic text editor (with UTF-8 support) such as [Notepad++](http://notepad-plus.sourceforge.net/) (for Windows) or TextEdit (for Mac OS X). On GNU/Linux, Kate and Gedit works fine. Here, the English and foreign translations are arranged vertically, and all the other, machine-readable stuff can be seen too.
 
 ## Getting Started
-To start translating, download the latest version of the translation file from the [current release branch (2.2)](https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/branches/2.2/po/).
+To start translating, download the latest version of the translation file from the [current release branch (2.3)](https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/branches/2.3/po/).
 The files are named according to the common two letter abbreviation for the language (fr for French, de for German/Deutsch, etc.), and the extension .po. If your language doesn't exist yet, at the bottom of this page you find an empty template attached.
 
 Open the file you have downloaded either with Poedit or with a text editor. Please note that you must use a text editor instead of a document formating program such as Microsoft Word or Publisher. They will add all kinds of useless gunk to the file you are trying to work on. Also, you text editor must support uft-8 text encoding. *Windows Notepad does not.*
