@@ -177,6 +177,8 @@ You should realize that Warzone is a huge codebase, and porting to some other la
 
 Of course, we could be wrong, and things could change. If you do feel that it is possible to port Warzone to a superior engine, feel free to do so yourself, with our blessing. After all, Warzone is an open-source project; you may do with it nearly whatever you wish. Before you begin, remember that Warzone is cross-platform and runs on Windows, Linux, Mac OS X, and BSD; any engine that doesn't support at least the first three OSes would be a severe regression.
 
+In fact, we simply will not accept any conversion to an engine that does not support Windows, Linux, and Mac OS X, because several of our best developers on each OS would no longer be able to continue contributors, and many others would leave the Warzone Project on principle. We also will not accept any engine with a license more restrictive than the GPL, since it would be incompatible with our own license.
+
 ## My question is not listed here
 
 Don't fear to ask, after you read [how to get answers](http://mikeash.com/getting_answers.html). (The examples given in that guide are aimed at programmers, but the sense also applies to other questions.) Best places to ask are listed on the [contact page](http://wz2100.net/contact).
