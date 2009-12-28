@@ -123,7 +123,7 @@ Note that you only need to open ports for *hosting* games. You can join and play
 
 ### Internet/LAN multiplayer doesn't work!
 
-Make sure you open TCP port 2100 on your NAT routers and firewalls for hosting. If you have no clue how to do this, refer to a specialized website.
+For version 2.3 and up, Warzone can set up the required ports if your router supports UPnP (maybe you need to enable it first in the router settings). If you want/need to set it up manually, make your router forward TCP port 2100 to the machine that is doing the hosting, and make sure no firewalls block that port. If you have no clue how to do this, refer to a specialized website.
 
 Some useful links:
 
