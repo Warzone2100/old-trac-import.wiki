@@ -1,3 +1,5 @@
+[[TOC]]
+
 ## Testing
 Make sure Windows, Linux and Mac OSX versions can be created.
 Test whether the game actually works on these platforms. In both single- and multiplayer!
