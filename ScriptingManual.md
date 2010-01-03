@@ -1284,7 +1284,7 @@ The following functions can be used to debug Warzone 2100 scripts.
  `void ASSERT(bool assertExpression, string assertMessage, int player)`::
    If `assertExpression` evaluates to FALSE, then `assertMessage` is output to the game console. Must turn on debug output for `player` with `dbgMsgOn()` first. NOTE: In debug game builds failed assertion will cause game assertion..
  `void debug(string debugText)`::
-   Writes `debugText` to the standart output (usually a log file).
+   Writes `debugText` to the standart output (usually a log file) if the warzone executable is started with the '-- debug script' command line parameter.
  `void printCallStack()`::
    Outputs script call stack to the standard log file.
 
