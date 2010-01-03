@@ -17,10 +17,10 @@ You can even add map-packages this way. Every map should have its own folder, bu
 
 ## Converter
 
+*The converter is currently unavailable.*
+
 See this thread: http://forums.wz2100.net/viewtopic.php?f=5&t=2706 *(program removed)*
 
 It is automatically done with that utility.
 
 Linux people can use wine to run that utility as well.
-
-Edit: The utility is currently unavailable.
