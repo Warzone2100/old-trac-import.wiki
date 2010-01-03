@@ -6,12 +6,17 @@ In Warzone 2100, you command the forces of "The Project" in a battle to rebuild 
 
 Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and is currently developed by the Warzone 2100 Project.
 
+----
+
 ```
 #!div style="text-align: center;"
+[[span(**[wiki:Download Download latest release] (2.3 Beta 4)**, id=download-release, class=icon)]]
+
+----
+
 [[span(**[wiki:Features Game features]**, id=game-features, class=icon)]] - 
 [[span(**[wiki:About About the project]**, id=about-project, class=icon)]] - 
-[[span(**[http://guide.wz2100.net/ Manual]**, id=manual, class=icon)]] -
-[[span(**[wiki:Download Download latest release] (2.3 Beta 4)**, id=download-release, class=icon)]]
+[[span(**[http://guide.wz2100.net/ Manual]**, id=manual, class=icon)]]
 
 ----
 
