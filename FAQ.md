@@ -17,7 +17,7 @@ To install a map, move it into:
 
 Maps can be downloaded from [the Showcase forum](http://forums.wz2100.net/viewforum.php?f=10).
 
-NOTE: Maps must be in .wz files. If they are .wdg files, they are incompatible with this version of Warzone and must be converted. If you are using Windows, they can be converted automatically using [the map converter](http://forums.wz2100.net/viewtopic.php?f=5&t=2706).
+NOTE: Maps must be in .wz files. If they are .wdg files, they are incompatible with this version of Warzone and must be [converted manually](https://github.com/Warzone2100/old-trac-import/wiki/ConvertingOldMaps#).
 
 ### How do I install a mod?
 
