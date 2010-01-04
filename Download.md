@@ -21,11 +21,12 @@
 
 ### Beta / 2.3_beta5 / 2010-01-02
 
-| [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta5/warzone2100-2.3_beta5.exe/download)^[1] [alt]^  | ~50 MB |
-| --- | --- |
+| | size | md5sum |
+| --- | --- | --- |
+| [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta5/warzone2100-2.3_beta5.exe/download)^[1] [alt]^  | ~50 MB | 0b4bba0cb9ae7306f701ef04c6c3cee4 |
 | [Mac OS X Universal Binary (with low quality videos)] | ~212 MB |  |
 | [Mac OS X Universal Binary (no videos)] | ~51 MB |  |
-| [Source code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta5/warzone2100-2.3_beta5.tar.gz/download) | ~50 MB |
+| [Source code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta5/warzone2100-2.3_beta5.tar.gz/download) | ~50 MB | 5d5bea3fb43d6e57d16392440aeac985 |
 | [Coming soon! Fedora AMD64 RPM (no videos)] | ~45 MB  |  |
 | [Coming soon! Fedora AMD64 RPM (debug symbols)]  | ~4 MB |
 | [sequences.wz (low quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/lo/sequences.wz)^[2]^ | ~162 MB |
