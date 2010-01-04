@@ -34,10 +34,10 @@ For now, mods have to be installed using a relatively complicated sequence, star
 
 Then you **must alter your shortcut, or use the command line (terminal)**:
 
-| Windows: | `"C:/Program Files/Warzone 2100/warzone2100.exe" --mod whatevermod.wz` |
-| --- | --- |
-| Mac OS X: | `/Applications/Warzone.app/Contents/MacOS/Warzone --mod whatevermod.wz` |
-| Linux: | `./warzone2100 --mod whatevermod.wz` |
+| Windows: | `"C:/Program Files/Warzone 2100/warzone2100.exe" --mod whatevermod.wz` | (alter the shortcut) |
+| --- | --- | --- |
+| Mac OS X: | `/Applications/Warzone.app/Contents/MacOS/Warzone --mod whatevermod.wz` | (enter this in Terminal.app) |
+| Linux: | `./warzone2100 --mod whatevermod.wz` | (enter this in the console) |
 
 (Replace `whatevermod.wz` with the name of your mod)
 
