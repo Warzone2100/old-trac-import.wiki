@@ -25,13 +25,19 @@ Start Warzone2100 with
 
 ### Windows
 
- * Create a shortcut to the warzone2100.exe and add the flags to the target of the shortcut.
- * Use start/run or a command prompt to execute `warzone2100.exe [flags]`
+ * Create a shortcut to the warzone2100.exe (or modify the one on the Desktop)
+ * Right-click on the shortcut and go to "Properties"
+ * Go to the "Shortcut" tab of the Properties box.
+ * Modify the "Target" box.
 
 The target could look like
 ```
 "C:\Program Files\Warzone 2100\warzone2100.exe" [flags]
 ```
+
+Alternatively:
+
+ * Open a command prompt and execute `warzone2100.exe [flags]`
 
 ### Mac OS X
 
