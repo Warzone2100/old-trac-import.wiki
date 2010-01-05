@@ -1,12 +1,12 @@
 Warzone 2100 is written in C and uses the SDL (input and graphics context), OpenGL (graphics), OpenAL (sound) and PhysicsFS (filesystem) libraries.
 
-All development activity goes through our [Gna! project page](https://gna.org/projects/warzone). If you want to contribute, then first add yourself to our mailing lists. You can find us on the [freenode irc network](http://freenode.org/), channel [irc://irc.freenode.org/warzone2100 #warzone2100] as well.
+Development activity is quite distributed, we have a [mailing list](https://mail.gna.org/listinfo/warzone-dev/) at Gna.org, bug tracker on [http://developer.wz2100.net](http://developer.wz2100.net), and an IRC channel on [freenode](http://freenode.org/), [irc://irc.freenode.org/warzone2100-dev #warzone2100-dev]. That channel is only for development-related discussion, to talk about other things (problems with the game...) use [irc://irc.freenode.org/warzone2100 #warzone2100].
 
-The source code can be built in several ways. You can use the standard GNU Compiler toolchain with ”./autogen.sh && ./configure && make” (you can skip the ./autogen.sh part if you download a snapshot or release tarball). You can also use static makefiles with “make -f Makefile.raw”. Finally there are build projects for MSVC, Code::Blocks and Xcode.
+For instructions on how to compile the game, and other coding documentation, see the following links:
 
+ * [Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide#)
  * [Coding Style ](https://github.com/Warzone2100/old-trac-import/wiki/CodingStyle#)
  * [Commit guidelines ](https://github.com/Warzone2100/old-trac-import/wiki/CommitGuidelines#)
- * [Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide#)
  * [The ".wz" files ](https://github.com/Warzone2100/old-trac-import/wiki/.WZ_Files#)
  * [Code Documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Code_Documentation#)
 
@@ -20,7 +20,7 @@ The source is structure as follows:
 | /lib | Additional code factored into multiple separate parts|
 | /lib/framework | Basic code and types used everywhere else|
 | /lib/gamelib | todo: add gamelib information here|
-| /lib/ivis02 | This used to be the old software renderer, which has been removed|
+| /lib/ivis02 | Software renderer, was removed long ago|
 | /lib/ivis_common | Common code between all renderers|
 | /lib/ivis_opengl | The OpenGL graphics renderer|
 | /lib/netplay | Network code|
@@ -28,7 +28,7 @@ The source is structure as follows:
 | /lib/sequence | Code to show game videos (currently doesn't do much)|
 | /lib/sound | Sound code|
 | /lib/widget | Widget (basic UI) code|
-| /m4 | m4 files beloning to the GNU build toolchain|
+| /m4 | m4 files belonging to the GNU build toolchain|
 | /data | All the data files we can legally distribute|
 | /win32 | MSVC project files and icons|
 | /autopackage | Support files for building AutoPackages|
@@ -39,7 +39,7 @@ If you want to get a feel of how Warzone works, you may want to start looking at
 
 ### Network
 
-The network code needs a major overhaul. Details in the [Netcode](https://github.com/Warzone2100/old-trac-import/wiki/Netcode#) page.
+The network code needs a major overhaul. Details in the [Netcode](https://github.com/Warzone2100/old-trac-import/wiki/Netcode#) page (is this up-to-date wrt 2.3?).
 
 ## Todo
 See the [TODO](https://github.com/Warzone2100/warzone2100/tree/master/TODO) file, and the task list on the gna.org project site. Warzone is a complete and mature game, but it still has great potential for improvement.
