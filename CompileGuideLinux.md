@@ -4,7 +4,7 @@
 
 ## Instructions
 
-The source code can be built using the standard GNU toolchain with “./configure && make”. (You need to call ./autogen.sh beforehand, if you downloaded from SVN.)
+The source code can be built using the standard GNU toolchain with “`./configure && make`”. (You need to call `./autogen.sh` beforehand, if you downloaded from SVN.)
 
 ## Example procedure for Debian-based systems
 
@@ -37,7 +37,7 @@ svn co https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk/ .
 #or ./configure --prefix=/where/to/install/the/game
 make
 ```
-After this you can run the game, though you have to specify the path to the binary (like "src/warzone2100" when you are in the top of the source tree, or "~/warzone/src/warzone2100" when the source tree is in ~/warzone; a symbolic link doesn't work, the game doesn't find its data then). This should work for most cases, though translations only work when they are installed into /usr or /usr/local.
+After this you can run the game, though you have to specify the path to the binary (like "`src/warzone2100`" when you are in the top of the source tree, or "`~/warzone/src/warzone2100`" when the source tree is in `~/warzone`; a symbolic link doesn't work, the game doesn't find its data then). This should work for most cases, though translations only work when they are installed into `/usr` or `/usr/local`.
 
 
 ### Installing
@@ -47,7 +47,7 @@ After this you can run the game, though you have to specify the path to the bina
 make install
 ```
 
-installs the game into /usr/local by default, or the directory you specified with the --prefix option to ./configure. Installing into /usr or /usr/local is not recommended, since you cannot keep track of the installed files that way, and when you install a newer version of Warzone over the old one, some old files might remain and break the game (and installing into /usr breaks your package management). As mentioned before, you don't have to install the game if you don't want to use a translation.
+installs the game into `/usr/local` by default, or the directory you specified with the `--prefix` option to `./configure`. Installing into `/usr` or `/usr/local` is not recommended, since you cannot keep track of the installed files that way, and when you install a newer version of Warzone over the old one, some old files might remain and break the game (and installing into `/usr` breaks your package management). As mentioned before, you don't have to install the game if you don't want to use a translation.
 
 To keep all Warzone files neatly in one directory, you can use [xstow](http://xstow.sourceforge.net/xstow.html) (in the following, replace "username" with your user name, and "version" with the version of Warzone you want to install).
 
@@ -58,7 +58,7 @@ apt-get install xstow
 mkdir /usr/local/stow
 chown username /usr/local/stow
 ```
-This creates a directory /usr/local/stow writable by your own user account, so you can run "make install" without root access.
+This creates a directory `/usr/local/stow` writable by your own user account, so you can run "`make install`" without root access.
 
 Then in the Warzone source tree do:
 ```
@@ -70,9 +70,9 @@ make install
 sudo cd /usr/local/stow
 sudo xstow warzone2100-version
 ```
-This installs symbolic links from /usr/local/stow/warzone2100-version to /usr/local/bin etc, so you can run the game with "warzone2100". To remove the symlinks again, use the -D option to xstow.
+This installs symbolic links from `/usr/local/stow/warzone2100-version` to `/usr/local/bin` etc, so you can run the game with "`warzone2100`". To remove the symlinks again, use the `-D` option to `xstow`.
 
-To update the game, either install into a new directory, run "xstow -D warzone-old" to remove the links for the old version, then run xstow on the new directory. Or if you want to use the same directory, run "xstow -D" on it, remove it completely (to make sure no old files are left), install again, then run "xstow" on it to recreate the symlinks.
+To update the game, either install into a new directory, run "`xstow -D warzone-old`" to remove the links for the old version, then run xstow on the new directory. Or if you want to use the same directory, run "`xstow -D`" on it, remove it completely (to make sure no old files are left), install again, then run "`xstow`" on it to recreate the symlinks.
 
 ### Using the svn install script "warzonecompile.sh"
 
@@ -85,11 +85,11 @@ cd
 chmod +rx warzonecompile.sh
 ./warzonecompile.sh
 ```
-It will tell you to run "sudo make install", but you dont have to.
+It will tell you to run "`sudo make install`", but you dont have to.
 
-If you want to update later using "svn up&&make", you better don't run "make install"
+If you want to update later using "`svn up&&make`", you better don't run "`make install`"
 
-Oh and installing mods is also easier when it's not installed system-wide, because you can put them in "~/warzone/data/...".
+Oh and installing mods is also easier when it's not installed system-wide, because you can put them in "`~/warzone/data/...`".
 
 
 ## Problems and Solutions
@@ -103,7 +103,7 @@ collect2: ld returned 1 exit status
 make[2]: *** [warzone2100] Error 1
 ```
 
-Or it says the same but for -lGLU, this will work around the problem:
+Or it says the same but for `-lGLU`, this will work around the problem:
 ```
 #!sh
 LDFLAGS=-L/usr/X11R6/lib ./configure && make
