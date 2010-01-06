@@ -11,7 +11,7 @@ Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and 
 ```
 #!div style="text-align: center;"
 [[span(**[wiki:Download Download latest release (2.2.4)]**, id=download-release, class=icon)]] -
-[[span(**[wiki:Download#Beta2.3_beta52010-01-02 Download latest beta (2.3 Beta 5)]**, id=download-release, class=icon)]]
+[[span(**[wiki:Download#Beta2.3_beta52010-01-02 Download latest beta (2.3 Beta 6)]**, id=download-release, class=icon)]]
 
 ----
 
@@ -32,6 +32,11 @@ Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and 
 ----
 
 ## Latest happenings
+
+### *2010 January 5* - [WarzoneForum:4409 Warzone 2100 version 2.3 Beta 6]
+ 2.3 Beta 6 has been released, and fixes the bug that made campaigns unplayable. Please help test this version.
+
+ See the [WarzoneForum:4409 ChangeLog] for more details.
 
 ### *2010 January 3* - [WarzoneForum:4393 Warzone 2100 version 2.3 Beta 5]
  2.3 Beta 5 has been released. Please help test this version.
