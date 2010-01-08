@@ -2,23 +2,26 @@
 
 [[TOC]]
 
-This is a quick guide to translating Warzone 2100 into other languages. (Also see http://forums.wz2100.net/viewtopic.php?f=6&t=3023 until all the info is transferred here.) [TranslationStatus The current status of translations.]
+This is a quick guide to translating Warzone 2100 into other languages. [WarzoneForum:3023] is a discussion thread about general translation issues.
+
+[TranslationStatus The current status of translations.]
 
 ## Introduction
 
 Translating Warzone is done by editing a small file that contains all the messages that would appear on screen if you were playing the game. 
 
-There are two main parts to the file: The English message that would appear on screen, and the message in the foreign language that you are trying to translate to. There's also some other information designed for the machine to read, but don't worry about that bit (if you want to know more about it, have a look at http://www.gnu.org/software/gettext/manual/gettext.html).
+There are two main parts to the file: The English message that would appear on screen, and the message in the foreign language that you are trying to translate to. The file also contains the source file with line number where each string is used (to help in deciding on how to translate it).
 
-There's a simple little program called [PoEdit](http://www.poedit.net/) that can make it less difficult to translate, by comparing the English and foreign language side by side.
+## Getting started
+To start translating, download the latest version of the translation file from the [current release branch (2.3)](https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/branches/2.3/po/). The files are named according to the common two letter abbreviation for the language (fr for French, de for German, etc.), and the extension .po. If your language doesn't exist yet, use [this empty template](http://developer.wz2100.net/raw-attachment/wiki/Translation/warzone2100.pot) (updated occasionally, see the bottom of this page).
 
-The other way to translate is just editing the translation file in a basic text editor (with UTF-8 support) such as [Notepad++](http://notepad-plus.sourceforge.net/) (for Windows) or TextEdit (for Mac OS X). On GNU/Linux, Kate and Gedit works fine. Here, the English and foreign translations are arranged vertically, and all the other, machine-readable stuff can be seen too.
+When you start working on a translation, please announce it in [WarzoneForum:4418], so others know who is currently working on what.
 
-## Getting Started
-To start translating, download the latest version of the translation file from the [current release branch (2.3)](https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/branches/2.3/po/).
-The files are named according to the common two letter abbreviation for the language (fr for French, de for German, etc.), and the extension .po. If your language doesn't exist yet, use [this empty template](http://developer.wz2100.net/raw-attachment/wiki/Translation/warzone2100.pot) (updated occasionally, see the bottom of this page).
+The easiest way to edit the files is [Poedit](http://www.poedit.net/) (for Windows/Mac OS/Linux), that was made especially for editing translations and makes sure the files are in the right format. If you want to edit them by hand, you need an editor that understands UTF-8 (such as [Notepad++](http://notepad-plus.sourceforge.net/) for Windows, TextEdit for Mac OS X, Kate or Gedit for Linux).
 
-Open the file you have downloaded either with Poedit or with a text editor. Please note that you must use a text editor instead of a document formating program such as Microsoft Word or Publisher. They will add all kinds of useless gunk to the file you are trying to work on. Also, you text editor must support uft-8 text encoding. *Windows Notepad does not.*
+## String length limits
+
+Currently, the total string length for unit names cannot exceed 60 bytes. If it does, it will be cut off. Increasing this limit would require breaking savegames, so for now make sure your translations stay below this limit.
 
 ## Tokens
 When you come across symbols such as %u or %s, leave them in the translation. These are called tokens, and they allow the game to insert more information into the message. 
@@ -30,7 +33,8 @@ Types of tokens:
  %f - floating point number, i.e. 10.64
  %s - string, i.e. "hello"
 ```
-Note: Those tokens must be in the same order as they are in the original string, otherwise it doesn't work.
+
+For more information about the tokens (and the translation process in general), see [the gettext manual](http://www.gnu.org/software/gettext/manual/gettext.html), section 4.6 deals with reordering the tokens (if you can't find a good translation with them in the original order).
 
 #### Example
 ```
@@ -49,8 +53,7 @@ When you are finished, or at least when you have made some progress and wish to 
  * Post it in the forums as an attachment
  * email it to warzone-dev at gna dot org
 
-Make sure you are adding to the latest translation file, so that you aren't duplicating work that other people have already done.
-So after your changes got committed (or when there was a bigger amount of time between you last downloaded the translation file), you should redownload the file.
+Make sure you are adding to the latest translation file, so that you aren't duplicating work that other people have already done. So after your changes got committed (or when there was a bigger amount of time between you last downloaded the translation file), you should redownload the file.
 
 ## Keeping translations up to date
 The original strings in the source code change with time, which requires updating the translations. From time to time we commit updated translation files to the repository (usually as "Updated translations"), you can see the logs at [http://developer.wz2100.net/log/branches/2.3/po](http://developer.wz2100.net/log/branches/2.3/po). That page also has an RSS feed you can add to your feed reader. On Linux, you can do the update yourself by running "make -Cpo update-po".
