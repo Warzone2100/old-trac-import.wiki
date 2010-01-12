@@ -23,7 +23,7 @@
 
 | | size | md5sum |
 | --- | --- | --- |
-| [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta7/warzone2100-2.3_beta7.exe/download)^[1] | ~50 MB | b7a80949cbcacb2344f6688ec492547f |
+| [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta7/warzone2100-2.3_beta7.exe/download)^[1]^ | ~50 MB | b7a80949cbcacb2344f6688ec492547f |
 | [ Mac OS X Universal Binary (with low quality videos)] | ~212 MB |  |
 | [ Mac OS X Universal Binary (no videos)] | ~51 MB |  |
 | [Source code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta7/warzone2100-2.3_beta7.tar.gz/download) | ~50 MB | b1800cc3dc9090eb65b91bbf9e67be56 |
