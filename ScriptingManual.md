@@ -14,6 +14,7 @@ Specific skirmish/multiplayer notes:
 
 Some of the file below does not apply to skirmish scripts! Make your changes to player0.slo and vlo -> player7.slo and vlo.
 
+A good starting point may be to look at this [ExampleScript](https://github.com/Warzone2100/old-trac-import/wiki/ExampleScript#).
 
 
 ### Comments
