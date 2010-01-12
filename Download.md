@@ -2,7 +2,7 @@
 
 ## Latest releases
 
-## Please test the new Beta 6 build! Link is below
+## Please test the new Beta 7 build! Link is below
 
 ### Stable / 2.2.4 / 2009-10-11
 
@@ -19,14 +19,14 @@
 
 ^[2]^ Place it in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.2/sequences.wz` in Mac OS X, or `~/.warzone2100-2.2/sequences.wz` in Linux.
 
-### Beta / 2.3_beta6 / 2010-01-06
+### Beta / 2.3_beta7 / 2010-01-11
 
 | | size | md5sum |
 | --- | --- | --- |
-| [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta6/warzone2100-2.3_beta6.exe/download)^[1] [alt]^  | ~50 MB | df8a2461275d94b2d9b1ef2293afb2f8 |
-| [Mac OS X Universal Binary (with low quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta6/warzone2100-2.3_beta6-lqvideo.dmg/download) | ~212 MB | 08be766da2157460e736b211ce8c3ffa |
-| [Mac OS X Universal Binary (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta6/warzone2100-2.3_beta6-novideo.dmg/download) | ~51 MB | b4985e77f65c44d580af7d0940928f3a |
-| [Source code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta6/warzone2100-2.3_beta6.tar.gz/download) | ~50 MB | 3ee83b9158526cf98616dc4d5f8666be |
+| [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta7/warzone2100-2.3_beta7.exe/download)^[1] | ~50 MB | b7a80949cbcacb2344f6688ec492547f |
+| [ Mac OS X Universal Binary (with low quality videos)] | ~212 MB |  |
+| [ Mac OS X Universal Binary (no videos)] | ~51 MB |  |
+| [Source code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta7/warzone2100-2.3_beta7.tar.gz/download) | ~50 MB | b1800cc3dc9090eb65b91bbf9e67be56 |
 | [ Fedora AMD64 RPM (no videos)] | ~45 MB  |  |
 | [ Fedora AMD64 RPM (debug symbols)]  | ~4 MB |  |
 | [sequences.wz (low quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/lo/sequences.wz)^[2]^ | ~162 MB |
