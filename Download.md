@@ -24,8 +24,8 @@
 | | size | md5sum |
 | --- | --- | --- |
 | [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta7/warzone2100-2.3_beta7.exe/download)^[1]^ | ~50 MB | b7a80949cbcacb2344f6688ec492547f |
-| [ Mac OS X Universal Binary (with low quality videos)] | ~212 MB |  |
-| [ Mac OS X Universal Binary (no videos)] | ~51 MB |  |
+| [Mac OS X Universal Binary (with low quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta7/warzone2100-lqvideo.dmg/download) | ~212 MB | 658990813dfb7a7022d7e69f73c328fa |
+| [Mac OS X Universal Binary (no videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta7/warzone2100-novideo.dmg/download) | ~51 MB | cbafe093bda81f987f6dd2f65b60a5a1 |
 | [Source code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta7/warzone2100-2.3_beta7.tar.gz/download) | ~50 MB | b1800cc3dc9090eb65b91bbf9e67be56 |
 | [ Fedora AMD64 RPM (no videos)] | ~45 MB  |  |
 | [ Fedora AMD64 RPM (debug symbols)]  | ~4 MB |  |
