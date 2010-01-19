@@ -3,8 +3,6 @@
 [[TOC]]
 
 # Warning: These instructions probably won't work!
-# Warning: These instructions probably won't work!
-# Warning: These instructions probably won't work!
 People following these instructions seem to get errors about a missing library, 'intl', which belongs to gettext. If you manage to get it working, please update this guide.
 
 ## Required software
