@@ -14,6 +14,8 @@ git clone git://gitorious.org/warzone2100/mainline.git
 ```
 ~~Expect a sync with SVN every few days. The script that keeps the Git repository up-to-date can also commit changes back to SVN. So if you have cloned the repository and have some interesting commits, just ask for a merge on IRC (ask gerard_), Gitorious or the mailing list.~~ This is not updated currently.
 
+There's also a git-svn snapshot available at http://realitysink.com/warzone2100/git-svn-warzone-repo.tar.bz2. It needs updating and possibly some banging into shape after extracting, but is faster than cloning the whole repo yourself.
+
 ## Compile Guides
 Different operating systems have different compile guides:
  * [Windows Compile Guide (MSVC) ](https://github.com/Warzone2100/old-trac-import/wiki/Windows_Compile_Guide_(MSVC)#)
