@@ -12,7 +12,7 @@ You need the following packages: `mingw32-runtime`, `mingw32-binutils`, and eith
 
 ### Configuration
 
-You can configure the build with a `win32/__BUILD_CONFIG.USER` file, though currently there is only one relevant option, `HOST_TRIPLET`. This depends on the configuration of the used cross-compiler, on Debian unstable, you need to set it to `HOST_TRIPLET=i586-mingw32msvc`.
+You can configure the build with a `win32/__BUILD_CONFIG.USER` file, though currently there is only one relevant option, `HOST_TRIPLET`. This depends on the configuration of the used cross-compiler, on Debian unstable, you need to set it to `HOST_TRIPLET=i586-mingw32msvc`. You can also put it in the command: "`win32/__BUILD_SCRIPT HOST_TRIPLET=i586-mingw32msvc`".
 
 ### Building etc.
 
