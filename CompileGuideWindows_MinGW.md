@@ -20,7 +20,7 @@ Now we can install Flex and Bison, install both of them **in a path which does n
 In order for `mingw32-make` to work fine, you will need to add some directories %PATH% environment variable. In Windows 2000 and later you do this by right clicking "My Computer" then select "Properties" -> "Advanced" -> "Environment variables". Now in the subbox called "System variables" you should select "PATH" (or "Path"), click "Edit" (or "Modify" ?) and at the end of that line add "`;C:\MinGW\bin;C:\Program Files\GnuWin32\bin`" (assuming you installed MinGW into "C:\MinGW" and Flex as well as Bison in "C:\Program Files\GnuWin32"). The final path will then look like this (note the absence of the "double quotes"):
 
 ```
-C:\WINDOWS\system32;C:\Windows;C:\MinGW\bin;C:\Program Files\GnuWin32\bin
+C:\WINDOWS\system32;C:\Windows;C:\MinGW\bin;C:\GnuWin32\bin
 ```
 
 ## Getting the source code
@@ -31,7 +31,7 @@ Now, after installing TortoiseSVN, create an empty directory where you want the 
 *Note: Compiling the trunk generates an exe file that is not very useful for multi player games since it is very unlikely that there is someone online hosting a game with the latest revision of trunk. It is more probable that there are games for the latest release version of wz2100. If you want to join these games with your self compiled exe you need to checkout [the 2.2 branch](http://developer.wz2100.net/browser/branches/2.2) or one of the [release tags](http://developer.wz2100.net/browser/tags) instead of trunk.*
 
 ## Setting things up to get ready for compiling
-Now download the [developer's package](http://download.gna.org/warzone/development/devpkg/2.1/mingw32/), make sure to choose the most recent one that has "mingw32" and "2.2" in its name.
+Now download the [developer's package](http://download.gna.org/warzone/development/devpkg/2.2/mingw32/), make sure to choose the most recent one that has "mingw32" and "2.2" in its name.
 If you want to build the translations (not required) you want the *"extras"* variant. Otherwise just take the smaller normal file.
 
 You will need [7-Zip](http://www.7-zip.org/) (a legally free archiving utility) to extract this file. We will assume you extracted the devpkg to "C:\devpkg" in the following.
