@@ -2,7 +2,7 @@
 
 ## Latest releases
 
-## Please test the new Beta 7 build! Link is below
+## Please test the new Beta 8 build! Link is below
 
 ### Stable / 2.2.4 / 2009-10-11
 
@@ -15,20 +15,15 @@
 | [Fedora AMD64 RPM (debug symbols)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-debuginfo-2.2.4-1.fc10.x86_64.rpm/download)  | ~4 MB |
 | [sequences.wz (low quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/lo/sequences.wz)^[2]^ | ~162 MB |
 | [sequences.wz (high quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/hi/sequences.wz)^[2]^ | ~545 MB |
-^[1]^ The Windows installer will download the high quality video files if you choose that option when you run it.
 
-^[2]^ Place it in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.2/sequences.wz` in Mac OS X, or `~/.warzone2100-2.2/sequences.wz` in Linux.
-
-### Beta / 2.3_beta7 / 2010-01-11
+### Beta / 2.3_beta8 / 2010-01-20
 
 | | size | md5sum |
 | --- | --- | --- |
-| [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta7/warzone2100-2.3_beta7.exe/download)^[1]^ | ~50 MB | b7a80949cbcacb2344f6688ec492547f |
-| [Mac OS X Universal Binary (with low quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta7/warzone2100-lqvideo.dmg/download) | ~212 MB | 658990813dfb7a7022d7e69f73c328fa |
-| [Mac OS X Universal Binary (no videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta7/warzone2100-novideo.dmg/download) | ~51 MB | cbafe093bda81f987f6dd2f65b60a5a1 |
-| [Source code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta7/warzone2100-2.3_beta7.tar.gz/download) | ~50 MB | b1800cc3dc9090eb65b91bbf9e67be56 |
-| [ Fedora AMD64 RPM (no videos)] | ~45 MB  |  |
-| [ Fedora AMD64 RPM (debug symbols)]  | ~4 MB |  |
+| [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta8/warzone2100-2.3_beta8.exe/download)^[1]^ | ~51 MB | 2ee59803bcaef6d3456481b7099ba669 |
+| [Mac OS X Universal Binary (with low quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta8/warzone2100-2.3_beta8-lqvideo.dmg.md5/download) | ~227 MB | fbe615369623aaf72eff2f7e4cfc559f |
+| [Mac OS X Universal Binary (no videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta8/warzone2100-2.3_beta8-novideo.dmg/download) | ~58 MB | 8ccd0a434ff31904330e3065c436dd67 |
+| [Source code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta8/warzone2100-2.3_beta8.tar.gz/download) | ~52 MB | b1800cc3dc9090eb65b91bbf9e67be56 |
 | [sequences.wz (low quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/lo/sequences.wz)^[2]^ | ~162 MB |
 | [sequences.wz (high quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/hi/sequences.wz)^[2]^ | ~545 MB |
 
@@ -36,7 +31,13 @@
 
 ^[2]^ Place it in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.2/sequences.wz` in Mac OS X, or `~/.warzone2100-2.2/sequences.wz` in Linux.
 
-### System requirements
+### Older releases
+
+Older versions of Warzone 2100 are available at [our Sourceforge mirror](https://sourceforge.net/projects/warzone2100/files/) or [our GNA mirror](http://download.gna.org/warzone/releases/).
+
+There's also an [older releases page](https://github.com/Warzone2100/old-trac-import/wiki/Releases#) in need of some updates.
+
+## System requirements
 
 Operating system - one of:
 
@@ -46,16 +47,10 @@ Operating system - one of:
 
 ### Note for OS X
 
- 1. If you're on 10.4 you need X11 installed, which can be found on the install DVD 
+ 1. You need X11 installed (should come by default since 10.5), which can be found on the install DVD .
  2. If you have a Nvidia based Mac on 10.5.6-10.5.9, there is a bug that makes the game look wrong. To fix, upgrade to 10.6 or higher, or use [these custom Nvidia drivers](http://www.insanelymac.com/forum/lofiversion/index.php/t132089.html).
 
-## Older releases
-
-Older versions of Warzone 2100 are available at [our Sourceforge mirror](https://sourceforge.net/projects/warzone2100/files/) or [our GNA mirror](http://download.gna.org/warzone/releases/).
-
-There's also an [older releases page](https://github.com/Warzone2100/old-trac-import/wiki/Releases#) in need of some updates.
-
-## Warzone on Linux
+### Warzone on Linux
 
 Warzone can be found in many Linux distributions' repositories, although the versions in most repositories are older than the ones found here. Warzone can also be built by downloading the source and using the standard Linux method of:
 
