@@ -23,7 +23,7 @@
 | [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta8/warzone2100-2.3_beta8.exe/download)^[1]^ | ~51 MB | 2ee59803bcaef6d3456481b7099ba669 |
 | [Mac OS X Universal Binary (with low quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta8/warzone2100-2.3_beta8-lqvideo.dmg.md5/download) | ~227 MB | fbe615369623aaf72eff2f7e4cfc559f |
 | [Mac OS X Universal Binary (no videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta8/warzone2100-2.3_beta8-novideo.dmg/download) | ~58 MB | 8ccd0a434ff31904330e3065c436dd67 |
-| [Source code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta8/warzone2100-2.3_beta8.tar.gz/download) | ~52 MB | b1800cc3dc9090eb65b91bbf9e67be56 |
+| [Source code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta8/warzone2100-2.3_beta8.tar.gz/download) | ~52 MB | cf19b4148878102de496f557a3fb53df |
 | [sequences.wz (low quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/lo/sequences.wz)^[2]^ | ~162 MB |
 | [sequences.wz (high quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/hi/sequences.wz)^[2]^ | ~545 MB |
 
