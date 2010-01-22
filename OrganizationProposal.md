@@ -13,7 +13,7 @@ Structure for the game-directory itself. Example places:
 
  * Win: "C:\Programms\Warzone 2100"
  * Lin: "/opt/games/warzone2100"
- * Mac: ???
+ * Mac: "/Applications/Warzone.app/Contents/Resources/data" (Mac .app bundles have their own structure)
 
 
 ```
@@ -117,7 +117,7 @@ Structure for the per-user profile directory. Example places:
 
  * Win: "C:\Users\~USER~\Documents\Warzone 2100 2.1"
  * Lin: "~/.warzone2100"
- * Mac: ???
+ * Mac: "~/Library/Application Support/Warzone 2100 2.1"
 
 
 ```
