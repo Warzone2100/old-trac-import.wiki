@@ -13,6 +13,7 @@ The Warzone 2100 Project aims to continue the vision of Pumpkin studios started 
 Developers:
 
  * -- <Buginator> : Programming
+ * -- <Cyp> : Programming
  * Gerard Krol <gerard_> : Programming, Textures
  * Guangcong Luo <Zarel> : Programming, Balancing, and Documentation
  * Per I. Mathisen <per> : Programming
