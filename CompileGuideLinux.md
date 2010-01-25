@@ -12,11 +12,21 @@ Below is also a script to automate some of these steps.
 
 ### Installation of necessary packages
 
+Debian:
 ```
 #!sh
 apt-get install subversion build-essential automake flex bison \
  libpopt-dev libpng12-dev libsdl1.2-dev libopenal-dev \
  libphysfs-dev libvorbis-dev libtheora-dev libglc-dev zip
+```
+
+Ubuntu:
+```
+#!sh
+sudo aptitude install subversion build-essential automake flex bison \
+ libpopt-dev libpng12-dev libsdl1.2-dev libopenal-dev \
+ libphysfs-dev libvorbis-dev libtheora-dev libglc-dev zip \
+ bison bisonc++
 ```
 
 For versions older than 2.3 you also need libsdl-net1.2-dev. If you are using a really old distribution without libglc-dev, see [Instructions for installing QuesoGLC](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#).
