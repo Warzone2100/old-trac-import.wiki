@@ -16,6 +16,8 @@ Go to http://tortoisesvn.net, click "Download", ignore the (possibly confusing) 
 
 Right-click on your desktop, create a new folder "Warzone Translations". Right-click that folder, click "SVN Checkout...". This will open TortoiseSVN's checkout window, put "https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/branches/2.3/po/" into the repository URL line (leave the rest unchanged), and click OK.
 
+![checkout.png](/TranslationWindowsHowto/checkout.png)
+
 This will fill the folder with the current translations, and add a green checkmark to its folder icon. This means it is an SVN repository with no changed files in it.
 
 ## Editing Files
