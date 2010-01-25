@@ -20,11 +20,17 @@ Right-click on your desktop, create a new folder "Warzone Translations". Right-c
 
 This will fill the folder with the current translations, and add a green checkmark to its folder icon. This means it is an SVN repository with no changed files in it.
 
+![svn-icon-unchanged.png](/TranslationWindowsHowto/svn-icon-unchanged.png)
+
 ## Editing Files
 
 Open the translation folder, then double-click the file you want to edit (e.g. es.po for Spanish). This will open the file in Poedit:
 
+![poedit.png](/TranslationWindowsHowto/poedit.png)
+
 There you see completely missing translations in dark blue, fuzzy translations in dark yellow. Changed translations will have a star at the left, translations with a comment a speech bubble (go to View->Show Comment Window to display them). A fuzzy translation will be un-fuzzied automatically when you change it, if no change is needed, use the cloud icon in the toolbar.
+
+![svn-icon-changed.png](/TranslationWindowsHowto/svn-icon-changed.png)
 
 After saving your changes, the icon for the changed file will have a red exclamation mark, as will any changed file in the folder. To publish the changes, send the changed file to us via ticket (or forum).
 
