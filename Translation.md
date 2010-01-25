@@ -2,7 +2,7 @@
 
 [[TOC]]
 
-This is a quick guide to translating Warzone 2100 into other languages. [WarzoneForum:3023] is a discussion thread about general translation issues.
+This is a quick guide to translating Warzone 2100 into other languages. There's a [TranslationWindowsHowto], but be sure to read this page as well, since the howto doesn't cover everything mentioned here. [WarzoneForum:3023] is a discussion thread about general translation issues.
 
 [TranslationStatus The current status of translations.]
 
