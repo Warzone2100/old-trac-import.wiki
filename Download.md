@@ -6,7 +6,7 @@
 
 ### Stable / 2.2.4 / 2009-10-11
 
-| [Windows Installer](http://download.sourceforge.net/warzone2100/warzone2100-2.2.4.exe)^[1] [alt](http://www.il.fontys.nl/~giel/warzone-releases/warzone2100-2.2.4.exe)^  | ~48 MB |
+| [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-2.2.4.exe/download)^[1] [alt](http://www.il.fontys.nl/~giel/warzone-releases/warzone2100-2.2.4.exe)^  | ~48 MB |
 | --- | --- |
 | [Mac OS X Universal Binary (with low quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-2.2.4-lqvideo.dmg/download) | ~212 MB |  |
 | [Mac OS X Universal Binary (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-2.2.4-novideo.dmg/download) | ~51 MB |  |
