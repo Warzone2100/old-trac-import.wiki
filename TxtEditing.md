@@ -26,13 +26,16 @@ BodyName, techLevel, size, buildPower, buildPoints, weight, bodyPoints, gfxFile,
 | buildPower | The price of the body. |
 | --- | --- |
 
-| buildPoints | The buildpoints of a weapon, affects time to build. Buildtime = buildpoints/factory buildpoints per second |
+| buildPoints | The buildpoints of a body, affects time to build. Buildtime = buildpoints/factory buildpoints per second |
 | --- | --- |
 
-| weight | Weight of weapon; may affect droid speed. |
+| weight | Weight of body; may affect droid speed. |
 | --- | --- |
 
 | bodyPoints | HP of the body. |
+| --- | --- |
+
+| gfxFile | Pie model of body. |
 | --- | --- |
 
 | systemPoints | *unused* |
@@ -50,7 +53,7 @@ BodyName, techLevel, size, buildPower, buildPoints, weight, bodyPoints, gfxFile,
 | [directional]_thermal_armor | the thermal armor of [directional]. |
 | --- | --- |
 
-| designable | 1 # Weapon appears in design screen. 0 It doesn't. |
+| designable | 1 # Body appears in design screen. 0 It doesn't. |
 | --- | --- |
 
 (*) SVN data only in 2.0.x there is only one kinetic armor field and one thermal armor field.
@@ -501,7 +504,7 @@ StructureName, type, techLevel, strength, terrainType, baseWidth, baseBreadth, f
 | StructureName | The internal name of the structure. |
 | --- | --- |
 
-| type | Type of the structure: DEFEND, FACTORY, POWER GENERATOR, WALL, CORNER etc. |
+| type | Type of the structure: DEFEND, FACTORY, POWER GENERATOR, WALL, CORNER, DOOR etc. |
 | --- | --- |
 
 | techLevel | *unused* |
@@ -522,7 +525,7 @@ StructureName, type, techLevel, strength, terrainType, baseWidth, baseBreadth, f
 | foundation | *unused* |
 | --- | --- |
 
-| buildPoints | The build points of a weapon; affects time to build. Buildtime = buildpoints/factory buildpoints per second |
+| buildPoints | The build points of a structure; affects time to build. Buildtime = buildpoints/truck buildpoints per second |
 | --- | --- |
 
 | height | The height of the structure. Affects whether or not it can fire over walls. |
@@ -549,7 +552,7 @@ StructureName, type, techLevel, strength, terrainType, baseWidth, baseBreadth, f
 | dummyVal2 | *unused* |
 | --- | --- |
 
-| sizeModifier | Seems to be the size/scale of structure. |
+| sizeModifier | *unused* |
 | --- | --- |
 
 | ecmType | The internal name of ECM turret. NULL if not ECM tower. |
@@ -672,7 +675,7 @@ Fields, from left to right in comma separated file:
 | Ignored | *unused* |
 | --- | --- |
 
-| Build power | Price |
+| Build power | Price of propulsion. |
 | --- | --- |
 
 | Build points | Affects time to build. Build time = build points / factory build points per second |
@@ -699,7 +702,7 @@ Fields, from left to right in comma separated file:
 | Max speed | Maximum speed |
 | --- | --- |
 
-| Designable | Can it be designed? |
+| Designable | Can it be designed. |
 | --- | --- |
 
 ## bodypropulsionimd.txt
@@ -731,7 +734,7 @@ This file matches sensors to objects.
 | Ignored | *unused* |
 | --- | --- |
 
-| build power | Price |
+| build power | Price of sensor |
 | --- | --- |
 
 | build points | Time to build/manufacture |
@@ -746,7 +749,7 @@ This file matches sensors to objects.
 | Ignored | *unused* |
 | --- | --- |
 
-| body points | HP |
+| body points | HP of sensor |
 | --- | --- |
 
 | model graphics file | Graphics |
@@ -770,5 +773,5 @@ This file matches sensors to objects.
 | sensor power | Sensor power. How much ECM power it can overcome. |
 | --- | --- |
 
-| designable? | ??? |
+| designable? | Can it be designed. |
 | --- | --- |
