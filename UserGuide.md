@@ -7,7 +7,7 @@ If you want to get up to speed quickly, we suggest you play the in-game **Tutori
 
 A user guide can be found at:
 
- * **[The Warzone 2100 User Guide](http://guide.wz2100.net)**
+ * **[The Warzone 2100 Guide](http://guide.wz2100.net)**
 
 There is also information on [activating mods](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#specifyingmodules).
 
