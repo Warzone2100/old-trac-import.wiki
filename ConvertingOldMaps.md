@@ -1,7 +1,7 @@
 ## How to convert old .wdg map files to the new .wz format
 
  1. Create a folder called 'maps' in your Warzone 2100 GPL-main folder.
- 2. Use WDG-Explorer (Windows-only) to unpack the map into an empty folder.
+ 2. Use WDG-Explorer (Windows-only, can be downloaded [here](http://www.mediafire.com/ig3miyghnnd).) to unpack the map into an empty folder.
    a. The folder contains the following files: *.gam-file, addon.lev, folder 'Map1' containing:
    b. DInit.bjo Feat.bjo Game.map Struct.bjo TagList.tag TTypes.ttp
  3. Rename the folder 'Map1' into the name of the map, e.g. '8c-UltimatePower'.
