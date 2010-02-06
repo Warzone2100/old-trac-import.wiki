@@ -8,8 +8,7 @@ This will guide you through the steps necessary to compile Warzone on Windows us
 
  * Current version of [TortoiseSVN](http://tortoisesvn.net/downloads)
  * GnuWin packages: [Flex](http://gnuwin32.sourceforge.net/packages/flex.htm) (version [2.5.4a-1](http://sourceforge.net/projects/gnuwin32/files/flex/2.5.4a-1/flex-2.5.4a-1.exe/download) will do the job), [Bison](http://gnuwin32.sourceforge.net/packages/bison.htm) (version [2.1](http://sourceforge.net/projects/gnuwin32/files/bison/2.1/bison-2.1.exe/download) is required at least).
- * [Latest Warzone Developer's Package](http://download.gna.org/warzone/development/devpkg/)
- * [Latest libtheora 1.1](http://downloads.xiph.org/releases/theora/), see also [8212]
+ * Latest Warzone Developer's Package (for [trunk](http://download.gna.org/warzone/development/devpkg/trunk/msvc/) or [2.2/2.3](http://download.gna.org/warzone/development/devpkg/2.2/msvc/))
  * [Microsoft Visual C++ 2008 Express Edtion](http://www.microsoft.com/express/vc/)
  
 ## Downloading the sourcecode
@@ -37,11 +36,16 @@ C:\WINDOWS\system32;C:\Windows;C:\Program Files\GnuWin32\bin
 ## Compile
 
 Choose “Build / Solution” from the menu.
-Some people report that the following could help if bison generates errors:  Under Build -> Batch build... -> Mark all -> Build.
+
+## Troubleshooting
+
+ * Some people report that the following could help if bison generates errors:  Under Build -> Batch build... -> Mark all -> Build.
+ * If you encounter an error about some missing lib try checking for newer devpkg.
+ * Feel free to ask for help on our forum.
 
 ## Final steps
 
- * Take a look at the [Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) section.# Attachments
+Take a look at the [Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) section.# Attachments
 
 - [windows10_environment_variable_setting_0.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/CompileGuideWindows/MSVC/windows10_environment_variable_setting_0.png)
 - [windows10_environment_variable_setting_1.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/CompileGuideWindows/MSVC/windows10_environment_variable_setting_1.png)
