@@ -775,3 +775,41 @@ This file matches sensors to objects.
 
 | designable? | Can it be designed. |
 | --- | --- |
+
+## features.txt
+Fields, from left to right in comma separated file:
+```
+Internal Name, Width, Breadth, Damagable, Armour, Body Points, Gfx File, Type, TileDraw, AllowLOS, VisibleAtStart
+```
+| Internal Name | Internal name of the feature |
+| --- | --- |
+
+| Width | Width of the feature (x-axis) |
+| --- | --- |
+
+| Breadth | Breadth/length of the feature (z-axis) |
+| --- | --- |
+
+| Damagable | Whether or not the feature is damagable, if set to 0, the 'x' cursor will appear instead of the 'attack' cursor. |
+| --- | --- |
+
+| Armour | Armour of the feature, similar to armour used on buildings. |
+| --- | --- |
+
+| Body Points | HP of feature |
+| --- | --- |
+
+| Gfx File | Name of feature graphics file |
+| --- | --- |
+
+| Type | Type of feature (can be: GENERIC ARTEFACT, OIL RESOURCE, BOULDER, VEHICLE, BUILDING, OIL DRUM, TREE or SKYSCRAPER (all other types are unused)) |
+| --- | --- |
+
+| TileDraw | *unused* |
+| --- | --- |
+
+| AllowLOS | (LOS=Line Of Sight) Whether of not units and structures can see through them and shoot at objects behind them |
+| --- | --- |
+
+| VisibleAtStart | Whether or not the feature is visible even if you haven't explored that area of terrain yet |
+| --- | --- |
