@@ -78,32 +78,17 @@ This starts a list of connectors for the model. These are used to place other co
 The exact purpose of each connector is hard-coded for each model type. TODO: List these purposes here.
 
 
-# PIE 5
+# PIE 3
 
 ## Description
 
-This describes a proposal for an improved PIE format called PIE5. It is not now likely to be implemented, as the WZM format is more likely to end up being the new model format of the future in Warzone.
-
-PIE version 5 supports floating point texture and vertex coordinates.
-Maximum number of vertices is 768 and maximum polygons supported is 512.
-There should be exactly 3 vertices per polygon (polygons can share vertices).
-
-PIE 5 texture coords are supposed to be read from the bottom left of the texture
-(designed to be completely OpenGL compatible), whereas PIE 2 texture coords
-calculated from the top left of the texture.
-
-Filenames are not allowed to contain any special characters.
-
-It is generally incompatible to PIE 2.
-
-## Specification (draft)
+After the release of 2.3, the PIE format was changed, and this format was called PIE 3.
 
 ### PIE
 
-  PIE 5
+  PIE 3
 
-The first line specifies the version number (5) and MUST read like that.
-Tools MUST interprete it, since PIE formats may be incompatible.
+The first line specifies the version number (3) and MUST read like that.
 
 ### TYPE
 
@@ -113,9 +98,9 @@ This indicates the type (200) of the file. Currently serves no purpose, but may 
 
 ### TEXTURE
 
-  TEXTURE page-7-barbarians-arizona.png
+  TEXTURE 0 page-7-barbarians-arizona.png 0 0
 
-This sets the texture page for the model. The second gives you the filename of the texture page, which must end with ".png". The PIE file MUST contain exactly one TEXTURE line. The filename MUST only contain [a-zA-Z0-9._\-]. The file name SHOULD start with "page-NN-" for correct handling of dynamic texture replacement.
+This sets the texture page for the model. The second value gives you the filename of the texture page, which must end with ".png". The PIE file MUST contain exactly one TEXTURE line. The filename MUST only contain [a-zA-Z0-9._\-]. The file name SHOULD start with "page-NN-" for correct handling of dynamic texture replacement. The first, third and fourth values are ignored, and should be zero.
 
 ### LEVELS
 
@@ -160,10 +145,10 @@ It is made out of following sections:
 ** Flags **
  * +200 means the polygon is textured. Each entry in POLYGONS MUST have this flag.
  * +4000 means the polygon has a team colour or is animated. You MAY set this flag, but if you do, you MUST fill out the animation data block. Otherwise this block is empty.
- * Other flags shall be ignored.
+ * No other flags are supported. Note that if you want a surface to display something on both sides, make two polygons, one for each side.
 
 ** Points **
- * First number is the number of points for this polygon. Each entry in POLYGONS MUST have exactly 3 points.
+ * First number is the number of points for this polygon. Each entry MUST be between 3 and 15 points, however using triangles only is STRONGLY RECOMMENDED. At some later point, only triangles will be supported, and other polygons will be tessellated.
  * Then follows a list of indexes to the points list.
 
 ** Texture animation (OPTIONAL) **
@@ -173,7 +158,7 @@ It is made out of following sections:
  * Third add the x and y size of each texture animation or team colour image.
 
 ** Texture coordinates **
- * Give texture coordinates for each point. There MUST be two texture coordinates for each point, hence this list should be twice as long as the number of points. Texture coordinates MUST be floating point numbers in the range 0.0 to 1.0.
+ * Give texture coordinates for each point. There are two texture coordinates for each point, hence this list should be twice as long as the number of points. The coordinate is given in a 0...255 range, for legacy reasons. 
 
 ### CONNECTORS
 
