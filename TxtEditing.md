@@ -16,6 +16,8 @@ All .txt files are in CSV format. This means that you can (and *should*) rename 
 
 ## Body.txt
 
+This file stores data about all bodies in game.
+
 Fields, from left to right in comma separated file:
 ```
 BodyName, techLevel, size, buildPower, buildPoints, weight, bodyPoints, gfxFile, systemPoints, weaponSlots, powerOutput, front_kinetic_armor(*), front_thermal_armor(*), rear_kinetic_armor(*), rear_thermal_armor(*), left_kinetic_armor(*), left_thermal_armor(*), right_kinetic_armor(*), right_thermal_armor(*), top_kinetic_armor(*), top_thermal_armor(*), bottom_kinetic_armor(*), bottom_thermal_armor(*), otherGfxFile, designable
@@ -81,6 +83,9 @@ Note:To make 2.0.x body.txt compatible with SVN, you need to duplicate the kinet
 ; Dragon: BODY14SUP
 
 ## Weapons.txt
+
+This file stores all data about weapons in game. Note that Commander Turrets are also considered weapons.
+
 Fields, from left to right in comma separated file:
 ```
 WeaponName, techLevel, buildPower, buildPoints, weight, hitPoints, systemPoints, body, GfxFile, MountGfx, muzzleGfx, flightGfx, hitGfx, missGfx, waterGfx, trailGfx, shortRange, longRange, shortHit, longHit, firePause, numExplosions, numRounds, reloadTime, damage, radius, radiusHit, radiusDamage, incenTime, incenDamage, incenRadius, directLife, radiusLife, flightSpeed, indirectHeight, fireOnMove, weaponClass, weaponSubClass, movement, weaponEffect, rotate, maxElevation, minElevation, facePlayer, faceInFlight, recoilValue, minRange, LightWorld, effectSize, surfaceToAir, numAttackRuns, designable, penetrate(*)
@@ -247,6 +252,8 @@ Note:To make 2.0.x weapons.txt compatible with SVN, just add a ',0'(not penetrat
 
 #### **Weapon Internal ID's**
 
+To make editing some other files easier for you.
+
 *** Cannon Tech:**
 
 ;Twin Assault Cannon = Cannon6TwinAslt
@@ -396,6 +403,8 @@ Note:To make 2.0.x weapons.txt compatible with SVN, just add a ',0'(not penetrat
 
 ## Templates.txt
 
+This file stores data about pre made templates. Propulsion, body, system turrets, sensor and number of weapons are stored here, but what weapons a template has is defined in other files. There may be only 1 sysem turret and max of 3 weapon turrets.
+
 Fields, from left to right in comma separated file:
 ```
 templateName, templateID, compBody, compBrain, compConstruct, compECM, playerId, compPropulsion, compRepair, type, compSensor, numWeapons
@@ -438,6 +447,9 @@ templateName, templateID, compBody, compBrain, compConstruct, compECM, playerId,
 
 
 ## Assignweapons.txt
+
+This file stores additional data for templates, what weapons will be on a template.
+
 Fields( From Left To Right in comma separated file ):-
 ```
 TemplateName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), player
@@ -461,6 +473,9 @@ TemplateName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), player
 
 
 ## Structures.txt
+
+This file stores data about structures, like "templates.txt", all accept weapons on it.
+
 Fields, from left to right in comma separated file:
 ```
 StructureName, type, techLevel, strength, terrainType, baseWidth, baseBreadth, foundation, buildPoints, height, armourValue, bodyPoints, repairSystem, powerToBuild, dummyVal1, resistance, dummyVal2, sizeModifier, ecmType, sensorType, weapSlots, GfxFile, baseIMD, numFuncs, numWeaps
@@ -542,6 +557,9 @@ StructureName, type, techLevel, strength, terrainType, baseWidth, baseBreadth, f
 
 
 ## structureweapons.txt
+
+This file stores data for structures, what weapons will it have.
+
 Fields, from left to right in comma separated file:
 ```
 StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dummyValue
@@ -568,6 +586,8 @@ StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dumm
 [Category:Modding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Modding#)
 
 ## research.txt
+
+Tis file stores some data about researches. Note that there are lots of others research files.
 
 Fields, from left to right in comma separated file:
 
@@ -633,6 +653,8 @@ Fields, from left to right in comma separated file:
 
 ## propulsion.txt
 
+This file stores data about propulsions.
+
 | Propulsion name | Internal name |
 | --- | --- |
 
@@ -690,7 +712,7 @@ This file matches bodies to propulsion graphics. This is necessary because some 
 
 ## sensors.txt
 
-This file matches sensors to objects.
+This file stores all data about sensors
 
 | sensor name | Internal name |
 | --- | --- |
@@ -741,6 +763,9 @@ This file matches sensors to objects.
 | --- | --- |
 
 ## features.txt
+
+Ths file stores all data about features.
+
 Fields, from left to right in comma separated file:
 ```
 Internal Name, Width, Breadth, Damagable, Armour, Body Points, Gfx File, Type, TileDraw, AllowLOS, VisibleAtStart
