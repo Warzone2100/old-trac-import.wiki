@@ -20,10 +20,10 @@
 
 | | size | md5sum |
 | --- | --- | --- |
-| [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta10/warzone2100-2.3_beta10.exe/download)^[1]^ | ~51 MB | 6aeee49f99aa70734513921f57b0ebd9 |
-| [Mac OS X Universal Binary (with low quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta10/warzone2100-2.3_beta10-lqvideo.dmg/download) | ~227 MB | 8e3cf63d8517e96c861e3e3e5b82acfd |
-| [Mac OS X Universal Binary (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta10/warzone2100-2.3_beta10-novideo.dmg/download) | ~58 MB | fb4812210fc715b182932d0bed399ef4 |
-| [Source code](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta10/warzone2100-2.3_beta10.tar.gz/download) | ~52 MB | ba6740d063cb50597dd62be81f1bbe82 |
+| [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta10/warzone2100-2.3_beta10.exe/download)^[1]^ | ~51 MB | b7a0b392d186944d32061a2c37c31b63 |
+| [Mac OS X Universal Binary (with low quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta10/warzone2100-2.3_beta10-lqvideo.dmg/download) | ~227 MB | ce708153a08d191f9abe9f4cc8a43fdf |
+| [Mac OS X Universal Binary (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta10/warzone2100-2.3_beta10-novideo.dmg/download) | ~58 MB | eeb93478cd3344dbff2dd91f8c0350ff |
+| [Source code](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta10/warzone2100-2.3_beta10.tar.gz/download) | ~52 MB | a7a33c9970d5523dcbb3181d93d91270 |
 
 ^[1]^ The Windows installer will download the high or low quality or German video files if you choose that option when you run it.
 
