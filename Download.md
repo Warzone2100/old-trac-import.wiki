@@ -2,7 +2,7 @@
 
 ## Latest releases
 
-## Please test the new Beta 9 build! Link is below
+## Please test the new Beta 10 build! Link is below
 
 ### Stable / 2.2.4 / 2009-10-11
 
@@ -16,14 +16,14 @@
 
 ^[1]^ The Windows installer will download the high or low quality or German video files if you choose that option when you run it.
 
-### Beta / 2.3_beta9 / 2010-01-25
+### Beta / 2.3_beta10 / 2010-02-07
 
 | | size | md5sum |
 | --- | --- | --- |
-| [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta9/warzone2100-2.3_beta9.exe/download)^[1]^ | ~51 MB | 6aeee49f99aa70734513921f57b0ebd9 |
-| [Mac OS X Universal Binary (with low quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta9/warzone2100-2.3_beta9-lqvideo.dmg/download) | ~227 MB | 8e3cf63d8517e96c861e3e3e5b82acfd |
-| [Mac OS X Universal Binary (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta9/warzone2100-2.3_beta9-novideo.dmg/download) | ~58 MB | fb4812210fc715b182932d0bed399ef4 |
-| [Source code](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta9/warzone2100-2.3_beta9.tar.gz/download) | ~52 MB | ba6740d063cb50597dd62be81f1bbe82 |
+| [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta10/warzone2100-2.3_beta10.exe/download)^[1]^ | ~51 MB | 6aeee49f99aa70734513921f57b0ebd9 |
+| [Mac OS X Universal Binary (with low quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta10/warzone2100-2.3_beta10-lqvideo.dmg/download) | ~227 MB | 8e3cf63d8517e96c861e3e3e5b82acfd |
+| [Mac OS X Universal Binary (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta10/warzone2100-2.3_beta10-novideo.dmg/download) | ~58 MB | fb4812210fc715b182932d0bed399ef4 |
+| [Source code](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta10/warzone2100-2.3_beta10.tar.gz/download) | ~52 MB | ba6740d063cb50597dd62be81f1bbe82 |
 
 ^[1]^ The Windows installer will download the high or low quality or German video files if you choose that option when you run it.
 
