@@ -17,30 +17,30 @@
 ```
 #!div style="text-align: center;"
 ![hideandseek.jpg, width=160, height=120](/Screenshots/hideandseek.jpg, width=160, height=120)
-![elite-force-thumb.png, width=160, height=120, link=attachment:elite-force.jpg, title="A high-ranked Commander group kills enemy tank"](/elite-force-thumb.png, width=160, height=120, link=attachment/elite-force.jpg, title="A high-ranked Commander group kills enemy tank")
-![artillery-and-sensors-thumb.jpeg, width=160, height=120, link=attachment:artillery-and-sensors.jpg, title="Artillery will use sensors for better targeting"](/artillery-and-sensors-thumb.jpeg, width=160, height=120, link=attachment/artillery-and-sensors.jpg, title="Artillery will use sensors for better targeting")
-![battles-thumb.jpeg, width=160, height=120, link=attachment:battles.jpeg, title="A battle between Mini-Rocket tanks"](/battles-thumb.jpeg, width=160, height=120, link=attachment/battles.jpeg, title="A battle between Mini-Rocket tanks")
-![artillery-from-sea-thumb.jpeg, width=160, height=120, link=attachment:artillery-from-sea.jpg, title="Mortars attacking from sea-side"](/artillery-from-sea-thumb.jpeg, width=160, height=120, link=attachment/artillery-from-sea.jpg, title="Mortars attacking from sea-side")
+![elite-force-thumb.png, width=160, height=120, link=http://developer.wz2100.net/attachment/wiki/Screenshots/elite-force.jpg, title="A high-ranked Commander group kills enemy tank"](/elite-force-thumb.png, width=160, height=120, link=http///developer.wz2100.net/attachment/wiki/Screenshots/elite-force.jpg, title="A high-ranked Commander group kills enemy tank")
+![artillery-and-sensors-thumb.jpeg, width=160, height=120, link=http://developer.wz2100.net/attachment/wiki/Screenshots/artillery-and-sensors.jpg, title="Artillery will use sensors for better targeting"](/artillery-and-sensors-thumb.jpeg, width=160, height=120, link=http///developer.wz2100.net/attachment/wiki/Screenshots/artillery-and-sensors.jpg, title="Artillery will use sensors for better targeting")
+![battles-thumb.jpeg, width=160, height=120, link=http://developer.wz2100.net/attachment/wiki/Screenshots/battles.jpeg, title="A battle between Mini-Rocket tanks"](/battles-thumb.jpeg, width=160, height=120, link=http///developer.wz2100.net/attachment/wiki/Screenshots/battles.jpeg, title="A battle between Mini-Rocket tanks")
+![artillery-from-sea-thumb.jpeg, width=160, height=120, link=http://developer.wz2100.net/attachment/wiki/Screenshots/artillery-from-sea.jpg, title="Mortars attacking from sea-side"](/artillery-from-sea-thumb.jpeg, width=160, height=120, link=http///developer.wz2100.net/attachment/wiki/Screenshots/artillery-from-sea.jpg, title="Mortars attacking from sea-side")
 
-![tankbuster-assault-thumb.jpg, width=160, height=120, link=attachment:tankbuster-assault.jpg, title="Tank-Buster VTOLs doing an attack"](/tankbuster-assault-thumb.jpg, width=160, height=120, link=attachment/tankbuster-assault.jpg, title="Tank-Buster VTOLs doing an attack")
-![heavy-battle-thumb.jpg, width=160, height=120, link=attachment:heavy-battle.jpg, title="Forces attacking a base"](/heavy-battle-thumb.jpg, width=160, height=120, link=attachment/heavy-battle.jpg, title="Forces attacking a base")
-![death-from-above-thumb.jpg, width=160, height=120, link=attachment:death-from-above.jpg, title="Death from Above"](/death-from-above-thumb.jpg, width=160, height=120, link=attachment/death-from-above.jpg, title="Death from Above")
+![tankbuster-assault-thumb.jpg, width=160, height=120, link=http://developer.wz2100.net/attachment/wiki/Screenshots/tankbuster-assault.jpg, title="Tank-Buster VTOLs doing an attack"](/tankbuster-assault-thumb.jpg, width=160, height=120, link=http///developer.wz2100.net/attachment/wiki/Screenshots/tankbuster-assault.jpg, title="Tank-Buster VTOLs doing an attack")
+![heavy-battle-thumb.jpg, width=160, height=120, link=http://developer.wz2100.net/attachment/wiki/Screenshots/heavy-battle.jpg, title="Forces attacking a base"](/heavy-battle-thumb.jpg, width=160, height=120, link=http///developer.wz2100.net/attachment/wiki/Screenshots/heavy-battle.jpg, title="Forces attacking a base")
+![death-from-above-thumb.jpg, width=160, height=120, link=http://developer.wz2100.net/attachment/wiki/Screenshots/death-from-above.jpg, title="Death from Above"](/death-from-above-thumb.jpg, width=160, height=120, link=http///developer.wz2100.net/attachment/wiki/Screenshots/death-from-above.jpg, title="Death from Above")
 ```
 
 ## Grim's Textures
 ```
 #!div style="text-align: center;"
-![flamer-attack-thumb.jpg, width=160, height=120, link=attachment:flamer-attack.jpg, title="Flamer's attacking an enemy"](/flamer-attack-thumb.jpg, width=160, height=120, link=attachment/flamer-attack.jpg, title="Flamer's attacking an enemy")
-![design-screen-thumb.jpeg, width=160, height=120, link=attachment:design-screen.jpeg, title="The Unit Designer"](/design-screen-thumb.jpeg, width=160, height=120, link=attachment/design-screen.jpeg, title="The Unit Designer")
+![flamer-attack-thumb.jpg, width=160, height=120, link=http://developer.wz2100.net/attachment/wiki/Screenshots/flamer-attack.jpg, title="Flamer's attacking an enemy"](/flamer-attack-thumb.jpg, width=160, height=120, link=http///developer.wz2100.net/attachment/wiki/Screenshots/flamer-attack.jpg, title="Flamer's attacking an enemy")
+![design-screen-thumb.jpeg, width=160, height=120, link=http://developer.wz2100.net/attachment/wiki/Screenshots/design-screen.jpeg, title="The Unit Designer"](/design-screen-thumb.jpeg, width=160, height=120, link=http///developer.wz2100.net/attachment/wiki/Screenshots/design-screen.jpeg, title="The Unit Designer")
 ```
 
 ## In Development
 ```
 #!div style="text-align: center;"
-![rockies-thumb.jpg, width=160, height=120, link=attachment:rockies.jpg, title="Mountain scene"](/rockies-thumb.jpg, width=160, height=120, link=attachment/rockies.jpg, title="Mountain scene")
-![new-hq-and-powergen-thumb.jpeg, width=160, height=120, link=attachment:new-hq-and-powergen.jpeg, title="New Models and Terrain"](/new-hq-and-powergen-thumb.jpeg, width=160, height=120, link=attachment/new-hq-and-powergen.jpeg, title="New Models and Terrain")
-![new-terrain-thumb.jpg, width=160, height=120, link=attachment:new-terrain.jpg, title="Scavenger Base"](/new-terrain-thumb.jpg, width=160, height=120, link=attachment/new-terrain.jpg, title="Scavenger Base")
-![highlands-thumb.jpg, width=160, height=120, link=attachment:highlands.jpg, title="The Urban Tileset"](/highlands-thumb.jpg, width=160, height=120, link=attachment/highlands.jpg, title="The Urban Tileset")
+![rockies-thumb.jpg, width=160, height=120, link=http://developer.wz2100.net/attachment/wiki/Screenshots/rockies.jpg, title="Mountain scene"](/rockies-thumb.jpg, width=160, height=120, link=http///developer.wz2100.net/attachment/wiki/Screenshots/rockies.jpg, title="Mountain scene")
+![new-hq-and-powergen-thumb.jpeg, width=160, height=120, link=http://developer.wz2100.net/attachment/wiki/Screenshots/new-hq-and-powergen.jpeg, title="New Models and Terrain"](/new-hq-and-powergen-thumb.jpeg, width=160, height=120, link=http///developer.wz2100.net/attachment/wiki/Screenshots/new-hq-and-powergen.jpeg, title="New Models and Terrain")
+![new-terrain-thumb.jpg, width=160, height=120, link=http://developer.wz2100.net/attachment/wiki/Screenshots/new-terrain.jpg, title="Scavenger Base"](/new-terrain-thumb.jpg, width=160, height=120, link=http///developer.wz2100.net/attachment/wiki/Screenshots/new-terrain.jpg, title="Scavenger Base")
+![highlands-thumb.jpg, width=160, height=120, link=http://developer.wz2100.net/attachment/wiki/Screenshots/highlands.jpg, title="The Urban Tileset"](/highlands-thumb.jpg, width=160, height=120, link=http///developer.wz2100.net/attachment/wiki/Screenshots/highlands.jpg, title="The Urban Tileset")
 ```
 # Attachments
 
