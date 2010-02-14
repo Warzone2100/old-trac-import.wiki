@@ -8,7 +8,7 @@ This will guide you through the steps necessary to compile Warzone on Windows us
 
  * Current version of [TortoiseSVN](http://tortoisesvn.net/downloads)
  * GnuWin packages: [Flex](http://gnuwin32.sourceforge.net/packages/flex.htm) (version [2.5.4a-1](http://sourceforge.net/projects/gnuwin32/files/flex/2.5.4a-1/flex-2.5.4a-1.exe/download) will do the job), [Bison](http://gnuwin32.sourceforge.net/packages/bison.htm) (version [2.1](http://sourceforge.net/projects/gnuwin32/files/bison/2.1/bison-2.1.exe/download) is required at least).
- * Latest Warzone Developer's Package (for [trunk](http://download.gna.org/warzone/development/devpkg/trunk/msvc/) or [2.2/2.3](http://download.gna.org/warzone/development/devpkg/2.2/msvc/))
+ * Latest Warzone Developer's Package (for [trunk](http://sourceforge.net/projects/warzone2100/files/build-tools/win/warzone2100-devpkg-trunk-msvc90-20091031.7z/download) or [2.2/2.3](http://sourceforge.net/projects/warzone2100/files/build-tools/win/warzone2100-devpkg-2.2-msvc90-20090801.7z/download))
  * [Microsoft Visual C++ 2008 Express Edtion](http://www.microsoft.com/express/vc/)
  
 ## Downloading the sourcecode
