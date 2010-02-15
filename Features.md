@@ -11,7 +11,7 @@ Featuring:
  * 400+ Technologies to research
  * 2,000+ different units to design
  * 3 Large campaign maps to conquer
- * 24 Fast play mission maps for extra action
+ * Several challenge maps for extra action
  * Intelligence Display sets objectives dynamically
  * Interactive message system
  * Fast Play Interface graphically Based
