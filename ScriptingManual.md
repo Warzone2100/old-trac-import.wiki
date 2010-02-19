@@ -876,7 +876,8 @@ if (myNewStructure == NULLOBJECT)
 
 
 ### Droids
-
+ `numTemplatesInProduction(TEMPLATE, PLAYER)`::
+   This functions returns the number of templates currently under production for the player. TEMPLATE is a valid template. PLAYER is the id of the player whose templates are currently built.
  `addDroid(TEMPLATE, X, Y, PLAYER)`::
    This function adds a unit for the player based on the template passed in. The unit is placed at x, y. TEMPLATE is a valid template (does not have to belong to the player!). X, Y are in world coords. PLAYER is the id of the player whose the unit belongs to.
  `buildDroid(TEMPLATE, STRUCTURE, PLAYER, QUANTITY)`::
