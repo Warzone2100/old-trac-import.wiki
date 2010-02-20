@@ -12,7 +12,7 @@ We are not officially using Git, but we have a script that is supposed to keep t
 ```
 git clone git://gitorious.org/warzone2100/mainline.git
 ```
-~~Expect a sync with SVN every few days. The script that keeps the Git repository up-to-date can also commit changes back to SVN. So if you have cloned the repository and have some interesting commits, just ask for a merge on IRC (ask gerard_), Gitorious or the mailing list.~~ This is not updated currently.
+Expect a sync with SVN every 50 minutes. The script that keeps the Git repository up-to-date can also commit changes back to SVN. So if you have cloned the repository and have some interesting commits, just ask for a merge on IRC (ask gerard_), Gitorious or the mailing list. The developers are currently trying to figure out whether to switch from SVN to Git, to bzr, to mercurial, to CVS or to RCS.
 
 There's also a git-svn snapshot available at http://realitysink.com/warzone2100/git-svn-warzone-repo.tar.bz2. It needs updating and possibly some banging into shape after extracting, but is faster than cloning the whole repo yourself.
 
