@@ -76,7 +76,7 @@ Note:To make 2.0.x body.txt compatible with SVN, you need to duplicate the kinet
 ; Tiger: BODY9REC
 
 ; Retaliation: BODY3MBT
-; Retribution: BODY7MBT
+; Retribution: BODY7ABT
 ; Vengeance: BODY10MBT
 
 ; Wyvern: BODY13SUP
