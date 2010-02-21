@@ -802,3 +802,89 @@ Internal Name, Width, Breadth, Damagable, Armour, Body Points, Gfx File, Type, T
 
 | VisibleAtStart | Whether or not the feature is visible even if you haven't explored that area of terrain yet |
 | --- | --- |
+
+## construct.txt
+
+Ths file stores all data about truck turrets.
+
+| Name | Internal name of turret |
+| --- | --- |
+
+| Level | *unused* |
+| --- | --- |
+
+| Cost | Cost of turret |
+| --- | --- |
+
+| Build points (BP) | BP of turret. Affects time to build unit. |
+| --- | --- |
+
+| Weight | Weight of turret |
+| --- | --- |
+
+| ? | ? |
+| --- | --- |
+
+| ? | ? |
+| --- | --- |
+
+| Hit Points (HP) | HP of turret. Affects vechile HP. |
+| --- | --- |
+
+| Turret GFX | Pie file of turret graphics |
+| --- | --- |
+
+| ? GFX | ? |
+| --- | --- |
+
+| Build points (BP) | Build points of a turret. Affects time to build structures. Build time = Structure BP / Truck BP |
+| --- | --- |
+
+| Designable | Is turret designable |
+| --- | --- |
+
+## repair.txt
+
+Ths file stores all data about repair.
+
+| Name | Internal name of turret |
+| --- | --- |
+
+| Level | *unused* |
+| --- | --- |
+
+| Cost | Cost of turret |
+| --- | --- |
+
+| Build points (BP) | BP of turret. Affects time to build unit. |
+| --- | --- |
+
+| Weight | Weight of turret |
+| --- | --- |
+
+| ? | ? |
+| --- | --- |
+
+| ? | ? |
+| --- | --- |
+
+| ? | ? |
+| --- | --- |
+
+| Type |  Type of repair. Can be DEFAULT(Internal- f.e.Auto Repair) or TURRET(External-f.e. Heavy Repair Turret). |
+| --- | --- |
+
+| Turret GFX | Pie file of turret graphics |
+| --- | --- |
+
+| ? GFX | ? |
+| --- | --- |
+
+| Build points (BP) | BP per second. Affects time to repair. 1 BP = 1 HP |
+| --- | --- |
+
+| ? | ? |
+| --- | --- |
+
+| Designable | Is turret designable |
+| --- | --- |
