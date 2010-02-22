@@ -79,4 +79,5 @@ TracTicket       http://trac.edgewall.org/ticket/                # Trac ticket
 GnaBug           https://gna.org/bugs/?                          # Gna Bug
 GnaPatch         https://gna.org/patch/?                         # Gna Patch
 DevML            https://mail.gna.org/public/warzone-dev/$1/msg$2.html # Warzone Development Mailinglist
+SDLBug           http://bugzilla.libsdl.org/show_bug.cgi?id=     # Simple DirectMedia Layer bug
 ```
