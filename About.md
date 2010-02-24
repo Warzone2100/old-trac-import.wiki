@@ -8,6 +8,10 @@ In late 2004 Warzone was released by its copyright holders, Eidos-Interactive™
 
 The Warzone 2100 Project aims to continue the vision of Pumpkin studios started in 1999 with the game Warzone 2100, Which was closed source until Dec 6, 2004 when it was let out the doors for the first time under a GPL license.
 
+# Contacting us
+
+See [Contact](http://wz2100.net/contact)
+
 # Project staff
 
 Developers:
