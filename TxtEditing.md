@@ -14,6 +14,8 @@ mp.wz = Multiplayer
 
 All .txt files are in CSV format. This means that you can (and *should*) rename them to .csv files, then open them with a spreadsheet application such as Excel. Remember to rename them back to .txt when you are done.
 
+If you are using Open Office, you can open the *.txt files directly in the Calc spreadsheet by choosing **Text CSV** in the Filter setting (scroll down) in the Open dialog.
+
 ## Body.txt
 
 This file stores data about all bodies in game.
