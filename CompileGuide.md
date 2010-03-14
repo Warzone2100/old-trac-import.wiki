@@ -29,7 +29,6 @@ Different operating systems have different compile guides:
 ## Runtime Dependencies
 You might also need these:
  * [SDL](http://libsdl.org/)
- * [SDL_net](http://libsdl.org/projects/SDL_net/)
  * [OpenAL](http://openal.org/)
  * [OpenGL](http://opengl.org/)
  * [OpenGLC](http://opengl.org/) -- We use the [QuesoGLC ](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#) implementation
