@@ -12,7 +12,7 @@ Note: While compiling on 10.5 is supported, it is not tested with any regularity
 
 Once you have Xcode installed, download [attachment:OneStepWZTrunkBuild.zip OneStepWZTrunkBuild] and put it in the folder where you want the warzone source to be downloaded.  Then, run the script; this will download the source and build a release version of trunk as well as taking care of a few first time setup issues.
 
-A prompt on whether or not to accept the repository's SSL certificate will be displayed. Enter 'p' to accept the certificate permanently or the script will not work properly.
+A prompt on whether or not to accept the repository's SSL certificate will be displayed the first time you run the script. Enter 'p' to accept the certificate permanently or the script may not work properly.
 
 The outputted .app file will be placed:
 ```
