@@ -13,9 +13,9 @@ This (incomplete) specification of PIE2 describes the parts used in Warzone 2100
 You always start the file with
 
   PIE 2
-  TYPE 200
+TYPE 200
 
-This indicates the version number (2) and type (200) of the file. Right now, you do not want to change these. The type is not used, but should be 200 for backwards compatibility.
+This indicates the version number (2) and type (200 - textured model) of the file. Right now, you do not want to change these. The type is not used, but should be 200 for backwards compatibility.
 
 ### TEXTURE
 
@@ -39,7 +39,7 @@ This starts the model description for mesh 1. Repeat the below as necessary whil
 
   POINTS n
 
-This starts a list of vertex coordinates (points) that is *n* lines long. On each following lines, indented by a tab, should follow three space separated values giving the x, y, and z coordinates, respectively. The Y axis denotes the "up" direction.
+This starts a list of vertex coordinates (points) that is *n* lines long. On each following lines, indented by a tab, should follow three space separated integer values giving the x, y, and z coordinates, respectively. The Y axis denotes the "up" direction.
 
 ### POLYGONS
 
@@ -50,7 +50,7 @@ This starts a list of polygon faces. As above, each line should be indented with
 ** Flags **
 The flags are in hexadecimal notation.
  * +200 means the polygon is textured. You will want to set this.
- * +2000 means that the polygon is not to be culled on its back side.
+ * +2000 means that the polygon is not to be culled on its back side. (Should work for 2.3 and prior, but is obsolete for trunk. Use 'simplipie' (http://developer.wz2100.net/browser/trunk/tools/conversion/simplipie.c) tool to fix any issues that are caused by this change).
  * +4000 means the polygon has a team colour or is animated. If this is set, you must fill out the animation data block. Otherwise this block is empty.
  * There are other flags (TODO: list them here) but they are obsolete and unused.
 Other flags:
@@ -92,9 +92,11 @@ The first line specifies the version number (3) and MUST read like that.
 
 ### TYPE
 
-  TYPE 200
+  TYPE X
 
-This indicates the type (200) of the file. Currently serves no purpose, but may in future versions of this specification.
+This indicates the type of the file through a hexadecimal combination of flags. The following values can be used:
+ * 0x10000  - Specifies the usage of TCMask feature (Replacement for the old team coloration methods. Check ticket #851).
+
 
 ### TEXTURE
 
@@ -136,29 +138,22 @@ This starts a list of polygon faces. *n* MUST be less than or equal to 512.
 
   	200 3 3 2 1 0.82 0.78 0.186 0.78 0.199 0.82
 
-Each polygon MUST be on a seperate line and MUST be indented with a tab.
+Each polygon MUST be on a separate line and MUST be indented with a tab.
 
 It is made out of following sections:
 
-  Flags Points [Texture Animation] Texture_coordinates
+  Flags Points Texture_coordinates
 
 ** Flags **
  * +200 means the polygon is textured. Each entry in POLYGONS MUST have this flag.
- * +4000 means the polygon has a team colour or is animated. You MAY set this flag, but if you do, you MUST fill out the animation data block. Otherwise this block is empty.
  * No other flags are supported. Note that if you want a surface to display something on both sides, make two polygons, one for each side.
 
 ** Points **
- * First number is the number of points for this polygon. Each entry MUST be between 3 and 15 points, however using triangles only is STRONGLY RECOMMENDED. At some later point, only triangles will be supported, and other polygons will be tessellated.
+ * First number is the number of points for this polygon. Each entry MUST be between 3 and 6 points, however using triangles only is STRONGLY RECOMMENDED. At some later point, only triangles will be supported, and other polygons will be tessellated.
  * Then follows a list of indexes to the points list.
 
-** Texture animation (OPTIONAL) **
- * If the +4000 flag is set, provide the following sequence of information.
- * First add the number of texture animation or team colour images provided. For team colour, it is always 8.
- * Second add the playback rate. Measurement unit is seconds. Use of the value '1' is recommended.
- * Third add the x and y size of each texture animation or team colour image.
-
 ** Texture coordinates **
- * Give texture coordinates for each point. There are two texture coordinates for each point, hence this list should be twice as long as the number of points. The coordinate is given in a 0...255 range, for legacy reasons. 
+ * Give texture coordinates for each point. There are two texture floating-point coordinates for each point, hence this list should be twice as long as the number of points. The coordinate is given in UV 0.0-1.0 range. 
 
 ### CONNECTORS
 
@@ -170,5 +165,3 @@ The exact purpose of each connector is hard-coded for each model type. TODO: Lis
 
 # See also
 [WZM format ](https://github.com/Warzone2100/old-trac-import/wiki/WZM_format#)
-
-[Category:Development ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)
