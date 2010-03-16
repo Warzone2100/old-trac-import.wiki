@@ -2,7 +2,7 @@
 
 [[TOC]]
 
-This is a quick guide to translating Warzone 2100 into other languages. There's a [TranslationWindowsHowto](https://github.com/Warzone2100/old-trac-import/wiki/TranslationWindowsHowto), but be sure to read this page as well, since the howto doesn't cover everything mentioned here. [WarzoneForum:3023] is a discussion thread about general translation issues.
+This is a quick guide to translating Warzone 2100 into other languages. There's a [TranslationWindowsHowto](https://github.com/Warzone2100/old-trac-import/wiki/TranslationWindowsHowto), but be sure to read this page as well, since the howto doesn't cover everything mentioned here. You will also want to read through [Translation/Mac](https://github.com/Warzone2100/old-trac-import/wiki/Translation/Mac#) as well. [WarzoneForum:3023] is a discussion thread about general translation issues.
 
 [TranslationStatus The current status of translations.]
 
@@ -17,7 +17,7 @@ To start translating, download the latest version of the translation file from t
 
 When you start working on a translation, please announce it in [WarzoneForum:4418], so others know who is currently working on what.
 
-The easiest way to edit the files is [Poedit](http://www.poedit.net/) (for Windows/Mac OS/Linux), that was made especially for editing translations and makes sure the files are in the right format. If you want to edit them by hand, you need an editor that understands UTF-8 (such as [Notepad++](http://notepad-plus.sourceforge.net/) for Windows, TextEdit for Mac OS X, Kate or Gedit for Linux).
+The easiest way to edit the files is [Poedit](http://www.poedit.net/) (for Windows/Mac OS/Linux), that was made especially for editing translations and makes sure the files are in the right format. If you want to edit them by hand, you need an editor that understands UTF-8 (such as [Notepad++](http://notepad-plus.sourceforge.net/) for Windows, TextEdit or [TextWrangler](http://www.barebones.com/products/textwrangler/) for Mac OS X, Kate or Gedit for Linux).
 
 ## String length limits
 
