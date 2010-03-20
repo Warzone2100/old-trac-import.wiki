@@ -17,7 +17,8 @@ Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and 
 
 [[span(**[wiki:Features Game features]**, id=game-features, class=icon)]] - 
 [[span(**[wiki:About About the project]**, id=about-project, class=icon)]] - 
-[[span(**[http://guide.wz2100.net/ Manual]**, id=manual, class=icon)]]
+[[span(**[http://guide.wz2100.net/ Manual]**, id=manual, class=icon)]] -
+[[span(**[http://wz2100.net/lobbyserver Current games]**, id=manual, class=icon)]]
 
 ----
 
