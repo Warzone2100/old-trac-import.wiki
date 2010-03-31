@@ -2,11 +2,11 @@
 
 ## Latest releases
 
-## Please test the new Beta 11a build! Link is below
+## Please test the new Beta 12 build! Link is below
 
 ### Stable / 2.2.4 / 2009-10-11
 
-| [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-2.2.4.exe/download)^[1] [alt](http://www.il.fontys.nl/~giel/warzone-releases/warzone2100-2.2.4.exe)^  | ~48 MB |
+| [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-2.2.4.exe/download)^[1]^  | ~48 MB |
 | --- | --- |
 | [Mac OS X Universal Binary (with low quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-2.2.4-lqvideo.dmg/download) | ~212 MB |  |
 | [Mac OS X Universal Binary (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-2.2.4-novideo.dmg/download) | ~51 MB |  |
@@ -16,22 +16,22 @@
 
 ^[1]^ The Windows installer will download the high or low quality or German video files if you choose that option when you run it.
 
-### Beta / 2.3_beta11a / 2010-02-26
+### Beta / 2.3_beta12 / 2010-03-30
 
 | | size | md5sum |
 | --- | --- | --- |
-| [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta11a/warzone2100-2.3_beta11a.exe/download)^[1]^ | ~46 MB | b044c8729cbbe91f2fe9ebadbb520fef |
-| [Mac OS X Universal Binary (with low quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta11a/warzone2100-2.3_beta11a-lqvideo.dmg/download) | ~223 MB | ae0cd9712176f0023a01ac1bfa707af1|
-| [Mac OS X Universal Binary (no videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta11a/warzone2100-2.3_beta11a-novideo.dmg/download) | ~54 MB | 0af1ae3a818cb8d906e390a726ae2085|
-| [Source code](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta11a/warzone2100-2.3_beta11a.tar.gz/download) | ~46 MB | 17d49bed3b5ddeaa88babc169a444322 |
+| [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta12/warzone2100-2.3_beta12.exe/download)^[1]^ | ~48 MB | 053e156d260390e86147cde0823d07c2 |
+| [Mac OS X Universal Binary (with low quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta12/warzone2100-2.3_beta12-lqvideo.dmg/download) | ~226 MB | 6605f0a05577e45f63711ece2cc8b180 |
+| [Mac OS X Universal Binary (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta12/warzone2100-2.3_beta12-novideo.dmg/download) | ~56 MB | a07a695e64dca85ce75c9b4058af6405 |
+| [Source code](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta12/warzone2100-2.3_beta12.tar.gz/download) | ~49 MB | 3b0e275882ae6cfdc0492282c290dbb5 |
 
-^[1]^ The Windows installer will download the high or low quality or German video files if you choose that option when you run it.
+^[1]^ The Windows installer will try to download the high or low quality video files if you choose that option when you run it, but since the server it wants to download from is down, it won't work.
 
 ### Videos (all versions)
 
-| [sequences.wz (low quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/lo/sequences.wz)^[2]^ | ~162 MB |
+| [sequences.wz (low quality videos, server currently down)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/lo/sequences.wz)^[2]^ | ~162 MB |
 | --- | --- |
-| [sequences.wz (high quality videos)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/hi/sequences.wz) [Mirror](http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/warzone2100-sequences-en-hi-2.2-1.wz/download) ^[2]^ | ~545 MB |
+| [sequences.wz (best quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/warzone2100-sequences-en-hi-2.2-1.wz/download) ^[2]^ | ~545 MB |
 
 ^[2]^ DO NOT EXTRACT THE ZIP FILE. Rename it to `sequences.wz` and place it in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.2/sequences.wz` in Mac OS X, or `~/.warzone2100-2.2/sequences.wz` in Linux.
 
@@ -42,6 +42,12 @@ Older versions of Warzone 2100 are available at [our Sourceforge mirror](https:/
 There's also an [older releases page](https://github.com/Warzone2100/old-trac-import/wiki/Releases#) in need of some updates.
 
 ## System requirements
+
+Recommended minimum hardware:
+ * ~1 GHz CPU
+ * 64 MB graphics card with good OpenGL support (make sure you have the newest drivers installed)
+ * ~ 100 MB free RAM for the game
+ * ~ 100 MB HD space for the game, up to ~ 600 MB extra for the large videos
 
 Operating system - one of:
 
