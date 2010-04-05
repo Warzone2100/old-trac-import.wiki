@@ -48,6 +48,11 @@ One 256x256 texture map for each model.
  * All other features will not be animated, but get teamcolours instead
  * See display3d.c:renderFeature() for reference.
 
+### Texture Animations
+ * Texture animations may wrap around and occupy multiple "rows" in a texture.
+ * Texture animations which wrap around must begin and wrap to the left side of the texture.
+ * See: source:trunk/data/base/texpages/page-24-fx.png for examples.
+
 [Category:Modding](https://github.com/Warzone2100/old-trac-import/wiki/Category:Modding#) [Category:Development](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)# Attachments
 
 - [page-24-fx.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/PIE_models/page-24-fx.png)
