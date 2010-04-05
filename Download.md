@@ -29,7 +29,7 @@
 
 ### Videos (all versions)
 
-| [sequences.wz (low quality videos, server currently down)](http://www.il.fontys.nl/~giel/warzone/videos/latest/en/lo/sequences.wz)^[2]^ | ~162 MB |
+| [sequences.wz (low quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/warzone2100-sequences-en-lo-2.2-1.wz/download)^[2]^ | ~162 MB |
 | --- | --- |
 | [sequences.wz (best quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/warzone2100-sequences-en-hi-2.2-1.wz/download) ^[2]^ | ~545 MB |
 
