@@ -20,7 +20,7 @@
 
 Windows: [Windows beta12a ([10492])](https://sourceforge.net/projects/warzone2100/files/warzone2100/Special%20Builds/warzone2100-2.3_beta12a.exe/download)
 
-Mac: [Mac beta12a ([10492])](https://sourceforge.net/projects/warzone2100/files/warzone2100/Special%20Builds/warzone2100-2.3_beta12a-novideo.dmg.md5/download)
+Mac: [Mac beta12a ([10492])](https://sourceforge.net/projects/warzone2100/files/warzone2100/Special%20Builds/warzone2100-2.3_beta12a-novideo.dmg/download)
 
 Linux: *svn up -r 10492*
 
@@ -32,7 +32,7 @@ Linux: *svn up -r 10492*
 | --- | --- | --- |
 | [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Special%20Builds/warzone2100-2.3_beta12a.exe/download)^[1]^ | ~48 MB |  |
 | [n/a Mac OS X Universal Binary (with low quality videos)] | ~226 MB |  |
-| [Mac OS X Universal Binary (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Special%20Builds/warzone2100-2.3_beta12a-novideo.dmg.md5/download) | ~56 MB |  |
+| [Mac OS X Universal Binary (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Special%20Builds/warzone2100-2.3_beta12a-novideo.dmg/download) | ~56 MB |  |
 | [Linux: svn up -r 10492 ] | ~xx MB |  |
 
 ^[1]^ The Windows installer will try to download the high or low quality video files if you choose that option when you run it, but since the server it wants to download from is down, it won't work.
