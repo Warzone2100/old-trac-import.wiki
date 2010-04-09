@@ -16,7 +16,7 @@ In my opinion unwrapping the UV-Mesh is the most time consuming and boring part 
  * Try to keep the polygon count down on a reasonable level. To check the Polygon count go in edit mode, select all vertices with A, triangle the whole mesh with [STRG]-T and look at top-right. After you've seen the polygon count, undo with [STRG]-Z to get your quadrangles again.
 
 The PIE export plugin needs the following model structure:
- * An Empty named PIE_XXXX that is the parent of the whole model with the following children:
+ * An Empty named PIE_XXXX (XXXX will be used as the default file name) that is the parent of the whole model with the following children:
    * A Mesh named LEVEL_NN for each LEVEL in the model
    * An Empty named CONNECTOR_NN for each CONNECTOR in the model
 
