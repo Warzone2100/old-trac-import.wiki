@@ -15,6 +15,12 @@ In my opinion unwrapping the UV-Mesh is the most time consuming and boring part 
  * You don't have to have only triangles, i mostly work with quadrangles. The exporter will automatically triangle it for us later. In my opinion, it's easier to work with quadrangles.
  * Try to keep the polygon count down on a reasonable level. To check the Polygon count go in edit mode, select all vertices with A, triangle the whole mesh with [STRG]-T and look at top-right. After you've seen the polygon count, undo with [STRG]-Z to get your quadrangles again.
 
+The PIE export plugin needs the following model structure:
+ * An Empty named PIE_XXXX that is the parent of the whole model with the following children:
+   * A Mesh named LEVEL_NN for each LEVEL in the model
+   * An Empty named CONNECTOR_NN for each CONNECTOR in the model
+
+
 ### Unwrap the UV-Mesh
 Blender has some excellent features for this. I mostly use 'Project From View' so to not stretch it unnecesary.
 
