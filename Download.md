@@ -2,7 +2,7 @@
 
 ## Latest releases
 
-## Please test the new Beta 12 build! Link is below
+## Please test the new Beta 13 build! Link is below
 
 ### Stable / 2.2.4 / 2009-10-11
 
