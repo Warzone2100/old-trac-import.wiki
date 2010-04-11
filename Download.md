@@ -23,7 +23,7 @@
 | --- | --- | --- |
 | [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta13/warzone2100-2.3_beta13.exe/download)^[1]^ | ~48 MB | 0e110264450229bd812867dcebb64843 |
 | [Mac OS X Universal Binary (with low quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta13/warzone2100-2.3_beta13-lqvideo.dmg/download) | ~226 MB |  |
-| [Mac OS X Universal Binary (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta13/warzone2100-2.3_beta13-novideo.dmg.md5/download) | ~56 MB | 4f3fdb9f38165b416fa51d9e5710afa4 |
+| [Mac OS X Universal Binary (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta13/warzone2100-2.3_beta13-novideo.dmg/download) | ~56 MB | 4f3fdb9f38165b416fa51d9e5710afa4 |
 | [source code ](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta13/warzone2100-2.3_beta13.tar.gz/download) | ~48 MB | 941bee552928451ff90f6fa1c3326b51 |
 
 ^[1]^ The Windows installer will try to download the high or low quality video files if you choose that option when you run it, but since the server it wants to download from is down, it won't work.
