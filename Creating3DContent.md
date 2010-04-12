@@ -12,7 +12,7 @@ In my opinion unwrapping the UV-Mesh is the most time consuming and boring part 
 
 ## Blender
 
-To get the right scale, you can adjust the grid (view -> properties) as follows:
+To get the right scale, you can adjust the grid in the 3D view as follows (view -> properties):
 
   spacing = 0.51
 
@@ -23,6 +23,13 @@ To get the right scale, you can adjust the grid (view -> properties) as follows:
 
 This will give you a grid of 6x6 squares, which corresponds to 3x3 in-game tiles:
 
+![grid.jpg](/Creating3DContent/grid.jpg)
+    * red: a single warzone tile, used for editing units and defenses
+    * violet: 2x2 tiles, used for editing most structures
+    * blue: 3x3 tiles, can be used to edit the largest structures in stock warzone, which are the factories.
+
+### Modelling
+
  * I generally start with a cube and do some loop-cuts with [STRG]-R, delete parts, make faces with F again.
  * You don't have to have only triangles, i mostly work with quadrangles. The exporter will automatically triangle it for us later. In my opinion, it's easier to work with quadrangles.
  * Try to keep the polygon count down on a reasonable level. To check the Polygon count go in edit mode, select all vertices with A, triangle the whole mesh with [STRG]-T and look at top-right. After you've seen the polygon count, undo with [STRG]-Z to get your quadrangles again.
@@ -32,6 +39,7 @@ The PIE export plugin needs the following model structure:
    * A Mesh named LEVEL_NN for each LEVEL in the model
    * An Empty named CONNECTOR_NN for each CONNECTOR in the model
 
+You also need to make sure that each of your LEVEL_* objects have, when viewed in the editing panel (F9, or that button showing a box), two items under "UV Texture": one called "base" and the other called "teamcolor_meta".
 
 ### Unwrap the UV-Mesh
 Blender has some excellent features for this. I mostly use 'Project From View' so to not stretch it unnecesary.
