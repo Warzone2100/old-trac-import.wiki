@@ -39,7 +39,7 @@ The PIE export plugin needs the following model structure:
    * A Mesh named LEVEL_NN for each LEVEL in the model
    * An Empty named CONNECTOR_NN for each CONNECTOR in the model
 
-You also need to make sure that each of your LEVEL_* objects have, when viewed in the editing panel (F9, or that button showing a box), two items under "UV Texture": one called "base" and the other called "teamcolor_meta".
+You also need to make sure that each of your LEVEL_* objects has, when viewed in the editing panel (F9, or that button showing a box), two items under "UV Texture": one called "base" and the other called "teamcolor_meta".
 
 ### Unwrap the UV-Mesh
 Blender has some excellent features for this. I mostly use 'Project From View' so to not stretch it unnecesary.
