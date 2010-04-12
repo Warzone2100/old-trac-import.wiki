@@ -4,7 +4,7 @@
 
 ## Please test the new Beta 13 build! Link is below
 
-### Stable / 2.2.4 / 2009-10-11
+### Stable / 2.2.4 / 2009-10-11 ^Note: Many bugs in this version have already been fixed in the 2.3 series^
 
 | [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-2.2.4.exe/download)^[1]^  | ~48 MB |
 | --- | --- |
