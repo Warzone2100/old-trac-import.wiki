@@ -90,14 +90,14 @@ The game can use any resolution that is at least 640x480. If your screen's resol
 
 ### My Warzone is running very slowly, why? How can I fix it?
 
-First make sure your system is set up correctly for OpenGL games. That means especially to use the most recent drivers for your graphics card (though if you already have those, sometimes those have new bugs, and downgrading to an older version might work), and on Linux perhaps the non-free binary drivers instead of the open-source ones.
+First make sure your system is set up correctly for OpenGL games. That means especially to use the most recent drivers for your graphics card (though if you already have those, sometimes those have new bugs, and downgrading to an older version might work), and on Linux perhaps the non-free binary drivers instead of the open-source ones. Make sure you get the newest drivers from the website of your graphics chip's maker (usually AMD, Nvidia or Intel), those from Windows Update might have worse OpenGL support.
 
 There are a few settings you can change to increase the speed:
  * Disable shadows (graphics options, or alt-s in game).
  * Reduce the texture size (video options). Some (mostly onboard) GPUs claim to support large textures (Warzone uses the largest texture size the driver supports), but fall back to software mode for that. Unfortunately there is no way to autodetect that, so you have to reduce the texture size manually.
  * If you have coloured cursors enabled, disable them (mouse options, though on OS X this might not work).
  * Reducing the screen resolution (video options; see next question) can also help.
- * Turn off Compiz (on Linux)
+ * Turn off compositing window managers (Compiz on Linux, Aero on Windows).
 
 If even the main menu is running slow, OpenGL is probably running in software mode. That means your driver/hardware doesn't support some needed feature, and if a driver up/downgrade doesn't help, you need a better graphics card.
 
