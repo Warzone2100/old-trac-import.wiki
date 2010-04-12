@@ -11,6 +11,18 @@ We use [Wikipedia:Blender] for modeling and unwrapping the UV-Mesh and baking am
 In my opinion unwrapping the UV-Mesh is the most time consuming and boring part of all. But after that it goes very quickly.
 
 ## Blender
+
+To get the right scale, you can adjust the grid (view -> properties) as follows:
+
+  spacing = 0.51
+
+  lines = 6
+
+  divisions = 10
+
+
+This will give you a grid of 6x6 squares, which corresponds to 3x3 in-game tiles:
+
  * I generally start with a cube and do some loop-cuts with [STRG]-R, delete parts, make faces with F again.
  * You don't have to have only triangles, i mostly work with quadrangles. The exporter will automatically triangle it for us later. In my opinion, it's easier to work with quadrangles.
  * Try to keep the polygon count down on a reasonable level. To check the Polygon count go in edit mode, select all vertices with A, triangle the whole mesh with [STRG]-T and look at top-right. After you've seen the polygon count, undo with [STRG]-Z to get your quadrangles again.
