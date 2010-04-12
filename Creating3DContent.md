@@ -29,11 +29,11 @@ This will give you a grid of 6x6 squares, which corresponds to 3x3 in-game tiles
     * blue: 3x3 tiles, can be used to edit the largest structures in stock warzone, which are the factories.
 
 ### Modelling
-
  * I generally start with a cube and do some loop-cuts with [STRG]-R, delete parts, make faces with F again.
  * You don't have to have only triangles, i mostly work with quadrangles. The exporter will automatically triangle it for us later. In my opinion, it's easier to work with quadrangles.
  * Try to keep the polygon count down on a reasonable level. To check the Polygon count go in edit mode, select all vertices with A, triangle the whole mesh with [STRG]-T and look at top-right. After you've seen the polygon count, undo with [STRG]-Z to get your quadrangles again.
 
+### Exporting
 The PIE export plugin needs the following model structure:
  * An Empty named PIE_XXXX (XXXX will be used as the default file name) that is the parent of the whole model with the following children:
    * A Mesh named LEVEL_NN for each LEVEL in the model
