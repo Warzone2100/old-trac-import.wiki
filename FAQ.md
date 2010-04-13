@@ -96,7 +96,7 @@ There are a few settings you can change to increase the speed:
  * Disable shadows (graphics options, or alt-s in game).
  * Reduce the texture size (video options). Some (mostly onboard) GPUs claim to support large textures (Warzone uses the largest texture size the driver supports), but fall back to software mode for that. Unfortunately there is no way to autodetect that, so you have to reduce the texture size manually.
  * If you have coloured cursors enabled, disable them (mouse options, though on OS X this might not work).
- * Reducing the screen resolution (video options; see next question) can also help.
+ * Reducing the screen resolution (video options; see previous questions) can also help.
  * Turn off compositing window managers (Compiz on Linux, Aero on Windows).
 
 If even the main menu is running slow, OpenGL is probably running in software mode. That means your driver/hardware doesn't support some needed feature, and if a driver up/downgrade doesn't help, you need a better graphics card.
