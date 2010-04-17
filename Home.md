@@ -4,7 +4,8 @@
 
 Useful links:
 
-[CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide) | [/timeline?daysback=5&wiki=on Wiki timeline] | [/timeline?daysback=5&ticket=on Ticket timeline] | [/timeline?daysback=5&changeset=on Checkin timeline]
+[CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide) | [/timeline?daysback=5&wiki=on Wiki timeline] | [/timeline?daysback=5&ticket=on Ticket timeline] | [/timeline?daysback=5&changeset=on Checkin timeline] | [TitleIndex Index of all Wiki pages]
+
 
 Interested in contributing to Warzone? Here's how you can help.
 
