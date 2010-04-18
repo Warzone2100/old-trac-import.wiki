@@ -22,8 +22,8 @@
 | | size | md5sum |
 | --- | --- | --- |
 | [Windows Installer](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_rc1a/warzone2100-2.3_rc1a.exe/download)^[1]^ | ~48 MB | a5a7c3a0cc04287d546398fbe8aba64e|
-| [Mac OS X Universal Binary (with low quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta13/warzone2100-2.3_beta13-lqvideo.dmg/download) | ~226 MB |  |
-| [Mac OS X Universal Binary (no videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_beta13/warzone2100-2.3_beta13-novideo.dmg/download) | ~56 MB | 4f3fdb9f38165b416fa51d9e5710afa4 |
+| [Mac OS X Universal Binary (with low quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_rc1a/warzone2100-2.3_rc1a-lqvideo.dmg/download) | ~226 MB | 8dd35393c0a6731afe4b68b7f0a7e619 |
+| [Mac OS X Universal Binary (no videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_rc1a/warzone2100-2.3_rc1a-novideo.dmg/download) | ~56 MB | 6c70ecf83d4bcd6c96094ba960147511|
 | [source code ](http://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.3_rc1a/warzone2100-2.3_rc1a.tar.gz/download) | ~48 MB | 4001196b2d7e55bbe89d377c47211762 |
 
 ^[1]^ The Windows installer will try to download the high or low quality video files if you choose that option when you run it, but since the server it wants to download from is down, it won't work.
