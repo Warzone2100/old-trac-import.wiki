@@ -4,7 +4,7 @@
 
 ## Please test the new Release Candidate 1a build! Link is below
 
-### Stable / 2.2.4 / 2009-10-11 ^Note: Many bugs in this version have already been fixed in the 2.3 series^
+### Stable / 2.2.4 / 2009-10-11 ^**__Note: Many bugs in this version have already been fixed in the 2.3 series__**^
 
 | [Windows Installer](https://sourceforge.net/projects/warzone2100/files/warzone2100/Warzone%202100%202.2.4/warzone2100-2.2.4.exe/download)^[1]^  | ~48 MB |
 | --- | --- |
@@ -17,7 +17,7 @@
 ^[1]^ The Windows installer will download the high or low quality or German video files if you choose that option when you run it.
 
 
-### Beta / 2.3_rc1a / 2010-04-17
+### Release Candidate / 2.3_rc1a / 2010-04-17
 
 | | size | md5sum |
 | --- | --- | --- |
