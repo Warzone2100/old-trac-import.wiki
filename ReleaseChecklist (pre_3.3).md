@@ -6,6 +6,7 @@ Test whether the game actually works on these platforms. In both single- and mul
 
 Have a look at the [Testing](https://github.com/Warzone2100/old-trac-import/wiki/Testing#) page for a detailed rundown.
 
+**Note:** It is recommended you do a **make -Cpo update-po** to fix the issue of windows releases having the (modified locally) qualifier on releases.
 
 ## Bump version numbers
 The following files need editing to have the correct version.
