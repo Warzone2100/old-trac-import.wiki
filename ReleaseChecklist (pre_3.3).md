@@ -22,7 +22,16 @@ AC_INIT([Warzone 2100],[2.3_beta1],[http://wz2100.net/](http://wz2100.net/),[war
 ```
 
 
-Make it default to release builds.
+### [autorevision.conf](https://github.com/Warzone2100/warzone2100/tree/master/autorevision.conf)
+```
+wc_uri=tags/<tagname>
+```
+
+Here <tagname> should be the directory name of the tag in Subversion
+
+
+
+### Make it default to __release__ builds.
 
 ```
 # Add later for stricter checking: -Wextra -Wmissing-declarations -Wstrict-prototypes 
@@ -65,10 +74,12 @@ Modify the PACKAGE_STRING macro to "Warzone 2100 <version>", the PACKAGE_VERSION
 ```
 
 ### lib/netplay/netplay.c
- * if the network protocol has changed, do not forget to bump the version.
-
+ * if the network protocol has changed, do not forget to bump the NETCODE_VERSION_* version(s).
+ * the VersionString is used for lobby display only.
 ```
 char VersionString[VersionStringSize] = "2.2";
+static int NETCODE_VERSION_MAJOR = 2;                // major netcode version, used for compatibility check
+static int NETCODE_VERSION_MINOR = 68;               // minor netcode version, used for compatibility check
 ```
 
 
@@ -91,18 +102,19 @@ Make sure to create a new tag for this release in the Subversion repository.
 
 
 ## Create a source tarball
-* Check out the tag.
-* Modify and commit autorevision.conf:
-```
-wc_uri=tags/<tagname>
-```
-Here <tagname> should be the directory name of the tag in Subversion
-* Run "svn export . ../warzone2100-2.X.Y"
-* Run "./autogen.sh" on exported sources
-* Create tarball with "tar cjvf warzone2100-2.X.Y.tar.bz2 warzone2100-2.X.Y"
-* Sign the tarball with "gpg --detach warzone2100-2.X.Y.tar.bz2"
-* Copy to gna.org download area with "scp warzone2100-2.X.Y.tar.bz2* USER@download.gna.org:/upload/warzone/releases/"
+ * Check out the tag.
+ * Run "svn export . ../warzone2100-2.X.Y"
+ * Run "./autogen.sh" on exported sources
+ * Create tarball with "tar cjvf warzone2100-2.X.Y.tar.bz2 warzone2100-2.X.Y"
+ * Sign the tarball with "gpg --detach warzone2100-2.X.Y.tar.bz2"
+ * Copy to gna.org download area with "scp warzone2100-2.X.Y.tar.bz2* USER@download.gna.org:/upload/warzone/releases/"
 
+** NOTE:** You can do the above or :
+ * **./autogen.sh**
+ * ** ./configure --with-distributor="wz2100.net"**
+ * **make**
+ * **make dist**
+ * then you will have a tarball created for you.
 
 ## Create binary packages
  * Use the just created source tarball to test whether it actually works!
@@ -112,18 +124,14 @@ Here <tagname> should be the directory name of the tag in Subversion
  * Do it on a Debian system, so the deps are correct!
  * Link PhysFS statically!
 
-### Create an NSIS installer and updater
- * Bump the devpkg if necessary!
+### Create an NSIS installer 
+ * The !__BUILD_SCRIPT will auto-download all the packages you need.
 
-Installer is easiest created using the [__BUILD_SCRIPT](https://github.com/Warzone2100/warzone2100/tree/master/__BUILD_SCRIPT) (adapt `__BUILD_CONFIG` before).
+Installer is easiest created using the [__BUILD_SCRIPT](https://github.com/Warzone2100/warzone2100/tree/master/__BUILD_SCRIPT) via
+ * **./!__BUILD_SCRIPT** **--enable-installer** **--with-distributor="wz2100.net"** in win32 directory
 
-For the updater you need to create the necessary patchfiles with GenPat.
 
-This works as follows:
-```
-#!sh
-GenPat /some/where/old_version /some/where/else/new_version file.vpatch
-```
+
 
 ## Do a crash handler test!
  * Test the installer (windows only)  Test the .dmg (mac only)
@@ -133,10 +141,14 @@ GenPat /some/where/old_version /some/where/else/new_version file.vpatch
 
 
 
+
+
 ## Wait
 Wait a few days between tagging and actually announcing the release publicly, because nearly always some mistakes creep in, and it is troublesome to sort them out after people started installing/downloading broken versions.
 
 By waiting a bit you increase the chances that someone (you, another dev, a quick user, ...) notices your mistakes and you are able to correct them before the actual release.
+
+
 
 
 ## Wiki: Releases-article and front page
