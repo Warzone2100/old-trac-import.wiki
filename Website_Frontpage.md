@@ -46,64 +46,6 @@ Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and 
 
 
 
-### *2010 April 10* - [WarzoneForum:5135 Warzone 2100 version 2.3 Beta 13]
- 2.3 Beta 13 has been released. Please help test this version.
-
-
- See the [WarzoneForum:5135 ChangeLog] for more details and a important note.
-
- **This release is network incompatible with previous versions.** (You cannot play multiplayer games with previous versions of Warzone.)
-
-
-
-
-
-
-### *2010 April 05* - [WarzoneForum:5107 Warzone 2100 version 2.3 Beta 12a (special build)]
- 2.3 Beta 12a (special build) has been released. Please help test this version.
-
- **This release is network incompatible with previous versions.** (You cannot play multiplayer games with previous versions of Warzone.)
-
-
-### *2010 March 31* - [WarzoneForum:5076 Warzone 2100 version 2.3 Beta 12]
- 2.3 Beta 12 has been released. Please help test this version.
-
-### *2010 February 26* - [WarzoneForum:4854 Warzone 2100 version 2.3 Beta 11a]
- 2.3 Beta 11a has been released. Please help test this version.
-
- **This release is network incompatible with previous versions.** (You cannot play multiplayer games with previous versions of Warzone.)
-
- '''Skirmish savegames from past games (pre Beta 10) do NOT work on this release.
-
- See the [WarzoneForum:4854 ChangeLog] for more details and a important note.
-
-
-
-
-
-
-
-### *2010 February 7* - [WarzoneForum:4707 Warzone 2100 version 2.3 Beta 10]
- 2.3 Beta 10 has been released. Please help test this version.
-
- **This release is network incompatible with previous versions.** (You cannot play multiplayer games with previous versions of Warzone.)
-
- '''Skirmish savegames from past games do NOT work on this release.
-
- See the [WarzoneForum:4707 ChangeLog] for more details.
-
-
-### *2010 January 25* - [WarzoneForum:4585 Warzone 2100 version 2.3 Beta 9]
- 2.3 Beta 9 has been released. Please help test this version.
-
- See the [WarzoneForum:4585 ChangeLog] for more details.
-
-### *2010 January 20* - [WarzoneForum:4534 Warzone 2100 version 2.3 Beta 8]
- 2.3 Beta 8 has been released. Please help test this version.
-
- See the [WarzoneForum:4534 ChangeLog] for more details.
-
-
 
 
 All news and announcements can be found in our [news and announcements forum](http://forums.wz2100.net/viewforum.php?f=1).# Attachments
