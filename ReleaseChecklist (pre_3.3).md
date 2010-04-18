@@ -54,17 +54,6 @@ Then secondly in the version table modify the "FileVersion" and "ProductVersion"
 			VALUE "ProductVersion", "2.0.8"
 ```
 
-### [Debian ChangeLog](https://github.com/Warzone2100/warzone2100/blob/master/pkg/dpkg/changelog)
-You will need to add a new entry to the changelog (at the top of the file). This probably is the easiest to do by using the "dch" command line tool; use it like this:
-```
-#!sh
-dch -v <version>-<revision>
-```
-Make sure *not* to use underscores ('_') for suffixes like '_p1' or '_rc1', use a tilde ('~') instead.
-
-In almost all cases you would want the <revision> to be 0 (zero) as this represents the package revision. Which in Debian starts at zero for packages released by upstream itself.
-
-Then in the changelog file itself make sure to check whether your email is correct (this is the email that will be put in the generated *.changes file). Also make sure to add the contents for the current version (i.e. the one that is being released) to this changelog. Make sure though to wrap all lines longer than 80 characters (i.e. a line is only allowed to be 80 chars long).
 
 ### [lib/framework/config-macosx.h](https://github.com/Warzone2100/warzone2100/tree/master/lib/framework/config-macosx.h)
 Modify the PACKAGE_STRING macro to "Warzone 2100 <version>", the PACKAGE_VERSION macro to "<version>" and the VERSION macro to "<version>". E.g. for 2.0.8 this would be:
