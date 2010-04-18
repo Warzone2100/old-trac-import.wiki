@@ -41,6 +41,7 @@ Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and 
  See the [WarzoneForum:5163 ChangeLog] for more details and a important note.
 
 
+ **This release is network incompatible with previous versions.** (You cannot play multiplayer games with previous versions of Warzone.)
 
 
 
