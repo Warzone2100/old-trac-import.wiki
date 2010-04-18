@@ -10,8 +10,7 @@ Warzone 2100 was created by Pumpkin Studios, published by Eidos Interactive and 
 
 ```
 #!div style="text-align: center;"
-[[span(**[wiki:Download Download latest release (2.2.4)]**, id=download-release, class=icon)]] -
-[[span(**[http://wz2100.net/download#Beta2.3_beta92010-01-25 Download latest beta (2.3 Release Candidate 1a)]**, id=download-beta, class=icon)]]
+[[span(**[wiki:Download Download latest build (2.3 Release Candidate 1a)]**, id=download-release, class=icon)]]
 
 ----
 
