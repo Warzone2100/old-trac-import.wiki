@@ -36,7 +36,7 @@ Here <tagname> should be the directory name of the tag in Subversion
 ```
 # Add later for stricter checking: -Wextra -Wmissing-declarations -Wstrict-prototypes 
 AC_ARG_ENABLE([debug], 
-AS_HELP_STRING([--enable-debug[=yes/relaxed/profile/debugprofile/no]],[Compile debug version [yes]]), 
+AS_HELP_STRING([--enable-debug[=yes/relaxed/profile/debugprofile/no]],[Compile debug version [[yes]]]),
 [ enable_debug=${enableval} ], [ enable_debug=yes ])
 
 change it to:
@@ -105,6 +105,7 @@ Make sure to create a new tag for this release in the Subversion repository.
  * Check out the tag.
  * Run "svn export . ../warzone2100-2.X.Y"
  * Run "./autogen.sh" on exported sources
+ * Use **--with-distributor="wz2100.net"** to configure!
  * Create tarball with "tar cjvf warzone2100-2.X.Y.tar.bz2 warzone2100-2.X.Y"
  * Sign the tarball with "gpg --detach warzone2100-2.X.Y.tar.bz2"
  * Copy to gna.org download area with "scp warzone2100-2.X.Y.tar.bz2* USER@download.gna.org:/upload/warzone/releases/"
@@ -118,11 +119,10 @@ Make sure to create a new tag for this release in the Subversion repository.
 
 ## Create binary packages
  * Use the just created source tarball to test whether it actually works!
- * Use **--with-distributor="wz2100.net"** to configure!
 
-### Create an AutoPackage / MojoSetup
- * Do it on a Debian system, so the deps are correct!
- * Link PhysFS statically!
+
+
+
 
 ### Create an NSIS installer 
  * The !__BUILD_SCRIPT will auto-download all the packages you need.
