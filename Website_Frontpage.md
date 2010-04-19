@@ -1,4 +1,4 @@
-# Warzone 2100 - *Strategy by Design*
+# Warzone 2100
 
 **Welcome to the Warzone 2100 Project.**
 
