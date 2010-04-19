@@ -105,7 +105,6 @@ Make sure to create a new tag for this release in the Subversion repository.
  * Check out the tag.
  * Run "svn export . ../warzone2100-2.X.Y"
  * Run "./autogen.sh" on exported sources
- * Use **--with-distributor="wz2100.net"** to configure!
  * Create tarball with "tar cjvf warzone2100-2.X.Y.tar.bz2 warzone2100-2.X.Y"
  * Sign the tarball with "gpg --detach warzone2100-2.X.Y.tar.bz2"
  * Copy to gna.org download area with "scp warzone2100-2.X.Y.tar.bz2* USER@download.gna.org:/upload/warzone/releases/"
@@ -119,7 +118,7 @@ Make sure to create a new tag for this release in the Subversion repository.
 
 ## Create binary packages
  * Use the just created source tarball to test whether it actually works!
-
+ * Use **--with-distributor="wz2100.net"** to configure!
 
 
 
