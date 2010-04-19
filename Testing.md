@@ -7,6 +7,7 @@ When making changes to Warzone, don't forget to test that the following things s
   * Saving
   * Loading
   * Winning and advancing to the next level
+  * ** missions that involve the transport __must__ be tested**  There are 3 different types of these!
   * Losing
  * Skirmish
   * Setting up the game, and starting
