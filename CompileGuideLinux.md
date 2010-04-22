@@ -49,6 +49,7 @@ make
 ```
 After this you can run the game, though you have to specify the path to the binary (like "`src/warzone2100`" when you are in the top of the source tree, or "`~/warzone/src/warzone2100`" when the source tree is in `~/warzone`; a symbolic link doesn't work, the game doesn't find its data then). This should work for most cases, though translations only work when they are installed into `/usr` or `/usr/local`.
 
+**Note:** Please don't strip the binary! We use a signal handler that uses gdb to write a backtrace into our crashdump files to find out where the game crashed. When the binary is stripped, the resulting output is usually worthless.
 
 ### Installing
 
