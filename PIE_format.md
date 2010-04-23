@@ -73,7 +73,7 @@ Other flags:
 
   CONNECTORS n
 
-This starts a list of connectors for the model. These are used to place other components against this one. For each line following this, you should indent by a tab, then give the x, y, and z coordinates of a connector. The meaning of each connector is special and hard-coded. Some models do not need connectors.
+This starts a list of connectors for the model. These are used to place other components against this one. For each line following this, you should indent by a tab, then give the x, y, and z coordinates of a connector. Z denotes "up." The meaning of each connector is special and hard-coded. Some models do not need connectors.
 
 The exact purpose of each connector is hard-coded for each model type. TODO: List these purposes here.
 
@@ -159,7 +159,7 @@ It is made out of following sections:
 
   CONNECTORS n
 
-This starts a list of connectors for the model. These are used to place other components against this one. For each line following this, you should indent by a tab, then give the x, y, and z coordinates of a connector. The meaning of each connector is special and hard-coded. Some models do not need connectors.
+This starts a list of connectors for the model. These are used to place other components against this one. For each line following this, you should indent by a tab, then give the x, y, and z coordinates of a connector. Z denotes "up." The meaning of each connector is special and hard-coded. Some models do not need connectors.
 
 The exact purpose of each connector is hard-coded for each model type. TODO: List these purposes here.
 
