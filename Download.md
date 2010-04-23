@@ -30,11 +30,11 @@
 
 ### Videos (all versions)
 
-| [sequences.wz (low quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/warzone2100-sequences-en-lo-2.2-1.wz/download)^[2]^ | ~162 MB |
+| [sequences.wz (low quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/2.2/high-quality-en/sequences.wz/download)^[2]^ | ~162 MB |
 | --- | --- |
-| [sequences.wz (best quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/warzone2100-sequences-en-hi-2.2-1.wz/download) ^[2]^ | ~545 MB |
+| [sequences.wz (best quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/2.2/low-quality-en/sequences.wz/download) ^[2]^ | ~545 MB |
 
-^[2]^ DO NOT EXTRACT THE ZIP FILE. Rename it to `sequences.wz` and place it in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.2/sequences.wz` in Mac OS X, or `~/.warzone2100-2.2/sequences.wz` in Linux.
+^[2]^ Place `sequences.wz`  in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.2/sequences.wz` in Mac OS X, or `~/.warzone2100-2.2/sequences.wz` in Linux.
 
 ### Older releases
 
