@@ -40,7 +40,7 @@ mkdir warzone
 cd warzone
 
 svn co https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk/ .
-# or svn co https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/branches/2.2 .
+# or svn co https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/branches/2.3 .
 
 ./autogen.sh
 ./configure
