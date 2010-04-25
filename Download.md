@@ -6,6 +6,7 @@
 
 | [[soon] Windows Installer]^[1]^  | ~48 MB |
 | --- | --- |
+| [[coon] Mac OS X Universal Binary (with standard quality videos)] | ~628 MB |
 | [[coon] Mac OS X Universal Binary (with low quality videos)] | ~212 MB |  |
 | [[soon] Mac OS X Universal Binary (no videos)] | ~51 MB |  |
 | [[soon] Source code] | ~48 MB |
