@@ -2,8 +2,6 @@
 
 ## Latest releases
 
-## Please test the new Release Candidate 1a build! Link is below
-
 ### Stable / 2.3.0 / 2010-04-24 
 
 | [[soon] Windows Installer]^[1]^  | ~48 MB |
