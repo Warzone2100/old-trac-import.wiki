@@ -2,7 +2,7 @@
 
 [[TOC]]
 
-This is a quick guide to translating Warzone 2100 into other languages. There's a [TranslationWindowsHowto](https://github.com/Warzone2100/old-trac-import/wiki/TranslationWindowsHowto), but be sure to read this page as well, since the howto doesn't cover everything mentioned here. You will also want to read through [Translation/Mac](https://github.com/Warzone2100/old-trac-import/wiki/Translation/Mac#) as well. [WarzoneForum:3023] is a discussion thread about general translation issues.
+This is a quick guide to translating Warzone 2100 into other languages. There's a [TranslationWindowsHowto](https://github.com/Warzone2100/old-trac-import/wiki/TranslationWindowsHowto), but be sure to read this page as well, since the howto doesn't cover everything mentioned here. You will also want to read through [Translation/Mac](https://github.com/Warzone2100/old-trac-import/wiki/Translation/Mac#) as well. Be sure to check [WarzoneForum:4418] to see if someone is working on your language already, and contact them if you want to help. [WarzoneForum:3023] is a discussion thread about general translation issues.
 
 [TranslationStatus The current status of translations.]
 
