@@ -1,6 +1,6 @@
 2010-04-24: Version 2.3.0
  * General:
-   * Fix: Make sure the <config directory> is populated before any write calls are made.([10624])
+   * Fix: Make sure the <config directory> is populated before any write calls are made.([10667])
  * Translations:
    * Updated: Brazilian Portuguese ([10645]), Italian ([10649]), Ukrainian ([10695])
 
