@@ -12,8 +12,9 @@ MIN TRUCKS: 5
 MAX TRUCKS: 9
 ```
 
-The basic design tree is as follows:
+On game start, if the AI has more than one factory, and can build hardpoints, it will attempt a truck rush to seal off the enemy at the closest undefended gateway to the closest enemy base. This is risky, and since we do not have danger maps, it is rather buggy on some maps where the trucks will merely die.
 
+The basic design tree is as follows:
  1. Do we have more oil derricks than we can utilize with our power generators? If not, immediately allocate trucks to build more power generators. The only exception is if we are already building a power generator, in which case we first try to help build that one.
  2. If we have less than LOW POWER, we will send trucks to build oil resources.
  3. We will send trucks to help build other unfinished buildings.
@@ -30,3 +31,15 @@ Build expand:
  6. Failing all above, we go to fortification.
 
 Fortification
+ 1. Will try to build hardpoints on gateways. Only one truck will do this at the same time.
+ 2. Failing that, try to upgrade something.
+ 3. Failing that, try to build artillery ("incendry").
+
+Build oil resources:
+ 1. Find an idle truck. Find the closest oil resource out of nearby danger. Send truck there.
+ 2. Failing that, see if we can upgrade something.
+ 3. Failing that, trigger build oil defense.
+
+Build oil defense:
+ 1. See if we can build some defense around a nearby oil.
+ 2. Failing that, see if we can expand our base.
