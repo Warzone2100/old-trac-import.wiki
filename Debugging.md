@@ -12,7 +12,7 @@
 
 # Dual displays Linux debugging
 
-Debugging graphical application is best done using a Graphical Debugger like the kdbg application from a second display.  Using a remote host, that we will call *viewer*, the host running warzone2100 is call *mywar*. On *mywar* host, you create a terminal window. You give cli command "ssh -l myname viewer", it will ask for password for myname on viwer.  This will create a terminal window on the display of viewer host. You should have a prompt like
+Debugging graphical application is best done using a Graphical Debugger like the kdbg application from a second display.  Using a remote host, that we will call *viewer*, the host running warzone2100 is call *mywar*. On *mywar* host, you create a terminal window. You give cli command "ssh -l myname viewer", it will ask for password for myname on viewer.  This will create a terminal window on the display of viewer host. You should have a prompt like
  `[myname@viwer ~]# kdbg` 
  and the kdbg utility application should start on *viewer* host.
 
