@@ -1,6 +1,7 @@
 # Frame Rate Independent
 Documenting the **Frame Rate Independent** concept.
 
+What is **Game speed** ?
 Should add a howto debug the Game Loop in [Dual displays Linux debugging](http://developer.wz2100.net/wiki/Debugging)
 
 Consider what will happen if the display framerate is 55fps and the physics is running at 60fps. Basically the time accumulator will have to alternate between taking one and two physics steps each display update to make sure that it keeps up. This irregular amount of physics steps taken per update causes a subtle but visually unpleasant stuttering of the physics simulation on the screen known as temporal aliasing.
