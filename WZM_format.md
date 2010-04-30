@@ -1,67 +1,81 @@
+# The WMZ ASCII file format
 ## Description
 
-WZM is a text based model format with multiple meshes, and supports both texture animation and "joint-less" bone animation ("bone heap" animation). All the following directives must be present in a WZM file.
+WZM is a ASCII text file used to specify model.  Those model can have multiple meshes, with supports for both texture animation and "joint-less" bone animation ("bone heap" animation).
 
+## Specification
+
+All the following directives must be present in a WZM file.  Many directives also mark the start of a section.
+The directive must occur in the order specified below for the file to load properly.
+If a line in the file contains two consecutive slashes ("//"), then everything from there to the end of the line is considered to be a comment. This is commonly known as a "C++ style comment".
+
+ * header section
+ * texture directive
+ * meshes directive
+ * mesh directive
+ * teamcolors directive
+ * vertices directive
+ * faces directive
+ * vertexarray dirctive
+ * TEXTUREARRAYS directive
+ * TEXTUREARRAY directive
+ * INDEXARRAY directive
+ * FRAMES directive
+ * CONNECTORS directive
+
+### header section
+The first four characters of the file must be "WZM " followed by format version. Current version is 2.
+It is suggested to include some embedded comments as in exemple
 ```
 WZM 2
+_Name: safetyBelt.wzm
+_Last modified: Fri, Apr 30, 2010 10:18:26 AM
 ```
-
-The format version. Current version is 2.
-
+### texture directive
+The texture directive give the file name of the texture, it must be png format. The file name allowed consist of character [A-Za-z] follow by possible characters [A-Za-z0-9_-] before the ".png" extension.
 ```
 TEXTURE nonexisting.png
 ```
-
-Texture used for this model. Shall be png format and with only the characters [az09_-] allowed before the ".png" extension.
-
+### meshes directive
+The meshes directive give the number of separate meshes contained within this model.
 ```
 MESHES 1
 ```
+### mesh directive
+The mesh directive the name of the first mesh. All the data below belongs to this first mesh until another MESH directive following a CONNECTORS list. What follows the directive itself shall be a unique string identifying the mesh, should no more than 20 letters long and only contain the characters [A-Za-z0-9_- ].
 
-The number of separate meshes contained within this model.
-
+In version 1 the string following the directive had to be a sequentially increasing number starting from zero.
 ```
 MESH name
 ```
-
-This begins the first mesh. All the data below belongs to this first mesh until another MESH directive following a CONNECTORS list. What follows the directive itself shall be a unique string identifying the mesh, should no more than 20 letters long and only contain the characters [azAZ09_- ].
-
-In version 1 the string following the directive had to be a sequentially increasing number starting from zero.
-
+### teamcolors directive
+The directive teamcolours specify if the team color option is allow for this mesh. A one for allowed, and a zero disallow. It must then have exactly eight texture arrays, and the mesh will be rendered with the texture array given by the player id of the player controlling the model.
 ```
 TEAMCOLOURS 1
 ```
-
-If this directive is followed by a one, instead of a zero, team colours are enabled for this mesh. It must then have exactly eight texture arrays, and the mesh will be rendered with the texture array given by the player id of the player controlling the model.
-
+### vertices directive
+The vertices directive psecifies a number of unique vertices in the mesh. A vertex is unique if it shares position and texture coordinates with no other vertex.
 ```
 VERTICES 4
 ```
-
-The number of unique vertices in the mesh. A vertex is unique if it shares position and texture coordinates with no other vertex.
-
+### faces directive
+The faces directive specifies a number of triangular faces in this mesh.
 ```
 FACES 2
 ```
+### vertexarray directive
 
-The number of triangular faces in this mesh.
-
+The vertexarray directive mark the start of a section giving an array of floating point vertex positions. Each line has a tab or a space follow by three space delimited numbers, which are X, Y, and Z positions, respectively. Y is "up". The number of lines following this directive shall be equal to the number of unique vertices in the model, as given above.
 ```
-VERTEXARRAY
-          0 0 0
-          10 0 0
-          0 10 0
-          10 10 0
+FACES 2
 ```
-
-An array of floating point vertex positions. Each line has a tab then three space delimited numbers, which are X, Y, and Z positions, respectively. Y is "up". The number of lines following this directive shall be equal to the number of unique vertices in the model, as given above.
-
+### texturearrays
+The texturearray directive give a number of texture arrays contained within this mesh. If TEAMCOLOURS is 1, then this number must be 8.
 ```
 TEXTUREARRAYS 1
 ```
-
-The number of texture arrays contained within this mesh. If TEAMCOLOURS is 1, then this number must be 8.
-
+### texturearray directive
+The texture directive give an array of texture coordinates for each vertex position. Each line start with a tab or a space follow by two space delimited floating point numbers, which are U and V positions into the texture, respectively. The number of lines following this directive shall be equal to the number of unique vertices in the mesh, as given above. The number following the directive is the index number of this texture array, counting from zero.
 ```
 TEXTUREARRAY 0
           0 0
@@ -69,33 +83,34 @@ TEXTUREARRAY 0
           100 0
           150 0
 ```
-
-An array of texture coordinates for each vertex position. Each line has a tab then two space delimited floating point numbers, which are U and V positions into the texture, respectively. The number of lines following this directive shall be equal to the number of unique vertices in the mesh, as given above. The number following the directive is the index number of this texture array, counting from zero.
-
+### indexarray directive
+The indexarray directive is an array of triangle faces given by indexes into the current vertex array and the current texture coordinate array. Each line has a tab then three space delimited fixed point numbers, which are the vertices used in constructing a triangle. The number of lines is equal to the number of triangular faces in the mesh, as specified above.
 ```
 INDEXARRAY
           0 1 2
           0 2 3
 ```
-
-An array of triangle faces given by indexes into the current vertex array and the current texture coordinate array. Each line has a tab then three space delimited fixed point numbers, which are the vertices used in constructing a triangle. The number of lines is equal to the number of triangular faces in the mesh, as specified above.
+### frames directive
+The frames directive give the number of animation frame in the mesh. The directive start a section. Each following line begins with a tab or space followed by:
+ * the time spent transforming into the next frame in floating point seconds.
+ * An index into the texture array list for this frame - however, if team colours are enabled, it is ignored and it should be set to zero. X, Y, and Z translation of the mesh in world space. X, Y, and Z rotation of the mesh. There must be a FRAMES directive, even if the mesh has no animation - just set the number of frames to zero. Translation and rotation may be in floating point.
 
 ```
 FRAMES 1
           0.0 0 0 0 0 0 0 0
 ```
+### connectors directive
+The connector directive specifies the number of connection points on the mesh. This directive start a section.
+ * The first string is the type of connector - allowed values are WEAPON, PROPULSION, and CHASSIS.
+ * The three floating point numbers.
+ * A list of world space X, Y, Z coordinates.
+ * The following number specifies the initial rotation angle of the connector, followed in turn by rotation restrictions of the connected mesh, if applicable.  If not applicable, they shall be zero.  The number following the directive specifies the number of connectors in the list. There must be a CONNECTORS directive, even if the mesh has no connectors - just set the number following the directive to zero.
 
-Describes the animation frames for this mesh. Following the directive is the number of frames. Each following line begins with a tab, then the following numbers: Time spent transforming into the next frame in floating point seconds. An index into the texture array list for this frame - however, if team colours are enabled, it is ignored and it should be set to zero. X, Y, and Z translation of the mesh in world space. X, Y, and Z rotation of the mesh. There must be a FRAMES directive, even if the mesh has no animation - just set the number of frames to zero. Translation and rotation may be in floating point.
-
+In version 1 the lines started with the three coordinates, and was followed only by a constant zero.
 ```
 CONNECTORS 1
           WEAPON 13 21 2 0 0 0
 ```
-
-Specifies connection points on the mesh. The first string is the type of connector - allowed values are WEAPON, PROPULSION, and CHASSIS. The three floating point numbers following is a list of world space X, Y, Z coordinates.  The following number specifies the initial rotation angle of the connector, followed in turn by rotation restrictions of the connected mesh, if applicable.  If not applicable, they shall be zero.  The number following the directive specifies the number of connectors in the list. There must be a CONNECTORS directive, even if the mesh has no connectors - just set the number following the directive to zero.
-
-In version 1 the lines started with the three coordinates, and was followed only by a constant zero.
-
 ## Example Model
 
 ```
