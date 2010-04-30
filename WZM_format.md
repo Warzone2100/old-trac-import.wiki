@@ -78,10 +78,10 @@ TEXTUREARRAYS 1
 The texture directive give an array of texture coordinates for each vertex position. Each line start with a tab or a space follow by two space delimited floating point numbers, which are U and V positions into the texture, respectively. The number of lines following this directive shall be equal to the number of unique vertices in the mesh, as given above. The number following the directive is the index number of this texture array, counting from zero.
 ```
 TEXTUREARRAY 0
-          0 0
-          50 0
-          100 0
-          150 0
+	  0	0
+	  0	0.5
+	  0.5	0
+	  0.5	0.5
 ```
 ### indexarray directive
 The indexarray directive is an array of triangle faces given by indexes into the current vertex array and the current texture coordinate array. Each line has a tab then three space delimited fixed point numbers, which are the vertices used in constructing a triangle. The number of lines is equal to the number of triangular faces in the mesh, as specified above.
@@ -130,11 +130,11 @@ VERTEXARRAY
 	 5.0  1.2  0.3
 TEXTUREARRAYS 4
 TEXTUREARRAY 0
-	  0 0
-	 50 0
-	100 0
-	150 0
-	200 0
+	 0	0
+	 0	0.5
+	 0.5	0
+	 0.5	0.5
+	 1	0.5
 INDEXARRAY
 	0 1 2
 	0 2 3
