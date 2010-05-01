@@ -2,7 +2,7 @@
 ## Description
 
 WZM is a ASCII text file used to specify model.  Those model can have multiple meshes, with supports for both texture animation and "joint-less" bone animation ("bone heap" animation).
-
+[[TOC]]
 ## Specification
 
 All the following directives must be present in a WZM file.  Many directives also mark the start of a section.
