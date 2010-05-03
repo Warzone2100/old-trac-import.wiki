@@ -63,11 +63,11 @@ Other flags:
 ** Texture animation **
  * If the +4000 flag is set, provide the following sequence of information.
  * First add the number of texture animation or team colour images provided. For team colour, it is always 8.
- * Second add the playback rate. Measurement unit not known - use '1' unless you want to experiment.
+ * Second add the playback rate. The units are game ticks per frame (effectively millisecond per frame), currently this appears to be used exclusively for muzzle effects, and is almost always '1'.
  * Third add the x and y size of each texture animation or team colour image.
 
 ** Texture coordinates **
- * Give texture coordinates for each point. There are two texture coordinates for each point, hence this list should be twice as long as the number of points. The coordinate is given in a 0...255 range, for legacy reasons.
+ * Give texture coordinates for each point. There are two texture coordinates for each point, hence this list should be twice as long as the number of points. The coordinate is given in a 0...256 range, for legacy reasons.
 
 ### CONNECTORS
 
