@@ -409,7 +409,7 @@ This file stores data about pre made templates. Propulsion, body, system turrets
 
 Fields, from left to right in comma separated file:
 ```
-templateName, templateID, compBody, compBrain, compConstruct, compECM, playerId, compPropulsion, compRepair, type, compSensor, numWeapons
+templateName, templateID, compBody, compBrain, compConstruct, compECM, Available, compPropulsion, compRepair, type, compSensor, numWeapons
 ```
 | templateName | Internal name of the template. |
 | --- | --- |
@@ -429,7 +429,7 @@ templateName, templateID, compBody, compBrain, compConstruct, compECM, playerId,
 | compECM | The internal name of the ECM turret used by this template. NULL if not ECM. |
 | --- | --- |
 
-| playerId | The fixed player/faction Id for this template, in the SP campaign. In MP, player 5 contains the human player templates (should be nothing but truck, cyborg transport and cyborgs); players 1, 2, 3, 4, 6 contain the AI templates; and player 7 contains the scavenger templates. |
+| Available | YES/NO ,defines whether the template can be built by human player. |
 | --- | --- |
 
 | compPropulsion | The internal name of propulsion used by this template. |
