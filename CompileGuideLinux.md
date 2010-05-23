@@ -29,7 +29,7 @@ sudo aptitude install subversion build-essential automake flex bison \
  bisonc++
 ```
 
-For versions older than 2.3 you also need libsdl-net1.2-dev. If you are using a really old distribution without libglc-dev, see [Instructions for installing QuesoGLC](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#).
+Add the appropriate OpenGL development packages, like libgl1-mesa-dev, or nvidia-glx-dev. For versions older than 2.3 you also need libsdl-net1.2-dev. If you are using a really old distribution without libglc-dev, see [Instructions for installing QuesoGLC](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#).
 
 ### Building of Warzone 2100
 
