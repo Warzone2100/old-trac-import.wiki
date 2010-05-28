@@ -2,12 +2,17 @@
 
 Short-term plans:
 
- * More balancing
- * Add spectating
+ * power queue
+ * research queue
+ * new cursors
+ * making website editable
 
 Long-term plans:
 
- * Hardware support for colored cursors (waiting for SDL 1.3)
+ * Details on items to research/build/manufacture upon mouseover
+ * Spectating
+ * Guide maintenance
+ * Hardware support for colored cursors (waiting for SDL 1.3 or Qt)
  * Fix structure targeting AI some more
  * Update some more UI graphics
 
