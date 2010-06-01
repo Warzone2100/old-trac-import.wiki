@@ -2,6 +2,8 @@
 
 # Translation Howto for Windows
 
+Note: Also read [Translation](https://github.com/Warzone2100/old-trac-import/wiki/Translation#) for more information.
+
 ## Setup
 
 ### Poedit
