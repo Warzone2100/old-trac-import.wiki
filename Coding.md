@@ -39,7 +39,7 @@ If you want to get a feel of how Warzone works, you may want to start looking at
 
 ### Network
 
-The network code needs a major overhaul. Details in the [Netcode](https://github.com/Warzone2100/old-trac-import/wiki/Netcode#) page (is this up-to-date wrt 2.3?).
+The network code needs a major overhaul. Details in the [Network_code](https://github.com/Warzone2100/old-trac-import/wiki/Network_code#) page (is this up-to-date wrt 2.3?).
 
 ## Todo
 See the [TODO](https://github.com/Warzone2100/warzone2100/tree/master/TODO) file, and the task list on the gna.org project site. Warzone is a complete and mature game, but it still has great potential for improvement.
