@@ -5,7 +5,7 @@ da.po: 12.1045% done - 329 translated messages, 402 fuzzy translations, 1987 unt
 de.po: 100% done - 2718 translated messages.
 en_GB.po: 75.3863% done - 2049 translated messages, 392 fuzzy translations, 277 untranslated messages.
 es.po: 100% done - 2718 translated messages.
-et_EE.po: 91.5747% done - 2489 translated messages, 55 fuzzy translations, 174 untranslated messages.
+et_EE.po: 96.3576% done - 2619 translated messages, 99 untranslated messages.
 fi.po: 6.2546% done - 170 translated messages, 29 fuzzy translations, 2519 untranslated messages.
 fr.po: 89.2568% done - 2426 translated messages, 115 fuzzy translations, 177 untranslated messages.
 fy.po: 6.58572% done - 179 translated messages, 51 fuzzy translations, 2488 untranslated messages.
@@ -16,7 +16,7 @@ la.po: 0.183959% done - 5 translated messages, 51 fuzzy translations, 2662 untra
 lt.po: 2.35467% done - 64 translated messages, 33 fuzzy translations, 2621 untranslated messages.
 nb.po: 5.77631% done - 157 translated messages, 92 fuzzy translations, 2469 untranslated messages.
 nl.po: 45.2907% done - 1231 translated messages, 250 fuzzy translations, 1237 untranslated messages.
-pl.po: 92.3473% done - 2510 translated messages, 26 fuzzy translations, 182 untranslated messages.
+pl.po: 100% done - 2718 translated messages.
 pt_BR.po: 99.8896% done - 2715 translated messages, 2 fuzzy translations, 1 untranslated message.
 pt.po: 85.6144% done - 2327 translated messages, 182 fuzzy translations, 209 untranslated messages.
 ro.po: 0.62546% done - 17 translated messages, 20 fuzzy translations, 2681 untranslated messages.
@@ -26,7 +26,7 @@ uk_UA.po: 92.3473% done - 2510 translated messages, 26 fuzzy translations, 182 u
 zh_CN.po: 15.7469% done - 428 translated messages, 186 fuzzy translations, 2104 untranslated messages.
 zh_TW.po: 82.1192% done - 2232 translated messages, 234 fuzzy translations, 252 untranslated messages.
 ```
-Statistics for 2.3 as of [10785], done by running the following in po/:
+Statistics for 2.3 as of [10887], done by running the following in po/:
 ```
 for i in *.po; do echo -n $i:\ ; msgfmt --statistics $i 2>&1 | awk 'ORS="% done - " {print 100*$1/($1+$4+$7)}'; msgfmt --statistics $i; done
 ```
