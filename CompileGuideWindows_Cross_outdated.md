@@ -12,15 +12,24 @@ You need the following packages: `mingw32-runtime`, `mingw32-binutils`, and eith
 
 ### Configuration
 
-You can configure the build with a `win32/__BUILD_CONFIG.USER` file, though currently there is only one relevant option, `HOST_TRIPLET`. This depends on the configuration of the used cross-compiler, on Debian unstable, you need to set it to `HOST_TRIPLET=i586-mingw32msvc` (already the default, you only need to set this if your cross-compiler uses a different prefix). You can also put it in the command: "`win32/__BUILD_SCRIPT HOST_TRIPLET=i586-mingw32msvc`".
+For preparation, run "`./autogen.sh`", and to build an installer with correct translations "`./configure && make && make -Cpo update-po && make distclean`" (this is necessary until #1473 is fixed).
+
+You can configure the build with a `win32/__BUILD_CONFIG.USER` file, though currently there is only one relevant option, `HOST_TRIPLET`. This depends on the configuration of the used cross-compiler, on Debian unstable, this would be `HOST_TRIPLET=i586-mingw32msvc` which is already the default, you only need to set this if you need a different prefix. You can also put it in the command: "`win32/__BUILD_SCRIPT HOST_TRIPLET=i586-mingw32msvc`".
 
 ### Building etc.
 
 The whole process is handled by `win32/__BUILD_SCRIPT` (run it like that from the top of the source tree, or as `./__BUILD_SCRIPT` from the win32 dir). For a simple build of the game you don't need any options (except the host triplet mentioned above). To build an installer, you also need the `nsis` package, and the `--enable-installer` option. If you want to use other options for the configure script, just pass them to the build script.
 
+**Note:** If you make a version for other people to use, please add `--with-distributor=<your name/website>`, so that we know where builds are from when people send us crashdumps.
+
 After a successful compile run, the binary is located in `win32/build/src/warzone2100.exe`, the installer in `win32/build/pkg/nsis/`.
 
 To remove the compiled files use the `clean` option to the script, `very-clean` also removes the downloaded sources. Those are saved in `win32/downloads` (except for QuesoGLC, which gets exported from SVN to win32/libs/quesoglc).
+
+
+
+
+
 
 ## Old version
 
