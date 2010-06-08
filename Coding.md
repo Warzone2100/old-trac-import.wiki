@@ -45,7 +45,7 @@ The network code needs a major overhaul. Details in the [Network_code](https://g
 See the [TODO](https://github.com/Warzone2100/warzone2100/tree/master/TODO) file, and the task list on the gna.org project site. Warzone is a complete and mature game, but it still has great potential for improvement.
 
 ## Release check-list
-[Release checklist](https://github.com/Warzone2100/old-trac-import/wiki/Release_checklist#)
+[Release checklist](https://github.com/Warzone2100/old-trac-import/wiki/ReleaseChecklist#)
 
 ## Naming Conventions
 
