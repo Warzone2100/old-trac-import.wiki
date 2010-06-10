@@ -29,7 +29,7 @@ sudo aptitude install subversion build-essential automake flex bison \
  bisonc++
 ```
 
-Add the appropriate OpenGL development packages, like libgl1-mesa-dev, or nvidia-glx-dev. For versions older than 2.3 you also need libsdl-net1.2-dev. If you are using a really old distribution without libglc-dev, see [Instructions for installing QuesoGLC](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#).
+Add the appropriate OpenGL development packages, like libgl1-mesa-dev, or nvidia-glx-dev. For versions older than 2.3 you also need libsdl-net1.2-dev. If you are using a really old distribution without libglc-dev, see [Instructions for installing QuesoGLC](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#). Also, [ccache](http://packages.debian.org/ccache) is recommended to make rebuilds faster.
 
 ### Building of Warzone 2100
 
@@ -84,6 +84,17 @@ sudo xstow warzone2100-version
 This installs symbolic links from `/usr/local/stow/warzone2100-version` to `/usr/local/bin` etc, so you can run the game with "`warzone2100`". To remove the symlinks again, use the `-D` option to `xstow`.
 
 To update the game, either install into a new directory, run "`xstow -D warzone-old`" to remove the links for the old version, then run xstow on the new directory. Or if you want to use the same directory, run "`xstow -D`" on it, remove it completely (to make sure no old files are left), install again, then run "`xstow`" on it to recreate the symlinks.
+
+### Updating from SVN
+
+If you used "make install", make sure to remove the old files first, or use a different directory to be sure no old files confuse the game.
+```
+#!sh
+make distclean
+svn up
+make
+```
+will clean up the old files, get new revisions from SVN, and make the game again.
 
 ### Using the svn install script "warzonecompile.sh"
 
