@@ -16,12 +16,13 @@ It is called "config".
 Saved in "screenshots".
 
 ### Savegames
-Saved in "savegames", a savegame consists of *name*.gam, possibly *name*.es and all files in the *name* subdirectory.
+Saved in "savegame", a savegame consists of *name*.gam, possibly *name*.es and all files in the *name* subdirectory.
 
 ### Maps
 Put them into "maps", one .wz file per map, or they can't be transferred to other players when you host a game.
 
 ### Mods
+Windows: (InstallDirectory)\mods\(type of mod (global/campaign/multi/music))
 
 ## Crashdumps
  * Windows: warzone2100.rpt
