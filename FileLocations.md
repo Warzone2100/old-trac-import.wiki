@@ -3,7 +3,8 @@
 [[TOC]]
 
 ## Config folder
- * Windows: ...
+ * Windows XP and lower: (WindowsDrive [Default C:\])\Documents and Settings\*your_username_here*\My Documents\Warzone 2100 *current_version_here*\
+ * Windows Vista and higher: (WindowsDrive [Default C:\])\Users\*your_username_here*\Documents\Warzone 2100 *current_version_here*\
  * Linux: ~/.warzone2100-<version> (where ~ is /home/<username>, and <version> is e.g. "2.3", or "trunk").
  * Mac OS X: ...
 The following are all directories/files in the config folder, the same on all systems:
