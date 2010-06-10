@@ -90,11 +90,11 @@ To update the game, either install into a new directory, run "`xstow -D warzone-
 If you used "make install", make sure to remove the old files first, or use a different directory to be sure no old files confuse the game.
 ```
 #!sh
-make distclean
+make clean
 svn up
 make
 ```
-will clean up the old files, get new revisions from SVN, and make the game again.
+will clean up the old files, get new revisions from SVN, and make the game again (this is where ccache makes a difference).
 
 ### Using the svn install script "warzonecompile.sh"
 
