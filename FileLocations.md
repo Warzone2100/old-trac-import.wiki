@@ -22,8 +22,8 @@ Saved in "savegame", a savegame consists of *name*.gam, possibly *name*.es and a
 ### Maps
 Put them into "maps", one .wz file per map, or they can't be transferred to other players when you host a game.
 
-## Mods
- * Windows: (InstallDirectory)\mods\(type of mod (global/campaign/multi/music))
+### Mods
+Mods go into a subdirectory of "mods". 
 
 ## Crashdumps
  * Windows: warzone2100.rpt
