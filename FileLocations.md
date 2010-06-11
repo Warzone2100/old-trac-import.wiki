@@ -7,7 +7,7 @@
  * Windows XP and lower: C:\Documents and Settings\<username>\My Documents\Warzone 2100 <version>\
  * Windows Vista and higher: C:\Users\<username>\Documents\Warzone 2100 <version>\
  * Linux: ~/.warzone2100-<version> (~ is /home/<username>)
- * Mac OS X: ...
+ * Mac OS X: ~/Library/Application Support/Warzone 2100 <version>/ (~ is /Users/<username>)
 The following are all directories/files in the config folder, the same on all systems:
 
 ### Config file
