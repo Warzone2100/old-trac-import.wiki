@@ -4,9 +4,9 @@ Warzone 2100 is a real-time strategy game, originally developed by Pumpkin Studi
 
 Although comparable to other 3D RTS games, it does contain some features that are unique. These include various radar technologies, a greater focus on artillery and counter-battery technologies, as well as a different vehicle design method. It was released in 1999 for PC and Playstation®.
 
-In late 2004 Warzone was released by its copyright holders, Eidos-Interactive™, to the public under the GNU General Public License (GPL) (minus the soundtrack and videos), and the Warzone 2100 Resurrection Project (later renamed the Warzone 2100 Project) was born. Later, the the soundtrack and videos [WarzoneForum:1818 were released] as well.
+In December 2004 Warzone was released by its copyright holders, Eidos-Interactive™, to the public under the GNU General Public License (GPL) ([WarzoneForum:1818 later clarified] to include the soundtrack and videos as well), and the Warzone 2100 Project (formerly known as Warzone 2100 Resurrection Project) was born.
 
-The Warzone 2100 Project aims to improve the game, but since this game is free, all development happens in our free time, and therefore can be a bit slow at times.
+After the game has been ported to run on Windows, Mac OS X and Linux, the Warzone 2100 Project aims to further improve the game, but since this game is free, all development happens in our free time, and therefore can be a bit slow at times.
 
 # Contacting us
 
