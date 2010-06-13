@@ -26,5 +26,5 @@ Put them into "maps", one .wz file per map, or they can't be transferred to othe
 Mods go into a subdirectory of "mods". 
 
 ## Crashdumps
- * Windows: warzone2100.rpt
+ * Windows: warzone2100.rpt in the "logs" subdirectory of the config folder.
  * Linux: /tmp/warzone2100.gdmp-*, the exact file name gets printed on the console.
