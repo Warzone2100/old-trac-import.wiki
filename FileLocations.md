@@ -28,3 +28,4 @@ Mods go into a subdirectory of "mods".
 ## Crashdumps
  * Windows: warzone2100.rpt in the "logs" subdirectory of the config folder.
  * Linux: /tmp/warzone2100.gdmp-*, the exact file name gets printed on the console.
+ * Mac: Warzone_{date}_{comptername}.crash in ~/Library/Logs/CrashReporter/ or ~/Library/Logs/DiagnosticReports/ depending on os version.
