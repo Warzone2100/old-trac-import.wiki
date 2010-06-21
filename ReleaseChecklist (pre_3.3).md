@@ -84,6 +84,17 @@ static int NETCODE_VERSION_MINOR = 68;               // minor netcode version, u
 
 
 
+## Mac Builds
+
+Mac builds are run from the [wz2100Release.sh](http://bitbucket.org/dak180/wzxcodescripts/src/tip/%20Helper%20Scripts/wz2100Release.sh) script.
+
+Before building the [Make DMGs for Release](http://bitbucket.org/dak180/wzxcodescripts/src/tip/Make%20DMGs%20for%20Release.sh) script needs to have the proper sections (un)commented; as this script is embedded in the Xcode project file it should always be edited though Xcode and never by hand.
+
+ * The "high qual seq" section should be uncommented for stable releases
+ * The "low qual seq" should be commented out for special builds
+
+
+
 ## Add new version to the Bug Tracker
 Make sure to create a new version in the Bug Tracker so people can submit bug-reports for it.
 
