@@ -22,8 +22,8 @@ Developers:
  * Guangcong Luo <Zarel> : Programming, Balancing, and Documentation
  * Per I. Mathisen <per> : Programming
  * Christian Ohm <cybersphinx> : Programming
+ * -- <Safety0ff> : Programming, Tool Maintenance
  * Giel van Schijndel <Giel> : Programming and Debian Linux and Windows Packaging
- * Dennis Schridde <devurandom> : Programming and general Linux and Windows Packaging
  * Freddie Witherden <EvilGuru> : Programming and MacOSX Packaging
 
 Artists:
@@ -63,6 +63,7 @@ Former contributors:
  * Victor Qamly <vqamly> : Programming
  * Ben Russon <grizzly> : Support
  * Hylke van der Schaaf <TheNoid> : Programming
+ * Dennis Schridde <devurandom> : Programming and general Linux and Windows Packaging
  * Dmitri Shuralyov <shurcool> : Programming
  * Rodolphe Suescun <rodzilla> : Programming
  * -- <vs2k5> : Programming
