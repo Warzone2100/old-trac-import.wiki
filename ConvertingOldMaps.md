@@ -19,7 +19,7 @@ You can even add map-packages this way. Every map should have its own folder, bu
 
 *The converter is currently unavailable.*
 
-See this thread: http://forums.wz2100.net/viewtopic.php?f=5&t=2706 *(program removed)*
+See this thread: http://forums.wz2100.net/viewtopic.php?f=5&t=2706 *(program removed)* OH COME ON!
 
 It is automatically done with that utility.
 
