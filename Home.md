@@ -21,7 +21,7 @@ Want to see Warzone improved in some way? Check if it is already on our [officia
 
 ## Maps
 
-Maps can be edited using [[EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld#)(https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)]. If you have old maps for the retail version you can [convert](https://github.com/Warzone2100/old-trac-import/wiki/ConvertingOldMaps#) them.
+Maps can be edited using [flaME](http://forums.wz2100.net/viewtopic.php?f=5&t=5309) or [[EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld#)(https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)]. If you have old maps for the retail version you can [convert](https://github.com/Warzone2100/old-trac-import/wiki/ConvertingOldMaps#) them.
 
 ## Artwork/Models
 
