@@ -16,6 +16,10 @@ It is called "config".
 ### Screenshots
 Saved in "screenshots".
 
+### Logs
+Saved in "logs".
+You will see both netplay-*.log and WZlog-*.txt  where * is the date you played the game.
+
 ### Savegames
 Saved in "savegame", a savegame consists of *name*.gam, possibly *name*.es and all files in the *name* subdirectory.
 
