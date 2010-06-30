@@ -1,3 +1,5 @@
+# Mac OS X Compile Guide
+[[TOC]]
 ## Obtain Xcode
 Obtain Xcode from the [Apple developer website](http://developer.apple.com/technologies/xcode.html) (free account required).
 
