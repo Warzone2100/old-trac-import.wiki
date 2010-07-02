@@ -16,4 +16,4 @@ These are [ideas](http://forums.wz2100.net/viewtopic.php?f=30&t=3645) that have 
  * Improved visibility model that does not leak information (eg oil wells disappear when built on)
  * In-game tech tree
 # Rejected Ideas
- * [Design/Rejected_Designs](https://github.com/Warzone2100/old-trac-import/wiki/#)
+ * [[Design/RejectedIdeas](https://github.com/Warzone2100/old-trac-import/wiki/#)(https://github.com/Warzone2100/old-trac-import/wiki/Design/RejectedIdeas)]
