@@ -1,6 +1,6 @@
 # Gilles Legacy
 
-# design decision, against substitution of float for integer
+# Against WZ design decision,  substitution of float to integer
 ## Psychological aspect of trying to control wrong intuition
 [http://lecodechastenay.telequebec.tv/occurrence.aspx?id=224&ep=52](http://lecodechastenay.telequebec.tv/occurrence.aspx?id=224&ep=52).
 My essaie on trying to convince a peer of such a wrong intuition. Developers are not able to identify wrong intuition, even when pointed at it.  Coders have enormous difficulty to see the representation(modelization) step and that this model is far from perfection. Even term like plausible simulation[Barzel et al. 1996] do not remove them from their virtual world.
