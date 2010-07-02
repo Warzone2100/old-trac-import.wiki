@@ -15,3 +15,5 @@ These are [ideas](http://forums.wz2100.net/viewtopic.php?f=30&t=3645) that have 
  * Mod manager (an [unofficial mod manager](http://forums.wz2100.net/viewtopic.php?p=41281#p41281) is available)
  * Improved visibility model that does not leak information (eg oil wells disappear when built on)
  * In-game tech tree
+# Rejected Ideas
+ * Abomination Design
