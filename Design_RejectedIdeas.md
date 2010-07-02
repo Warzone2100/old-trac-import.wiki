@@ -30,3 +30,4 @@ The request on server represent acknowledgement from either a separate server or
  * corridors for path finding.
  * books "Physics-based Animation", full of stuff
  * books "PLANNING ALGORITHMS", Steven M. LaValle. full of stuffs.
+ * [Records and Replays](https://github.com/Warzone2100/old-trac-import/wiki/DesignRecordReplayMode#)
