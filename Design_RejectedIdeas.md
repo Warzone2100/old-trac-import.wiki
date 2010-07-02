@@ -2,7 +2,7 @@
 
 ## Psychological aspect
 When trying to change old ideas [http://lecodechastenay.telequebec.tv/occurrence.aspx?id=224&ep=52](http://lecodechastenay.telequebec.tv/occurrence.aspx?id=224&ep=52).
-My essaie on trying to modify such errors. Developers are not able to identify wrong concept, even when pointed at it.  Failure, programmers here are resistant than my pedagogic skills.
+My essaie on trying to modify such errors. Developers are not able to identify wrong concept, even when pointed at it.  Failure, programmers here are more resistant than my pedagogic skills.
 
 Pour en savoir plus :
 [Blogue de Steve Masson](http://www.neuroeducation.info/Recherche/Accueil.html) et informations supplémentaires sur la neuroéducation.
@@ -17,3 +17,5 @@ The generation of programmer are at lost to applied techniques that more closely
 [What Every Computer Scientist Should Know About Floating-Point Arithmetic](http://docs.sun.com/source/806-3568/ncg_goldberg.html)
 [http://nicolas.brodu.numerimoire.net/en/programmation/streflop/index.html](http://nicolas.brodu.numerimoire.net/en/programmation/streflop/index.html). Older engineers would have been so much happy with a maximum error of 1%. 
 ## Gilles Design
+
+The characteristics of the warzone2100 game, when it is play on internet, are requiring a bandwidth than exceeding by far the maximum 56Kbits/sec.  Here is my attempt to document what was my proposed design.
