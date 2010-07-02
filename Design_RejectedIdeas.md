@@ -1,8 +1,8 @@
 # Rejected Ideas
 
-## Psychological aspect
-When trying to change old ideas [http://lecodechastenay.telequebec.tv/occurrence.aspx?id=224&ep=52](http://lecodechastenay.telequebec.tv/occurrence.aspx?id=224&ep=52).
-My essaie on trying to modify such errors. Developers are not able to identify wrong concept, even when pointed at it.  Failure, programmers here are more resistant than my pedagogic skills.
+## Psychological aspect of trying to control wrong intuition
+[http://lecodechastenay.telequebec.tv/occurrence.aspx?id=224&ep=52](http://lecodechastenay.telequebec.tv/occurrence.aspx?id=224&ep=52).
+My essaie on trying to convince a peer of such a wrong intuition. Developers are not able to identify wrong intuition, even when pointed at it.  Coders have enormous difficulty to see the representation(modelization) step and that this model is far from perfection. Even term like plausible simulation[Barzel et al. 1996] do not remove them from their virtual world.
 
 Pour en savoir plus :
 [Blogue de Steve Masson](http://www.neuroeducation.info/Recherche/Accueil.html) et informations supplémentaires sur la neuroéducation.
@@ -11,8 +11,7 @@ Présentation au [Collège Laflèche](http://www.neuroeducation.info/Recherche/A
 page 25, it is saying that bad intuition slow down learning, if you have learn the thing(experts), activating the right concept(because bad intuition does not disappear,this is the interpretation of previous link) is consuming lot of brain power.  Stopping here with consequence that can be forecasted from previous assertion.
 
 ## When the virtual world become more real than the real world
-The fight with older generation add a variable that make the concept even funnier.
-In brief, prvious generation of technicians, in the field with real instrument, will laugh at you.  Are you realising that real units can not achieve the accuracy that you are requiring from the units.  I do not know what is the cause of this search for perfection, i suspect the advent of cheap laser diode which can provide much more significant digits compare to what previous engineers and technicians where used to.
+In brief, previous generation of technicians, in the field with real instrument, will laugh at you.  Are you realising that real units can not achieve the accuracy that you are requiring from the units.  I do not know what is the cause of this search for perfection, i suspect the advent of cheap laser diode which can provide much more significant digits compare to what previous engineers and technicians where used to.
 The present generation of programmers do not seem to be able to applied techniques that matches reality.  That new generation of programmers will defend to death that the only solution come from link like the following.
 [What Every Computer Scientist Should Know About Floating-Point Arithmetic](http://docs.sun.com/source/806-3568/ncg_goldberg.html)
 [http://nicolas.brodu.numerimoire.net/en/programmation/streflop/index.html](http://nicolas.brodu.numerimoire.net/en/programmation/streflop/index.html).
