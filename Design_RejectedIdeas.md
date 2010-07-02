@@ -12,7 +12,7 @@ page 25, it is saying that bad intuition slow down learning, if you have learn t
 
 ## When the virtual world become more real than the real world
 The fight with older generation add a variable that make it even funnier.
-In brief, a technician in the field with real instrument, will laugh at you.  I do not know the cause of this, i suspect the advent of laser which can provide some much significant digit compare to what previous engineer and technicians where used to.
+In brief, a technician in the field with real instrument, will laugh at you.  Are realising that real units can not achieve the accuracy that you are requiring from the units.  I do not know the cause of search for perfection, i suspect the advent of laser which can provide some much significant digit compare to what previous engineer and technicians where used to.
 The generation of programmer are at lost to applied techniques that more closely matches reality.  That new generation of programmers will defend to death that the only solution come from link like the following.
 [What Every Computer Scientist Should Know About Floating-Point Arithmetic](http://docs.sun.com/source/806-3568/ncg_goldberg.html)
 [http://nicolas.brodu.numerimoire.net/en/programmation/streflop/index.html](http://nicolas.brodu.numerimoire.net/en/programmation/streflop/index.html). Older engineers would have been so much happy with a maximum error of 1%. 
