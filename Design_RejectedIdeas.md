@@ -10,4 +10,7 @@ Rapport de l’OCDE : Comprendre le cerveau : naissance d’une nouvelle science
 Présentation au [Collège Laflèche](http://www.neuroeducation.info/Recherche/Accueil_files/Masson2010.pdf).
 page 25, it is saying that intuition slow down learning, if you have learn the thing(experts), activating the right concept is consuming lot of brain power.
 
+## When virtual world become more real than the real world
+[What Every Computer Scientist Should Know About Floating-Point Arithmetic](http://docs.sun.com/source/806-3568/ncg_goldberg.html)
+[http://nicolas.brodu.numerimoire.net/en/programmation/streflop/index.html](http://nicolas.brodu.numerimoire.net/en/programmation/streflop/index.html)
 ## Gilles Design
