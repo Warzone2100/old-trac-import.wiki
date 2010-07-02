@@ -9,11 +9,11 @@ These are [ideas](http://forums.wz2100.net/viewtopic.php?f=30&t=3645) that have 
  * Bridges
  * Ability to limit (ie turn off) the lassat from the building limits dialog.
  * Spectator mode (ability of friends to watch the game without playing)
- * [Records and Replays](http://developer.wz2100.net/wiki/DesignRecordReplayMode)
+ * [Records and Replays](https://github.com/Warzone2100/old-trac-import/wiki/DesignRecordReplayMode#)
  * Droids should not block building construction, but move out of the way
  * Auto-updater
  * Mod manager (an [unofficial mod manager](http://forums.wz2100.net/viewtopic.php?p=41281#p41281) is available)
  * Improved visibility model that does not leak information (eg oil wells disappear when built on)
  * In-game tech tree
 # Rejected Ideas
- * [Ideas](https://github.com/Warzone2100/old-trac-import/wiki/Rejected#)
+ * [Rejected Ideas](https://github.com/Warzone2100/old-trac-import/wiki/Design/RejectedIdeas#)
