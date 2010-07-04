@@ -2,8 +2,14 @@
 
 [[TOC]]
 
-# Warning: These instructions probably won't work!
-People following these instructions seem to get errors about a missing library, 'intl', which belongs to gettext. If you manage to get it working, please update this guide.
+```
+#!html
+<h1 style="color:red">Warning: These instructions don't work for trunk</h1>
+<p>
+The latest released version of the MinGW compiler for Windows is not compatible with the more recent versions of libraries which we use for trunk (though they're enough for 2.3) - see <a href="http://forums.wz2100.net/viewtopic.php?f=6&t=4991">forums.wz2100.net/viewtopic.php?f=6&t=4991</a>
+</p>
+```
+
 
 ## Required software
 First, we'll need to start by installing all of the required software. The first of these is the compiler, which in this case is GCC for Windows, also known as MinGW. You can download it and install it manually by collecting the right packages from the [MinGW download page](http://www.mingw.org/download.shtml). It will probably be easier to use the [automated installer](http://sourceforge.net/project/showfiles.php?group_id=2435&package_id=240780) though.
