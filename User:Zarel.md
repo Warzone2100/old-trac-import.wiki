@@ -5,10 +5,11 @@ Short-term plans:
  * power queue
  * research queue
  * new cursors
- * making website editable
+ * making more of website editable
 
 Long-term plans:
 
+ * Split the bMultiPlayer special cases for SP/MP transports
  * Details on items to research/build/manufacture upon mouseover
  * Spectating
  * Guide maintenance
