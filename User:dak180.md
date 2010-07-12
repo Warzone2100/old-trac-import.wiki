@@ -37,3 +37,4 @@ Keeper of the Mac Builds
 
  * Mac OS X 10.6.4 (10F569)
  * Xcode 3.2.3
+ * svnX 1.2
