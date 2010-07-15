@@ -24,7 +24,7 @@ You will see both netplay-*.log and WZlog-*.txt  where * is the date you played 
 Saved in "savegame", a savegame consists of *name*.gam, possibly *name*.es and all files in the *name* subdirectory.
 
 ### Maps
-Put them into "maps", one .wz file per map, or they can't be transferred to other players when you host a game.
+Put them into "maps", one .wz file per map, or they can't be transferred to other players when you host a game. Maps transferred to you will be saved here as well.
 
 ### Mods
 Mods go into a subdirectory of "mods". 
