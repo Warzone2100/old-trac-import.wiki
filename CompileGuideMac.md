@@ -6,7 +6,7 @@ Obtain Xcode from the [Apple developer website](http://developer.apple.com/techn
 You will need Xcode version:
 
  * **3.1+** if using 10.5 (3.0 will not work due to [this bug](http://developer.apple.com/qa/qa2007/qa1567.html), even with the workaround)
- * **3.2+** if using 10.6 (install with 10.4 support)
+ * **3.2+** if using 10.6
 
 Note: While compiling on 10.5 is supported, it is not tested with any regularity, for best results compile on 10.6 instead.
 
