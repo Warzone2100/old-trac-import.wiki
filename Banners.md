@@ -43,6 +43,12 @@ If nothing of that suites you, you can always make something yourself!
 700x160, animated:
 
 ![http://i27.tinypic.com/10xt082.jpg](http://i27.tinypic.com/10xt082.jpg)
+
+### by Claydoe
+
+400x60, static:
+
+![http://i28.tinypic.com/358p65j.jpg](http://i28.tinypic.com/358p65j.jpg)
 # Attachments
 
 - [wzbanner.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Banners/wzbanner.png)
