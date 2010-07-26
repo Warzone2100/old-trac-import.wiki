@@ -34,6 +34,15 @@ If nothing of that suites you, you can always make something yourself!
 
 ## User made banners
 
+### by KukY
+
+468x60, static:
+
+![http://i29.tinypic.com/15czrie.jpg](http://i29.tinypic.com/15czrie.jpg)
+
+700x160, animated:
+
+![http://i27.tinypic.com/10xt082.jpg](http://i27.tinypic.com/10xt082.jpg)
 # Attachments
 
 - [wzbanner.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Banners/wzbanner.png)
