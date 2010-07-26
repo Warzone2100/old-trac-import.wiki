@@ -6,13 +6,34 @@
 
 This page will be used to have all WZ banners on one place. They can be used for signatures, for printing on materials, or for advertising. You may also edit them using provided source files, to make them more suitable for your's intended use.
 
-## Sorting
+## Requirements
 
-Banners should be sorted some way. I suggest sorting by author.
+There are no special requirements about design or any other ascpect of banners. However, try to keep the size reasonable. Recommended is 468x60 pixels. People may use them on places that have specific size limits, but it is also good to provide hi-res images in case someone needs them. It is also nice if you provide source file(PSD) so others can modify your banner to suite their needs.
 
-## Contents
+You can license your banners as you wish. CC 0 license is prefered as it doesn't restrict users in any way.
 
-===  ===
+## WZ Images/Materials for banners
+
+Lots of official WZ graphics can be found here: [http://developer.wz2100.net/browser/trunk/icons/](http://developer.wz2100.net/browser/trunk/icons/)
+
+Backdrops appearing in-game can be found here: [http://developer.wz2100.net/browser/trunk/data/base/texpages/bdrops/](http://developer.wz2100.net/browser/trunk/data/base/texpages/bdrops/)
+
+There is some original WZ artwork, and a Warzone 2100 comic on original CD: [http://guide.wz2100.net/files/1.10/](http://guide.wz2100.net/files/1.10/)
+
+There is a thread that was discussing changing the WZ logo. Nothing was changed, but people made some nice logos though: [http://forums.wz2100.net/viewtopic.php?f=33&t=3079](http://forums.wz2100.net/viewtopic.php?f=33&t=3079)
+
+You can find concept art and renderings in Artwork forum: [http://forums.wz2100.net/viewforum.php?f=33](http://forums.wz2100.net/viewforum.php?f=33)
+
+WZ homepage has some nice screenshots: [http://wz2100.net/](http://wz2100.net/),[http://wz2100.net/screenshots](http://wz2100.net/screenshots)
+
+Wikipedia has a nice collection of WZ images: [http://commons.wikimedia.org/wiki/Warzone_2100](http://commons.wikimedia.org/wiki/Warzone_2100)
+
+You can find even more WZ screenshots and backdrops on the internet: [http://www.google.com/images?q=warzone+2100](http://www.google.com/images?q=warzone+2100)
+
+If nothing of that suites you, you can always make something yourself!
+
+## User made banners
+
 # Attachments
 
 - [wzbanner.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Banners/wzbanner.png)
