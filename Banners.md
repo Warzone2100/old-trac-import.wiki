@@ -36,7 +36,7 @@ If nothing of that suites you, you can always make something yourself!
 
 ### by KukY
 
-468x60, static:
+468x60, static, [PSD](http://forums.wz2100.net/download/file.php?id=6858):
 
 ![http://i29.tinypic.com/15czrie.jpg](http://i29.tinypic.com/15czrie.jpg)
 
@@ -46,9 +46,16 @@ If nothing of that suites you, you can always make something yourself!
 
 ### by Claydoe
 
-400x60, static:
+400x60, static, [Template PSD](http://forums.wz2100.net/download/file.php?id=6867):
 
 ![http://i28.tinypic.com/358p65j.jpg](http://i28.tinypic.com/358p65j.jpg)
-# Attachments
+
+468x60, static, [Template PSD](http://forums.wz2100.net/download/file.php?id=6867):
+
+![http://i31.tinypic.com/wbbe2r.jpg](http://i31.tinypic.com/wbbe2r.jpg)
+
+400x150, static, [Template PSD](http://forums.wz2100.net/download/file.php?id=6867):
+
+![http://i27.tinypic.com/2a62l42.jpg](http://i27.tinypic.com/2a62l42.jpg)# Attachments
 
 - [wzbanner.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Banners/wzbanner.png)
