@@ -44,6 +44,11 @@ If nothing of that suites you, you can always make something yourself!
 
 ![http://i25.tinypic.com/ms0m4z.jpg](http://i25.tinypic.com/ms0m4z.jpg)
 
+468x60, static, [PSD](http://forums.wz2100.net/download/file.php?id=6910):
+
+![http://i28.tinypic.com/1et9jn.jpg](http://i28.tinypic.com/1et9jn.jpg)
+
+
 700x160, animated: [http://i27.tinypic.com/10xt082.jpg](http://i27.tinypic.com/10xt082.jpg)
 
 ### by Claydoe
@@ -64,7 +69,7 @@ If nothing of that suites you, you can always make something yourself!
 
 Random banner script is a image PHP script which imitates a random banner image, resulting in a diffrent image loaded each time the script is called.
 
-It is made, matinained and hosted by KukY.
+It is made and matinained by KukY.
 
 This is the current source of the script(Commented):
 
@@ -91,12 +96,12 @@ include($images[$displayed]);
 ?>
 ```
 
-A working version of the script can be found on [http://kuky.net76.net/files/wz/banners/random.php](http://kuky.net76.net/files/wz/banners/random.php)
+Currently, the script can't be found online, ready to be used.
 
 **Usage:** Link to the script as it was a regular image. Examples:
 ```
-<img src="http://kuky.net76.net/files/wz/banners/random.php" alt="WZ2100 Banner: http://wz2100.net/" />
-[img]http://kuky.net76.net/files/wz/banners/random.php[/img]
+<img src="random.php" alt="WZ2100 Banner: http://wz2100.net/" />
+[img]random.php[/img]
 ```# Attachments
 
 - [wzbanner.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Banners/wzbanner.png)
