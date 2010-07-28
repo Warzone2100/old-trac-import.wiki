@@ -40,9 +40,11 @@ If nothing of that suites you, you can always make something yourself!
 
 ![http://i29.tinypic.com/15czrie.jpg](http://i29.tinypic.com/15czrie.jpg)
 
-700x160, animated:
+400x40, static, [PSD](http://forums.wz2100.net/download/file.php?id=6874):
 
-![http://i27.tinypic.com/10xt082.jpg](http://i27.tinypic.com/10xt082.jpg)
+![http://i25.tinypic.com/ms0m4z.jpg](http://i25.tinypic.com/ms0m4z.jpg)
+
+700x160, animated: [http://i27.tinypic.com/10xt082.jpg](http://i27.tinypic.com/10xt082.jpg)
 
 ### by Claydoe
 
@@ -56,6 +58,45 @@ If nothing of that suites you, you can always make something yourself!
 
 400x150, static, [Template PSD](http://forums.wz2100.net/download/file.php?id=6867):
 
-![http://i27.tinypic.com/2a62l42.jpg](http://i27.tinypic.com/2a62l42.jpg)# Attachments
+![http://i27.tinypic.com/2a62l42.jpg](http://i27.tinypic.com/2a62l42.jpg)
+
+## Random banner script
+
+Random banner script is a image PHP script which imitates a random banner image, resulting in a diffrent image loaded each time the script is called.
+
+It is made, matinained and hosted by KukY.
+
+This is the current source of the script(Commented):
+
+```
+#!php
+<?php
+/*
+Random banner script
+by KukY from http://wz2100.net/
+Distributed under CC BY-NC-SA 3.0 license.
+Contact the author: tonykukas@gmail.com, http://kuky.99k.org/
+*/
+//Define the .php file as a image.
+header('Content-Type: image/jpeg');
+//Add image URLs to array. Each goes in a separate line
+$images[1]='Image URL 1';
+$images[2]='Image URL 2';
+$images[3]='Image URL 3';
+_Done placing images.
+_Randomize which image will we display. Value is random between 1 and nuber of strings in the array.
+$displayed=rand(1,count($images,0));
+//Finaly, place the image using an URL from the array.
+include($images[$displayed]); 
+?>
+```
+
+A working version of the script can be found on [http://kuky.net76.net/files/wz/banners/random.php](http://kuky.net76.net/files/wz/banners/random.php)
+
+**Usage:** Link to the script as it was a regular image. Examples:
+```
+<img src="http://kuky.net76.net/files/wz/banners/random.php" alt="WZ2100 Banner: http://wz2100.net/" />
+[img]http://kuky.net76.net/files/wz/banners/random.php[/img]
+```# Attachments
 
 - [wzbanner.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Banners/wzbanner.png)
