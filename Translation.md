@@ -52,6 +52,7 @@ When you are finished, or at least when you have made some progress and wish to 
  * Preferred: Open a [/newticket ticket] and attach it to that
  * Post it in the forums as an attachment
  * email it to warzone-dev at gna dot org
+For a new language, please include the translated language name for the options menu in your message.
 
 Make sure you are adding to the latest translation file, so that you aren't duplicating work that other people have already done. So after your changes got committed (or when there was a bigger amount of time between you last downloaded the translation file), you should redownload the file.
 
