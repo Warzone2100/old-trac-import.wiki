@@ -158,6 +158,8 @@ Wait a few days between tagging and actually announcing the release publicly, be
 
 By waiting a bit you increase the chances that someone (you, another dev, a quick user, ...) notices your mistakes and you are able to correct them before the actual release.
 
+While waiting, the items on the [Testing](https://github.com/Warzone2100/old-trac-import/wiki/Testing#) page should be repeated.
+
 
 
 
