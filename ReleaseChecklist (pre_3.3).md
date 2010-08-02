@@ -21,6 +21,13 @@ Make sure to put the correct version number in the second parameter of AC_INIT. 
 AC_INIT([Warzone 2100],[2.3_beta1],[http://wz2100.net/](http://wz2100.net/),[warzone2100])
 ```
 
+### dpkg changelog
+```
+cd pkg/dpkg
+./editchangelog -v 9:X.Y.Z
+```
+will add a new entry for version X.Y.Z with the correct date and email address. For the text, just the version number should be enough.
+
 
 ### [autorevision.conf](https://github.com/Warzone2100/warzone2100/tree/master/autorevision.conf)
 ```
