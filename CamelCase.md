@@ -6,12 +6,12 @@ New words created by smashing together capitalized words.
 ## Customizing the Wiki behavior
 
 Some people dislike linking by [CamelCase](https://github.com/Warzone2100/old-trac-import/wiki/CamelCase).  While Trac remains faithful to the original Wiki style, it provides a number of ways to accomodate users with different preferences:
- * There's an option (`ignore_missing_pages` in `[wiki]`) to simply ignore links to missing pages when the link is written using the [CamelCase](https://github.com/Warzone2100/old-trac-import/wiki/CamelCase) style, instead of that word being replaced by a gray link followed by a question mark.
+ * There's an option (`ignore_missing_pages` in the ["[wiki](https://github.com/Warzone2100/old-trac-import/wiki/TracIni#wiki-section)"] section of [TracIni](https://github.com/Warzone2100/old-trac-import/wiki/TracIni)) to simply ignore links to missing pages when the link is written using the [CamelCase](https://github.com/Warzone2100/old-trac-import/wiki/CamelCase) style, instead of that word being replaced by a gray link followed by a question mark.
 
    That can be useful when [CamelCase](https://github.com/Warzone2100/old-trac-import/wiki/CamelCase) style is used to name code artifacts like class names and there's no corresponding page for them.
- * There's an option (`split_page_names` in `[wiki]`) to automatically insert space characters between the words of a [CamelCase](https://github.com/Warzone2100/old-trac-import/wiki/CamelCase) link when rendering the link.
+ * There's an option (`split_page_names` in the  ["[wiki](https://github.com/Warzone2100/old-trac-import/wiki/TracIni#wiki-section)"] section of [TracIni](https://github.com/Warzone2100/old-trac-import/wiki/TracIni)) to automatically insert space characters between the words of a [CamelCase](https://github.com/Warzone2100/old-trac-import/wiki/CamelCase) link when rendering the link.
  * Creation of explicit Wiki links is also easy, see [WikiPageNames](https://github.com/Warzone2100/old-trac-import/wiki/WikiPageNames) for details.
- * In addition, Wiki formatting can be disabled completely in some places (e.g. when rendering commit log messages)
+ * In addition, Wiki formatting can be disabled completely in some places (e.g. when rendering commit log messages). See `wiki_format_messages` in the ["[changeset](https://github.com/Warzone2100/old-trac-import/wiki/TracIni#changeset-section)"] section of [TracIni](https://github.com/Warzone2100/old-trac-import/wiki/TracIni).
 
 See [TracIni](https://github.com/Warzone2100/old-trac-import/wiki/TracIni) for more information on the available options.
 
