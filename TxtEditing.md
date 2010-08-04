@@ -18,8 +18,6 @@ If you are using Open Office, you can open the *.txt files directly in the Calc 
 
 ## Body.txt
 
-This file stores data about all bodies in game.
-
 Fields, from left to right in comma separated file:
 ```
 BodyName, techLevel, size, buildPower, buildPoints, weight, bodyPoints, gfxFile, systemPoints, weaponSlots, powerOutput, front_kinetic_armor(*), front_thermal_armor(*), rear_kinetic_armor(*), rear_thermal_armor(*), left_kinetic_armor(*), left_thermal_armor(*), right_kinetic_armor(*), right_thermal_armor(*), top_kinetic_armor(*), top_thermal_armor(*), bottom_kinetic_armor(*), bottom_thermal_armor(*), otherGfxFile, designable
@@ -35,12 +33,11 @@ BodyName, techLevel, size, buildPower, buildPoints, weight, bodyPoints, gfxFile,
 | systemPoints | *unused* |
 | weaponSlots | Maximum number of weapons that can be installed on this body, can currently be up to 3. |
 | powerOutput | Power output of the engine, may affect droid speed. |
-| [directional]_kinetic_armor | the kinetic armor of [directional], anything but flame/laser/incendiary/firebomb/lassat is kinetic weapon and damages kinetic damage. |
-| [directional]_thermal_armor | the thermal armor of [directional]. |
+| [direction]_kinetic_armor | the kinetic armor of [direction], anything but flame/laser/incendiary/firebomb/lassat is kinetic weapon and damages kinetic damage. |
+| [direction*]_thermal_armor | the thermal armor of [direction]. |
 | designable | 1 # Body appears in design screen. 0 It doesn't. |
 
-(*) SVN data only in 2.0.x there is only one kinetic armor field and one thermal armor field.
-Note:To make 2.0.x body.txt compatible with SVN, you need to duplicate the kinetic armor and the thermal armor fields 5 times to cope with SVN's 6 hit sides(front, rear, left, right, top, bottom) changes.
+** The vechile can be hit from 6 diffrent directions(front, rear, left, right, top, bottom), and each of them can have separate armor values.*
 
 ### Body ID's
 
@@ -53,8 +50,6 @@ Note:To make 2.0.x body.txt compatible with SVN, you need to duplicate the kinet
 || Wyvern || Body13SUP || Dragon || Body14SUP |
 
 ## Weapons.txt
-
-This file stores all data about weapons in game. Note that Commander Turrets are also considered weapons.
 
 Fields, from left to right in comma separated file:
 ```
@@ -114,15 +109,9 @@ WeaponName, techLevel, buildPower, buildPoints, weight, hitPoints, systemPoints,
 | surfaceToAir | 0 # ground only; 1 air only; 100 = both |
 | numAttackRuns | Number of attack runs of vtol. |
 | designable | Whether weapon appears in design screen. |
-| penetrate(*) | 1 = Projectile goes through target and can continue and damage objects behind it. |
-
-(*) SVN data only.
-Note:To make 2.0.x weapons.txt compatible with SVN, just add a ',0'(not penetrate) to the end of each line.
-
+| penetrate | 1 = Projectile goes through target and can continue and damage objects behind it. |
 
 ### Weapon ID's
-
-To make editing some other files easier for you.
 
 *** Cannon Tech:**
 
@@ -269,16 +258,7 @@ To make editing some other files easier for you.
 
 ;Nexus Link Turret = SpyTurret01 
 
-
-
 ## Templates.txt
-
-This file stores data about pre made templates. Propulsion, body, system turrets, sensor and number of weapons are stored here, but what weapons a template has is defined in other files. There may be only 1 sysem turret and max of 3 weapon turrets.
-
-Fields, from left to right in comma separated file:
-```
-templateName, templateID, compBody, compBrain, compConstruct, compECM, Available, compPropulsion, compRepair, type, compSensor, numWeapons
-```
 
 |# Value|# Description|
 | --- | --- |
@@ -298,12 +278,7 @@ templateName, templateID, compBody, compBrain, compConstruct, compECM, Available
 
 ## Assignweapons.txt
 
-This file stores additional data for templates, what weapons will be on a template.
-
-Fields( From Left To Right in comma separated file ):-
-```
-TemplateName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), player
-```
+This file contains weapons to be placed on template units.
 
 |# Value|# Description|
 | --- | --- |
@@ -313,12 +288,7 @@ TemplateName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), player
 | Weapon3Name | The internal name of the 3rd weapon. |
 | player | The player/faction id of the template (same as in templates.txt), but it's obsolete in MP/Skirmish. |
 
-(*)SVN data only Note:To make 2.0.x mod compatible with SVN, you need to add 'ZNULLWEAPON, ZNULLWEAPON,' after the first and the only weapon internal name in 2.0.x.
-
-
 ## Structures.txt
-
-This file stores data about structures, like "templates.txt", all accept weapons on it.
 
 Fields, from left to right in comma separated file:
 ```
@@ -356,12 +326,7 @@ StructureName, type, techLevel, strength, terrainType, baseWidth, baseBreadth, f
 
 ## structureweapons.txt
 
-This file stores data for structures, what weapons will it have.
-
-Fields, from left to right in comma separated file:
-```
-StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dummyValue
-```
+This file contains weapons to be placed on structures.
 
 |# Value|# Description|
 | --- | --- |
@@ -372,14 +337,7 @@ StructureName, Weapon1Name, Weapon2Name(*), Weapon3Name(*), Weapon4Name(*), dumm
 | Weapon4Name | The internal name of the 4th weapon. |
 | dummyValue | *unused* |
 
-(*)SVN data only Note:To make 2.0.x mod compatible with SVN, you need to add 'ZNULLWEAPON, ZNULLWEAPON, ZNULLWEAPON,' after the first and the only weapon internal name in 2.0.x. 
-[Category:Modding ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Modding#)
-
 ## research.txt
-
-Tis file stores some data about researches. Note that there are lots of others research files.
-
-Fields, from left to right in comma separated file:
 
 |# Value|# Description|
 | --- | --- |
@@ -406,8 +364,6 @@ Fields, from left to right in comma separated file:
 
 ## propulsion.txt
 
-This file stores data about propulsions.
-
 |# Value|# Description|
 | --- | --- |
 | Propulsion name | Internal name |
@@ -425,7 +381,7 @@ This file stores data about propulsions.
 
 ## bodypropulsionimd.txt
 
-This file matches bodies to propulsion graphics. This is necessary because some bodies need larger propulsion graphics than others.
+This file matches bodies to propulsion graphics. This is important because some bodies need diffrent propulsion graphics.
 
 |# Value|# Description|
 | --- | --- |
@@ -436,8 +392,6 @@ This file matches bodies to propulsion graphics. This is necessary because some 
 | Ignored | *unused* |
 
 ## sensors.txt
-
-This file stores all data about sensors
 
 |# Value|# Description|
 | --- | --- |
@@ -460,13 +414,6 @@ This file stores all data about sensors
 
 ## features.txt
 
-Ths file stores all data about features.
-
-Fields, from left to right in comma separated file:
-```
-Internal Name, Width, Breadth, Damagable, Armour, Body Points, Gfx File, Type, TileDraw, AllowLOS, VisibleAtStart
-```
-
 |# Value|# Description|
 | --- | --- |
 | Internal Name | Internal name of the feature |
@@ -485,8 +432,6 @@ Name of feature graphics file |
 
 ## construct.txt
 
-Ths file stores all data about truck turrets.
-
 |# Value|# Description|
 | --- | --- |
 | Name | Internal name of turret |
@@ -503,8 +448,6 @@ Ths file stores all data about truck turrets.
 | Designable | Is turret designable |
 
 ## repair.txt
-
-Ths file stores all data about repair.
 
 |# Value|# Description|
 | --- | --- |
