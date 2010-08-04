@@ -42,26 +42,15 @@ BodyName, techLevel, size, buildPower, buildPoints, weight, bodyPoints, gfxFile,
 (*) SVN data only in 2.0.x there is only one kinetic armor field and one thermal armor field.
 Note:To make 2.0.x body.txt compatible with SVN, you need to duplicate the kinetic armor and the thermal armor fields 5 times to cope with SVN's 6 hit sides(front, rear, left, right, top, bottom) changes.
 
-#### Internal Body Names
+### Body ID's
 
-; Viper: BODY1REC
-; Cobra: BODY5REC
-; Python: BODY11ABT
-
-; Bug: BODY4ABT
-; Scorpion: BODY8MBT
-; Mantis: BODY12SUP
-
-; Leopard: BODY2SUP
-; Panther: BODY6SUPP
-; Tiger: BODY9REC
-
-; Retaliation: BODY3MBT
-; Retribution: BODY7ABT
-; Vengeance: BODY10MBT
-
-; Wyvern: BODY13SUP
-; Dragon: BODY14SUP
+||# The Project||# New Paradigm||# Collective||# Nexus|
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Viper | Body1REC | Bug | Body4ABT | Leopard | Body2SUP | Retaliation | Body3MBT |  |
+| Cobra | Body5REC | Scorpion | Body8MBT | Panther | Body6SUPP | Retribution | Body7ABT |  |
+| Python | Body11ABT | Mantis | Body12SUP | Tiger | Body9REC | Vengeance | Body10MBT |  |
+||||||||# Super-Heavy|
+|| Wyvern || Body13SUP || Dragon || Body14SUP |
 
 ## Weapons.txt
 
@@ -131,7 +120,7 @@ WeaponName, techLevel, buildPower, buildPoints, weight, hitPoints, systemPoints,
 Note:To make 2.0.x weapons.txt compatible with SVN, just add a ',0'(not penetrate) to the end of each line.
 
 
-#### Weapon Internal ID's
+### Weapon ID's
 
 To make editing some other files easier for you.
 
