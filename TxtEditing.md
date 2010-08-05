@@ -113,150 +113,95 @@ WeaponName, techLevel, buildPower, buildPoints, weight, hitPoints, systemPoints,
 
 ### Weapon ID's
 
-*** Cannon Tech:**
-
-;Twin Assault Cannon = Cannon6TwinAslt
-;Assault Cannon = Cannon5VulcanMk1
-
-;VTOL Assault Cannon = Cannon5Vulcan-VTOL
-;HPV Cannon = Cannon4AUTOMk1
-
-;VTOL HPV Cannon = Cannon4AUTO-VTOL
-;Heavy Cannon = Cannon375mmMk1
-
-;Twin Heavy Cannon = Cannon400mmMk1
-;Medium Cannon = Cannon2A-TMk1
-
-;Light Cannon = Cannon1Mk1
-;VTOL Cannon = Cannon1-VTOL
-
-*** Mortar Tech:**
-
-;Pepperpot = Mortar3ROTARYMk1
-;Bombard = Mortar2Mk1
-
-;Mortar = Mortar1Mk1
-;Incendiary Mortar = Mortar-Incenediary
-
-*** Howitzer Tech:**
-
-;Ground Shaker = Howitzer150Mk1
-;Howitzer = Howitzer105Mk1
-
-;Hellstorm = Howitzer03-Rot
-;Incendiary Howitzer = Howitzer-Incenediary
-
-*** Missile Tech:**
-
-;Scourge Missile = Missile-A-T
-;VTOL Scourge Missile = Missile-VTOL-AT
-
-;Angel Missile = Missile-MdArt
-;Archangel Missile = Missile-HvyArt
-
-;Avenger SAM = Missile-LtSAM
-;Vindicator SAM = Missile-HvySAM
-
-
-*** Rocket Tech:**
-
-;Mini-Pod Rockets = Rocket-Pod
-;VTOL Mini-Pod Rockets = Rocket-VTOL-Pod
-
-;Mini-Rocket Artillery = Rocket-MRL
-;VTOL Bunker Buster = Rocket-VTOL-BB
-
-*** Laser Tech:**
-
-;Plasma Cannon = Laser4-PlasmaCannon
-;Flashlight = Laser3BEAMMk1
-
-;Pulse Laser = Laser2PULSEMk1
-;Heavy Laser = HeavyLaser
-
-;VTOL Flashlight = Laser3BEAM-VTOL
-;VTOL Pulse Laser = Laser2PULSE-VTOL
-
-;VTOL Heavy Laser = HeavyLaser-VTOL
-
-*** Rail Tech:**
-
-;Gauss Cannon = RailGun3Mk1
-;Rail Gun = RailGun2Mk1
-
-;VTOL Rail Gun = RailGun2-VTOL
-;Needle Gun = RailGun1Mk1
-
-;VTOL Needle Gun = RailGun1-VTOL
-
-*** Flamer Tech:**
-
-;Plasmite Flamer = PlasmiteFlamer
-;Inferno = Flame2
-;Flamer = Flame1Mk1
-
-*** Machinegun Tech:**
-
-;Assault Gun = MG4ROTARYMk1
-;VTOL Assault Gun = MG4ROTARY-VTOL
-
-;Twin Assault Gun = MG5TWINROTARY
-;Heavy Machinegun = MG3Mk1
-
-;VTOL Heavy Machinegun = MG3-VTOL
-;Twin Machinegun = MG2Mk1
-
-;VTOL Twin Machinegun = MG2-VTOL
-;Machinegun = MG1Mk1
-
-;VTOL Machinegun = MG1-VTOL
-
-*** AA Tech:**
-
-;Whirlwind AA Turret = QuadRotAAGun
-;Hurricane AA Turret = QuadMg1AAGun
-
-;Cyclone Flak Turret = AAGun2Mk1
-;Stormbringer AA Laser = AAGunLaser
-
-*** Medium Missile Tech:**
-
-;Lancer = Rocket-LtA-T
-;VTOL Lancer = Rocket-VTOL-LtA-T
-
-;Tank Killer = Rocket-HvyA-T
-;VTOL Tank Killer = Rocket-VTOL-HvyA-T
-
-;Bunker Buster = Rocket-BB
-;Ripple Rockets = Rocket-IDF
-
-*** VTOL Tech:**
-
-;VTOL Plasmite Bombs = Bomb5-VTOL-Plasmite
-;VTOL Thermite Bombs = Bomb4-VTOL-HvyINC
-
-;VTOL Phosphor Bombs = Bomb3-VTOL-LtINC
-;VTOL HEAP Bombs = Bomb2-VTOL-HvHE
-
-;VTOL Cluster Bombs = Bomb1-VTOL-LtHE
-
-*** Command Turret Tech:**
-
-;Command Turret = Command Turret1
-;Command Turret Mk2 = Command Turret2
-
-;Command Turret Mk3 = Command Turret3
-;Command Turret Mk4 = Command Turret4
-
-*** EMP Tech:**
-
-;EMP Cannon = EMP-Cannon
-;EMP Mortar = MortarEMP
-;EMP Missile Launcher = Bomb6-VTOL-EMP
-
-*** Special Tech:**
-
-;Nexus Link Turret = SpyTurret01 
+||# Machineguns|
+| --- | --- |
+| Machinegun | MG1Mk1 |
+| Twin Machinegun | MG2Mk1 |
+| Heavy Machinegun | MG3Mk1 |
+| Assault Gun | MG4ROTARYMk1 |
+| Twin Assault Gun | MG5TWINROTARY |
+| VTOL Machinegun | MG1-VTOL |
+| VTOL Twin Machinegun | MG2-VTOL |
+| VTOL Heavy Machinegun | MG3-VTOL |
+| VTOL Assault Gun | MG4ROTARY-VTOL |
+||# Cannons|
+| Light Cannon | Cannon1Mk1 |
+| Medium Cannon | Cannon2A-TMk1 |
+| Heavy Cannon | Cannon375mmMk1 |
+| Twin Heavy Cannon | Cannon400mmMk1 |
+| HPV Cannon | Cannon4AUTOMk1 |
+| Assault Cannon | Cannon5VulcanMk1 |
+| Twin Assault Cannon | Cannon6TwinAslt |
+| Plasma Cannon | Laser4-PlasmaCannon |
+| VTOL Cannon | Cannon1-VTOL |  |
+| VTOL HPV Cannon | Cannon4AUTO-VTOL |
+| VTOL Assault Cannon | Cannon5Vulcan-VTOL |
+||# Flamers|
+| Flamer | Flame1Mk1 |
+| Inferno | Flame2 |
+| Plasmite Flamer | PlasmiteFlamer |
+||# Mortars|
+| Mortar | Mortar1Mk1 |
+| Bombard | Mortar2Mk1 |
+| Pepperpot | Mortar3ROTARYMk1 |
+| Incendiary Mortar | Mortar-Incenediary |
+||# Howitzers|
+| Howitzer | Howitzer105Mk1 |
+| Ground Shaker | Howitzer150Mk1 |
+| Hellstorm | Howitzer03-Rot |
+| Incendiary Howitzer | Howitzer-Incenediary |
+||# Rockets|
+| Mini-Pod Rockets | Rocket-Pod |
+| Mini-Rocket Artillery | Rocket-MRL |
+| Lancer | Rocket-LtA-T |
+| Bunker Buster | Rocket-BB |
+| Ripple Rockets | Rocket-IDF |
+| Tank Killer | Rocket-HvyA-T |
+| VTOL Mini-Pod Rockets | Rocket-VTOL-Pod |
+| VTOL Lancer | Rocket-VTOL-LtA-T |
+| VTOL Bunker Buster | Rocket-VTOL-BB |
+| VTOL Tank Killer | Rocket-VTOL-HvyA-T |
+||# Missiles|
+| Scourge Missile | Missile-A-T |
+| Angel Missile | Missile-MdArt |
+| Archangel Missile | Missile-HvyArt |
+| VTOL Scourge Missile | Missile-VTOL-AT |
+| Avenger SAM | Missile-LtSAM |
+| Vindicator SAM | Missile-HvySAM |
+||# Rail Guns|
+| Needle Gun | RailGun1Mk1 |
+| Rail Gun | RailGun2Mk1 |
+| Gauss Cannon | RailGun3Mk1 |
+| VTOL Needle Gun | RailGun1-VTOL |
+| VTOL Rail Gun | RailGun2-VTOL |
+||# Lasers|
+| Flashlight | Laser3BEAMMk1 |
+| Pulse Laser | Laser2PULSEMk1 |
+| Heavy Laser | HeavyLaser |
+| VTOL Flashlight | Laser3BEAM-VTOL |
+| VTOL Pulse Laser | Laser2PULSE-VTOL |
+| VTOL Heavy Laser | HeavyLaser-VTOL |
+| Stormbringer AA Laser | AAGunLaser |
+||# Anti-Air|
+| Whirlwind AA Turret | QuadRotAAGun |
+| Cyclone Flak Turret | AAGun2Mk1 |
+| Hurricane AA Turret | QuadMg1AAGun |
+||# VTOL Bombs|
+| VTOL Cluster Bombs | Bomb1-VTOL-LtHE |
+| VTOL Phosphor Bombs | Bomb3-VTOL-LtINC |
+| VTOL Thermite Bombs | Bomb4-VTOL-HvyINC |
+| VTOL HEAP Bombs | Bomb2-VTOL-HvHE |
+| VTOL Plasmite Bombs | Bomb5-VTOL-Plasmite |
+||# Electronical Weapons|
+| Nexus Link Turret | SpyTurret01 |
+| EMP Cannon | EMP-Cannon |
+| EMP Mortar | MortarEMP |
+| EMP Missile Launcher | Bomb6-VTOL-EMP |
+||# Command Turrets|
+| Command Turret I | CommandTurret1 |
+| Command Turret II | CommandTurret2 |
+| Command Turret III | CommandTurret3 |
+| Command Turret IV | CommandTurret4 |
 
 ## Templates.txt
 
