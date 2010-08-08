@@ -13,7 +13,7 @@ Translating Warzone is done by editing a small file that contains all the messag
 There are two main parts to the file: The English message that would appear on screen, and the message in the foreign language that you are trying to translate to. The file also contains the source file with line number where each string is used (to help in deciding on how to translate it).
 
 ## Getting started
-To start translating, download the latest version of the translation file from the [current release branch (2.3)](https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/branches/2.3/po/). The files are named according to the common two letter abbreviation for the language (fr for French, de for German, etc.), and the extension .po. If your language doesn't exist yet, use [this empty template](http://developer.wz2100.net/raw-attachment/wiki/Translation/warzone2100.pot) (updated occasionally, see the bottom of this page).
+To start translating, download the latest version of the translation file from the [current release branch (2.3)](https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/branches/2.3/po/). The files are named according to the common two letter abbreviation for the language (fr for French, de for German, etc.), and the extension .po. If your language doesn't exist yet, please don't reuse an existing .po file, but [this empty template](http://developer.wz2100.net/raw-attachment/wiki/Translation/warzone2100.pot) (updated occasionally, see the bottom of this page).
 
 When you start working on a translation, please announce it in [WarzoneForum:4418], so others know who is currently working on what.
 
@@ -54,7 +54,7 @@ When you are finished, or at least when you have made some progress and wish to 
  * email it to warzone-dev at gna dot org
 For a new language, please include the translated language name for the options menu in your message.
 
-Make sure you are adding to the latest translation file, so that you aren't duplicating work that other people have already done. So after your changes got committed (or when there was a bigger amount of time between you last downloaded the translation file), you should redownload the file.
+Make sure you are adding to the latest translation file, so that you aren't duplicating work that other people have already done. So after your changes got committed (or when there was a bigger amount of time between you last downloaded the translation file), you should redownload the file. Note that you don't need to wait with updates for us to commit your file, you can just post a newer file with more translations and we'll use the latest one.
 
 ## Keeping translations up to date
 The original strings in the source code change with time, which requires updating the translations. From time to time we commit updated translation files to the repository (usually as "Updated translations"), you can see the logs at [http://developer.wz2100.net/log/branches/2.3/po](http://developer.wz2100.net/log/branches/2.3/po). That page also has an RSS feed you can add to your feed reader. On Linux, you can do the update yourself by running "make -Cpo update-po", else redownload the translation file (https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/branches/2.3/po/, you can also check out this location with SVN).
