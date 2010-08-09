@@ -10,7 +10,7 @@ They're not included in neither trunk or any release. Until then, if you want to
 Warzone is now a decade old, it's graphics aren't the best any more so it is also our task to replace the original warzone graphics.
 We think it's important to follow the original design and layout but sprinkle it with our own creativity and today's possibilities.
 
-## Where can i get it?
+## Where can I get it?
 The new models haven't been included in trunk or any release yet.
 To use them ingame they have to be converted.
 [PrepareGraphicsForIngameUse](https://github.com/Warzone2100/old-trac-import/wiki/PrepareGraphicsForIngameUse#) can help you converting those files and placing them at the right location in your warzone installation.
