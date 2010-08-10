@@ -17,7 +17,7 @@ To start translating, download the latest version of the translation file from t
 
 When you start working on a translation, please announce it in [WarzoneForum:4418], so others know who is currently working on what.
 
-The easiest way to edit the files is [Poedit](http://www.poedit.net/) (for Windows/Mac OS/Linux), that was made especially for editing translations and makes sure the files are in the right format. If you want to edit them by hand, you need an editor that understands UTF-8 (such as [Notepad++](http://notepad-plus.sourceforge.net/) for Windows, TextEdit or [TextWrangler](http://www.barebones.com/products/textwrangler/) for Mac OS X, Kate or Gedit for Linux).
+The easiest way to edit the files is [Poedit](http://www.poedit.net/) (for Windows/Mac OS/Linux), that was made especially for editing translations and makes sure the files are in the right format. If you want to edit them by hand, you need to save them in UTF-8, so you need an editor that understands that (such as [Notepad++](http://notepad-plus.sourceforge.net/) for Windows, TextEdit or [TextWrangler](http://www.barebones.com/products/textwrangler/) for Mac OS X, Kate or Gedit for Linux).
 
 ## String length limits
 
