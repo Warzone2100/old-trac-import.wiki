@@ -1,5 +1,5 @@
 # Mac Specific Translation
-
+[[TOC]]
 The Mac has a few platform specific strings to translate that are not in the .po files. This is a quick guide to help you translate these strings.
 
 ## Introduction
@@ -23,13 +23,19 @@ The easiest way to edit the files is editor that understands UTF-8 (such as [Not
 
 /* Only change the strings after the '='; '\n' gives you a new line, do not use it in the CFBundleName or CFBundleDisplayName strings */
 
-CFBundleName = "Warzone"; /* Name in the menubar */
 
-CFBundleDisplayName = "Warzone 2100"; /* Name of the app bundle */
+/* Warzone */ /* Name in the menubar */
+CFBundleName = "Warzone";
 
-NSHumanReadableCopyright = "Copyright © 1999-2004 Eidos Interactive.\nCopyright © 2005-2010 The Warzone 2100 Project";  /* Copyright string */
+/* Warzone 2100 */ /* Name of the app bundle */
+CFBundleDisplayName = "Warzone 2100";
 
-"Warzone 2100 Map / Mod File" = "Warzone-2100-Karten/Mod-Datei"; /* Description of .wz files */
+/* Copyright © 1999-2004 Eidos Interactive.\nCopyright © 2005-2010 The Warzone 2100 Project */ /* Copyright string */
+NSHumanReadableCopyright = "Copyright © 1999-2004 Eidos Interactive.\nCopyright © 2005-2010 The Warzone 2100 Project";
+
+
+/* Warzone 2100 Map / Mod File */ /* Description of .wz files */
+"Warzone 2100 Map / Mod File" = "Warzone-2100-Karten/Mod-Datei";
 ```
 
 The part before the '=' is the key, do not change this; the part after that is what will be displayed to the user.
