@@ -6,6 +6,8 @@ This is a quick guide to translating Warzone 2100 into other languages. There's 
 
 [TranslationStatus The current status of translations.]
 
+Please note that translations that fall below ~80% will be disabled. New translations will be enabled below that, as long as updates are coming.
+
 ## Introduction
 
 Translating Warzone is done by editing a small file that contains all the messages that would appear on screen if you were playing the game. 
