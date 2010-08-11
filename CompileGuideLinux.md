@@ -2,131 +2,48 @@
 
 [[TOC]]
 
-## Instructions
+## Preface
 
-The source code can be built using the standard GNU toolchain with “`./configure && make`”. (You need to call `./autogen.sh` beforehand, if you downloaded from SVN.)
+This guide assumes some familiarity with Linux/Unix systems and their command line, for example how to run commands that install packages as root. The author uses a Debian system, so users of other distributions might have to adapt some commands, like for the package manager. It was completely rewritten in 2010/08, the old version can be seen at http://developer.wz2100.net/wiki/LinuxCompileGuide?version=38.
 
-## Example procedure for Debian-based systems
+## Introduction
 
-Below is also a script to automate some of these steps.
+Warzone 2100 uses the common autotools build system, so the basic procedure is just "`./configure && make`" from the source tree, then you can run the game with "`src/warzone2100`". Note that we _strongly discourage_ running "`make install`" unless you gave a custom prefix to `./configure` (not `/usr/` or `/usr/local/`, e.g. "`./configure --prefix=/home/user/warzone`"), since the game can be confused by old data when you install a newer version and haven't removed all old files first.
 
-### Installation of necessary packages
+## Generic Build Instructions
 
-Debian:
-```
-#!sh
-apt-get install subversion build-essential automake flex bison \
- libpopt-dev libpng12-dev libsdl1.2-dev libopenal-dev \
- libphysfs-dev libvorbis-dev libtheora-dev libglc-dev zip
-```
+### Preparation
 
-Ubuntu:
-```
-#!sh
-sudo aptitude install subversion build-essential automake flex bison \
- libpopt-dev libpng12-dev libsdl1.2-dev libopenal-dev \
- libphysfs-dev libvorbis-dev libtheora-dev libglc-dev zip \
- bisonc++
-```
+You need to get the source for Warzone, either from a release tarball or SVN. You also need some build tools, and libraries with their header files (Linux distributions usually put those in separate packages with the suffix `-dev` or `-devel`, so for a library foo you need both `libfoo` and `libfoo-dev(el)` installed).
 
-Add the appropriate OpenGL development packages, like libgl1-mesa-dev, or nvidia-glx-dev. For versions older than 2.3 you also need libsdl-net1.2-dev. If you are using a really old distribution without libglc-dev, see [Instructions for installing QuesoGLC](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#). Also, [ccache](http://packages.debian.org/ccache) is recommended to make rebuilds faster.
+#### Getting The Dependencies
 
-### Building of Warzone 2100
+As mentioned, Warzone needs the various autotools to compile, as well as Flex, Bison, and various libraries. On a current Debian/Ubuntu system, you can install the needed packages with "`apt-get build-dep warzone2100`". That should install all needed packages, to do that manually, run "`apt-get install build-essential automake flex bison libpng12-dev libsdl1.2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev zip unzip`", plus the OpenGL development packages for your graphics driver (`libgl1-mesa-dev` for the open source drivers, `nvidia-glx-dev` for the binary Nvidia driver). For 2.3, you also need the `libpopt-dev` package, and `bisonc++` on Ubuntu.
 
-```
-#!sh
-cd ~
-mkdir warzone
-cd warzone
+#### Getting The Source From A Tarball
 
-svn co https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk/ .
-# or svn co https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/branches/2.3 .
+Go to http://wz2100.net/download or http://sourceforge.net/projects/warzone2100/files/ to download it, then running "`tar xfz warzone2100-<version>.tar.gz`" will create a subfolder "`warzone2100-<version>`" in the current folder. Run "`cd warzone2100-<version>`" to change to that folder, unless stated otherwise, all following commands have to be run from there.
 
-./autogen.sh
-./configure
-#or ./configure --prefix=/where/to/install/the/game
-make
-```
-After this you can run the game, though you have to specify the path to the binary (like "`src/warzone2100`" when you are in the top of the source tree, or "`~/warzone/src/warzone2100`" when the source tree is in `~/warzone`; a symbolic link doesn't work, the game doesn't find its data then). This should work for most cases, though translations only work when they are installed into `/usr` or `/usr/local`.
+#### Getting The Source From SVN
 
-**Note:** Please don't strip the binary! We use a signal handler that uses gdb to write a backtrace into our crashdump files to find out where the game crashed. When the binary is stripped, the resulting output is usually worthless.
+Our base repository is at `https://warzone2100.svn.sourceforge.net/svnroot/warzone2100`, with the usual SVN subfolders `trunk`, `branches` and `tags`. The most important two trees at the moment are `trunk` (main development branch) and `branches/2.3` (more or less stable release branch). For example, "`svn co https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk warzone-trunk`" will check out the current trunk into a subdirectory "`warzone-trunk`" (adapt for other branches). If you want to use git to access the SVN repository, see the git-svn part of [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide). As for the tarball, change into the source folder, since all following commands have to be run from there.
+
+### Configuring
+
+Now comes the time for the configure script. If you got the source from SVN, run "`./autogen.sh`" to create the script, tarballs already include it (but if it is too old, you might have to run `autogen.sh` to recreate a working version). As mentioned above, it is recommended to use a custom prefix (or run the game directly from the source tree, if you don't need translations), e.g. "`./configure --prefix=/opt/warzone2100-trunk`". You can install different versions into different prefixes, if you want to run e.g. both trunk and 2.3. If you want to make packages to distribute, please use the "`--with-distributor=<your name/distro name/website here>`" option, so if it crashes, we know who made the build.
+
+### Compiling
+
+Compiling is done with a simple "`make`", maybe using the `-jX` option to run X processes in parallel (if possible).
 
 ### Installing
 
-```
-#!sh
-make install
-```
+If you want to install the game and gave configure a custom prefix, run "`make install`" now.
 
-installs the game into `/usr/local` by default, or the directory you specified with the `--prefix` option to `./configure`. Installing into `/usr` or `/usr/local` is not recommended, since you cannot keep track of the installed files that way, and when you install a newer version of Warzone over the old one, some old files might remain and break the game (and installing into `/usr` breaks your package management). As mentioned before, you don't have to install the game if you don't want to use a translation.
+### Updating
 
-To keep all Warzone files neatly in one directory, you can use [xstow](http://xstow.sourceforge.net/xstow.html) (in the following, replace "username" with your user name, and "version" with the version of Warzone you want to install).
+If you want to install a new version into the same prefix as an older one, make sure to remove all old files first. With a custom prefix, this is easy, just run "`rm -rf <prefix>`" (e.g. for the prefix used in the configure section above "`rm -rf /opt/warzone2100-trunk`"). Then either get a new tarball or do "`svn up`" to update your SVN tree, and restart at "Configuring" above.
 
-As root do:
-```
-#!sh
-apt-get install xstow
-mkdir /usr/local/stow
-chown username /usr/local/stow
-```
-This creates a directory `/usr/local/stow` writable by your own user account, so you can run "`make install`" without root access.
+## Building Debian/Ubuntu Packages
 
-Then in the Warzone source tree do:
-```
-#!sh
-./autogen.sh
-./configure --prefix=/usr/local/stow/warzone2100-version
-make
-make install
-sudo cd /usr/local/stow
-sudo xstow warzone2100-version
-```
-This installs symbolic links from `/usr/local/stow/warzone2100-version` to `/usr/local/bin` etc, so you can run the game with "`warzone2100`". To remove the symlinks again, use the `-D` option to `xstow`.
-
-To update the game, either install into a new directory, run "`xstow -D warzone-old`" to remove the links for the old version, then run xstow on the new directory. Or if you want to use the same directory, run "`xstow -D`" on it, remove it completely (to make sure no old files are left), install again, then run "`xstow`" on it to recreate the symlinks.
-
-### Updating from SVN
-
-If you used "make install", make sure to remove the old files first, or use a different directory to be sure no old files confuse the game.
-```
-#!sh
-make clean
-svn up
-make
-```
-will clean up the old files, get new revisions from SVN, and make the game again (this is where ccache makes a difference).
-
-### Using the svn install script "warzonecompile.sh"
-
-For automated compiling from SVN on Ubuntu (Hardy and newer), you can use the script at [http://www.zimmerfamily.net/michi/warzonecompile.sh](http://www.zimmerfamily.net/michi/warzonecompile.sh) (forum topic is [here](http://forums.wz2100.net/viewtopic.php?t=3397))
-
-After downloading the script to your $HOME directory, run:
-
-```
-cd
-chmod +rx warzonecompile.sh
-./warzonecompile.sh
-```
-It will tell you to run "`sudo make install`", but you dont have to.
-
-If you want to update later using "`svn up&&make`", you better don't run "`make install`"
-
-Oh and installing mods is also easier when it's not installed system-wide, because you can put them in "`~/warzone/data/...`".
-
-
-## Problems and Solutions
-
-### OpenGL libraries not found
-
-If your build fails with the message:
-```
-ld: cannot find -lGL
-collect2: ld returned 1 exit status
-make[2]: *** [warzone2100] Error 1
-```
-
-Or it says the same but for `-lGLU`, this will work around the problem:
-```
-#!sh
-LDFLAGS=-L/usr/X11R6/lib ./configure && make
-```
+Current trunk and 2.3 have dpkg scripts to build .debs of Warzone. Get the source and dependencies as above, then run "`ln -s pkg/dpkg debian`" so dpkg can find the files (having them in `debian` directly makes life for the packagers harder). To build the packages themselves, run "`dpkg-buildpackage -uc -b`". This will create `warzone2100`, `warzone2100-data` and `warzone2100-music` packages in the parent folder which you can then install with `dpkg -i` (-music isn't necessary). If you want to have videos as well, you can use http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/warzone2100-video_2.3-1_all.deb/download for the good English videos. Or download the `sequences.wz` you want to use (low-quality English and German are the two other options at the moment), put it into "`pkg/dpkg/videos`" and run "`dpkg-buildpackage -uc -b`" from there. The videos probably won't change in the foreseeable future, so you won't have to update that package for newer versions of the game.
