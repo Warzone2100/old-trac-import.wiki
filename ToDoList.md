@@ -11,3 +11,5 @@ Notice that "eventually" can be anywhere from "in a few months" to "we're probab
  * Spectator mode
  * Netcode that actually syncs properly
  * Droids should not block building construction, but move out of the way
+
+Have an idea not on our list? Discuss it in the [Suggestions forum](http://forums.wz2100.net/viewforum.php?f=30), or, if it's a finished idea, suggest it in [IdeaTorrent](http://sourceforge.net/apps/ideatorrent/warzone2100/).
