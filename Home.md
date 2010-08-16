@@ -17,7 +17,9 @@ We use the Freenode IRC network. The IRC channel to frequent for gamers is `#war
 
 ## Feature requests
 
-Want to see Warzone improved in some way? Check if it is already on our [official to do list](https://github.com/Warzone2100/old-trac-import/wiki/ToDoList#). If it is not, feel free to suggest it in the forum or in [IdeaTorrent](http://sourceforge.net/apps/ideatorrent/warzone2100/). Please do not add feature requests to the bug tracker unless you have a working patch you want us to consider.
+Want to see Warzone improved in some way? Check if it is already on our [official to do list](https://github.com/Warzone2100/old-trac-import/wiki/ToDoList#). If it is not, feel free to discuss it in the [Suggestions forum](http://forums.wz2100.net/viewforum.php?f=30), and, once it is complete, suggest it in [IdeaTorrent](http://sourceforge.net/apps/ideatorrent/warzone2100/).
+
+Please do not add feature requests to the bug tracker unless you have a working patch you want us to consider.
 
 ## Maps
 
