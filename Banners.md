@@ -65,6 +65,12 @@ If nothing of that suites you, you can always make something yourself!
 
 ![http://i27.tinypic.com/2a62l42.jpg](http://i27.tinypic.com/2a62l42.jpg)
 
+### by Noccy
+
+468x60, static:
+
+![wzbanner.png](/Banners/wzbanner.png)
+
 ## Random banner script
 
 Random banner script is a image PHP script which imitates a random banner image, resulting in a diffrent image loaded each time the script is called.
