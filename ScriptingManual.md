@@ -975,9 +975,9 @@ if (myNewStructure == NULLOBJECT)
    Get a unit target on the map using the preferences.
  `int getDroidCount(int player)`::
    Returns the number of units on the current map for the specified player.
- `setDroidKills(DROID droid, int kills)`::
+ `void setDroidKills(DROID droid, int kills)`::
    Sets the number of kills for a unit. currently the level boundaries are:. 4, 8, 16, 32, 64, 128, 256, 512.
-`getDroidKills(DROID droid)`::
+ `int getDroidKills(DROID droid)`::
    Returns the number of kills for a unit.
  `int killDroidsInArea(int x1, int y1, int x2, int y2, int player)`::
    Kills all the `player`'s units within the area defined. Returns how many it wiped out.
