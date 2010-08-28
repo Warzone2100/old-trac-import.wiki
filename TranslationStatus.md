@@ -12,7 +12,7 @@ fy.po: 6.19274% done - 169 translated messages, 54 fuzzy translations, 2506 untr
 ga.po: 2.19861% done - 60 translated messages, 31 fuzzy translations, 2638 untranslated messages.
 hr.po: 59.399% done - 1621 translated messages, 55 fuzzy translations, 1053 untranslated messages.
 it.po: 97.9846% done - 2674 translated messages, 31 fuzzy translations, 24 untranslated messages.
-ko.po: 88.494% done - 2415 translated messages, 34 fuzzy translations, 280 untranslated messages.
+ko.po: 100% done - 2729 translated messages.
 la.po: 0.183217% done - 5 translated messages, 50 fuzzy translations, 2674 untranslated messages.
 lt.po: 2.05203% done - 56 translated messages, 33 fuzzy translations, 2640 untranslated messages.
 nb.po: 5.38659% done - 147 translated messages, 98 fuzzy translations, 2484 untranslated messages.
@@ -28,7 +28,7 @@ uk_UA.po: 90.3628% done - 2466 translated messages, 57 fuzzy translations, 206 u
 zh_CN.po: 15.3536% done - 419 translated messages, 194 fuzzy translations, 2116 untranslated messages.
 zh_TW.po: 80.6889% done - 2202 translated messages, 260 fuzzy translations, 267 untranslated messages.
 ```
-Statistics for 2.3 as of [11541], done by running the following in po/:
+Statistics for 2.3 as of [11544], done by running the following in po/:
 ```
 for i in *.po; do echo -n $i:\ ; msgfmt --statistics $i 2>&1 | awk 'ORS="% done - " {print 100*$1/($1+$4+$7)}'; msgfmt --statistics $i; done
 ```
