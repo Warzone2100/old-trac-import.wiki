@@ -17,7 +17,8 @@ Today we have some very advanced and free tools available to improve the graphic
 At the moment Warzone2100 sometimes is a war zone also for Artists. There are several approaches to get new graphics ingame.
 Although there are some converters which work quite well they have to be compiled by yourself (which is not a difficult task by the way). An all-in-one solution (modding, stats-editing, interface) is planned but it's a long way until it's finished.
 
- * Elio, who is currently recreating the [base structures](https://github.com/Warzone2100/old-trac-import/wiki/NewBaseStructures#) has written some sort of tutorial how he does it (under Linux but works well on other platforms too). [Creating3DContent](https://github.com/Warzone2100/old-trac-import/wiki/Creating3DContent#)
+ * Elio, who was recreating some of the [base structures](https://github.com/Warzone2100/old-trac-import/wiki/NewBaseStructures#) has written some sort of tutorial how he does it (under Linux but works well on other platforms too). [Creating3DContent](https://github.com/Warzone2100/old-trac-import/wiki/Creating3DContent#)
+ * Art Revolution group is recreating some of the models.If you think you can help them,please join them at [http://sourceforge.net/projects/artrev2100/](http://sourceforge.net/projects/artrev2100/)
  * Check out the sticky posts in the [Mapping / Modding](http://forums.wz2100.net/viewforum.php?f=5)
 
 If you're stuck somewhere, we're happy to help you on IRC or in the forums. See our [Contact page](http://wz2100.net/contact).
