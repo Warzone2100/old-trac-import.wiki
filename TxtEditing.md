@@ -96,12 +96,13 @@ WeaponName, techLevel, buildPower, buildPoints, weight, hitPoints, systemPoints,
 | fireOnMove | YES # fire on move without accuracy penalties; NO impossible to fire on move; PARTIAL = fire on move with accuracy penalties |
 | weaponClass | Weapon class. HEAT or KINETIC. Controls which armor type the damage is reduced by. |
 | weaponSubClass | Weapon subclass. Controls which upgrades the weapon is affected by. |
+| movement | Weapon's movement type: DIRECT, INDIRECT, HOMING-DIRECT, and ERRATIC-DIRECT |
 | weaponEffect | Weapon type. Controls what targets it's effective against (modifiers). |
 | rotate | Turret rotation limits of weapon. |
 | maxElevation | Max pitch of turret. |
 | minElevation | Min pitch of turret. |
-| facePlayer | YES # projectile always face player view; NO projectile always not face player view |
-| faceInFlight | similar to facePlayer? |
+| facePlayer | YES # HitGfx, MissGfx and WaterGfx always face player view; NO impact Gfx do not face player view |
+| faceInFlight |  YES # projectile always face player view; NO projectile always not face player view |
 | recoilValue | Recoil value of turret. |
 | minRange | Minimal range of indirect weapon. |
 | LightWorld | 1 = Lights up terrain around where it hits |
@@ -408,5 +409,5 @@ Name of feature graphics file |
 | Turret GFX | Pie file of turret graphics |
 | ? GFX | ? |
 | Build points (BP) | BP per second. Affects time to repair. 1 BP = 1 HP |
-| ? | ? |
+| RepairSpeed | How fast it repairs; time = 1/10 seconds |
 | Designable | Is turret designable |
