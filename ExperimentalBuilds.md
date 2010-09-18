@@ -6,6 +6,12 @@ Note to Editors: This page should never link directly to a experimental build th
 -->
 
 
+## About These Builds
+All of these builds are are for testing purposes, they may be horribly broken.
+
+If they are, be sure to [tell us](http://developer.wz2100.net/newticket) so we can fix them.
+
+
 ## Trunk Builds
 You can find test builds of trunk that we have requested feedback on in the [Trunk snapshot builds](http://forums.wz2100.net/viewtopic.php?f=6&t=2969) thread.
 
