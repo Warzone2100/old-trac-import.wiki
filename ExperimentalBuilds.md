@@ -20,7 +20,7 @@ If they are, be sure to [tell us](http://developer.wz2100.net/newticket) so we c
 These builds contain data (or code) that may not yet be in the repository that we need feedback on.
 Please let us know what you think in their forum threads.
 
-* [Vote on the new textures!](http://forums.wz2100.net/viewtopic.php?f=3&t=6101) - Try the textures in #2013.
+* **[Vote on the new textures!](http://forums.wz2100.net/viewtopic.php?f=3&t=6101)** - Try the textures in #2013.
 
 
 <!--
