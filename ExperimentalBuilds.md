@@ -26,5 +26,7 @@ Please let us know what you think in their forum threads.
 <!--
 ## Nightly Builds
 When we have nightly builds that we want to tell people about we will link to pages where they can download them here.
+* [Nightly Builds by Fastdeath](http://wzhost.pc-dummy.net/~buildbot/) - Binaries for Trunk and 2.3
+
 
 -->
