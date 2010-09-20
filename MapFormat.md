@@ -1,5 +1,5 @@
 # Map Format
-Warning: This page is a work in progress and so it is missing information and may contain inaccurate or false information.
+Note: This page is a work in progress; it may be missing information and may contain inaccurate or false information.
 [[TOC]]
 The core Warzone map format consists of the following files:
  * game.map
