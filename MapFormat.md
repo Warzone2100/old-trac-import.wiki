@@ -34,7 +34,3 @@ Map struture placement data.
 Map droid placement data.
 ## feat.bjo
 Map feature placement data.
-
-## Shortcomings
-### Tilesets
-The map format does not have provisions for arbitrary custom tilesets and currently the default tileset of a map is guessed based on the mapping in the ttypes.ttp file.
