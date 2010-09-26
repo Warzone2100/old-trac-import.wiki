@@ -1,5 +1,4 @@
 # Map Format
-Note: This page is a work in progress; it may be missing information and may contain inaccurate or false information.
 [[TOC]]
 The core Warzone map format consists of the following files:
  * game.map
@@ -11,8 +10,54 @@ Maps may also include the following optional files:
  * dinit.bjo
  * feat.bjo
 
+For a map to be playable it must also include the following file:
+ * <mapname>.addon.lev
+
+Warning:
+ The structure descriptions many vary depending on their version, and so these descriptions may be inaccurate.
+
+## <mapname>.addon.lev
+When Warzone starts it searches for these files and adds them to the list of available levels.
+This file contains among other things:
+ * The level name
+ * Number of players it supports
+ * The file path of the <mapname>.gam file
+ * The data that needs to be loaded to use it.
+
+The dataset token sets the base data, this determines the tech level and the tileset.
+
+This is done in the following maner:
+  The "dataset" token chooses which of the campaign datasets defined in mp/addon.lev to use. These datasets cherry pick which wrf's to process to get the correct tileset and tech level.
+
+
 ## game.map
 This file contains the map's tile information ( height map, texture numbers, etc) and gateways.
+
+The structure is the following:
+| **Type** | **Field** | **Description** |
+| --- | --- | --- |
+| 32 bit integer | Width |  |
+| 32 bit integer | Height |  |
+| Array of maptile structures | Tiles[Width][Height] | See maptile structure below |
+| 32 bit integer | Gateway version | Gateway structure version |
+| 32 bit integer | NumGateways | Number of gateways |
+| Array of gateway structures| Gateways[NumGateways] | See gateway data structure below |
+
+### Maptile data structure
+| **Type** | **Field** | **Description** |
+| --- | --- | --- |
+| 16 bit unsigned integer | Texture | Compressed field containing the texture number among other properties. |
+| 8 bit unsigned integer | Height | Height of the map, this is not necessarily at the center of the tile. |
+The texture number gets mapped to a tile number by ttypes.ttp (below.)
+
+### Gateway data structure
+| **Type** | **Field** | **Description** |
+| --- | --- | --- |
+| 8 bit unsigned integer | X1 | X coordinate of the gateways start point. |
+| 8 bit unsigned integer | Y1 | Y coordinate of the gateways start point. |
+| 8 bit unsigned integer | X2 | X coordinate of the gateways end point. |
+| 8 bit unsigned integer | Y2 | Y coordinate of the gateways end point. |
+
 ## ttypes.ttp
 This file contains a mapping between the map's texture number and the tileset's tile number.
 
