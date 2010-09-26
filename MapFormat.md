@@ -68,7 +68,7 @@ The structure is the following:
 | 32 bit integer | Quantity | Number of tile types mapped in this file |
 | Array of 16 bit unsigned integers | TileNumber[Quantity] | Array that holds the mapping |
 
-TileNumber[texture_number] maps texture_number to a tile number.
+TileNumber[texture_number] maps texture_number to a tile number, where texture_number is the number extracted from the maptile structure and a "tile number" is a number that corresponds to a tile from the tileset.
 
 ## <mapname>.gam
 This contains the game parameters, such as game type, game time, scroll limits, level name, etc.
