@@ -74,8 +74,8 @@ TileNumber[texture_number] maps texture_number to a tile number.
 This contains the game parameters, such as game type, game time, scroll limits, level name, etc.
 
 ## struct.bjo
-Map struture placement data.
+Map struture placement data. (TODO)
 ## dinit.bjo
-Map droid placement data.
+Map droid placement data. (TODO)
 ## feat.bjo
-Map feature placement data.
+Map feature placement data. (TODO)
