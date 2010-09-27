@@ -24,11 +24,9 @@ This file contains among other things:
  * The file path of the <mapname>.gam file
  * The data that needs to be loaded to use it.
 
-The dataset token sets the base data, this determines the tech level and the tileset.
+For mulitplayer maps, the dataset token sets which group of resources to load (these groups are defined in mp/addon.lev).
 
-This is done in the following maner:
-  The "dataset" token chooses which of the campaign datasets defined in mp/addon.lev to use. These datasets cherry pick which wrf's to process to get the correct tileset and tech level.
-
+These groups are defined such that the tech level and tileset can be chosen by specifying the dataset.
 
 ## game.map
 This file contains the map's tile information ( height map, texture numbers, etc) and gateways.
