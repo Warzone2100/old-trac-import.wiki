@@ -25,17 +25,17 @@ The easiest way to edit the files is editor that understands UTF-8 (such as [Not
 
 
 /* Warzone */ /* Name in the menubar */
-CFBundleName = "Warzone";
+CFBundleName = "워존";
 
 /* Warzone 2100 */ /* Name of the app bundle */
-CFBundleDisplayName = "Warzone 2100";
+CFBundleDisplayName = "워존 2100";
 
 /* Copyright © 1999-2004 Eidos Interactive.\nCopyright © 2005-2010 The Warzone 2100 Project */ /* Copyright string */
-NSHumanReadableCopyright = "Copyright © 1999-2004 Eidos Interactive.\nCopyright © 2005-2010 The Warzone 2100 Project";
+NSHumanReadableCopyright = "Copyright © 1999-2004 Eidos Interactive.\nCopyright © 2005-2010 워존 2100 프로젝트";
 
 
 /* Warzone 2100 Map / Mod File */ /* Description of .wz files */
-"Warzone 2100 Map / Mod File" = "Warzone-2100-Karten/Mod-Datei";
+"Warzone 2100 Map / Mod File" = "워존 2100 맵 Mod File";
 ```
 
 The part before the '=' is the key, do not change this; the part after that is what will be displayed to the user.
