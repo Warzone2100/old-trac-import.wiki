@@ -45,7 +45,9 @@ Ok, now look at the first line. On the first 7 lines you can see some text writt
 
 Let me visualize it for you.
 
-<!-- ADD PICTURE!!!!!! -->All the green areas on this picture are comments, this text virtually doesn't exist for WZ, it doesn't belong to the script.
+![wzscript.jpg](/AiTutorial/wzscript.jpg)
+
+All the green areas on this picture are comments, this text virtually doesn't exist for WZ, it doesn't belong to the script.
 
 Comments are very useful when working with scripts. You make comments to help yourself understand the script after maybe 1 year has passed. Imagine you haven't worked on the script for a year, and you open it to update it. It can be rather difficult to understand it, even if you wrote it yourself, and this is when comments help a lot.
 
