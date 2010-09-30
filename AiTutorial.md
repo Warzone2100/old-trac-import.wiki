@@ -1,19 +1,19 @@
-The first part of the AI tutorial is an introduction into the basics of Warzone 2100 AI scripting. Beginners that do not have any experience in programming are the target audience.
+The first part of the AI tutorial is an introduction to the basics of Warzone 2100 AI scripting. Beginners that do not have any experience in programming are the target audience.
 
-## Lesson 1: First steps working with scripts
+## Lesson 1: First steps in working with scripts
 Scripts are simple text files that contain commands that Warzone 2100 can understand and execute for you.
 
-Warzone 2100 scripts (WZ scripts) are located in the "Warzone 2100\multiplay\skirmish" directory. Now go to your "Warzone 2100\multiplay\skirmish" directory and take a look at the files located in it. You will see that some files have .slo extension and other files .vlo extension. All WZ scripts consist of two files: a .slo and a .vlo file. Both files are needed in order for the script to be executed, otherwise WZ will not be able to run the scripts when the game starts. These two files have a different purpose, however.
+Warzone 2100 scripts (WZ scripts) are located in the "Warzone 2100\multiplay\skirmish" directory. Now go to your "Warzone 2100\multiplay\skirmish" directory and take a look at the files located in it. You will see that some files have .slo extension and other files have a .vlo extension. All WZ scripts consist of two files: a .slo and a .vlo file. Both files are needed in order for the script to be executed. Otherwise, WZ will not be able to run the scripts when the game starts. These two files have different purposes, however.
 
-Now take a look at the file names. There are PlayerX.slo and PlayerX.vlo files, X represents player number (0-7). Each PlayerX.slo and PlayerX.vlo file represents a player in the game. There are 8 players in WZ and WZ attaches 1 script to each player. These are main AI (Artificial Intelligence) files, this is the 'brain' of WZ. The commands from these PlayerX files is what making AI units do something in the game, if they were empty, AI wouldn't do anything, just sit still. So, as you can see it all depends on you, what and how the AI will act.
+Now take a look at the file names. There are PlayerX.slo and PlayerX.vlo files, where X represents player number (0-7). Each PlayerX.slo and PlayerX.vlo file represents a player in the game. There are 8 players in WZ and WZ attaches 1 script to each player. These are main AI (Artificial Intelligence) files, the 'brain' of WZ. The commands from these PlayerX files are what make AI units do something in the game; if they were empty, the AI wouldn't do anything, just sit still. So, as you can see it what and how the AI will act depends on you.
 
-Now take a look at 2 other very interesting files, rules.slo and rules.vlo. The content of the rules files applies to all the players in the same way, the commands contained in these slo and vlo files are not directly 'attached' to any player, these files have some general information, that affects the gameplay. For example, you know that, when you start the game, all players have the same technology available, depending on the tech level, this technology is given to the players by the rules files. It is just easier, when you have all the general game rules in 1 file you can easily edit.
+Now take a look at 2 other very interesting files, rules.slo and rules.vlo. The content of the rules files applies to all the players in the same way. The commands contained in these slo and vlo files are not directly 'attached' to any player, these files have some general information that affects the gameplay. For example, you know that when you start the game, all players have the same technology available depending on the tech level. This technology is given to the players by the rules files. It is simply easier to have all the general game rules in one file you can easily edit.
 
-Ok, these are the main files you will need for scripting, there are some other files, but they are less important.
+Ok, these are the main files you will need for scripting. There are some other files, but they are less important.
 
-Now you know that PlayerX files make each player (player 0-7) do something in the game, they are like brain for each AI player. And rules files hold some general rules, that are player independent, like starting technology, victory condition etc. Sounds not that difficult at this point, right?
+Now you know that PlayerX files make each player (player 0-7) do something in the game, acting like a brain for each AI player. And rules files hold some general rules, that are player independent, like starting technology, victory condition, etc. Sounds not that difficult at this point, right?
 
-All we had now was theory, what we will do now, will be some practice.
+All we had up to now was theory. What we will do now is some practice.
 
 Important: Make sure that you are using the standard WZ scripts and not some modded or additional files.
 
