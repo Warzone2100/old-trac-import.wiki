@@ -12,14 +12,6 @@ We used to have a have a script that was supposed to keep the mainline Git repos
 
 There was an ancient git-svn snapshot, but the history isn't compatible with our Git repository. ~~There's also a git-svn snapshot available at http://realitysink.com/warzone2100/git-svn-warzone-repo.tar.bz2. It needs updating and some setup after extracting (in .git/config, remove the [svn] section, adjust [name] and get rid of all the local branches), but is faster than cloning the whole repo yourself.~~
 
-### Mercurial (Hg)
-It's possible to use Mercurial with the Git repository somehow, if you prefer using that as a client.
-
-There's a Mercurial clone of the Git repository at https://bitbucket.org/dak180/warzone2100-mainline. Don't know whether or not it's automatically kept up to date.
-```
-hg clone http://bitbucket.org/dak180/warzone2100-mainline
-```
-
 ### ~~SVN~~
 **Don't use SVN, as the SVN repository is not up to date! **
 The SVN repository can be accessed using `https://warzone2100.svn.sourceforge.net/svnroot/warzone2100`. The main development branch used to be `trunk` (as is normally the case with SVN). If you use the command line SVN client you can check out an **old** copy of `trunk` like this:
