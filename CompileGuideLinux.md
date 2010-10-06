@@ -14,7 +14,7 @@ Warzone 2100 uses the common autotools build system, so the basic procedure is j
 
 ### Preparation
 
-You need to get the source for Warzone, either from a release tarball or SVN. You also need some build tools, and libraries with their header files (Linux distributions usually put those in separate packages with the suffix `-dev` or `-devel`, so for a library foo you need both `libfoo` and `libfoo-dev(el)` installed).
+You need to get the source for Warzone, either from a release tarball or Git. You also need some build tools, and libraries with their header files (Linux distributions usually put those in separate packages with the suffix `-dev` or `-devel`, so for a library foo you need both `libfoo` and `libfoo-dev(el)` installed).
 
 #### Getting The Dependencies
 
@@ -24,13 +24,13 @@ As mentioned, Warzone needs the various autotools to compile, as well as Flex, B
 
 Go to http://wz2100.net/download or http://sourceforge.net/projects/warzone2100/files/ to download it, then running "`tar xfz warzone2100-<version>.tar.gz`" will create a subfolder "`warzone2100-<version>`" in the current folder. Run "`cd warzone2100-<version>`" to change to that folder, unless stated otherwise, all following commands have to be run from there.
 
-#### Getting The Source From SVN
+#### Getting The Source From Git
 
-Our base repository is at `https://warzone2100.svn.sourceforge.net/svnroot/warzone2100`, with the usual SVN subfolders `trunk`, `branches` and `tags`. The most important two trees at the moment are `trunk` (main development branch) and `branches/2.3` (more or less stable release branch). For example, "`svn co https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk warzone-trunk`" will check out the current trunk into a subdirectory "`warzone-trunk`" (adapt for other branches). If you want to use git to access the SVN repository, see the git-svn part of [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide). As for the tarball, change into the source folder, since all following commands have to be run from there.
+Our base repository is at `git://gitorious.org/warzone2100/mainline.git`, with the usual Git branch master and several others. The most important two branches at the moment are `master` (main development branch) and `2.3` (more or less stable release branch). For example, "`git clone git://gitorious.org/warzone2100/mainline.git warzone`" will check out the current trunk into a subdirectory "`warzone`" (then use `git checkout origin/2.3 -b 2.3`, if you want the 2.3 branch). If you want to use Git to access the repository, then you're in luck, since we just switched to Git, see [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide). As for the tarball, change into the source folder, since all following commands have to be run from there.
 
 ### Configuring
 
-Now comes the time for the configure script. If you got the source from SVN, run "`./autogen.sh`" to create the script, tarballs already include it (but if it is too old, you might have to run `autogen.sh` to recreate a working version). As mentioned above, it is recommended to use a custom prefix (or run the game directly from the source tree, if you don't need translations), e.g. "`./configure --prefix=/opt/warzone2100-trunk`". You can install different versions into different prefixes, if you want to run e.g. both trunk and 2.3. If you want to make packages to distribute, please use the "`--with-distributor=<your name/distro name/website here>`" option, so if it crashes, we know who made the build.
+Now comes the time for the configure script. If you got the source from Git, run "`./autogen.sh`" to create the script, tarballs already include it (but if it is too old, you might have to run `autogen.sh` to recreate a working version). As mentioned above, it is recommended to use a custom prefix (or run the game directly from the source tree, if you don't need translations), e.g. "`./configure --prefix=/opt/warzone2100-trunk`". You can install different versions into different prefixes, if you want to run e.g. both trunk and 2.3. If you want to make packages to distribute, please use the "`--with-distributor=<your name/distro name/website here>`" option, so if it crashes, we know who made the build.
 
 ### Compiling
 
@@ -42,7 +42,7 @@ If you want to install the game and gave configure a custom prefix, run "`make i
 
 ### Updating
 
-If you want to install a new version into the same prefix as an older one, make sure to remove all old files first. With a custom prefix, this is easy, just run "`rm -rf <prefix>`" (e.g. for the prefix used in the configure section above "`rm -rf /opt/warzone2100-trunk`"). Then either get a new tarball or do "`svn up`" to update your SVN tree, and restart at "Configuring" above.
+If you want to install a new version into the same prefix as an older one, make sure to remove all old files first. With a custom prefix, this is easy, just run "`rm -rf <prefix>`" (e.g. for the prefix used in the configure section above "`rm -rf /opt/warzone2100-trunk`"). Then either get a new tarball or do "`git pull`" to update your Git tree, and restart at "Configuring" above.
 
 ## Building Debian/Ubuntu Packages
 
