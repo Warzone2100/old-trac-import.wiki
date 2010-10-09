@@ -12,7 +12,7 @@ There are two main parts to the file: The key (this tells it which message is be
 
 ## Getting started
 
-To start translating, download the latest version of the .strings file from the appropriate .lproj folder found here: [wzlocal](https://github.com/Warzone2100/warzone2100/tree/master/macosx/Resources/wzlocal) (hint: it should have the same name as the .po file you have been working on).  If your language doesn't exist yet, use a copy of this [InfoPlist.strings](https://github.com/Warzone2100/warzone2100/tree/master/macosx/Resources/wzlocal/English.lproj/InfoPlist.strings) file.
+To start translating, download the latest version of the .strings file from the appropriate .lproj folder found here: [wzlocal](https://github.com/Warzone2100/warzone2100/tree/macosx/Resources/wzlocal) (hint: it should have the same name as the .po file you have been working on).  If your language doesn't exist yet, use a copy of this [InfoPlist.strings](https://github.com/Warzone2100/warzone2100/tree/macosx/Resources/wzlocal/English.lproj/InfoPlist.strings) file.
 
 The easiest way to edit the files is editor that understands UTF-8 (such as [Notepad++](http://notepad-plus.sourceforge.net/) for Windows, TextEdit or [TextWrangler](http://www.barebones.com/products/textwrangler/) for Mac OS X, Kate or Gedit for Linux).
 
@@ -48,6 +48,6 @@ Make sure you are adding to the latest translation file, so that you aren't dupl
 
 ## Keeping translations up to date
 
-Just as with the .po files the .strings files are occasionally updated (although much less often).  You can keep track of this on the [/log/trunk/macosx/Resources/wzlocal wzlocal log page] or through the RSS feed found there. # Attachments
+Just as with the .po files the .strings files are occasionally updated (although much less often).  You can keep track of this on the [log:macosx/Resources/wzlocal wzlocal log page] or through the RSS feed found there. # Attachments
 
 - [Warzone2100-HU.po](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Translation/Mac/Warzone2100-HU.po)
