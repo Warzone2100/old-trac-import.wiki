@@ -48,6 +48,6 @@ Make sure you are adding to the latest translation file, so that you aren't dupl
 
 ## Keeping translations up to date
 
-Just as with the .po files the .strings files are occasionally updated (although much less often).  You can keep track of this on the [log:macosx/Resources/wzlocal wzlocal log page] or through the RSS feed found there. # Attachments
+Just as with the .po files the .strings files are occasionally updated (although much less often).  You can keep track of this on the [log:macosx/Resources/wzlocal@master wzlocal log page] or through the RSS feed found there. # Attachments
 
 - [Warzone2100-HU.po](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Translation/Mac/Warzone2100-HU.po)
