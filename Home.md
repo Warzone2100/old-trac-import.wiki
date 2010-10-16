@@ -65,10 +65,10 @@ Warzone is written in C. If you want to contribute to the code, first [compile t
 
 There exists a good article providing information on participating in open source projects in general. It is published in German on Heise under the title ["Totalitäre Open-Source-Entwicklung"](http://www.heise.de/open/artikel/142116).
 
-Our SVN repository is at:
+Our GIT repository is at:
 
 ```
-svn co https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk warzone
+git clone git://gitorious.org/warzone2100/mainline.git
 ```
 
 
