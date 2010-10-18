@@ -16,6 +16,7 @@ These builds contain data (or code) that may not yet be in the repository that w
 Please let us know what you think in their forum threads.
 
 * **[Vote on the new textures!](http://forums.wz2100.net/viewtopic.php?f=3&t=6101)** - Try the textures in #2013.
+* **[New testing build for 3.0 is now up!](http://forums.wz2100.net/viewtopic.php?f=1&t=6765)**
 
 
 ## Nightly Builds
