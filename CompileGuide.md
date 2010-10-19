@@ -7,18 +7,10 @@ We are now using Git. The Gitorious project can be found at http://gitorious.org
 git clone git://gitorious.org/warzone2100/mainline.git
 ```
 
-We used to have a have a script that was supposed to keep the mainline Git repository in sync with SVN, but we stopped using SVN.
-~~Expect a sync with SVN every 50 minutes. The script that keeps the Git repository up-to-date can also commit changes back to SVN.~~ So if you have cloned the repository and have some interesting commits, just ask for a merge on IRC (ask ~~gerard_~~ anyone), Gitorious or the mailing list. ~~The developers are currently trying to figure out whether to switch from SVN to Git, to bzr, to mercurial, to CVS or to RCS.~~
-
-There was an ancient git-svn snapshot, but the history isn't compatible with our Git repository. ~~There's also a git-svn snapshot available at http://realitysink.com/warzone2100/git-svn-warzone-repo.tar.bz2. It needs updating and some setup after extracting (in .git/config, remove the [svn] section, adjust [name] and get rid of all the local branches), but is faster than cloning the whole repo yourself.~~
+[[GitHowto]]
 
 ### ~~SVN~~
-**Don't use SVN, as the SVN repository is not up to date! **
-The SVN repository can be accessed using `https://warzone2100.svn.sourceforge.net/svnroot/warzone2100`. The main development branch used to be `trunk` (as is normally the case with SVN). If you use the command line SVN client you can check out an **old** copy of `trunk` like this:
-```
-svn co https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk warzone
-```
-Some more information on how to obtain the source from SVN may be available from the compile guides below.
+Our old SVN repository is still available at `https://warzone2100.svn.sourceforge.net/svnroot/warzone2100` for historical purposes, but that won't get any updates, and all the history should be in git as well.
 
 ## Compile Guides
 Different operating systems have different compile guides:
