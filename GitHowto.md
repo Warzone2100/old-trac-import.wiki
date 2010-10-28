@@ -7,6 +7,7 @@ git --version
 ```
 
 If you do not have at least 1.7 you may run into issues.
+It's worth trying anyway, even if you don't have 1.7.
 
 ----
 
@@ -47,4 +48,4 @@ If you committed your local changes, run:
 git pull --rebase
 ```
 
-to put them on top of the current revision instead of the one you started from. If you don't rebase, you'll create two branches which have to be merged together again. You can make the --rebase option default for new branches with `git config branch.autosetuprebase true`.
+to put them on top of the current revision instead of the one you started from. If you don't rebase, you'll create two branches which have to be merged together again. You can make the --rebase option default for new branches with `git config branch.autosetuprebase always`.
