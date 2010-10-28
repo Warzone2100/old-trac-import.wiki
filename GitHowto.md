@@ -14,7 +14,7 @@ When you've cloned the repo, do:
 git checkout -b --track 3.0 origin/3.0
 ```
 
-That'll make a local branch for 3.0 (you can do the same for master (trunk)). The --track option is likely to be default.
+That'll make a local branch for 3.0 (you can do the same for master (trunk)). The --track option might be the default, if not, you can make it default with `git config branch.autosetupmerge true`.
 
 Then you can do:
 
@@ -38,4 +38,4 @@ If you committed your local changes, run:
 git pull --rebase
 ```
 
-to put them on top of the current revision instead of the one you started from. If you don't rebase, you'll create two branches which have to be merged together again.
+to put them on top of the current revision instead of the one you started from. If you don't rebase, you'll create two branches which have to be merged together again. You can make the --rebase option default for new branches with `git config branch.autosetuprebase true`.
