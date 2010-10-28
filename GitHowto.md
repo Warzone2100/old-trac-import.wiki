@@ -1,5 +1,14 @@
 (mainly c&p from irc)
 
+Before you start check the version of git:
+
+```
+git --version
+```
+
+If you do not have at least 1.7 you may run into issues.
+
+----
 
 ```
 git clone git://gitorious.org/warzone2100/mainline.git
