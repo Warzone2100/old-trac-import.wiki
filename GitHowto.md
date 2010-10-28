@@ -11,15 +11,15 @@ You'll get the whole repo with all branches with that.
 When you've cloned the repo, do:
 
 ```
-git checkout -b --track pre-3.0 origin/pre-3.0
+git checkout -b --track 3.0 origin/3.0
 ```
 
-That'll make a local branch for pre-3.0 (you can do the same for master (trunk)).
+That'll make a local branch for 3.0 (you can do the same for master (trunk)). The --track option is likely to be default.
 
 Then you can do:
 
 ```
-git checkout pre-3.0
+git checkout 3.0
 ```
 
 (or master) to switch branches, and
