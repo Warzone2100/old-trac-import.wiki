@@ -10,9 +10,16 @@ You will need Xcode version:
 
 Note: While compiling on 10.5 is supported, it is not tested with any regularity, for best results compile on 10.6 instead.
 
+## Get Git
+The easiest way to get Git is through [MacPorts](http://www.macports.org/install.php). (If you have fink you can use it instead.)  Once MacPorts is installed open `Terminal.app` and run:
+
+```
+sudo port install git
+```
+
 ## Build
 
-Once you have Xcode installed, download [attachment:OneStepWZTrunkBuild.zip OneStepWZTrunkBuild] ***(This is, for the moment, out of date as it still uses svn; check back later, if this mesage is gone the script is up to date.)*** and put it in the folder where you want the warzone source to be downloaded.  Then, run the script; this will download the source and build a release version of trunk as well as taking care of a few first time setup issues.
+Once you have Xcode and git installed, download [attachment:OneStepWZTrunkBuild.zip OneStepWZTrunkBuild] and put it in the folder where you want the warzone source to be downloaded.  Then, run the script; this will download the source and build a release version of trunk as well as taking care of a few first time setup issues.
 
 A prompt on whether or not to accept the repository's SSL certificate will be displayed the first time you run the script. Enter 'p' to accept the certificate permanently or the script may not work properly.
 
