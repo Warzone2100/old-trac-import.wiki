@@ -19,9 +19,7 @@ sudo port install git
 
 ## Build
 
-Once you have Xcode and git installed, download [attachment:OneStepWZTrunkBuild.zip OneStepWZTrunkBuild] and put it in the folder where you want the warzone source to be downloaded.  Then, run the script; this will download the source and build a release version of trunk as well as taking care of a few first time setup issues.
-
-A prompt on whether or not to accept the repository's SSL certificate will be displayed the first time you run the script. Enter 'p' to accept the certificate permanently or the script may not work properly.
+Once you have Xcode and git installed, download [attachment:OneStepWZTrunkBuild.zip OneStepWZTrunkBuild] and put it in the folder where you want the warzone source to be downloaded.  Then, run the script; this will download the source and build a release version of trunk.
 
 The outputted .app file will be placed:
 ```
