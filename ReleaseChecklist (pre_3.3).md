@@ -1,4 +1,16 @@
+# Release Checklist
 [[TOC]]
+
+## First Steps
+The first thing to do is make a temporary branch to hold your changes:
+
+```
+git checkout -b refs/heads/tags/3.0_beta2
+git push origin refs/heads/tags/3.0_beta2
+```
+Where `3.0_beta2` is the name of the tag.
+
+**NOTE:** *The tag is formatted the way it is for a reason, scripts depend and expect it to be this way! *
 
 ## Testing
 Make sure Windows, Linux and Mac OSX versions can be created.
@@ -168,6 +180,19 @@ By waiting a bit you increase the chances that someone (you, another dev, a quic
 While waiting, the items on the [Testing](https://github.com/Warzone2100/old-trac-import/wiki/Testing#) page should be repeated.
 
 
+
+
+## Finalise the Tag
+First make sure that you are on the tip of temp branch you have made and that no one has any more commits to make to it.  Once that is done make the final tag:
+
+```
+git tag -a v3.0_beta2
+```
+Where `3.0_beta2` is the name of the tag.
+
+**NOTE:** *Again, the name of the tag matters; be extra certain that the tag starts with a `v` so it can be distinguished from branches with similar names.*
+
+Once the final tag has been made and pushed the temp branch should be deleted.
 
 
 ## Wiki: Releases-article and front page
