@@ -192,6 +192,8 @@ Where `3.0_beta2` is the name of the tag.
 
 **NOTE:** *Again, the name of the tag matters; be extra certain that the tag starts with a `v` so it can be distinguished from branches with similar names.*
 
+**NOTE:** to create tags or branches with "tags" in the names, forced pushing must be enabled @ gitorious.
+
 Once the final tag has been made and pushed the temp branch should be deleted.
 
 
