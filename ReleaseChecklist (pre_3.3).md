@@ -5,12 +5,12 @@
 The first thing to do is make a temporary branch to hold your changes:
 
 ```
-git checkout -b refs/heads/tags/3.0_beta2
-git push origin refs/heads/tags/3.0_beta2
+git checkout -b todo/3.0_beta2
+git push origin todo/3.0_beta2
 ```
-Where `3.0_beta2` is the name of the tag.
+Where `todo/3.0_beta2` is the name of the temporary branch.
 
-**NOTE:** *The tag is formatted the way it is for a reason, scripts depend and expect it to be this way! *
+**NOTE:** *The temporary branch is formatted the way it is for a reason, scripts (which?) depend and expect it to be this way! *
 
 ## Testing
 Make sure Windows, Linux and Mac OSX versions can be created.
@@ -46,7 +46,7 @@ will add a new entry for version X.Y.Z with the correct date and email address. 
 wc_uri=tags/<tagname>
 ```
 
-Here <tagname> should be the directory name of the tag in Subversion
+Here <tagname> should be the name of the branch in Git, for example, 3.0_beta3
 
 
 
@@ -127,17 +127,15 @@ Copy the newly created ChangeLog entry over to the trunk's ChangeLog (other bran
 Copy the newly created changelog section over to trunk's Debian changelog. Make sure to keep the correct order of versions though (i.e. the "highest" version number needs to be on top). (svn merge helps)
 
 
-## Tag the release in SVN
-Make sure to create a new tag for this release in the Subversion repository.
-
-
 ## Create a source tarball
- * Check out the tag.
- * Run "svn export . ../warzone2100-2.X.Y"
+ * Check out the branch.
  * Run "./autogen.sh" on exported sources
- * Create tarball with "tar cjvf warzone2100-2.X.Y.tar.bz2 warzone2100-2.X.Y"
- * Sign the tarball with "gpg --detach warzone2100-2.X.Y.tar.bz2"
- * Copy to gna.org download area with "scp warzone2100-2.X.Y.tar.bz2* USER@download.gna.org:/upload/warzone/releases/"
+ * Run "git commit configure Makefile.in <whichever-files-autogen.sh-creates> -m autogen.sh"
+ * Run "git archive --prefix=warzone2100-3.X.Y/ HEAD | tar -x"
+ * Run "cd warzone2100-3.X.Y/ ; ./autogen.sh ; cd .." on exported sources
+ * Create tarball with "tar --numeric-owner -cjvf warzone2100-3.X.Y.tar.bz2 warzone2100-3.X.Y"
+ * Sign the tarball with "gpg --detach warzone2100-3.X.Y.tar.bz2"
+ * Copy to gna.org download area with "scp warzone2100-3.X.Y.tar.bz2* USER@download.gna.org:/upload/warzone/releases/"
 
 ** NOTE:** You can do the above or :
  * **./autogen.sh**
@@ -173,7 +171,7 @@ Installer is easiest created using the [__BUILD_SCRIPT](https://github.com/Warzo
 
 
 ## Wait
-Wait a few days between tagging and actually announcing the release publicly, because nearly always some mistakes creep in, and it is troublesome to sort them out after people started installing/downloading broken versions.
+Wait a few days between making the temporary branch and actually tagging and announcing the release publicly, because nearly always some mistakes creep in, and it is troublesome to sort them out after people started installing/downloading broken versions.
 
 By waiting a bit you increase the chances that someone (you, another dev, a quick user, ...) notices your mistakes and you are able to correct them before the actual release.
 
@@ -192,7 +190,7 @@ Where `3.0_beta2` is the name of the tag.
 
 **NOTE:** *Again, the name of the tag matters; be extra certain that the tag starts with a `v` so it can be distinguished from branches with similar names.*
 
-**NOTE:** to create tags or branches with "tags" in the names, forced pushing must be enabled @ gitorious.
+**NOTE:** to create tags or branches, forced pushing must be enabled @ gitorious.
 
 Once the final tag has been made and pushed the temp branch should be deleted.
 
