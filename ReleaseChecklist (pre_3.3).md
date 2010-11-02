@@ -8,9 +8,11 @@ The first thing to do is make a temporary branch to hold your changes:
 git checkout -b todo/3.0_beta2
 git push origin todo/3.0_beta2
 ```
-Where `todo/3.0_beta2` is the name of the temporary branch.
+Where `3.0_beta2` is the name of the tag you want to make.
 
-**NOTE:** *The temporary branch is formatted the way it is for a reason, scripts (which?) depend and expect it to be this way! *
+**NOTE:** *The temporary branch is formatted the way it is for a reason, scripts depend and expect it to be this way! *
+
+**NOTE:** to create tags or branches, forced pushing must be enabled @ gitorious.
 
 ## Testing
 Make sure Windows, Linux and Mac OSX versions can be created.
@@ -135,7 +137,7 @@ Copy the newly created changelog section over to trunk's Debian changelog. Make 
  * Run "cd warzone2100-3.X.Y/ ; ./autogen.sh ; cd .." on exported sources
  * Create tarball with "tar --numeric-owner -cjvf warzone2100-3.X.Y.tar.bz2 warzone2100-3.X.Y"
  * Sign the tarball with "gpg --detach warzone2100-3.X.Y.tar.bz2"
- * Copy to gna.org download area with "scp warzone2100-3.X.Y.tar.bz2* USER@download.gna.org:/upload/warzone/releases/"
+ * Copy to sf.net download area.
 
 ** NOTE:** You can do the above or :
  * **./autogen.sh**
