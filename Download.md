@@ -1,17 +1,23 @@
 # Download
 
-## Latest releases
+## Latest testing releases
 
-### Stable / 2.3.0 / 2010-04-24 
+### Beta / 3.0 / 2010-11-07 
 
-| [[soon] Windows Installer]^[1]^  | ~48 MB |
+| [[soon] Windows Installer]^[1]^  | ~138 MB |
 | --- | --- |
-| [[coon] Mac OS X Universal Binary (with standard quality videos)] | ~628 MB |
-| [[coon] Mac OS X Universal Binary (with low quality videos)] | ~212 MB |  |
-| [[soon] Mac OS X Universal Binary (no videos)] | ~51 MB |  |
-| [[soon] Source code] | ~48 MB |
-| [[soon] Fedora AMD64 RPM (no videos)] | ~45 MB  |  |
-| [[soon] Fedora AMD64 RPM (debug symbols)]  | ~4 MB |
+| [[soon] Mac OS X Universal Binary (no videos)] | ~138 MB |  |
+| [[soon] Source code] | ~138 MB |
+
+
+### Testing / master / 2010-11-07 
+
+| [[soon] Windows Installer]^[1]^  | ~138 MB |
+| --- | --- |
+| [[soon] Mac OS X Universal Binary (no videos)] | ~138 MB |  |
+| [[soon] Source code] | ~138 MB |
+
+
 
 ^[1]^ The Windows installer will download the high or low quality or German video files if you choose that option when you run it.
 
@@ -24,10 +30,6 @@
 | [sequences.wz (standard quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/2.2/high-quality-en/sequences.wz/download) ^[2]^ | ~545 MB |
 
 ^[2]^ Place `sequences.wz`  in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.3/sequences.wz` in Mac OS X, or `~/.warzone2100-2.3/sequences.wz` in Linux.
-
-### Older releases
-
-Older versions of Warzone 2100 are available at [our Sourceforge mirror](https://sourceforge.net/projects/warzone2100/files/) or [our GNA mirror](http://download.gna.org/warzone/releases/).
 
 There's also an [older releases page](https://github.com/Warzone2100/old-trac-import/wiki/Releases#) in need of some updates.
 
