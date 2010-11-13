@@ -1,4 +1,5 @@
 These values are used to represent numbers that are constant throughout the game.
+
 ; `NULLOBJECT`
   used to check that a BASEOBJECT/FEATURE/STRUCTURE has been assigned by a function.
 ; `NULLTEMPLATE`
