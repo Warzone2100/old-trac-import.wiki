@@ -1,4 +1,5 @@
 These are used in the place of a trigger and are for events that are to be called at specific times in the game. They will cause the event they are associated with to be called every time unless the trigger for the event is set to inactive.
+
 ; `CALL_GAMEINIT`
   This is triggered when the game has initialised.
 ; `CALL_DROIDDESIGNED`
