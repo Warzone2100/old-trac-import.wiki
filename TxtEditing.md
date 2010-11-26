@@ -407,7 +407,7 @@ Name of feature graphics file |
 | ? | ? |
 | Type |  Type of repair. Can be DEFAULT(Internal- f.e.Auto Repair) or TURRET(External-f.e. Heavy Repair Turret). |
 | Turret GFX | Pie file of turret graphics |
-| ? GFX | ? |
+| Mount GFX | Pie file of mount graphics |
 | Build points (BP) | BP per second. Affects time to repair. 1 BP = 1 HP |
 | RepairSpeed | How fast it repairs; time = 1/10 seconds |
 | Designable | Is turret designable |
