@@ -8,7 +8,7 @@ There's a [style guide](https://github.com/Warzone2100/old-trac-import/wiki/Styl
 
 ## New Artwork
  * [Recreating of the base structures](https://github.com/Warzone2100/old-trac-import/wiki/NewBaseStructures#)
- * [Artwork wanted](https://github.com/Warzone2100/old-trac-import/wiki/Artwork_wanted#)
+ * [Artwork Wanted](https://github.com/Warzone2100/old-trac-import/wiki/ArtworkWanted#)
  * Check out the [Showcase](http://forums.wz2100.net/viewforum.php?f=10) and [Mapping / Modding](http://forums.wz2100.net/viewforum.php?f=5) Forums
 
 ## Improving/Replacing the original graphics
@@ -26,6 +26,8 @@ If you're stuck somewhere, we're happy to help you on IRC or in the forums. See 
 ## The Artwork Repository
 There's a repository called 'originals' for storing new artwork for later use.
 
+<!--
 [Browse SVN Repository for originals (HTTP)](https://github.com/Warzone2100/warzone2100/tree/originals)
-[SVN Repository](https://gna.org/svn/?group=warzone)
-Note: you have to check out 'originals' instead of 'trunk'
+
+-->
+[GIT Repository](https://github.com/Warzone2100/originals)
