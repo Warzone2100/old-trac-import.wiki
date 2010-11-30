@@ -1,15 +1,15 @@
 Code Related Documentation, new and old
 
- * [Resource handler](https://github.com/Warzone2100/old-trac-import/wiki/Resource_handler#)
- * [AI Details](https://github.com/Warzone2100/old-trac-import/wiki/AI_Details#)
- * [Physics Engine](https://github.com/Warzone2100/old-trac-import/wiki/Physics_engine#)
- * [Collision Detection](https://github.com/Warzone2100/old-trac-import/wiki/Collision_Detection#)
- * [Network code](https://github.com/Warzone2100/old-trac-import/wiki/Network_code#)
- * [New Savegame Format](https://github.com/Warzone2100/old-trac-import/wiki/Savegame_format#)
- * [Memory management](https://github.com/Warzone2100/old-trac-import/wiki/Memory_management#)
+ * [Resource Handler](https://github.com/Warzone2100/old-trac-import/wiki/ResourceHandler#)
+ * [AI Details](https://github.com/Warzone2100/old-trac-import/wiki/AiDetails#)
+ * [Physics Engine](https://github.com/Warzone2100/old-trac-import/wiki/PhysicsEngine#)
+ * [Collision Detection](https://github.com/Warzone2100/old-trac-import/wiki/CollisionDetection#)
+ * [Network code](https://github.com/Warzone2100/old-trac-import/wiki/NetworkCode#)
+ * [Savegame Format](https://github.com/Warzone2100/old-trac-import/wiki/SavegameFormat#)
+ * [Memory Management](https://github.com/Warzone2100/old-trac-import/wiki/MemoryManagement#)
  * [Visibility](https://github.com/Warzone2100/old-trac-import/wiki/Visibility#)
  * [Renderer](https://github.com/Warzone2100/old-trac-import/wiki/Renderer#)
- * [Fun quotes](https://github.com/Warzone2100/old-trac-import/wiki/Fun_quotes#)
+ * [Fun Quotes](https://github.com/Warzone2100/old-trac-import/wiki/FunQuotes#)
 
 ## See also
 [doxygen:index.html Doxygen generated documentation]
