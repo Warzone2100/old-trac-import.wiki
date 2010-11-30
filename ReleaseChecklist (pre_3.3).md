@@ -12,8 +12,6 @@ Where `3.0_beta2` is the name of the tag you want to make.
 
 **NOTE:** *The temporary branch is formatted the way it is for a reason, scripts depend and expect it to be this way! *
 
-**NOTE:** to create tags or branches, forced pushing must be enabled @ gitorious.
-
 ## Testing
 Make sure Windows, Linux and Mac OSX versions can be created.
 Test whether the game actually works on these platforms. In both single- and multiplayer!
@@ -191,8 +189,6 @@ git tag -a v3.0_beta2
 Where `3.0_beta2` is the name of the tag.
 
 **NOTE:** *Again, the name of the tag matters; be extra certain that the tag starts with a `v` so it can be distinguished from branches with similar names.*
-
-**NOTE:** to create tags or branches, forced pushing must be enabled @ gitorious.
 
 Once the final tag has been made and pushed the temp branch should be deleted.
 
