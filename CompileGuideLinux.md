@@ -26,7 +26,7 @@ Go to http://wz2100.net/download or http://sourceforge.net/projects/warzone2100/
 
 #### Getting The Source From Git
 
-Our base repository is at `git://gitorious.org/warzone2100/mainline.git`, with the usual Git branch master and several others. The most important two branches at the moment are `master` (main development branch) and `2.3` (more or less stable release branch). For example, "`git clone git://gitorious.org/warzone2100/mainline.git warzone`" will check out the current trunk into a subdirectory "`warzone`" (then use `git checkout origin/2.3 -b 2.3`, if you want the 2.3 branch). If you want to use Git to access the repository, then you're in luck, since we just switched to Git, see [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide). As for the tarball, change into the source folder, since all following commands have to be run from there.
+Our base repository is at `git://github.com/Warzone2100/warzone2100.git`, with the usual Git branch master and several others. The most important two branches at the moment are `master` (main development branch) and `2.3` (more or less stable release branch). For example, "`git clone git://github.com/Warzone2100/warzone2100.git warzone`" will check out the current trunk into a subdirectory "`warzone`" (then use `git checkout origin/2.3 -b 2.3`, if you want the 2.3 branch). If you want to use Git to access the repository, then you're in luck, since we just switched to Git, see [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide). As for the tarball, change into the source folder, since all following commands have to be run from there.
 
 ### Configuring
 
