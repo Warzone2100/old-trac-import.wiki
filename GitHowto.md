@@ -12,7 +12,7 @@ It's worth trying anyway, even if you don't have 1.7.
 ----
 
 ```
-git clone git://gitorious.org/warzone2100/mainline.git
+git clone git://github.com/Warzone2100/warzone2100.git
 ```
 
 
