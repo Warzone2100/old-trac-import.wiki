@@ -68,7 +68,7 @@ There exists a good article providing information on participating in open sourc
 Our GIT repository is at:
 
 ```
-git clone git://gitorious.org/warzone2100/mainline.git
+git clone git://github.com/Warzone2100/warzone2100.git
 ```
 
 
