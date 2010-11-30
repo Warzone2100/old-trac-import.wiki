@@ -14,13 +14,13 @@ Our old SVN repository is still available at `https://warzone2100.svn.sourceforg
 
 ## Compile Guides
 Different operating systems have different compile guides:
- * [Windows Compile Guide (MSVC) ](https://github.com/Warzone2100/old-trac-import/wiki/Windows_Compile_Guide_(MSVC)#)
- * [Windows Compile Guide (MinGW) ](https://github.com/Warzone2100/old-trac-import/wiki/Windows_Compile_Guide_(MinGW)#)
- * [Linux Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/LinuxCompileGuide#)
- * [FreeBSD Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/FreeBSD_Compile_Guide#)
- * [./Mac Mac OS X Compile Guide]
+ * [Windows Compile Guide (MSVC) ](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideWindows/MSVC#)
+ * [Windows Compile Guide (MinGW) ](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideWindows/MinGW#)
+ * [Linux Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideLinux#)
+ * [FreeBSD Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideFreeBSD#)
+ * [Mac OS X Compile Guide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideMac#)
 
- * WindowsCrossCompileGuide
+ * [Windows Cross-Compile Guide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideWindows/Cross#)
 
 ## Runtime Dependencies
 You might also need these:
