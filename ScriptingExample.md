@@ -1,5 +1,6 @@
 Sample VLO file:
 ```
+#!c
 script "player1.slo"
 run
 {
@@ -9,6 +10,7 @@ run
 
 Sample SLO file:
 ```
+#!c
 _//_/_//_/_//_/_//_/_//_/_//_/_//_/_//_/_//_/_//_
 _ New ai for skirmish game
 _/_//_/_//_/_//_/_//_/_//_/_//_/_//_/_//_/_//_////
