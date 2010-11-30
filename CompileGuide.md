@@ -2,7 +2,7 @@
 
 The source as we are working on it can be obtained from our official Git repository.
 ### Git
-We are now using Git. The Gitorious project can be found at https://github.com/Warzone2100. The mainline Git repository can be cloned with:
+We are now using Git. The Github project can be found at https://github.com/Warzone2100. The mainline Git repository can be cloned with:
 ```
 git clone git://github.com/Warzone2100/warzone2100.git
 ```
