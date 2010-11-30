@@ -17,3 +17,8 @@
 
 <vexed> http://developer.wz2100.net/wiki/CorvusCorax_observations   heh
 
+
+- If my patch (#2151) gets applied to trunk, add calcMuzzleBaseLocation() functions to this list, as well as lineOfFire() in visibility.c which accesses these
+
+- Patch in #2151 still needs adaption regarding new tile layout . Change needed to map_Intersect() in map.c map.h and lineOfFire() in visibility.c (which uses it)
+
