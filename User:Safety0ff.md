@@ -1,3 +1,4 @@
+[[TOC]]
 ## Scratchpad
 
 ### WZM ideas
@@ -11,4 +12,8 @@ FRAMES 20
 ANIMATION walking
 ```
 ### New Map format
-Decals and ground type need to be separated, rotation / flipping is only relevant to decals.
+The priority of making a new map format has been greatly increased and a development page has been made [here](http://developer.wz2100.net/wiki/NewMapFormat).
+
+## Grumblings
+
+## Musings
