@@ -4,6 +4,8 @@ This page is here to discuss and develop a new map format for Warzone 2100.
 
 ## Current proposed Format
 Nothing here yet!
+
+But have a look at [http://developer.wz2100.net/ticket/652](http://developer.wz2100.net/ticket/652)
 ## Outstanding Issues
 * Should the format be binary or text? Should it be a single file or multiple files in an archive?
 * What extension should the new maps use (something other than ".wz")?
