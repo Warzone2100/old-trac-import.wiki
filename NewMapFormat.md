@@ -6,6 +6,7 @@ This page is here to discuss and develop a new map format for Warzone 2100.
 Nothing here yet!
 ## Outstanding Issues
 * Should the format be binary or text? Should it be a single file or multiple files in an archive?
+* What extension should the new maps use (something other than ".wz")?
 * How will tile sets be managed?
 * How should the map specify the tile set, textures, decals, etc?
 * Should decals be separated from tile sets?
