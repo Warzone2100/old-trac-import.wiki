@@ -51,7 +51,7 @@ Warzone can be [translated](https://github.com/Warzone2100/old-trac-import/wiki/
 
 ## AI
 
-If you want to improve the AI, it is best to start with the [AI_Tutorial](https://github.com/Warzone2100/old-trac-import/wiki/AI_Tutorial#).
+If you want to improve the AI, it is best to start with the [AiTutorial](https://github.com/Warzone2100/old-trac-import/wiki/AiTutorial#).
 
 The [semperfi](https://github.com/Warzone2100/old-trac-import/wiki/semperfi#) AI has its own wiki page.
 
