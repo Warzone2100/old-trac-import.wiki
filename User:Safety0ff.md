@@ -1,6 +1,6 @@
 [[TOC]]
 ## Grumblings
-* The script system needs to be redone from scratch, it has quite a few oddities. Redoing it from scratch doesn't look like it would be too difficult to do (by script system I mean the stuff in lib/script I haven't looked at the stuff in src/script*.{h,c}).
+* The script system needs to be redone from scratch, it has quite a few oddities. Redoing it from scratch doesn't look like it would be too difficult to do.
 * I'd like to see more memory pools.
 * Code that uses stats repeats pointer math all over the place instead of using the accessor functions.
 * The mod system is more or less passive and delegates the majority of the functionality to PHYSFS.
