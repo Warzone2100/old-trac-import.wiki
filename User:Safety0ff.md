@@ -8,3 +8,4 @@
 * The widget code could really benefit of being converted to OO/C++.
 ## Musings
 * It would be nice to use graphics code from a open-source 3D engine rather than re-inventing the wheel.
+* I had started making a CMake build system which I should get back to working on (one of these days...)
