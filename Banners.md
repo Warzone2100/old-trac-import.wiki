@@ -57,10 +57,6 @@ If nothing of that suites you, you can always make something yourself!
 
 ![http://i28.tinypic.com/358p65j.jpg](http://i28.tinypic.com/358p65j.jpg)
 
-468x60, static, [Template PSD](http://forums.wz2100.net/download/file.php?id=6867):
-
-![http://i31.tinypic.com/wbbe2r.jpg](http://i31.tinypic.com/wbbe2r.jpg)
-
 400x150, static, [Template PSD](http://forums.wz2100.net/download/file.php?id=6867):
 
 ![http://i27.tinypic.com/2a62l42.jpg](http://i27.tinypic.com/2a62l42.jpg)
