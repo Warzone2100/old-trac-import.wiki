@@ -53,6 +53,8 @@ git pull --rebase
 
 to put them on top of the current revision instead of the one you started from. If you don't rebase, you'll create two branches which have to be merged together again. You can make the --rebase option default for new branches with `git config branch.autosetuprebase always`.
 
+Caution: ONLY rebase local commits! If you have already pushed them to a public repo, use merge instead.
+
 ## Making Your Local Changes Public
 The best way to to do this is to [fork the repo on github](http://help.github.com/forking/) (you will need to have [account](http://github.com/signup) there).
 
