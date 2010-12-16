@@ -94,3 +94,18 @@ and call astyle like:
 #!sh
 astyle --options=astyle <files>
 ```
+
+## C++
+
+For C++ code, keep the following in mind:
+ * Try to follow http://doc.trolltech.com/qq/qq13-apis.html when designing interfaces
+ * Try to avoid changing a ton of code when porting something to c++
+ * Do not rewrite code to C++ just to rewrite stuff to C++
+ * Avoid templates like the plague. Unless to avoid a worse plague.
+ * Avoid exceptions at all costs. No exceptions.
+ * Avoid redundant inheritance redundancy. Abstract classes and pure virtuals are best abstracted away.
+ * Debugging code is harder than writing code. So if you are writing code as cleverly as possible, you are by definition too stupid to debug it. Avoid this. (This is easier with C++ code, but also holds for C.)
+
+Discussion points:
+ * Once Qt branch is merged: Use Qt classes instead of std:: classes whenever possible.
+ * Use smart pointers smart. That means do not overuse them. They are no substitute for thinking.
