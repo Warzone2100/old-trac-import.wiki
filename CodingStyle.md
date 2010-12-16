@@ -108,5 +108,6 @@ For C++ code, keep the following in mind:
  * Debugging code is harder than writing code. So if you are writing code as cleverly as possible, you are by definition too stupid to debug it. Avoid this. (This is easier with C++ code, but also holds for C.)
 
 Discussion points:
+ * Read http://qt.gitorious.org/qt/pages/CodingConventions as most of this applies to us as well
  * Once Qt branch is merged: Use Qt classes instead of std:: classes whenever possible.
  * Use smart pointers smart. That means do not overuse them. They are no substitute for thinking.
