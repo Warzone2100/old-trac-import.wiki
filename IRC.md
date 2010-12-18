@@ -22,7 +22,7 @@ Keep the Channel Family-Safe/-Friendly. Keep this in mind in your on-channel dis
 
 ## Use pastebin.
 
-      Please use pastebin for pastes longer than 3 lines. There are pastebins available on the web, including http://wz2100.pastebin.com and http://wz2100.pastebin.ca. Use whichever one suits you.
+Please use pastebin for pastes longer than 3 lines. There are pastebins available on the web, including http://wz2100.pastebin.com and http://wz2100.pastebin.ca. Use whichever one suits you.
 
 ## Be clear and concise and use English whenever possible.
 
