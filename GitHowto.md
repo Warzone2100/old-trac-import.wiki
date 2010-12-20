@@ -21,19 +21,19 @@ You'll get the whole repo with all branches with that.
 When you've cloned the repo, do:
 
 ```
-git checkout -b --track 3.0 origin/3.0
+git checkout -b --track master origin/master
 ```
 
-That'll make a local branch for 3.0 (you can do the same for master (trunk)). The --track option might be the default, if not, you can make it default with `git config branch.autosetupmerge true`.
+That'll make a local branch for master (you can do the same for qt or any of the others). The --track option might be the default, if not, you can make it default with `git config branch.autosetupmerge true`.
 
 ## Switching Branches
 Then you can do:
 
 ```
-git checkout 3.0
+git checkout master
 ```
 
-(or master) to switch branches.
+(or qt) to switch branches.
 
 ## Updating Branches
 ```
