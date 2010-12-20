@@ -28,7 +28,7 @@ Indentation for scope should use tabs, while indentation for lining up wrapped l
 \t\t       "some more text on the next line");
 ```
 
-We follow the C89 standard since we want the code to be compilable with C++ compilers. We use variadic macros and C99 comments though (which are ISO C++ as well as C99):
+We follow the C++ standard since we want the code to be compilable with C++ compilers:
 
 ```
 #!c
@@ -39,19 +39,10 @@ We follow the C89 standard since we want the code to be compilable with C++ comp
 
 More things to do:
 
- * Avoid reserved C++ keywords:
+ * Avoid some reserved C++ keywords:
   - try, catch, throw
-  - const_cast, dynamic_cast, reinterpret_cast, static_cast
-  - new, delete
-  - class, template, typename, typeid
-  - friend, private, protected, public
-  - export, mutable
-  - explicit, virtual, operator
-  - namespace, using
-  - this
+  - typeid
   - and, and_eq, bitand, bitor, compl, not, not_eq, or, or_eq, xor, xor_eq
-  - All other C++ keywords are either C keywords too, or we use macros/functions to provide them ourselves (e.g. bool, true and false)
- * Put variables at the beginning of declarations.
  * Comment always why you do something if this is not obvious.
  * Comment how you do it if it may be difficult to follow.
  * Do not comment out code you want to remove (just remove it, Subversion can always get it back).
