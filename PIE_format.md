@@ -95,6 +95,8 @@ The first line specifies the version number (3) and MUST read like that.
   TYPE X
 
 This indicates the type of the file through a hexadecimal combination of flags. The following values can be used:
+ * 0x00200  - Reserved for backward compatibility.
+ * 0x01000  - Specifies that the model should not be stretched to fit terrain. For defensive buildings that have a deep foundation.
  * 0x10000  - Specifies the usage of TCMask feature (Replacement for the old team coloration methods. Check ticket #851).
 
 
