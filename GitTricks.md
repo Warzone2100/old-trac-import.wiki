@@ -1,3 +1,4 @@
+[[TOC]]
 ## Find lost stashs
 Finds you commits created by stashes to a certain branch, optionally containing the name of the stash.
 
