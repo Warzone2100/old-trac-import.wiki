@@ -118,11 +118,11 @@ This gives the number of meshes that are contained in this model. Each mesh can 
 
 This starts the model description for mesh 1. Repeat the below as necessary while incrementing the value above as needed.
 
-### MATERIAL
+### MATERIALS
 
   MATERIALS 1.0 1.0 1.0 1.0 1.0 1.0 20
 
-This optional directive specifies the material properties of the mesh. The nine first values give the RGB values for ambient, diffuse and specular lighting, respectively. The last value gives the shininess value.
+This optional directive specifies the material properties of the mesh. The nine first values give the RGB values for ambient, diffuse and specular lighting, respectively. The last value gives shininess.
 
 ### POINTS
 
