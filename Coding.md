@@ -8,7 +8,7 @@ For instructions on how to compile the game, and other coding documentation, see
  * [Coding Style ](https://github.com/Warzone2100/old-trac-import/wiki/CodingStyle#)
  * [Commit guidelines ](https://github.com/Warzone2100/old-trac-import/wiki/CommitGuidelines#)
  * [The ".wz" files ](https://github.com/Warzone2100/old-trac-import/wiki/.WZ_Files#)
- * [Code Documentation ](https://github.com/Warzone2100/old-trac-import/wiki/Code_Documentation#)
+ * [Code Documentation ](https://github.com/Warzone2100/old-trac-import/wiki/CodeDocumentation#)
 
 ## Directory structure
 The source is structure as follows:
@@ -35,14 +35,14 @@ The source is structure as follows:
 | /makerules | Support files for the Makefile.raw build|
 | /debian | Support files for building Debian packages|
 
-If you want to get a feel of how Warzone works, you may want to start looking at [src/main.cpp](https://github.com/Warzone2100/warzone2100/tree/master/src/main.cpp). Command line parsing is done in [src/clparse.cpp](https://github.com/Warzone2100/warzone2100/tree/master/src/clparse.cpp), and key mappings are in [src/keymap.cpp](https://github.com/Warzone2100/warzone2100/tree/master/src/keymap.cpp). Enjoy!
+If you want to get a feel of how Warzone works, you may want to start looking at [src/main.cpp](https://github.com/Warzone2100/warzone2100/tree/src/main.cpp). Command line parsing is done in [src/clparse.cpp](https://github.com/Warzone2100/warzone2100/tree/src/clparse.cpp), and key mappings are in [src/keymap.cpp](https://github.com/Warzone2100/warzone2100/tree/src/keymap.cpp). Enjoy!
 
 ### Network
 
 The network code had a major overhaul.
 
 ## Todo
-See the [TODO](https://github.com/Warzone2100/warzone2100/tree/master/TODO) file, and the task list on the gna.org project site. Warzone is a complete and mature game, but it still has great potential for improvement.
+See the [TODO](https://github.com/Warzone2100/warzone2100/tree/TODO) file, and the task list on the gna.org project site. Warzone is a complete and mature game, but it still has great potential for improvement.
 
 ## Release check-list
 [Release checklist](https://github.com/Warzone2100/old-trac-import/wiki/ReleaseChecklist#)
