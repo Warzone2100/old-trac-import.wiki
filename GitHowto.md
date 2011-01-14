@@ -56,6 +56,4 @@ to put them on top of the current revision instead of the one you started from. 
 Caution: ONLY rebase local commits! If you have already pushed them to a public repo, use merge instead.
 
 ## Making Your Local Changes Public
-The best way to to do this is to [fork the repo](http://help.github.com/forking/) [on github](https://github.com/Warzone2100/warzone2100) (you will need to have an [account](http://github.com/signup) there).
-
-If you have something that you want to see included in the main repo you should make a [pull request](http://help.github.com/pull-requests/) and make a [/newticket?type=patch ticket] that links to it and describes what you are requesting.
+See [CommitGuidelines](https://github.com/Warzone2100/old-trac-import/wiki/CommitGuidelines) for more information
