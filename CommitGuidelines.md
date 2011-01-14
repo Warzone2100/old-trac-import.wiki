@@ -1,5 +1,11 @@
 # Commit Guidelines
 [[TOC]]
+## General Guidelines
+ * Try to break larger changes into smaller patches when possible.
+ * Do not mix unrelated cleanup and feature changes or bug fixes in the same patch.
+ * As a general rule, only fix the coding style of lines you edit, but not that of any other lines.
+
+
 ## Guidelines for Non Member Contributions
  1. [Install git](http://help.github.com/git-installation-redirect)
  2. Read the [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide) (and the guide for your operating system)
@@ -35,7 +41,4 @@ If you think your changes may be controversial ask for a Project Member's opinio
  * Patches that alter documentation can go in at once.
  * Patches that have been reviewed (signed-off) by another developer can go in at once. Put the name of the reviewer in the commit message.
  * After a patch has been put into the patch tracker, give the development list 48 hours to comment on it.
- * Try to break larger changes into smaller patches when possible.
- * Do not mix unrelated cleanup and feature changes or bug fixes in the same patch.
- * As a general rule, only fix the coding style of lines you edit, but not that of any other lines.
  * Update the changelog when the patch is integrated.
