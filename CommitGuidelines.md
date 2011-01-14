@@ -1,4 +1,34 @@
-## Guidelines
+# Commit Guidelines
+[[TOC]]
+## Guidelines for Non Member Contributions
+ 1. [Install git](http://help.github.com/git-installation-redirect)
+ 2. Read the [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide) (and the guide for your operating system)
+ 3. Get setup on [github](http://github.com/)
+  1. If you do not already have a github account, [get one](http://github.com/signup).
+  2. [Generate a keypair](http://help.github.com/key-setup-redirect).
+  3. [Set your user and email in git](http://help.github.com/git-email-settings); this is very important because it controls how you get credited!
+  4. [Fork](http://help.github.com/forking) the [Warzone Repo](https://github.com/Warzone2100/warzone2100) on github.
+  5. Set up your personal fork to mirror your local repo.
+```
+git remote add --mirror <name> <ssh-url-to-your-fork>
+```
+ 4. Create a [local branch](https://github.com/Warzone2100/old-trac-import/wiki/GitHowto#creatinga-local-branch) to hold your changes.
+  * If your commits address a existing ticket add a line at the end of your commit messages that says: `Refs #1234` or `Fixes #1234` (for #1234) as appropriate.
+ 5. Push your commits to your fork.
+```
+git push <name>
+```
+ 6. Make a [pull request](http://help.github.com/pull-requests) on github.
+  * Be sure to link to your pull request from a ticket
+ 7. Make a [/newticket?type=patch ticket] that gives a high level overview of your changes.
+  * Or add it to an existing ticket as appropriate.
+
+Once you have done this your changes will be reviewed; they may be accepted as is or modification and/or clarification may be requested before they are merged in.
+
+If you think your changes may be controversial ask for a Project Member's opinion first. 
+
+
+## Guidelines for Project Members
  * Patches as a rule go into trac. Give a quick run down of what it does and what it changes.
  * ~~If a subsystem of the code has its own maintainer, that person is free to make commits to this code without posting to the list first.~~
  * Patches that only fix bugs (no rewrites which fix bugs...) or build errors can go in at once.
