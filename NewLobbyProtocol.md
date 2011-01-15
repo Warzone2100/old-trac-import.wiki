@@ -68,8 +68,9 @@ should look like:
 |varchar|field|
   
 Where "varchar" means a variable char of the real field size, integers converted to char
-  
-### Creating a game
+
+
+### Connecting to the Masterserver v4
 1. command **version**
 |SIZE|COMMAND|DEL|VERSION|
 | --- | --- | --- | --- |
@@ -88,19 +89,20 @@ or:
 | --- | --- | --- | --- | --- | --- |
 |28|login|\0|Fastdeath|\0|MD5(mysecretpass)|
 response:
-|SIZE|STATE|DEL|USERID|
-| --- | --- | --- | --- |
-|4|OK|\0|1|
+|SIZE|STATE|DEL|USERID|SESSIONID|
+| --- | --- | --- | --- | --- |
+|2|OK|\0|2|<long-session-id>|
 or:
 |SIZE|STATE|DEL|MESSAGE|
 | --- | --- | --- | --- |
-|?|FAILED|\0|Wrong username or password|
+|?|FAILED|\0|Wrong username or password, please register at wz2100.net|
 
-3. command **addgame**
+### Creating a game
+1. command **addgame**
 
 |SIZE|COMMAND|DEL|IP|DEL|GAMENAME|DEL|MAX PLAYERS|DEL|CURRENT PLAYERS|DEL|MORE DATA|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|?|addgame|\0|127.0.0.1|\0|Fast, 3.0, NTW!|\0|8|\0|1|\0|MORE DATA|
+|?|addgame|\0|127.0.0.1|\0|Fast, 3.0, NTW|\0|8|\0|1|\0|MORE DATA|
 response:
 |SIZE|STATE|DEL|GAMEID|
 | --- | --- | --- | --- |
@@ -111,35 +113,7 @@ or:
 |?|FAILED|\0|Please change your hostname, "xyz" is not allowed|
 
 ### Joining a game
-1. command **version**
-|SIZE|COMMAND|DEL|VERSION|
-| --- | --- | --- | --- |
-|9|version|\0|5|
-response:
-|SIZE|STATE|
-| --- | --- |
-|2|OK|
-or:
-|SIZE|STATE|DEL|MESSAGE|
-| --- | --- | --- | --- |
-|?|FAILED|\0|Unknown Protocol Version 5|
-
-
-2. command **login**
-|SIZE|COMMAND|DEL|USERNAME|DEL|PASSWORD|
-| --- | --- | --- | --- | --- | --- |
-|28|login|\0|Berg|\0|MD5(bergssecretpass)|
-response:
-|SIZE|STATE|DEL|USERID|
-| --- | --- | --- | --- |
-|2|OK|\0|2|
-or:
-|SIZE|STATE|DEL|MESSAGE|
-| --- | --- | --- | --- |
-|?|FAILED|\0|Wrong username or password|
-
-
-3. command **list**
+1. command **list**
 |SIZE|COMMAND|
 | --- | --- |
 |4|list|
@@ -150,14 +124,25 @@ response:
 then per game (10 times on this example):
 |SIZE|IP|DEL|GAMENAME|DEL|MAX PLAYERS|DEL|CURRENT PLAYERS|DEL|MORE DATA|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|?|127.0.0.1|\0|Fast, 3.0, NTW!|\0|8|\0|1|\0|MORE DATA|
+|?|127.0.0.1|\0|Fast, 3.0, NTW|\0|8|\0|1|\0|MORE DATA|
 
 
-4. Player joins the game
+2. Player joins the game
+
+|SIZE|COMMAND|DEL|USERID|DEL|SESSIONID|
+| --- | --- | --- | --- | --- | --- |
+|>10|joingame|\0|2|\0|<long-session-id>>|
+response:
+|SIZE|STATE|
+| --- | --- |
+|2|OK|
+or:
+|SIZE|STATE|
+| --- | --- |
+|12|GAME_IS_FULL|
 
 
-
-5. Gamehost sends command **addplayer**
+3. Gamehost sends command **addplayer** to all clients
 |SIZE|COMMAND|DEL|GAMEID|DEL|USERID|
 | --- | --- | --- | --- | --- | --- |
 |?|addplayer|\0|1|\0|2|
