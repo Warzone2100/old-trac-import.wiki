@@ -127,7 +127,7 @@ then per game (10 times on this example):
 |?|127.0.0.1|\0|Fast, 3.0, NTW|\0|8|\0|1|\0|MORE DATA|
 
 
-2. Player joins the game
+2. Player joins the game (send to the gamehost, maybe just send a "join\n<gamestruct>"?)
 
 |SIZE|COMMAND|DEL|USERID|DEL|SESSIONID|
 | --- | --- | --- | --- | --- | --- |
