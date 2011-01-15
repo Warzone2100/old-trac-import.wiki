@@ -1,5 +1,5 @@
 # New Lobby Protocol
-
+[[TOC]]
 ## Goals
     1. Be compatible with 2.3.x
     2. Split ingame communication from Lobby communication
