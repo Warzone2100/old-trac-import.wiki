@@ -126,13 +126,12 @@ then per game (10 times on this example):
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |?|127.0.0.1|\0|Fast, 3.0, NTW|\0|8|\0|1|\0|MORE DATA|
 
-
 2. Player joins the game (send to the gamehost, maybe just send a "join\n<gamestruct>"?)
 
 |SIZE|COMMAND|DEL|USERID|DEL|SESSIONID|
 | --- | --- | --- | --- | --- | --- |
 |>10|joingame|\0|2|\0|<long-session-id>>|
-response:
+response (after 3.):
 |SIZE|STATE|
 | --- | --- |
 |2|OK|
@@ -141,14 +140,37 @@ or:
 | --- | --- |
 |12|GAME_IS_FULL|
 
+3. Gamehosts checks the USERID and session-id and receives user details
+|SIZE|COMMAND|DEL|USERID|DEL|SESSIONID|
+| --- | --- | --- | --- | --- | --- |
+|>10|checkplayer|\0|2|\0|<long-session-id>>|
+response:
+|SIZE|STATE|DEL|USERNAME|DEL|MORE_INFO|
+| --- | --- | --- | --- | --- | --- |
+|?|OK|\0|Fastdeath|\0|MORE_INFO|
+or:
+|SIZE|STATE|
+| --- | --- |
+|?|INVALID_SESSION_ID|
 
-3. Gamehost sends command **addplayer** to all clients
-|SIZE|COMMAND|DEL|GAMEID|DEL|USERID|
+4. Gamehost sends command **addplayer** to all clients
+|SIZE|COMMAND|DEL|USERID|DEL|USERID|
 | --- | --- | --- | --- | --- | --- |
 |?|addplayer|\0|1|\0|2|
+
 
 ### Leaving a game
 Gamehost sends command **delplayer**
 |SIZE|COMMAND|DEL|GAMEID|DEL|USERID|
 | --- | --- | --- | --- | --- | --- |
 |?|delplayer|\0|1|\0|2|
+
+### When the game starts or the hosts closes the game
+Gamehost sends command **delgame**
+|SIZE|COMMAND|DEL|GAMEID|
+| --- | --- | --- | --- |
+|9|delgame|\0|1|
+
+
+The lobbyserver should check any open games for theier responsibilty and
+close "lost" games when required.
