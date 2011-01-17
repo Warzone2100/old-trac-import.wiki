@@ -20,15 +20,15 @@ The function **NETsendGAMESTRUCT** in **lib/netplay/netplay.c** defines it as fo
 |char[64]|name|game name|
 |int32_t|desc.dwSize|size of hostname|
 |int32_t|desc.dwFlags|Unused|
-|char[40]|desc.host|IP Adress of the host|
+|char[40]|desc.host|IP Adress of the host (NOT IN USE 2.3/master!)|
 |int32_t|desc.dwMaxPlayers|Max Players (2/4/8)|
 |int32_t|desc.dwCurrentPlayers|Current players|
 |int32_t|desc.dwUserFlags[0]|Unused|
 |int32_t|desc.dwUserFlags[1]|Unused|
 |int32_t|desc.dwUserFlags[2]|Unused|
 |int32_t|desc.dwUserFlags[3]|Unused|
-|char[40]|secondaryHosts[0]|Additional IP Address of the host (IPv6?)|
-|char[40]|secondaryHosts[1]|Additional IP Address of the host (IPv6?)|
+|char[40]|secondaryHosts[0]|Additional IP Address of the host (NOT IN USE 2.3/master!)|
+|char[40]|secondaryHosts[1]|Additional IP Address of the host (NOT IN USE 2.3/master!)|
 |char[239]|extra|Unused|
 |char[64]|versionstring|Version as string (2.3.4/2.3 svn/netcode xxx)|
 |char[255]|modlist|List of mods (i think "," seperated)|
