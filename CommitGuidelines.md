@@ -1,8 +1,8 @@
 # Commit Guidelines
 [[TOC]]
 ## General Guidelines
- * Try to break larger changes into smaller patches when possible.
- * Do not mix unrelated cleanup and feature changes or bug fixes in the same patch.
+ * Try to break larger changes into smaller patches/commits when possible.
+ * Do not mix unrelated cleanup and feature changes or bug fixes in the same patch/commit.
  * As a general rule, only fix the coding style of lines you edit, but not that of any other lines.
 
 
