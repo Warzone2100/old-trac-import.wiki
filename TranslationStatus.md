@@ -21,10 +21,10 @@ pl.po: 99.9268% done - 2732 translated messages, 2 fuzzy translations.
 pt_BR.po: 99.8537% done - 2730 translated messages, 4 fuzzy translations.
 pt.po: 83.2114% done - 2275 translated messages, 220 fuzzy translations, 239 untranslated messages.
 ro.po: 54.5721% done - 1492 translated messages, 1 fuzzy translation, 1241 untranslated messages.
-ru.po: 93.0871% done - 2545 translated messages, 54 fuzzy translations, 135 untranslated messages.
+ru.po: 99.9268% done - 2732 translated messages, 2 fuzzy translations.
 sk.po: 17.4835% done - 478 translated messages, 20 fuzzy translations, 2236 untranslated messages.
 sl.po: 83.3577% done - 2279 translated messages, 212 fuzzy translations, 243 untranslated messages.
-tr.po: 99.8537% done - 2730 translated messages, 4 fuzzy translations.
+tr.po: 99.8171% done - 2729 translated messages, 5 fuzzy translations.
 uk_UA.po: 89.5026% done - 2447 translated messages, 74 fuzzy translations, 213 untranslated messages.
 zh_CN.po: 15.3255% done - 419 translated messages, 196 fuzzy translations, 2119 untranslated messages.
 zh_TW.po: 80.3584% done - 2197 translated messages, 263 fuzzy translations, 274 untranslated messages.
