@@ -8,7 +8,7 @@ This guide describes how to cross-compile Warzone for Windows on Linux (starting
 
 ### Requirements
 
-You need the following packages: `mingw32-runtime`, `mingw32-binutils`, and either the old `mingw32` or `gcc-mingw32` (at least version 4.4.2-2), plus of course the Warzone source and the usual build tools (autoconf, automake, make... using [ccache](http://packages.debian.org/ccache) is not required, but very recommended). All other dependencies are downloaded during the build process.
+You need the following packages: `subversion`, `nsis` (to build an installer), `mingw32-runtime`, `mingw32-binutils`, and either the old `mingw32` or `gcc-mingw32` (at least version 4.4.2-2), plus of course the Warzone source and the usual build tools (autoconf, automake, make... using [ccache](http://packages.debian.org/ccache) is not required, but very recommended). All other dependencies are downloaded during the build process.
 
 ### Configuration
 
