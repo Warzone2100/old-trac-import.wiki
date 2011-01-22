@@ -29,7 +29,9 @@ The function **NETsendGAMESTRUCT** in **lib/netplay/netplay.c** defines it as fo
 |int32_t|desc.dwUserFlags[3]|Unused|
 |char[40]|secondaryHosts[0]|Additional IP Address of the host (NOT IN USE 2.3/master!)|
 |char[40]|secondaryHosts[1]|Additional IP Address of the host (NOT IN USE 2.3/master!)|
-|char[239]|extra|Unused|
+|char[159]|extra|Unused (pre 2.3.6 it size was 239 bytes)|
+|char[40]|mapname|Name of the map hosted|
+|char[40]|hostname|The hosts player name|
 |char[64]|versionstring|Version as string (2.3.4/2.3 svn/netcode xxx)|
 |char[255]|modlist|List of mods (i think "," seperated)|
 |uint32_t|game_version_major||
