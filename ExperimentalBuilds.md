@@ -20,4 +20,4 @@ Please let us know what you think in their forum threads.
 
 
 ## Nightly Builds
-* [Nightly Builds by Fastdeath](http://wzhost.pc-dummy.net/~buildbot/) - Binaries for Trunk and 2.3
+* [Nightly Builds by Fastdeath](http://buildbot.pc-dummy.net/files/) - Binaries for master and 2.3
