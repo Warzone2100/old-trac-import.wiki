@@ -53,126 +53,111 @@ and communications betweend the lobby server
 
 
 
-## My idea for the new "Protocol"
-The biggest part is the new format which requires a split of ingame communications and
-lobby communication because we wanna be compatible with 2.3.x games.
-
-### The "new" Format
-A binary variant of [netstrings](http://cr.yp.to/proto/netstrings.txt) from "D. J. Bernstein" and 
-should look like:
-|TYPE|Description|
+## My proposal for the new "Protocol"
+It uses BSON as serializer ( http://bsonspec.org/ ) and the this format:
+|<unsigned integer>|length of data|
 | --- | --- |
-|uint32_t|data size, means command+delimiters+fields|
-|varchar|command|
-|char|delimiter (\0)|
-|varchar|field|
-|char|delimiter (\0)|
-|varchar|field|
-  
-Where "varchar" means a variable char of the real field size, integers converted to char
+|<BSON>|the BSON Data|
+
+While the BSON data looks like:
+
+    --> {"method": "addGame", "params": {"description": "Fast, NTW", "maxPlayers": 8, "currentPlayers": 1}, "id": 1}
+
+    <-- {"status": 0, "result": "Welcome to Warzone! Your game is now listed in the lobby server", "id": 1}
 
 
 ### Connecting to the Masterserver v4
-1. command **version**
-|SIZE|COMMAND|DEL|VERSION|
-| --- | --- | --- | --- |
-|9|version|\0|5|
-response:
-|SIZE|STATE|
-| --- | --- |
-|2|OK|
-or:
-|SIZE|STATE|DEL|MESSAGE|
-| --- | --- | --- | --- |
-|?|FAILED|\0|Unknown Protocol Version 5|
 
-2. command **login**
-|SIZE|COMMAND|DEL|USERNAME|DEL|PASSWORD|
-| --- | --- | --- | --- | --- | --- |
-|28|login|\0|Fastdeath|\0|MD5(mysecretpass)|
+#### 1. command **version** 
+|version|4|
+| --- | --- |
 response:
-|SIZE|STATE|DEL|USERID|SESSIONID|
-| --- | --- | --- | --- | --- |
-|2|OK|\0|2|<long-session-id>|
+
+    connection closes on a wrong version
+
+ #### 2. command **login**
+
+    --> {"method": "login", "params": {"username": "Fastdeath", "password": "mysecretpass"}, "id": 1}
+    
+response:
+
+    <-- {"status": 0, "result": {"userid": 2, "sessionid": "<long-session-id>"}, "id": 1}
+
 or:
-|SIZE|STATE|DEL|MESSAGE|
-| --- | --- | --- | --- |
-|?|FAILED|\0|Wrong username or password, please register at wz2100.net|
+    <-- {"status": -405, "result": "Unknown user or wrong password", "id": 1}
+
 
 ### Creating a game
-1. command **addgame**
 
-|SIZE|COMMAND|DEL|IP|DEL|GAMENAME|DEL|MAX PLAYERS|DEL|CURRENT PLAYERS|DEL|MORE DATA|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|?|addgame|\0|127.0.0.1|\0|Fast, 3.0, NTW|\0|8|\0|1|\0|MORE DATA|
+#### 1. command **addgame**
+
+    --> {"method": "addGame", "params": {"description": "Fast, NTW", "maxPlayers": 8, "currentPlayers": 1}, "id": 2}
+    
 response:
-|SIZE|STATE|DEL|GAMEID|
-| --- | --- | --- | --- |
-|4|OK|\0|1|
+
+    <-- {"status": 0, "result": {"gameId": 1, "motd": "Welcome to Warzone! Your game is now listed in the lobby server"}, "id": 2}
+    
 or:
-|SIZE|STATE|DEL|MESSAGE|
-| --- | --- | --- | --- |
-|?|FAILED|\0|Please change your hostname, "xyz" is not allowed|
+    
+    <-- {"status": -403, "result": "Please upgrade your Warzone to 2.3.7! See http://wz2100.net.", "id": 2}
+
+or:
+
+    <-- {"status": -403, "result": "Game unreachable, failed to open a connection to port 2100.", "id": 2}
+    
+or:
+
+    <-- {"status": -403, "result": "Game name not acceptable. The game is NOT hosted, change the name of your game.", "id": 2}
+
 
 ### Joining a game
-1. command **list**
-|SIZE|COMMAND|
-| --- | --- |
-|4|list|
+#### 1. command **list**
+
+    --> {"method": "list", "params": "", "id": 2}
+    
 response:
-|SIZE|COUNT|
-| --- | --- |
-|2|10|
-then per game (10 times on this example):
-|SIZE|IP|DEL|GAMENAME|DEL|MAX PLAYERS|DEL|CURRENT PLAYERS|DEL|MORE DATA|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|?|127.0.0.1|\0|Fast, 3.0, NTW|\0|8|\0|1|\0|MORE DATA|
+    
+    <-- {"status": 0, "result": {"count": 10, "list": {[GAMEDATA1, GAMEDATA2, ...}, "id": 2}
 
-2. Player joins the game (send to the gamehost, maybe just send a "join\n<gamestruct>"?)
+#### 2. Player joins the game
+The Game joins the host with the users-id and its session-id.
 
-|SIZE|COMMAND|DEL|USERID|DEL|SESSIONID|
-| --- | --- | --- | --- | --- | --- |
-|>10|joingame|\0|2|\0|<long-session-id>>|
-response (after 3.):
-|SIZE|STATE|
-| --- | --- |
-|2|OK|
-or:
-|SIZE|STATE|
-| --- | --- |
-|12|GAME_IS_FULL|
+#### 3. Host adds and checks the player: *'addPlayer* 
 
-3. Gamehosts checks the USERID and session-id and receives user details
-|SIZE|COMMAND|DEL|USERID|DEL|SESSIONID|
-| --- | --- | --- | --- | --- | --- |
-|>10|checkplayer|\0|2|\0|<long-session-id>>|
+    --> {"method": "addPlayer", "params": {"userid": 2, "sessionid": "<long-session-id>"}, "id": 3}
+    
 response:
-|SIZE|STATE|DEL|USERNAME|DEL|MORE_INFO|
-| --- | --- | --- | --- | --- | --- |
-|?|OK|\0|Fastdeath|\0|MORE_INFO|
-or:
-|SIZE|STATE|
-| --- | --- |
-|?|INVALID_SESSION_ID|
 
-4. Gamehost sends command **addplayer** to all clients
-|SIZE|COMMAND|DEL|USERID|DEL|USERID|
-| --- | --- | --- | --- | --- | --- |
-|?|addplayer|\0|1|\0|2|
+    <-- {"status": 0, "result": "ok", "id": 3}
+    
+or:
+
+    <-- {"status": -406, "result": "invalid", "id": 3}
+    
+
+#### 4. Gamehost sends the GAMESTRUCT to all clients
 
 
 ### Leaving a game
-Gamehost sends command **delplayer**
-|SIZE|COMMAND|DEL|GAMEID|DEL|USERID|
-| --- | --- | --- | --- | --- | --- |
-|?|delplayer|\0|1|\0|2|
+
+#### 1. The game leaves the host as usual
+
+#### 2. Gamehost sends command **delPlayer**
+    --> {"method": "delPlayer", "params": {"userid": 2}, "id": 4}
+    
+response:
+
+    <-- {"status": 0, "result": "ok", "id": 4}
 
 ### When the game starts or the hosts closes the game
-Gamehost sends command **delgame**
-|SIZE|COMMAND|DEL|GAMEID|
-| --- | --- | --- | --- |
-|9|delgame|\0|1|
+#### Gamehost sends command **delGame**
 
+    --> {"method": "delGame", "params": {"userid": 2}, "id": 4}
+
+response:
+    
+    <-- {"status": 0, "result": "ok", "id": 4}
+    
 
 The lobbyserver should check any open games for theier responsibilty and
 close "lost" games when required.
