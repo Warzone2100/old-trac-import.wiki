@@ -10,14 +10,5 @@ Note to Editors: This page should never link directly to a experimental build th
 ## Trunk Builds
 **[Trunk snapshot builds](http://forums.wz2100.net/viewtopic.php?f=6&t=2969)** - Test builds of trunk that we have requested feedback on.
 
-
-## Special Test Builds
-These builds contain data (or code) that may not yet be in the repository that we need feedback on.
-Please let us know what you think in their forum threads.
-
-* **[Vote on the new textures!](http://forums.wz2100.net/viewtopic.php?f=3&t=6101)** - Try the textures in #2013.
-* **[New testing build for 3.0 is now up!](http://forums.wz2100.net/viewtopic.php?f=1&t=6765)**
-
-
 ## Nightly Builds
 * [Nightly Builds by Fastdeath](http://buildbot.pc-dummy.net/files/) - Binaries for master and 2.3
