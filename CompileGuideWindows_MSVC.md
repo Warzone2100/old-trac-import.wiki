@@ -4,7 +4,7 @@
 
 NOTE: This is **highly out of date**!  If you are using VS2k10, you *MUST* compile all the libs yourself.
 
-NOTE: This is important, you *must* have these defined for VS2k10:
+NOTE: This is important, you *must* have these defined for VS2k10 (preprocessor definitions):
 ```
 _CRT_SECURE_NO_DEPRECATE;_CRT_NONSTDC_NO_DEPRECATE;YY_NO_UNISTD_H\;LOCALEDIR=\"\";YY_STATIC;_HAS_ITERATOR_DEBUGGING=0;_SECURE_SCL=0 
 ```
