@@ -2,6 +2,8 @@
 
 [[TOC]]
 
+NOTE: This is **highly out of date**!  If you are using VS2k10, you *MUST* compile all the libs yourself.
+
 This will guide you through the steps necessary to compile Warzone on Windows using Microsoft Visual C++. Alternatively, there is a guide dedicated to compiling with MinGW, the [Windows Compile Guide (MinGW)](https://github.com/Warzone2100/old-trac-import/wiki/Windows_Compile_Guide_(MinGW)#).
 
 ## Prerequesites
