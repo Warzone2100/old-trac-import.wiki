@@ -18,30 +18,30 @@ Developers:
 
  * -- <Buginator> : Programming
  * -- <Cyp> : Programming
+ * -- <dak180> : MacOSX Packaging
  * Gerard Krol <gerard_> : Programming, Textures
- * Guangcong Luo <Zarel> : Programming, Balancing, and Documentation
  * Per I. Mathisen <per> : Programming
  * Christian Ohm <cybersphinx> : Programming
  * -- <Safety0ff> : Programming, Tool Maintenance
  * Giel van Schijndel <Giel> : Programming and Debian Linux and Windows Packaging
- * Freddie Witherden <EvilGuru> : Programming and MacOSX Packaging
+ * Freddie Witherden <EvilGuru> : Programming
 
 Artists:
 
  * Bruce V. Edwards <cathuria> : 2D/3D Graphics
  * Elio Gubser <elio, ohyeh> : 2D Graphics
  * Thomas Barlow <Mysteryem> : 3D Graphics
- * Guangcong Luo <Zarel> : Programming, Balancing, and Documentation
  * Garrett Wiens-Kind <Neuralize> : Logo
 
 Documentation:
 
  * Steven Koenig <kreuvf> : Documentation, translation
- * Guangcong Luo <Zarel> : Programming, Balancing, and Documentation
  * Kim Metcalfe <lav-coyote25> : Documentation, Maps and Support
 
 Former contributors:
 
+ * Tim P. <kamaze> : Webmaster
+ * Guangcong Luo <Zarel> : Programming, Balancing, 2D Graphics and Documentation
  * Scott Balneaves <sbalneav> : Programming
  * Roman C. <troman> : Programming and Scripting + Scripting-engine rewrite and AI
  * Denis Dupeyron <charun> : Programming
@@ -70,4 +70,4 @@ Former contributors:
 
 Webmaster:
 
- * Tim P. <kamaze> : Webmaster
+ * -- <Fastdeath> : Webmaster
