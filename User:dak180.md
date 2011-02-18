@@ -35,8 +35,8 @@ Keeper of the Mac Builds
 
 #### Software
 
- * Mac OS X 10.6.4 (10F569)
- * Xcode 3.2.3
+ * Mac OS X 10.6.6 (10J567)
+ * Xcode 3.2.5
  * Svn 1.6.5
- * Git 1.7.3.1
- * Mercurial 1.6.4
+ * Git 1.7.4.1
+ * Mercurial 1.7.5
