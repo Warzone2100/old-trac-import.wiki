@@ -55,7 +55,7 @@ Choose “Build / Solution” from the menu.
 
 ## Final steps
 
-Take a look at the [Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) section.# Attachments
+Take a look at the [Coding ](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) section. :)# Attachments
 
 - [windows10_environment_variable_setting_0.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/CompileGuideWindows/MSVC/windows10_environment_variable_setting_0.png)
 - [windows10_environment_variable_setting_1.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/CompileGuideWindows/MSVC/windows10_environment_variable_setting_1.png)
