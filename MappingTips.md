@@ -135,6 +135,14 @@ Much like in Arizona, you can be a little slack about 3-way transitions between 
 
 ----
 
+## Most common map errors
+
+----
+
+## Map design tips
+
+----
+
 ## Making maps for v3.0+
 
 ### Arizona
@@ -143,13 +151,7 @@ Much like in Arizona, you can be a little slack about 3-way transitions between 
 
 ### Rockies
 
-----
 
-## Most common map errors
-
-----
-
-## Map design tips
 
 TODO: Finish this# Attachments
 
