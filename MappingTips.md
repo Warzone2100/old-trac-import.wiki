@@ -18,8 +18,6 @@ This guide is a collection of hints you'd like to hear on specific stages of mak
 
 ## Heightmaps
 
-### Intro
-
 A heightmap is a grayscale bitmap (image), the color of each point of which represents the height of particular map vertex: the light pixels are higher than the dark ones. Even though FlaME includes tools for height painting, using an external image editor and then importing the heightmap into FlaME usually turns out to be much more convenient, since little map editor will always lack features when compared to a full-featured image editor. But built-in height tools are still useful when you just need to quickly adjust a few tiles. 
 
 [GIMP](http://www.gimp.org/) is a good free image editor. You may also consider using a vector image editor like [Inkscape](http://inkscape.org/) for raw sketches. 
@@ -54,17 +52,17 @@ Even though all textures can be painted manually, FlaME provides an excellent se
 
 The main problem is that you can't paint any terrain on any terrain. That is, there is no way of painting snow on top of concrete in the Rocky Mountains tileset, because the transition tiles from concrete to snow are missing in game, and thus in FlaME. 
 
-The easiest way to paint the map is to start with filling it with some default terrain type, and then use an extremely-big cliff brush to paint all cliffs on it with one click, like on this picture:
+The easiest way to paint the map is to start with filling it with some default terrain type, and then use an extremely-big cliff brush to paint all cliffs on it with one click, like on the picture below. The cliff brush is not perfect, so you'd have to fix a few tiles manually (for example, by trying different angle value on each tile), but it's pretty easy anyway. 
 
 ![http://i52.tinypic.com/103tu7d.png](http://i52.tinypic.com/103tu7d.png)
 
 But for this trick to work, the default terrain should support painting cliffs on it. This works with red sand of Arizona, grey ground of Urban, and you can choose from gravel, gravel snow and snow in Rockies. 
 
-Below is a little set of hints on using brushes in different tilesets. Note that the situation changes dramatically with the introduction of the new terrain renderer. 
+Below is a little set of hints on using brushes in different tilesets. **Note:** this situation changes dramatically with the introduction of the new terrain renderer. New-renderer-specific texturing will be discussed later.
 
 ### Arizona
 
-The main problem of Arizona tileset is that there's no terrain that supports transition to both water and cliffs. You can only paint cliffs on red sand, but you can only transition to water from sand or green. Thus, if you want to paint transitions perfectly, the tanks will always be able to pass between the cliff and the water.  
+The main problem of Arizona tileset is that there's no terrain that supports transition to both water and cliffs. You can only paint cliffs on red sand, but you can only transition to water from sand or green. Thus, if you want to paint transitions perfectly, the tanks will always be able to pass between the cliff and the water.  But in fact you shouldn't really try to be perfect, especially on this tileset. 
 
 TODO: Finish this# Attachments
 
