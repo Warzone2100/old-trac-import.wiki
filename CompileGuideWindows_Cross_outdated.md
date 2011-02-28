@@ -14,7 +14,7 @@ You need the following packages: `subversion`, `nsis` (to build an installer), `
 
 For preparation, run "`./autogen.sh`", and to build an installer with correct translations "`./configure && make && make -Cpo update-po && make distclean`" (this is necessary until #1473 is fixed).
 
-You can configure the build with a `win32/__BUILD_CONFIG.USER` file, though currently there is only one relevant option, `HOST_TRIPLET`. This depends on the configuration of the used cross-compiler, on Debian unstable, this would be `HOST_TRIPLET=i586-mingw32msvc` which is already the default, you only need to set this if you need a different prefix. You can also put it in the command: "`win32/__BUILD_SCRIPT HOST_TRIPLET=i586-mingw32msvc`".
+You can configure the build with a `win32/__BUILD_CONFIG.USER` file, where you can set two options. `DOWNLOADS` specifies where downloaded source packages are saved, default is `win32/downloads`. You can set this to some other directory to not redownload the files after e.g. cleaning the complete source tree. `HOST_TRIPLET` depends on the configuration of the used cross-compiler, on Debian unstable, this would be `HOST_TRIPLET=i586-mingw32msvc` which is already the default, you only need to set this if you need a different prefix. These options can also be set when calling the build script: "`win32/__BUILD_SCRIPT HOST_TRIPLET=i586-mingw32msvc`".
 
 ### Building etc.
 
