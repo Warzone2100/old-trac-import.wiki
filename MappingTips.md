@@ -1,10 +1,10 @@
-## Map editors
+# Map editors
 
 [FlaME](http://forums.wz2100.net/viewtopic.php?f=5&t=5309) seems to be the easiest choice so far; this guide is mostly FlaME-specific. You may also consider using [[EditWorld]]. 
 
 Unfortunately, both of them run only on Windows. FlaME can be run in VirtualBox, but no success of running it under wine or mono is reported yet. There [was](http://forums.wz2100.net/viewtopic.php?f=5&t=4630&start=292) an earlier version of FlaME that worked on linux and MacOS via mono, but it's outdated and has several bad bugs. 
 
-## Map making plan
+# Map making plan
 
 This guide is a collection of hints you'd like to hear on specific stages of making a map. You can go through these stages in different order, but here is one of the ways that looks convenient and effective.
 
@@ -16,7 +16,7 @@ This guide is a collection of hints you'd like to hear on specific stages of mak
 5. Also add player bases. If you're making a symmetric map, player bases should be added last; otherwise, it's ok to mix this phase with the previous one. 
 6. Test how AI players behave on the map. Add some gateways, so that they knew where to build defenses. 
 
-## Heightmaps
+# Heightmaps
 
 A heightmap is a grayscale bitmap (image), the color of each point of which represents the height of particular map vertex: the light pixels are higher than the dark ones. Even though FlaME includes tools for height painting, using an external image editor and then importing the heightmap into FlaME usually turns out to be much more convenient, since little map editor will always lack features when compared to a full-featured image editor. But built-in height tools are still useful when you just need to quickly adjust a few tiles. 
 
@@ -24,7 +24,7 @@ A heightmap is a grayscale bitmap (image), the color of each point of which repr
 
 After you're done with the image, just import it into the FlaME. It should be in .PNG or .BMP format. When you want to modify the heightmap, you can either use built-in tools or export the heightmap back into .BMP file and then re-import it. 
 
-### Off-by-one
+### Off-by-one tips and tricks
 
 The first thing you should know about heightmaps is that a NxN pixel heightmap creates an (N-1)x(N-1) map. This is because the heightmap's pixels don't represent the height of tiles, but of their vertices (of their top left vertex, to be exact). This image is supposed to clarify it:
 
@@ -46,7 +46,7 @@ Here is an example illustrating this technique. The images are 2x zoomed for con
 
 ![http://i55.tinypic.com/30ng954.png](http://i55.tinypic.com/30ng954.png)
 
-## Brushes and cliffs
+# Brushes and cliffs
 
 Even though all textures can be painted manually, FlaME provides an excellent set of brushes that greatly simplify texture painting. But they can be a bit confusing, because of limitations of the game engine, especially of the original terrain renderer. 
 
@@ -62,7 +62,47 @@ Below is a little set of hints on using brushes in different tilesets. **Note:**
 
 ### Arizona
 
-The main problem of Arizona tileset is that there's no terrain that supports transition to both water and cliffs. You can only paint cliffs on red sand, but you can only transition to water from sand or green. Thus, if you want to paint transitions perfectly, the tanks will always be able to pass between the cliff and the water.  But in fact you shouldn't really try to be perfect, especially on this tileset. 
+The main problem of Arizona tileset is that there's no terrain that supports transition to both water and cliffs. You can only paint cliffs on red, but you can only transition to water from sand or green. Thus, if you want to paint transitions perfectly, the tanks will always be able to pass between the cliff and the water.  But in fact you shouldn't really try to be perfect, especially on this tileset; it's not too bad if red-to-sand transition near the cliff will be a little sharp, and you only need to have this on a couple of tiles at most. 
+
+Red is obvious choice for default terrain. It is also the only terrain that supports concrete and roads (and tracks). 
+
+Also, there are no three-way transitions between red, sand and yellow, even though all pairwise transitions are good enough. Still, yellow and sand colors are very similar, and the eye doesn't notice a lack of a few transitional tiles between them, so in fact it's possible to mix them. The screenshot below is taken on a stock map, Startup; you can easily see cheap yellow-to-sand transitions here.
+
+![http://i54.tinypic.com/n6896e.jpg](http://i54.tinypic.com/n6896e.jpg)
+
+Also, don't forget about brown-to-sand and brown-to-yellow. They look really great. 
+
+### Urban
+
+The urban landscape seems to be the most complicated of all, for it offers a lot of space for manual texturing. Still, brushes are pretty friendly with it. 
+
+Cliffs can only be painted on grey. Grey can also transition to water and supports roads and concrete, so it's an obvious choice for the initial filling. Water can also be put inside concrete. 
+
+Roads can be painted almost everywhere, but sometimes the road ending tiles are missing (eg, on concrete). 
+
+Many colorful terrain types are available here, easily mixable. The orange can be transitioned to almost anything. 
+
+### Rockies
+
+The best thing about rockies tileset is the ability to smoothly connect any two of the three different terrain types - gravel, gravel snow and snow - using cliffs. You don't even need any manual texturing for this; you just make cliff first, and then, for example, paint snow brush on the top and gravel brush on the bottom:
+
+![http://i56.tinypic.com/2z3p1dg.jpg](http://i56.tinypic.com/2z3p1dg.jpg)
+
+The water can be painted on grey and on grass. So, gray supports both water and cliffs; it is an obvious choice for default terrain, unless you have something very specific in mind. 
+
+Roads and concrete can only be painted on dirt. 
+
+Much like in Arizona, you can be a little slack about 3-way transitions between gravel, grass and dirt. 
+
+# Manual texturing
+
+# Features
+
+# Bots and gateways
+
+# Checklist of most common map errors
+
+# Map design tips
 
 TODO: Finish this# Attachments
 
