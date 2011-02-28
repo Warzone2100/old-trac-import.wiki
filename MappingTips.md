@@ -1,10 +1,14 @@
-# Map editors
+# Mapping Tips
+
+This is a (unfinished) collection of tips and tricks that might help you to make beautiful maps quickly and efficienly. 
+
+## Map editors
 
 [FlaME](http://forums.wz2100.net/viewtopic.php?f=5&t=5309) seems to be the easiest choice so far; this guide is mostly FlaME-specific. You may also consider using [[EditWorld]]. 
 
 Unfortunately, both of them run only on Windows. FlaME can be run in VirtualBox, but no success of running it under wine or mono is reported yet. There [was](http://forums.wz2100.net/viewtopic.php?f=5&t=4630&start=292) an earlier version of FlaME that worked on linux and MacOS via mono, but it's outdated and has several bad bugs. There is also an [unfinished project](http://sourceforge.net/projects/wz2100mapeditor/) of a cross-platform map editor in Qt.
 
-# Map making plan
+## Map making plan
 
 This guide is a collection of hints you'd like to hear on specific stages of making a map. You can go through these stages in different order, but here is one of the ways that looks convenient and effective.
 
@@ -16,7 +20,7 @@ This guide is a collection of hints you'd like to hear on specific stages of mak
 5. Also add player bases. If you're making a symmetric map, player bases should be added last; otherwise, it's ok to mix this phase with the previous one. 
 6. Test how AI players behave on the map. Add some gateways, so that they knew where to build defenses. 
 
-# Heightmaps
+## Heightmaps
 
 A heightmap is a grayscale bitmap (image), the color of each point of which represents the height of particular map vertex: the light pixels are higher than the dark ones. Even though FlaME includes tools for height painting, using an external image editor and then importing the heightmap into FlaME usually turns out to be much more convenient, since little map editor will always lack features when compared to a full-featured image editor. But built-in height tools are still useful when you just need to quickly adjust a few tiles. 
 
@@ -46,7 +50,7 @@ Here is an example illustrating this technique. The images are 2x zoomed for con
 
 ![http://i55.tinypic.com/30ng954.png](http://i55.tinypic.com/30ng954.png)
 
-# Brushes and cliffs
+## Brushes and cliffs
 
 Even though all textures can be painted manually, FlaME provides an excellent set of brushes that greatly simplify texture painting. But they can be a bit confusing, because of limitations of the game engine, especially of the original terrain renderer. 
 
@@ -94,17 +98,17 @@ Roads and concrete can only be painted on dirt.
 
 Much like in Arizona, you can be a little slack about 3-way transitions between gravel, grass and dirt. 
 
-# Manual texturing
+## Manual texturing
 
-# Features
+## Features
 
-# Bots and gateways
+## Bots and gateways
 
-# Making maps for v3.0+
+## Making maps for v3.0+
 
-# Most common map errors
+## Most common map errors
 
-# Map design tips
+## Map design tips
 
 TODO: Finish this# Attachments
 
