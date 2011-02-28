@@ -2,11 +2,16 @@
 
 This is a (unfinished) collection of tips and tricks that might help you to make beautiful maps quickly and efficienly. 
 
+
+----
+
 ## Map editors
 
 [FlaME](http://forums.wz2100.net/viewtopic.php?f=5&t=5309) seems to be the easiest choice so far; this guide is mostly FlaME-specific. You may also consider using [[EditWorld]]. 
 
 Unfortunately, both of them run only on Windows. FlaME can be run in VirtualBox, but no success of running it under wine or mono is reported yet. There [was](http://forums.wz2100.net/viewtopic.php?f=5&t=4630&start=292) an earlier version of FlaME that worked on linux and MacOS via mono, but it's outdated and has several bad bugs. There is also an [unfinished project](http://sourceforge.net/projects/wz2100mapeditor/) of a cross-platform map editor in Qt.
+
+----
 
 ## Map making plan
 
@@ -19,6 +24,8 @@ This guide is a collection of hints you'd like to hear on specific stages of mak
 4. Add some eyecandy, like more beautiful textures and decals, and some oil resources and scavengers. 
 5. Also add player bases. If you're making a symmetric map, player bases should be added last; otherwise, it's ok to mix this phase with the previous one. 
 6. Test how AI players behave on the map. Add some gateways, so that they knew where to build defenses. 
+
+----
 
 ## Heightmaps
 
@@ -49,6 +56,8 @@ The FlaME's cliff brush automatically finds tiles suitable for cliffs by analyzi
 Here is an example illustrating this technique. The images are 2x zoomed for conveinence.
 
 ![http://i55.tinypic.com/30ng954.png](http://i55.tinypic.com/30ng954.png)
+
+----
 
 ## Brushes and cliffs
 
@@ -98,6 +107,9 @@ Roads and concrete can only be painted on dirt.
 
 Much like in Arizona, you can be a little slack about 3-way transitions between gravel, grass and dirt. 
 
+
+----
+
 ## Manual texturing
 
 ### Arizona
@@ -105,6 +117,8 @@ Much like in Arizona, you can be a little slack about 3-way transitions between 
 ### Urban
 
 ### Rockies
+
+----
 
 ## Features
 
@@ -114,7 +128,11 @@ Much like in Arizona, you can be a little slack about 3-way transitions between 
 
 ### Rockies
 
+----
+
 ## Bots and gateways
+
+----
 
 ## Making maps for v3.0+
 
@@ -124,7 +142,11 @@ Much like in Arizona, you can be a little slack about 3-way transitions between 
 
 ### Rockies
 
+----
+
 ## Most common map errors
+
+----
 
 ## Map design tips
 
