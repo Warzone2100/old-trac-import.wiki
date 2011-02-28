@@ -24,7 +24,7 @@ The whole process is handled by `win32/__BUILD_SCRIPT` (run it like that from th
 
 After a successful compile run, the binary is located in `win32/build/src/warzone2100.exe`, the installer in `win32/build/pkg/nsis/`.
 
-To remove the compiled files use the `clean` option to the script, `very-clean` also removes the downloaded sources. Those are saved in `win32/downloads` (except for QuesoGLC, which gets exported from SVN to win32/libs/quesoglc).
+To remove the compiled files use the `clean` option to the script, `very-clean` also removes the downloaded sources. Those are saved in `win32/downloads`.
 # Attachments
 
 - [devpkg-2.1.crosswin.tar.lzma](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/CompileGuideWindows/Cross-outdated/devpkg-2.1.crosswin.tar.lzma)
