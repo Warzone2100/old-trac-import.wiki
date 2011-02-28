@@ -1,7 +1,8 @@
+[[TOC]]
+
 # Mapping Tips
 
 This is a (unfinished) collection of tips and tricks that might help you to make beautiful maps quickly and efficienly. 
-
 
 ----
 
