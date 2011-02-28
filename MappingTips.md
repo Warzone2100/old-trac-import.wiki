@@ -100,11 +100,29 @@ Much like in Arizona, you can be a little slack about 3-way transitions between 
 
 ## Manual texturing
 
+### Arizona
+
+### Urban
+
+### Rockies
+
 ## Features
+
+### Arizona
+
+### Urban
+
+### Rockies
 
 ## Bots and gateways
 
 ## Making maps for v3.0+
+
+### Arizona
+
+### Urban
+
+### Rockies
 
 ## Most common map errors
 
