@@ -1,0 +1,70 @@
+## Map editors
+
+[FlaME](http://forums.wz2100.net/viewtopic.php?f=5&t=5309) seems to be the easiest choice so far; this guide is mostly FlaME-specific. You may also consider using [[EditWorld]]. 
+
+Unfortunately, both of them run only on Windows. FlaME can be run in VirtualBox, but no success of running it under wine or mono is reported yet. There [was](http://forums.wz2100.net/viewtopic.php?f=5&t=4630&start=292) an earlier version of FlaME that worked on linux and MacOS via mono, but it's outdated and has several bad bugs. 
+
+## Map making plan
+
+This guide is a collection of hints you'd like to hear on specific stages of making a map. You can go through these stages in different order, but here is one of the ways that looks convenient and effective.
+
+0. Have some plan of the map in your mind.
+1. Paint a rough heightmap. On this point, you fix the location of all cliffs and ramps on the map, but you're free to revise the hills later.
+2. Import heightmap into FlaME, choose tileset, fill the map with a some default terrain and paint the cliffs. 
+3. You can already test the map at this point, by putting a couple of players on it, compiling it and running the game. You can see if the cliffs are painted correctly, measure the distances, etc.
+4. Add some eyecandy, like more beautiful textures and decals, and some oil resources and scavengers. 
+5. Also add player bases. If you're making a symmetric map, player bases should be added last; otherwise, it's ok to mix this phase with the previous one. 
+6. Test how AI players behave on the map. Add some gateways, so that they knew where to build defenses. 
+
+## Heightmaps
+
+### Intro
+
+A heightmap is a grayscale bitmap (image), the color of each point of which represents the height of particular map vertex: the light pixels are higher than the dark ones. Even though FlaME includes tools for height painting, using an external image editor and then importing the heightmap into FlaME usually turns out to be much more convenient, since little map editor will always lack features when compared to a full-featured image editor. But built-in height tools are still useful when you just need to quickly adjust a few tiles. 
+
+[GIMP](http://www.gimp.org/) is a good free image editor. You may also consider using a vector image editor like [Inkscape](http://inkscape.org/) for raw sketches. 
+
+After you're done with the image, just import it into the FlaME. It should be in .PNG or .BMP format. When you want to modify the heightmap, you can either use built-in tools or export the heightmap back into .BMP file and then re-import it. 
+
+### Off-by-one
+
+The first thing you should know about heightmaps is that a NxN pixel heightmap creates an (N-1)x(N-1) map. This is because the heightmap's pixels don't represent the height of tiles, but of their vertices (of their top left vertex, to be exact). This image is supposed to clarify it:
+
+![http://i53.tinypic.com/2nsnp4y.png](http://i53.tinypic.com/2nsnp4y.png)
+
+This is especially important in the case you're trying to make a **symmetric** map. In this case, you should explicitly add a one pixel wide line on the right and bottom of the heightmap. The following image is a perfectly symmetric heightmap; it's 97x97, so the map will be 96x96 tiles, and the black borderline on right and bottom is a necessary part of it. Without it, the borders of the map would have been unfair, giving the top left player more space to build. The image is 2x zoomed for conveinence.
+
+![http://i56.tinypic.com/107uafq.png](http://i56.tinypic.com/107uafq.png)
+
+Another issue you should be aware of is that canyons and walls you paint on the heightmap will be one tile narrower than you actually see. 
+
+![http://i51.tinypic.com/2nk8h1d.png](http://i51.tinypic.com/2nk8h1d.png)
+
+### Provisional heightmap technique
+
+The FlaME's cliff brush automatically finds tiles suitable for cliffs by analyzing the heightmap. But it is not perfect; if you paint a very complicated heightmap with a lot of noise, even a human won't be sure where the cliffs are supposed to be on it. Thus, it is a good idea to create a simplier version of the heightmap especially to simplify the cliff painting process. Once you have such a heightmap, you can paint the whole map's cliffs with one click. After cliffs are fixed, you can work more on the heightmap, adding more little hills and pits that don't need cliffs around them.
+
+Here is an example illustrating this technique. The images are 2x zoomed for conveinence.
+
+![http://i55.tinypic.com/30ng954.png](http://i55.tinypic.com/30ng954.png)
+
+## Brushes
+
+Even though all textures can be painted manually, FlaME provides an excellent set of brushes that greatly simplify texture painting. But they can be a bit confusing, because of limitations of the game engine, especially of the original terrain renderer. 
+
+The main problem is that you can't paint any terrain on any terrain. That is, there is no way of painting snow on top of concrete in the Rocky Mountains tileset, because the transition tiles from concrete to snow are missing in game, and thus in FlaME. Below is a little set of using brushes in different tilesets.
+
+### Arizona
+
+TODO: Finish this# Attachments
+
+- [103tu7d.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTips/103tu7d.png)
+- [107uafq.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTips/107uafq.png)
+- [2nk8h1d.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTips/2nk8h1d.png)
+- [2nsnp4y.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTips/2nsnp4y.png)
+- [30ng954.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTips/30ng954.png)
+- [51aidt.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTips/51aidt.png)
+- [gateways.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTips/gateways.jpg)
+- [huts.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTips/huts.jpg)
+- [newtiles.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTips/newtiles.png)
+- [offby1_newr.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTips/offby1_newr.png)
