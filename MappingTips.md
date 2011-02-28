@@ -2,7 +2,7 @@
 
 [FlaME](http://forums.wz2100.net/viewtopic.php?f=5&t=5309) seems to be the easiest choice so far; this guide is mostly FlaME-specific. You may also consider using [[EditWorld]]. 
 
-Unfortunately, both of them run only on Windows. FlaME can be run in VirtualBox, but no success of running it under wine or mono is reported yet. There [was](http://forums.wz2100.net/viewtopic.php?f=5&t=4630&start=292) an earlier version of FlaME that worked on linux and MacOS via mono, but it's outdated and has several bad bugs. 
+Unfortunately, both of them run only on Windows. FlaME can be run in VirtualBox, but no success of running it under wine or mono is reported yet. There [was](http://forums.wz2100.net/viewtopic.php?f=5&t=4630&start=292) an earlier version of FlaME that worked on linux and MacOS via mono, but it's outdated and has several bad bugs. There is also an [url=http://sourceforge.net/projects/wz2100mapeditor/]unfinished project[/url] of a cross-platform map editor in Qt.
 
 # Map making plan
 
