@@ -42,19 +42,29 @@ Another issue you should be aware of is that canyons and walls you paint on the 
 
 ### Provisional heightmap technique
 
-The FlaME's cliff brush automatically finds tiles suitable for cliffs by analyzing the heightmap. But it is not perfect; if you paint a very complicated heightmap with a lot of noise, even a human won't be sure where the cliffs are supposed to be on it. Thus, it is a good idea to create a simplier version of the heightmap especially to simplify the cliff painting process. Once you have such a heightmap, you can paint the whole map's cliffs with one click. After cliffs are fixed, you can work more on the heightmap, adding more little hills and pits that don't need cliffs around them.
+The FlaME's cliff brush automatically finds tiles suitable for cliffs by analyzing the heightmap. But it is not perfect; if you paint a very complicated heightmap with a lot of noise, even a human won't be sure where the cliffs are supposed to be on it. Thus, it is a good idea to create a simplier version of the heightmap especially to simplify the cliff painting process. Once you have such a heightmap, you can paint the whole map's cliffs with one click (see below). After cliffs are fixed, you can work more on the heightmap, adding more little hills and pits that don't need cliffs around them.
 
 Here is an example illustrating this technique. The images are 2x zoomed for conveinence.
 
 ![http://i55.tinypic.com/30ng954.png](http://i55.tinypic.com/30ng954.png)
 
-## Brushes
+## Brushes and cliffs
 
 Even though all textures can be painted manually, FlaME provides an excellent set of brushes that greatly simplify texture painting. But they can be a bit confusing, because of limitations of the game engine, especially of the original terrain renderer. 
 
-The main problem is that you can't paint any terrain on any terrain. That is, there is no way of painting snow on top of concrete in the Rocky Mountains tileset, because the transition tiles from concrete to snow are missing in game, and thus in FlaME. Below is a little set of using brushes in different tilesets.
+The main problem is that you can't paint any terrain on any terrain. That is, there is no way of painting snow on top of concrete in the Rocky Mountains tileset, because the transition tiles from concrete to snow are missing in game, and thus in FlaME. 
+
+The easiest way to paint the map is to start with filling it with some default terrain type, and then use an extremely-big cliff brush to paint all cliffs on it with one click, like on this picture:
+
+![http://i52.tinypic.com/103tu7d.png](http://i52.tinypic.com/103tu7d.png)
+
+But for this trick to work, the default terrain should support painting cliffs on it. This works with red sand of Arizona, grey ground of Urban, and you can choose from gravel, gravel snow and snow in Rockies. 
+
+Below is a little set of hints on using brushes in different tilesets. Note that the situation changes dramatically with the introduction of the new terrain renderer. 
 
 ### Arizona
+
+The main problem of Arizona tileset is that there's no terrain that supports transition to both water and cliffs. You can only paint cliffs on red sand, but you can only transition to water from sand or green. Thus, if you want to paint transitions perfectly, the tanks will always be able to pass between the cliff and the water.  
 
 TODO: Finish this# Attachments
 
