@@ -90,7 +90,7 @@ Also, don't forget about brown-to-sand and brown-to-yellow. They can look really
 
 The urban landscape seems to be the most complicated of all, for it offers a lot of space for manual texturing. Still, brushes are pretty friendly with it. 
 
-Cliffs can only be painted on grey. Grey can also transition to water and supports roads and concrete, so it's an obvious choice for the initial filling. Water can also be put inside concrete. 
+Cliffs can only be painted on grey. Grey can also transition to water and supports roads and concrete, so it's an obvious choice for the initial filling. Water can also be put inside concrete, and too bad there are no three-way grey-concrete-water transitions. 
 
 Roads can be painted almost everywhere, but sometimes the road ending tiles are missing (eg, on concrete). 
 
@@ -119,9 +119,21 @@ This tab also allows you to reassign tile types. This means that you can make, f
 
 For convenience, in this text we will refer to the tiles by their numbers. To see the tile numbers, use the "Display tile numbers" checkbox.
 
+This is how the "Textures" tab should normally look with all info shown:
+
+![http://i51.tinypic.com/51aidt.png](http://i51.tinypic.com/51aidt.png)
+
 ### Arizona
 
-Arizona tileset has an excellent support for craters. They can be placed on red, yellow, brown and green (the yellow crater looks well both on yellow and sand), and double craters can be placed on yellow/sand and red. To make 2x2 crater painting easy, disable the "Randomize" checkbox; but don't forget to enable it when painting 1x1 craters, or they'll look identical.
+Arizona tileset has an excellent support for craters. They can be placed on red, yellow, brown and green (the yellow crater looks well both on yellow and sand), and double craters can be placed on yellow/sand and red. To make 2x2 crater painting easy, disable the "Randomize" checkbox; but don't forget to enable it when painting 1x1 craters, or all your craters will look identical. Of course, you can manually rotate them later. Rotating 2x2 craters can also be done by copy-paste'ing. 
+
+Arizona tileset also offers a diagonal cliff tile (tile #18), that can be used for connecting three-way cliffs; even though the cliff brush doesn't use this tile, it should be used in quite a few places to make mountains look properly:
+
+![http://i51.tinypic.com/2hci05l.jpg](http://i51.tinypic.com/2hci05l.jpg)
+
+It can also be used for painting the whole mountain with cliff texture; the latter is a bit non-canon (not used on stock maps) and doesn't look very well in FlaME, but looks nice and curious in-game:
+
+![http://i55.tinypic.com/2ln8zlt.jpg](http://i55.tinypic.com/2ln8zlt.jpg)
 
 ### Urban
 
