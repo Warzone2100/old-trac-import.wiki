@@ -50,9 +50,9 @@ Another issue you should be aware of is that canyons and walls you paint on the 
 
 ![http://i51.tinypic.com/2nk8h1d.png](http://i51.tinypic.com/2nk8h1d.png)
 
-### Provisional heightmap technique
+### [=#provisional Provisional heightmap technique]
 
-The FlaME's cliff brush automatically finds tiles suitable for cliffs by analyzing the heightmap. But it is not perfect; if you paint a very complicated heightmap with a lot of noise, even a human won't be sure where the cliffs are supposed to be on it. Thus, it is a good idea to create a simplier version of the heightmap especially to simplify the cliff painting process. Once you have such a heightmap, you can paint the whole map's cliffs with one click (see below). After cliffs are fixed, you can work more on the heightmap, adding more little hills and pits that don't need cliffs around them.
+The FlaME's cliff brush automatically finds tiles suitable for cliffs by analyzing the heightmap. But it is not perfect; if you paint a very complicated heightmap with a lot of noise, even a human won't be sure where the cliffs are supposed to be on it. Thus, it is a good idea to create a simplier version of the heightmap especially to simplify the cliff painting process. Once you have such a heightmap, you can paint the whole map's cliffs with one click ([#cliffs see below]). After cliffs are fixed, you can work more on the heightmap, adding more little hills and pits that don't need cliffs around them.
 
 Here is an example illustrating this technique. The images are 2x zoomed for conveinence.
 
@@ -62,11 +62,11 @@ Here is an example illustrating this technique. The images are 2x zoomed for con
 
 ## Brushes and cliffs
 
-Even though all textures can be painted manually, FlaME provides an excellent set of brushes that greatly simplify texture painting. But they can be a bit confusing, because of limitations of the game engine, especially of the original terrain renderer. 
+Even though all textures can be painted manually, FlaME's "Terrain painter" tab provides an excellent set of brushes that greatly simplify texture painting. But they can be a bit confusing, because of limitations of the game engine, especially of the original terrain renderer. 
 
 The main problem is that you can't paint any terrain on any terrain. That is, there is no way of painting snow on top of concrete in the Rocky Mountains tileset, because the transition tiles from concrete to snow are missing in game, and thus in FlaME. 
 
-The easiest way to paint the map is to start with filling it with some default terrain type, and then use an extremely-big cliff brush to paint all cliffs on it with one click, like on the picture below. The cliff brush is not perfect, so you'd have to fix a few tiles manually (for example, by trying different angle value on each tile), but it's pretty easy anyway. 
+[=#cliffs The easiest way] to paint the map is to start with filling it with some default terrain type, and then use an extremely-big cliff brush to paint all cliffs on it with one click, like on the picture below. The cliff brush is not perfect, so you'd have to fix a few tiles manually (for example, by trying different angle value on each tile), but it's pretty easy anyway (especially if a [#provisional provisional heightmap] is used). 
 
 ![http://i52.tinypic.com/103tu7d.png](http://i52.tinypic.com/103tu7d.png)
 
@@ -76,7 +76,7 @@ Below is a little set of hints on using brushes in different tilesets. **Note:**
 
 ### Arizona
 
-The main problem of Arizona tileset is that there's no terrain that supports transition to both water and cliffs. You can only paint cliffs on red, but you can only transition to water from sand or green. Thus, if you want to paint transitions perfectly, the tanks will always be able to pass between the cliff and the water.  But in fact you shouldn't really try to be perfect, especially on this tileset; it's not too bad if red-to-sand transition near the cliff will be a little sharp, and you only need to have this on a couple of tiles at most. 
+The main problem of Arizona tileset is that there's no terrain that supports transition to both water and cliffs. You can only paint cliffs on red, but you can only transition to water from sand or green. Thus, if you want to paint transitions perfectly, the tanks will always be able to pass between the cliff and the water.  But in fact you shouldn't really try to be perfect, especially on this tileset; it's not too bad if red-to-sand transition near the cliff will be a little sharp, and you only need to have this on a couple of tiles at most; but this will require some manual work. 
 
 Red is obvious choice for default terrain. It is also the only terrain that supports concrete and roads (and tracks). 
 
@@ -84,7 +84,7 @@ Also, there are no three-way transitions between red, sand and yellow, even thou
 
 ![http://i54.tinypic.com/n6896e.jpg](http://i54.tinypic.com/n6896e.jpg)
 
-Also, don't forget about brown-to-sand and brown-to-yellow. They look really great. 
+Also, don't forget about brown-to-sand and brown-to-yellow. They can look really great. 
 
 ### Urban
 
@@ -113,7 +113,15 @@ Much like in Arizona, you can be a little slack about 3-way transitions between 
 
 ## Manual texturing
 
+Manual texturing is modifying map tile-by-tile using the "Textures" tab. You should only use this to do things that are impossible with the brushes provided by the "Terrain painter" tab. The "Textures" tab can be used to both break the tileset rules and make use of the tileset's extra features. 
+
+This tab also allows you to reassign tile types. This means that you can make, for example, all crater tiles to be considered to be cliffs, and thus become unpassable and unbuildable. There are other tricks you can do with it as well. To see the current tile types, use the "Display tile types" checkbox at the bottom of this tab.
+
+For convenience, in this text we will refer to the tiles by their numbers. To see the tile numbers, use the "Display tile numbers" checkbox.
+
 ### Arizona
+
+Arizona tileset has an excellent support for craters. They can be placed on red, yellow, brown and green (the yellow crater looks well both on yellow and sand), and double craters can be placed on yellow/sand and red. To make 2x2 crater painting easy, disable the "Randomize" checkbox; but don't forget to enable it when painting 1x1 craters, or they'll look identical.
 
 ### Urban
 
