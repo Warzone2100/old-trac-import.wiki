@@ -102,7 +102,7 @@ The best thing about rockies tileset is the ability to smoothly connect any two 
 
 ![http://i56.tinypic.com/28w1d8k.jpg](http://i56.tinypic.com/28w1d8k.jpg)
 
-Three-way transitions between cliffs and any two of these three snow densities are unavailable, but you see the picture below for possible workarounds:
+Three-way transitions between cliffs and any two of these three snow densities are unavailable, but you see the picture below for possible workarounds (this sometimes requires manually fixing the direction of some tiles).
 
 ![http://i54.tinypic.com/28la0ax.jpg](http://i54.tinypic.com/28la0ax.jpg)
 
@@ -127,11 +127,13 @@ This is how the "Textures" tab should normally look with all info shown:
 
 ![http://i51.tinypic.com/51aidt.png](http://i51.tinypic.com/51aidt.png)
 
+Every time you finish with any major manual texturing, you should use the "Reinterpret terrain" button, so that FlaME brushes were aware of the changes you made; you can also use this button when you're importing a compiled (*.wz) map, so that brushes could work on it.
+
 ### Arizona
 
 Arizona tileset has an excellent support for craters. They can be placed on red, yellow, brown and green (the yellow crater looks well both on yellow and sand), and double craters can be placed on yellow/sand and red. To make 2x2 crater painting easy, disable the "Randomize" checkbox; but don't forget to enable it when painting 1x1 craters, or all your craters will look identical. Of course, you can manually rotate them later. Rotating 2x2 craters can also be done by copy-paste'ing. 
 
-Arizona tileset also offers a diagonal cliff tile (tile #18), that can be used for connecting three-way cliffs; even though the cliff brush doesn't use this tile, it should be used in quite a few places to make mountains look properly:
+Arizona tileset also offers a diagonal cliff tile (that is, tile number 18), that can be used for connecting three-way cliffs; even though the cliff brush doesn't use this tile, it should be used in quite a few places to make mountains look properly:
 
 ![http://i51.tinypic.com/2hci05l.jpg](http://i51.tinypic.com/2hci05l.jpg)
 
