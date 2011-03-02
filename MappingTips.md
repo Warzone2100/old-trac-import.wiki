@@ -82,7 +82,7 @@ Red is obvious choice for default terrain. It is also the only terrain that supp
 
 Also, there are no three-way transitions between red, sand and yellow, even though all pairwise transitions are good enough. Still, yellow and sand colors are very similar, and the eye doesn't notice a lack of a few transitional tiles between them, so in fact it's possible to mix them. The screenshot below is taken on a stock map, Startup; you can easily see cheap yellow-to-sand transitions here.
 
-![http://i54.tinypic.com/n6896e.jpg](http://i54.tinypic.com/n6896e.jpg)
+![http://i54.tinypic.com/9ay0ow.jpg](http://i54.tinypic.com/9ay0ow.jpg)
 
 Also, don't forget about brown-to-sand and brown-to-yellow. They can look really great. 
 
@@ -100,9 +100,13 @@ Many colorful terrain types are available here, easily mixable. The orange can b
 
 The best thing about rockies tileset is the ability to smoothly connect any two of the three different terrain types - gravel, gravel snow and snow - using cliffs. You don't even need any manual texturing for this; you just make cliff first, and then, for example, paint snow brush on the top and gravel brush on the bottom:
 
-![http://i56.tinypic.com/2z3p1dg.jpg](http://i56.tinypic.com/2z3p1dg.jpg)
+![http://i56.tinypic.com/28w1d8k.jpg](http://i56.tinypic.com/28w1d8k.jpg)
 
-The water can be painted on grey and on grass. So, gray supports both water and cliffs; it is an obvious choice for default terrain, unless you have something very specific in mind. 
+Three-way transitions between cliffs and any two of these three snow densities are unavailable, but you see the picture below for possible workarounds:
+
+![http://i54.tinypic.com/28la0ax.jpg](http://i54.tinypic.com/28la0ax.jpg)
+
+The water can be painted on grey and on grass. So, gray supports both water and cliffs; it is an obvious choice for default terrain, unless you have something very specific in mind. Unfortunately, three-way water-grey-grass transitions are unavailable. 
 
 Roads and concrete can only be painted on dirt. 
 
