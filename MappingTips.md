@@ -24,7 +24,8 @@ This guide is a collection of hints you'd like to hear on specific stages of mak
 3. You can already test the map at this point, by putting a couple of players on it, compiling it and running the game. You can see if the cliffs are painted correctly, measure the distances, etc.
 4. Add some eyecandy, like more beautiful textures and decals, and some oil resources and scavengers. 
 5. Also add player bases. If you're making a symmetric map, player bases should be added last; otherwise, it's ok to mix this phase with the previous one. 
-6. Test how AI players behave on the map. Add some gateways, so that they knew where to build defenses. 
+6. Add a few random hills to the heightmap to make it a bit more varied, senseful, and, actually, beautiful as well. It's fine to delay this phase as much as you want. 
+7. Test how AI players behave on the map. Add some gateways, so that they knew where to build defenses. 
 
 ----
 
@@ -86,11 +87,13 @@ Also, there are no three-way transitions between red, sand and yellow, even thou
 
 Also, don't forget about brown-to-sand and brown-to-yellow. They can look really great. 
 
+Transitioning sand-to-green-via-brown-near-water is also possible, but requires manual texturing. 
+
 ### Urban
 
 The urban landscape seems to be the most complicated of all, for it offers a lot of space for manual texturing. Still, brushes are pretty friendly with it. 
 
-Cliffs can only be painted on grey. Grey can also transition to water and supports roads and concrete, so it's an obvious choice for the initial filling. Water can also be put inside concrete, and too bad there are no three-way grey-concrete-water transitions. 
+Cliffs can only be painted on grey. Grey can also transition to water and supports roads and concrete, so it's an obvious choice for the initial filling. Still, later, with manual texturing, you will be able to paint more different types of cliffs. Water can also be put inside concrete, and too bad there are no three-way grey-concrete-water transitions. 
 
 Roads can be painted almost everywhere, but sometimes the road ending tiles are missing (eg, on concrete). 
 
@@ -102,16 +105,17 @@ The best thing about rockies tileset is the ability to smoothly connect any two 
 
 ![http://i56.tinypic.com/28w1d8k.jpg](http://i56.tinypic.com/28w1d8k.jpg)
 
-Three-way transitions between cliffs and any two of these three snow densities are unavailable, but you see the picture below for possible workarounds (this sometimes requires manually fixing the direction of some tiles).
+Three-way transitions between cliffs and any two of these three snow densities are unavailable, but you see the picture below for possible workarounds (this sometimes requires manually fixing the direction of a few tiles).
 
 ![http://i54.tinypic.com/28la0ax.jpg](http://i54.tinypic.com/28la0ax.jpg)
 
 The water can be painted on grey and on grass. So, gray supports both water and cliffs; it is an obvious choice for default terrain, unless you have something very specific in mind. Unfortunately, three-way water-grey-grass transitions are unavailable. 
 
+Thus, when your heightmap is just finished, and you see your map in FlaME for the first time, it's most likely all dull and gray. In fact, you'll hate your Rockies map until it's almost finished; it's all right, no need to worry about it. 
+
 Roads and concrete can only be painted on dirt. 
 
 Much like in Arizona, you can be a little slack about 3-way transitions between gravel, grass and dirt. 
-
 
 ----
 
@@ -133,13 +137,23 @@ Every time you finish with any major manual texturing, you should use the "Reint
 
 Arizona tileset has an excellent support for craters. They can be placed on red, yellow, brown and green (the yellow crater looks well both on yellow and sand), and double craters can be placed on yellow/sand and red. To make 2x2 crater painting easy, disable the "Randomize" checkbox; but don't forget to enable it when painting 1x1 craters, or all your craters will look identical. Of course, you can manually rotate them later. Rotating 2x2 craters can also be done by copy-paste'ing. 
 
-Arizona tileset also offers a diagonal cliff tile (that is, tile number 18), that can be used for connecting three-way cliffs; even though the cliff brush doesn't use this tile, it should be used in quite a few places to make mountains look properly:
+Arizona tileset also offers a diagonal cliff tile (that is, tile No.18), that can be used for connecting three-way cliffs; even though the cliff brush doesn't use this tile, it should be used in quite a few places to make mountains look properly:
 
 ![http://i51.tinypic.com/2hci05l.jpg](http://i51.tinypic.com/2hci05l.jpg)
 
-It can also be used for painting the whole mountain with cliff texture; the latter is a bit non-canon (not used on stock maps) and doesn't look very well in FlaME, but looks nice and curious in-game:
+When painting cliffs, you should always try to make the stripes of the cliff texture parallel to the gradient of the heightmap. This is true for this diagonal cliff tile too. 
+
+Tile No.18 can also be used for painting the whole mountain with cliff texture; the latter is a bit non-canon (not used on stock maps) and doesn't look very well in FlaME, but looks nice and curious in-game:
 
 ![http://i55.tinypic.com/2ln8zlt.jpg](http://i55.tinypic.com/2ln8zlt.jpg)
+
+With tiles No.13 and No.30 you can make sand-to-green transitions at the coast. 
+
+Tile No.37 can help you in connecting roads and tracks, even though road and track painting tools are unaware of it; but even when you don't place tracks nearby, this tile can help you make your road look a bit dusty. Another nice way of making dusty roads is breaking them from time to time. You should  also consider using tiles No.60 and No.61: they are usually painted near roads, parallel to them, making the road more bright and sunken. Here is an example of a well-painted road (from the Startup map again):
+
+![http://i55.tinypic.com/2im5oic.jpg](http://i55.tinypic.com/2im5oic.jpg)
+
+Last but not least, the red sand itself can be made pretty varied. Tiles No.44 and No.74 are pretty different from other red tiles.
 
 ### Urban
 
