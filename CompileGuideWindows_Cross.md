@@ -29,12 +29,17 @@ First you need to build the prerequisites (from the mingw-cross-env directory):
 ```
 make freetype fontconfig
 ```
-The configure command should look something like this (I may be forgetting to set a PKG_CONFIG variable for it to use i686-pc-mingw32-pkg-config).
+The configure command should look something like this.
 ```
-./configure --host=i686-pc-mingw32 --enable-static --disable-shared --prefix=/opt/mingw/usr CPPFLAGS="-DGLEW_STATIC" --disable-executables --without-x --without-glew --without-fribidi --disable-tls ac_cv_func_malloc_0_nonnull=yes ac_cv_func_realloc_0_nonnull=yes
+./configure --host=i686-pc-mingw32 --enable-static --disable-shared --prefix=/opt/mingw/usr CPPFLAGS="-DGLEW_STATIC" PKG_CONFIG_PATH=/opt/mingw/usr/i686-pc-mingw32/lib/pkgconfig --disable-executables --without-x --without-glew --without-fribidi --disable-tls ac_cv_func_malloc_0_nonnull=yes ac_cv_func_realloc_0_nonnull=yes
 ```
 Then install it along with it's pkg-config data (you will need to remove an extraneous comma from quesoglc.pc for it to link).
 
-5. Copy libdbghelp.a and it's header from http://download.gna.org/warzone/development/devpkg/ to /mingw-cross-env-dir/usr/i686-pc-mingw32/lib# Attachments
+5. Copy libdbghelp.a and it's header from http://download.gna.org/warzone/development/devpkg/ to /mingw-cross-env-dir/usr/i686-pc-mingw32/lib
+
+6. Execute autogen.sh then configure like so:
+```
+ ./configure --host=i686-pc-mingw32 --enable-static PKG_CONFIG=i686-pc-mingw32-pkg-config
+```# Attachments
 
 - [mxe_files.tar.xz](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/CompileGuideWindows/Cross/mxe_files.tar.xz)
