@@ -149,6 +149,8 @@ Tile No.18 can also be used for painting the whole mountain with cliff texture; 
 
 With tiles No.13 and No.30 you can make sand-to-green transitions at the coast. 
 
+![http://i54.tinypic.com/2ns4ai1.jpg](http://i54.tinypic.com/2ns4ai1.jpg)
+
 Tile No.37 can help you in connecting roads and tracks, even though road and track painting tools are unaware of it; but even when you don't place tracks nearby, this tile can help you make your road look a bit dusty. Another nice way of making dusty roads is breaking them from time to time. You should  also consider using tiles No.60 and No.61: they are usually painted near roads, parallel to them, making the road more bright and sunken. Here is an example of a well-painted road (from the Startup map again):
 
 ![http://i55.tinypic.com/2im5oic.jpg](http://i55.tinypic.com/2im5oic.jpg)
