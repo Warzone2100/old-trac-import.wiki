@@ -82,7 +82,7 @@ Red is obvious choice for default terrain. It is also the only terrain that supp
 
 Also, there are no three-way transitions between red, sand and yellow, even though all pairwise transitions are good enough. Still, yellow and sand colors are very similar, and the eye doesn't notice a lack of a few transitional tiles between them, so in fact it's possible to mix them. The screenshot below is taken on a stock map, Startup; you can easily see cheap yellow-to-sand transitions here.
 
-![http://i54.tinypic.com/9ay0ow.jpg](http://i54.tinypic.com/9ay0ow.jpg)
+![http://i54.tinypic.com/2emd0zt.jpg](http://i54.tinypic.com/2emd0zt.jpg)
 
 Also, don't forget about brown-to-sand and brown-to-yellow. They can look really great. 
 
