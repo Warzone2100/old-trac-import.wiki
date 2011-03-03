@@ -1,5 +1,5 @@
 Steps for using Mingw-cross-env:
-1. Install mingw-cross-env (http://mingw-cross-env.nongnu.org/#tutorial)
+1. Install mingw-cross-env (http://mingw-cross-env.nongnu.org/#tutorial).
 2.a. Build gcc and Warzone requirements.
 For example from the mingw-cross-env directory:
 
@@ -43,7 +43,7 @@ Then install it along with it's pkg-config data (you will need to remove an extr
 
 6. Execute autogen.sh then configure like so:
 ```
- ./configure --host=i686-pc-mingw32 --enable-static PKG_CONFIG=i686-pc-mingw32-pkg-config
+ ./configure --host=i686-pc-mingw32 --enable-static PKG_CONFIG=i686-pc-mingw32-pkg-config --enable-debug=relaxed
 ```
 TODO / FIXME: When you build warzone, you'll get an error about autorevision.h. The problem is that it will be cross compiled and executed under wine (if installed) which will most likely lead to an incorrect autorevision.h
 
