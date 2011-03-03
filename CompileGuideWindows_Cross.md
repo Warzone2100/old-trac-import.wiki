@@ -16,6 +16,10 @@ Note: Using make -jN will increase the amount of these packages may be build con
 
 2.b. For openal, you should get the latest files from http://hg.savannah.gnu.org/hgweb/mingw-cross-env/file/7645b9be346c/src and then add the patch from the attachments to the /mingw-cross-env-dir/src directory.
 
+Then run:
+```
+make openal
+```
 
 3. Build physfs, if physfs.mk doesn't exist in /mingw-cross-env-dir/src, then get it from the attachments on this page and move them there.
 
