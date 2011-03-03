@@ -35,7 +35,7 @@ make freetype fontconfig
 ```
 The configure command should look something like this.
 ```
-./configure --host=i686-pc-mingw32 --enable-static --disable-shared --prefix=/opt/mingw/usr CPPFLAGS="-DGLEW_STATIC" PKG_CONFIG_PATH=/opt/mingw/usr/i686-pc-mingw32/lib/pkgconfig --disable-executables --without-x --without-glew --without-fribidi --disable-tls ac_cv_func_malloc_0_nonnull=yes ac_cv_func_realloc_0_nonnull=yes
+./configure --host=i686-pc-mingw32 --enable-static --disable-shared --prefix=/opt/mingw/usr/i686-pc-mingw32/ CPPFLAGS="-DGLEW_STATIC" PKG_CONFIG_PATH=/opt/mingw/usr/i686-pc-mingw32/lib/pkgconfig --disable-executables --without-x --without-glew --without-fribidi --disable-tls ac_cv_func_malloc_0_nonnull=yes ac_cv_func_realloc_0_nonnull=yes
 ```
 Then install it along with it's pkg-config data (you will need to remove an extraneous comma from quesoglc.pc for it to link).
 
