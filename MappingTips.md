@@ -167,6 +167,10 @@ The urban tileset seems to offer a lot of different special tiles that were neve
 
 Here you can see dark concrete (tiles No. 11, 12 and 18) and large concrete tiles (tile No. 74, used in collaboration with No. 61). 
 
+Don't be afraid of putting too many decals in urban, because here's the first thing you see in the first beta mission of the campaign: 
+
+![http://i54.tinypic.com/qpkoc7.jpg](http://i54.tinypic.com/qpkoc7.jpg)
+
 Even more curious is the way you can use special concrete tiles to paint *cliffs*. For example, in several places in campaign, you can see extra-large concrete tile (No. 19) to be used as a cliff tile, like on the picture below; this requires reassigning tile types, because this tile is passable by default. 
 
 ![http://i55.tinypic.com/2w3apzt.jpg](http://i55.tinypic.com/2w3apzt.jpg)
