@@ -133,6 +133,8 @@ This is how the "Textures" tab should normally look with all info shown:
 
 Every time you finish with any major manual texturing, you should use the "Reinterpret terrain" button, so that FlaME brushes were aware of the changes you made; you can also use this button when you're importing a compiled (*.wz) map, so that brushes could work on it.
 
+The manual texturing tradition of classic Warzone 2100 maps (like campaign maps, or skirmish maps included with the game) is rather complicated and, in fact, easier observed than explained. Still, this section is supposed to give you a few hints about how this can be done. 
+
 ### Arizona
 
 Arizona tileset has an excellent support for craters. They can be placed on red, yellow, brown and green (the yellow crater looks well both on yellow and sand), and double craters can be placed on yellow/sand and red. To make 2x2 crater painting easy, disable the "Randomize" checkbox; but don't forget to enable it when painting 1x1 craters, or all your craters will look identical. Of course, you can manually rotate them later. Rotating 2x2 craters can also be done by copy-paste'ing. 
@@ -155,9 +157,23 @@ Tile No.37 can help you in connecting roads and tracks, even though road and tra
 
 ![http://i55.tinypic.com/2im5oic.jpg](http://i55.tinypic.com/2im5oic.jpg)
 
-Last but not least, the red sand itself can be made pretty varied. Tiles No.44 and No.74 are pretty different from other red tiles.
+Last but not least, the red sand itself can be made pretty varied. For example, tiles No.44 and No.74 are rather different from other red tiles.
 
 ### Urban
+
+The urban tileset seems to offer a lot of different special tiles that were never implemented in brushes. It has a lot of usual  decals (like tiles No. 1, 20, 21, 28, 32, 48, 52, 59, etc.) and an average support for craters (note the 2x2 blue crater available here; also have a look at this crater on road, tile No.62; also, dust on road in tiles 47 and 53), this tileset includes quite a few special tiles to paint several types of *concrete*; so, even though you don't have any diagonal cliff tiles, tracks and many different three-way transitions, urban landscape offers a huge space for creativity in manual texturing process. Here's a typical urban concrete from UrbanDuel map; you can learn a lot simply by looking at this little picture:
+
+![http://i51.tinypic.com/5kq146.jpg](http://i51.tinypic.com/5kq146.jpg)
+
+Here you can see dark concrete (tiles No. 11, 12 and 18) and large concrete tiles (tile No. 74, used in collaboration with No. 61). 
+
+Even more curious is the way you can use special concrete tiles to paint *cliffs*. For example, in several places in campaign, you can see extra-large concrete tile (No. 19) to be used as a cliff tile, like on the picture below; this requires reassigning tile types, because this tile is passable by default. 
+
+![http://i55.tinypic.com/2w3apzt.jpg](http://i55.tinypic.com/2w3apzt.jpg)
+
+Even though it is non-canon, tiles No. 54 and 80 can look good as concrete cliffs too. Even though tile No. 61 is usually used as a flat tile, even it may look good as a diagonal concrete wall. Here is an example: 
+
+![http://i51.tinypic.com/2cd7i8p.jpg](http://i51.tinypic.com/2cd7i8p.jpg)
 
 ### Rockies
 
