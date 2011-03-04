@@ -4,7 +4,7 @@ Steps for using Mingw-cross-env:
 For example from the mingw-cross-env directory:
 
 ```
-make gcc bfd gettext jpeg ogg openal png sdl theora vorbis zlib
+make gcc bfd gettext jpeg ogg openal physfs png sdl theora vorbis zlib
 ```
 For multiprocessors, specify JOBS to (potentially) increase build speed.
 
