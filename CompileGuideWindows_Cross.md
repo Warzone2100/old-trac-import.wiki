@@ -19,7 +19,7 @@ First you need to build the prerequisites (from the mingw-cross-env directory):
 ```
 make freetype fontconfig
 ```
-The configure command should look something like this.
+The configure command should look something like this (from the directory containting quesoglc source).
 ```
 ./configure --host=i686-pc-mingw32 --enable-static --disable-shared --prefix=/opt/mingw/usr/i686-pc-mingw32/ CPPFLAGS="-DGLEW_STATIC" PKG_CONFIG_PATH=/opt/mingw/usr/i686-pc-mingw32/lib/pkgconfig --disable-executables --without-x --without-glew --without-fribidi --disable-tls ac_cv_func_malloc_0_nonnull=yes ac_cv_func_realloc_0_nonnull=yes
 ```
@@ -27,7 +27,7 @@ Then install it along with it's pkg-config data (you will need to remove an extr
 
 4. Copy libdbghelp.a and it's header from http://download.gna.org/warzone/development/devpkg/ to /mingw-cross-env-dir/usr/i686-pc-mingw32/lib
 
-5. Execute autogen.sh then configure like so:
+5. Execute autogen.sh then configure like so (in the build directory / warzone directory for in-tree builds):
 ```
  ./configure --host=i686-pc-mingw32 --enable-static PKG_CONFIG=i686-pc-mingw32-pkg-config --enable-debug=relaxed
 ```
