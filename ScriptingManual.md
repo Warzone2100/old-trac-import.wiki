@@ -19,7 +19,7 @@ A good starting point may be to look at this [ExampleScript](https://github.com/
 
 ### Comments
 
-There are two type of comment for the script language. A multi-line comment is started by the characters /* and finishes with */. A single line comment is started by //.
+There are two type of comment for the script language. A multi-line comment is started by the characters /* and finishes with */. A single line comment is started by `//`.
 
 
 
