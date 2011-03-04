@@ -173,7 +173,7 @@ Don't be afraid of putting too many decals in urban, because here's the first th
 
 Even more curious is the way you can use special concrete tiles to paint *cliffs*. For example, in several places in campaign, you can see extra-large concrete tile (No. 19) to be used as a cliff tile, like on the picture below; this requires reassigning tile types, because this tile is passable by default. 
 
-![http://i55.tinypic.com/2w3apzt.jpg](http://i55.tinypic.com/2w3apzt.jpg)
+![http://i55.tinypic.com/339ugwi.jpg](http://i55.tinypic.com/339ugwi.jpg)
 
 Even though it is non-canon, tiles No. 54 and 80 can look good as concrete cliffs too. Even though tile No. 61 is usually used as a flat tile, even it may look good as a diagonal concrete wall. Here is an example: 
 
