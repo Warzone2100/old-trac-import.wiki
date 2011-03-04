@@ -1,5 +1,5 @@
 Steps for using Mingw-cross-env:
-1. Install mingw-cross-env (http://mingw-cross-env.nongnu.org/#tutorial), you'll require the latest development version to avoid extra steps.
+1. Install mingw-cross-env (http://mingw-cross-env.nongnu.org/#tutorial), you'll need the latest development version to avoid extra steps.
 2. Build gcc and Warzone requirements.
 For example from the mingw-cross-env directory:
 
