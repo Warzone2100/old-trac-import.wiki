@@ -1,5 +1,5 @@
 Steps for using Mingw-cross-env:
-1. Install mingw-cross-env (http://mingw-cross-env.nongnu.org/#tutorial), you'll need the latest development version to avoid extra steps.
+1. Download/extract mingw-cross-env (http://mingw-cross-env.nongnu.org/#tutorial), you'll need the latest development version to avoid extra steps.
 2. Build gcc and Warzone requirements.
 For example from the mingw-cross-env directory:
 
@@ -14,6 +14,7 @@ make gcc bfd gettext jpeg ogg openal physfs png sdl theora vorbis zlib JOBS=8
 ```
 Note: Using make -jN will increase the amount of these packages may be build concurrently, but due to dependencies, it is likely better to specify JOBS rather than -jN.
 
+**Qt branch:** Skip step 3 and append "qt" to the make command.
 3. Manually build and install quesoglc.
 First you need to build the prerequisites (from the mingw-cross-env directory):
 ```
