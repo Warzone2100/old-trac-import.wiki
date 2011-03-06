@@ -33,10 +33,7 @@ Then install it along with it's pkg-config data (you will need to remove an extr
 
 5. Execute autogen.sh then configure like so (in the build directory / warzone directory for in-tree builds):
 ```
- ./configure --host=i686-pc-mingw32 --enable-static PKG_CONFIG=i686-pc-mingw32-pkg-config --enable-debug=relaxed
-```
-TODO / FIXME: When you build warzone, you'll get an error about autorevision.h. The problem is that it will be cross compiled and executed under wine (if installed) which will most likely lead to an incorrect autorevision.h
-
-I chose to comment a line out of build_tools/autorevision/Makefile.am and paste the autorevision.h generated during a normal build into the src  directory of the build directory.# Attachments
+ ./configure --host=i686-pc-mingw32 --enable-static PKG_CONFIG=i686-pc-mingw32-pkg-config --enable-debug=relaxed CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++"
+```# Attachments
 
 - [mxe_files.tar.xz](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/CompileGuideWindows/Cross/mxe_files.tar.xz)
