@@ -805,9 +805,9 @@ if (myNewStructure == NULLOBJECT)
 }
 ```
 
- `void initEnumStruct(bool any, STRUCTURESTAT type, int targetPlayer, int lookingPlayer)
-
- STRUCTURE enumStruct()`::
+ `void initEnumStruct(bool any, STRUCTURESTAT type, int targetPlayer, int lookingPlayer)`::
+   Initiate STRUCTURE enumeration. To be called before enumStruct().
+ `STRUCTURE enumStruct()`::
    Enumerate through visible structures of given `type` of player `targetPlayer` that are visible to `lookingPlayer`. Returns NULLOBJECT when no more exist. If `any` is set to TRUE, then `type` is ignored and all structure types will be iterated.
  `anyStructButWallsLeft(PLAYER)`::
    checks the specified player for any structures except walls - returns TRUE if some exist, FALSE if they have all been destroyed.
