@@ -869,9 +869,8 @@ if (myNewStructure == NULLOBJECT)
    Builds a feature at position (x, y). FEATURESTAT is the name of a feature stat defined in features.txt. The feature identifier is returned - this can be used in e.g. destroyFeature.
  `destroyFeature(FEATURE)`::
    This removes the feature from the world. FEATURE is a feature defined by ID.
- `initGetFeature(STRUCTURESTAT, PLAYER, BUCKET)
-
- getFeature(BUCKET)`::
+ `initGetFeature(STRUCTURESTAT, PLAYER, BUCKET)`::
+ `getFeature(BUCKET)`::
    enumerate features of a single feature type. PLAYER is the player to use, Only features visible to that player are returned. BUCKET is an int of range 0-MAX_PLAYERS(8), so up to 8 feature enumerations can be going on at any time! getFeature returns NULLOBJECT when no more features are visible.
 
 
