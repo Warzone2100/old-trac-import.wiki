@@ -7,13 +7,13 @@ Steps for using Mingw-cross-env:
 For example from the mingw-cross-env directory:
 
 ```
-make gcc bfd gettext jpeg ogg openal physfs libpng sdl theora vorbis zlib
+make gcc zlib bfd gettext jpeg vorbis ogg openal physfs libpng sdl theora
 ```
 For multiprocessors, specify JOBS to (potentially) increase build speed.
 
 e.g.
 ```
-make gcc bfd gettext jpeg ogg openal physfs libpng sdl theora vorbis zlib JOBS=8
+make gcc zlib bfd gettext jpeg vorbis ogg openal physfs libpng sdl theora JOBS=8
 ```
 Note: Using make -jN will increase the amount of these packages may be build concurrently, but due to dependencies, it is likely better to specify JOBS rather than -jN.
 
