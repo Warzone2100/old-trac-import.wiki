@@ -58,7 +58,7 @@ Another issue you should be aware of is that canyons and walls you paint on the 
 
 ### Provisional heightmap technique
 
-The FlaME's cliff brush automatically finds tiles suitable for cliffs by analyzing the heightmap. But it is not perfect; if you paint a very complicated heightmap with a lot of noise, even a human won't be sure where the cliffs are supposed to be on it. Thus, it is a good idea to create a simplier version of the heightmap especially to simplify the cliff painting process. Once you have such a heightmap, you can paint the whole map's cliffs with one click ([#cliffs see below]). After cliffs are fixed, you can work more on the heightmap, adding more little hills and pits that don't need cliffs around them.
+The FlaME's cliff brush automatically finds tiles suitable for cliffs by analyzing the heightmap. But it is not perfect; if you paint a very complicated heightmap with a lot of noise, even a human won't be sure where the cliffs are supposed to be on it. Thus, it is a good idea to create a simplier version of the heightmap especially to simplify the cliff painting process. Once you have such a heightmap, you can paint the whole map's cliffs with one click ([MappingTips#Easycliffpainting see below]). After cliffs are fixed, you can work more on the heightmap, adding more little hills and pits that don't need cliffs around them.
 
 Here is an example illustrating this technique. The images are 2x zoomed for conveinence.
 
