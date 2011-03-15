@@ -14,7 +14,9 @@ Cliffs can only be painted on grey. Grey can also transition to water and suppor
 
 Roads can be painted almost everywhere, but sometimes the road ending tiles are missing (eg, on concrete). 
 
-Many colorful terrain types are available here, easily mixable. The orange can be transitioned to almost anything. 
+Many colorful terrain types are available here, easily mixable. The orange can be transitioned to almost anything. The transition of orange to concrete looks especially rusty: 
+
+![http://i56.tinypic.com/33b0l0l.jpg](http://i56.tinypic.com/33b0l0l.jpg)
 
 ## Manual texturing
 
