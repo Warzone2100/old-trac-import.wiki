@@ -109,14 +109,6 @@ The manual texturing tradition of classic Warzone 2100 maps (like campaign maps,
 
 ## Making maps for v3.0+
 
-### Arizona
-
-### Urban
-
-### Rockies
-
-
-
 TODO: Finish this# Attachments
 
 - [103tu7d.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTips/103tu7d.png)
