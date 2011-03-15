@@ -24,7 +24,13 @@ Roads and concrete can only be painted on dirt.
 
 Much like in Arizona, you can be a little slack about 3-way transitions between gravel, grass and dirt. 
 
-# Attachments
+## Manual texturing
+
+## Features
+
+## Making maps for v3.0+
+
+TODO: Finish this# Attachments
 
 - [28la0ax.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsRockies/28la0ax.jpg)
 - [28w1d8k.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsRockies/28w1d8k.jpg)
