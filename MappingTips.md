@@ -66,19 +66,25 @@ Here is an example illustrating this technique. The images are 2x zoomed for con
 
 ----
 
-## Brushes and cliffs
+## Brushes
 
 Even though all textures can be painted manually, FlaME's "Terrain painter" tab provides an excellent set of brushes that greatly simplify texture painting. But they can be a bit confusing, because of limitations of the game engine, especially of the original terrain renderer. 
 
 The main problem is that you can't paint any terrain on any terrain. That is, there is no way of painting snow on top of concrete in the Rocky Mountains tileset, because the transition tiles from concrete to snow are missing in game, and thus in FlaME. 
 
-[=#cliffs The easiest way] to paint the map is to start with filling it with some default terrain type, and then use an extremely-big cliff brush to paint all cliffs on it with one click, like on the picture below. The cliff brush is not perfect, so you'd have to fix a few tiles manually (for example, by trying different angle value on each tile), but it's pretty easy anyway (especially if a provisional heightmap is used). 
+Tileset-specific pages ([[MappingTips_Arizona#Brushesandcliffs|Arizona]], [[MappingTips_Urban#Brushesandcliffs|Urban]], [[MappingTips_Rockies#Brushesandcliffs|Rockies]]) provide you with a little set of hints on using brushes in different tilesets. **Note:** this situation changes dramatically with the introduction of the new terrain renderer. New-renderer-specific texturing will be discussed later.
+
+----
+
+## Easy cliff painting
+
+The easiest way to paint the map is to start with filling it with some default terrain type, and then use an extremely-big cliff brush to paint all cliffs on it with one click, like on the picture below. The cliff brush is not perfect, so you'd have to fix a few tiles manually (for example, by trying different angle value on each tile), but it's pretty easy anyway (especially if a provisional heightmap is used). 
 
 ![http://i52.tinypic.com/103tu7d.png](http://i52.tinypic.com/103tu7d.png)
 
 But for this trick to work, the default terrain should support painting cliffs on it. This works with red sand of Arizona, grey ground of Urban, and you can choose from gravel, gravel snow and snow in Rockies. 
 
-Tileset-specific pages ([[MappingTips_Arizona#Brushesandcliffs|Arizona]], [[MappingTips_Urban#Brushesandcliffs|Urban]], [[MappingTips_Rockies#Brushesandcliffs|Rockies]])provide you with a little set of hints on using brushes in different tilesets. **Note:** this situation changes dramatically with the introduction of the new terrain renderer. New-renderer-specific texturing will be discussed later.
+
 
 ----
 
