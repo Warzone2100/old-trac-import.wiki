@@ -1,0 +1,54 @@
+[[TOC]]
+
+# Mapping Tips: Urban
+
+This is a (unfinished) collection of Urban-tileset-specific tips and tricks that might help you to make beautiful Chicago maps. 
+
+For general map making tips, see [[MappingTips|Mapping Tips]].
+
+## Brushes and cliffs
+
+The urban landscape seems to be the most complicated of all, for it offers a lot of space for manual texturing. Still, brushes are pretty friendly with it. 
+
+Cliffs can only be painted on grey. Grey can also transition to water and supports roads and concrete, so it's an obvious choice for the initial filling. Still, later, with manual texturing, you will be able to paint more different types of cliffs. Water can also be put inside concrete, and too bad there are no three-way grey-concrete-water transitions. 
+
+Roads can be painted almost everywhere, but sometimes the road ending tiles are missing (eg, on concrete). 
+
+Many colorful terrain types are available here, easily mixable. The orange can be transitioned to almost anything. 
+
+## Manual texturing
+
+The urban tileset seems to offer a lot of different special tiles that were never implemented in brushes. It has a lot of usual  decals (like tiles No. 1, 20, 21, 28, 32, 48, 52, 59, etc.) and an average support for craters (note the 2x2 blue crater available here; also have a look at this crater on road, tile No.62; also, dust on road in tiles 47 and 53), this tileset includes quite a few special tiles to paint several types of *concrete*; so, even though you don't have any diagonal cliff tiles, tracks and many different three-way transitions, urban landscape offers a huge space for creativity in manual texturing process. Here's a typical urban concrete from UrbanDuel map; you can learn a lot simply by looking at this little picture:
+
+![http://i51.tinypic.com/5kq146.jpg](http://i51.tinypic.com/5kq146.jpg)
+
+Here you can see dark concrete (tiles No. 11, 12 and 18) and large concrete tiles (tile No. 74, used in collaboration with No. 61). 
+
+Don't be afraid of putting too many decals in urban, because here's the first thing you see in the first beta mission of the campaign: 
+
+![http://i54.tinypic.com/qpkoc7.jpg](http://i54.tinypic.com/qpkoc7.jpg)
+
+Even more curious is the way you can use special concrete tiles to paint *cliffs*. For example, in several places in campaign, you can see extra-large concrete tile (No. 19) to be used as a cliff tile, like on the picture below; this requires reassigning tile types, because this tile is passable by default. 
+
+![http://i55.tinypic.com/339ugwi.jpg](http://i55.tinypic.com/339ugwi.jpg)
+
+Even though it is non-canon, tiles No. 54 and 80 can look good as concrete cliffs too. Even though tile No. 61 is usually used as a flat tile, even it may look good as a diagonal concrete wall. Here is an example: 
+
+![http://i51.tinypic.com/2cd7i8p.jpg](http://i51.tinypic.com/2cd7i8p.jpg)
+
+
+## Features
+
+## Making maps for v3.0+
+
+TODO: Finish this# Attachments
+
+- [blobs.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsUrban/blobs.jpg)
+- [bridge.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsUrban/bridge.jpg)
+- [concretewall.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsUrban/concretewall.jpg)
+- [pipe.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsUrban/pipe.jpg)
+- [rusty.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsUrban/rusty.jpg)
+- [so_urban.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsUrban/so_urban.jpg)
+- [town.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsUrban/town.jpg)
+- [twilight.2.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsUrban/twilight.2.jpg)
+- [twilight.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsUrban/twilight.jpg)
