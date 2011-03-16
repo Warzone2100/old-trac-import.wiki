@@ -78,7 +78,7 @@ Tileset-specific pages ([[MappingTips_Arizona#Brushesandcliffs|Arizona]], [[Mapp
 
 ## Easy cliff painting
 
-The easiest way to paint the map is to start with filling it with some default terrain type, and then use an extremely-big cliff brush to paint all cliffs on it with one click, like on the picture below. The cliff brush is not perfect, so you'd have to fix a few tiles manually (for example, by trying different angle value on each tile), but it's pretty easy anyway (especially if a provisional heightmap is used). 
+The easiest way to paint the map is to start with filling it with some default terrain type, and then use an extremely-big cliff brush to paint all cliffs on it with one click, like on the picture below. The cliff brush is not perfect, so you'd have to fix a few tiles manually (for example, by trying different angle value on each tile), but it's pretty easy anyway (especially if [[MappingTips#Provisionalheightmaptechnique|a provisional heightmap]] is used). 
 
 ![http://i52.tinypic.com/103tu7d.png](http://i52.tinypic.com/103tu7d.png)
 
