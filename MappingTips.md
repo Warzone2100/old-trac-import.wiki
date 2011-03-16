@@ -5,9 +5,9 @@
 This is a (unfinished) collection of tips and tricks that might help you to make beautiful maps quickly and efficienly. 
 
 This guide contains only general map making hints; Tileset-specific tips are separated into their own documents: 
-* [[MappingTips_Arizona|Mapping Tips: Arizona]]
-* [[MappingTips_Urban|Mapping Tips: Urban]]
-* [[MappingTips_Rockies|Mapping Tips: Rockies]]
+* [[MappingTipsArizona|Mapping Tips: Arizona]]
+* [[MappingTipsUrban|Mapping Tips: Urban]]
+* [[MappingTipsRockies|Mapping Tips: Rockies]]
 
 ----
 
@@ -72,7 +72,7 @@ Even though all textures can be painted manually, FlaME's "Terrain painter" tab 
 
 The main problem is that you can't paint any terrain on any terrain. That is, there is no way of painting snow on top of concrete in the Rocky Mountains tileset, because the transition tiles from concrete to snow are missing in game, and thus in FlaME. 
 
-Tileset-specific pages ([[MappingTips_Arizona#Brushesandcliffs|Arizona]], [[MappingTips_Urban#Brushesandcliffs|Urban]], [[MappingTips_Rockies#Brushesandcliffs|Rockies]]) provide you with a little set of hints on using brushes in different tilesets. **Note:** this situation changes dramatically with the introduction of the new terrain renderer. New-renderer-specific texturing will be discussed later.
+Tileset-specific pages ([[MappingTipsArizona#Brushesandcliffs|Arizona]], [[MappingTipsUrban#Brushesandcliffs|Urban]], [[MappingTipsRockies#Brushesandcliffs|Rockies]]) provide you with a little set of hints on using brushes in different tilesets. **Note:** this situation changes dramatically with the introduction of the new terrain renderer. New-renderer-specific texturing will be discussed later.
 
 ----
 
@@ -102,7 +102,7 @@ This is how the "Textures" tab should normally look with all info shown:
 
 Every time you finish with any major manual texturing, you should use the "Reinterpret terrain" button, so that FlaME brushes were aware of the changes you made; you can also use this button when you're importing a compiled (*.wz) map, so that brushes could work on it.
 
-The manual texturing tradition of classic Warzone 2100 maps (like campaign maps, or skirmish maps included with the game) is rather complicated and, in fact, easier observed than explained. Still, when you don't look for these techniques explicitly, they can be hard to notice. Tileset-specific pages ([[MappingTips_Arizona#Manualtexturing|Arizona]], [[MappingTips_Urban#Manualtexturing|Urban]], [[MappingTips_Rockies#Manualtexturing|Rockies]]) may give you a few hints on how it is done.
+The manual texturing tradition of classic Warzone 2100 maps (like campaign maps, or skirmish maps included with the game) is rather complicated and, in fact, easier observed than explained. Still, when you don't look for these techniques explicitly, they can be hard to notice. Tileset-specific pages ([[MappingTipsArizona#Manualtexturing|Arizona]], [[MappingTipsUrban#Manualtexturing|Urban]], [[MappingTipsRockies#Manualtexturing|Rockies]]) may give you a few hints on how it is done.
 
 ----
 
