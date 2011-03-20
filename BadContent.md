@@ -110,6 +110,7 @@ keywordmaster\.de
 editfriendster\.com
 photobucket\.com
 penis
+fuck
 LoveSongCL
 HACKED'
 filter component list per milestone when raising a new ticket
