@@ -4,6 +4,7 @@
  * Try to break larger changes into smaller patches/commits when possible.
  * Do not mix unrelated cleanup and feature changes or bug fixes in the same patch/commit.
  * As a general rule, only fix the coding style of lines you edit, but not that of any other lines.
+ * Please make sure the commit message starts with a short one-line description (ideally less than 80 characters) of the changes. That makes it much easier to find commits or write a good changelog.
 
 
 ## Guidelines for Non Member Contributions
