@@ -18,8 +18,6 @@ make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora sdl physfs JOBS=8
 ```
 Note: Using make -jN will increase the amount of these packages may be build concurrently, but due to dependencies, it is likely better to specify JOBS rather than -jN.
 
-**Note:** Omit bfd from the command until #343 is resolved.
-
 **Qt branch:** Append "qt" to the above make command and skip step 3.
 3. Manually build and install quesoglc.
 First you need to build the prerequisites (from /mingw-cross-env-dir):
