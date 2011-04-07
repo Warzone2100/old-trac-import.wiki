@@ -20,6 +20,7 @@ Developers:
  * -- <Cyp> : Programming
  * -- <dak180> : MacOSX Packaging
  * Gerard Krol <gerard_> : Programming, Textures
+ * Guangcong Luo <Zarel> : Programming, Balancing, 2D Graphics and Documentation
  * Per I. Mathisen <per> : Programming
  * Christian Ohm <cybersphinx> : Programming
  * -- <Safety0ff> : Programming, Tool Maintenance
@@ -41,7 +42,6 @@ Documentation:
 Former contributors:
 
  * Tim P. <kamaze> : Webmaster
- * Guangcong Luo <Zarel> : Programming, Balancing, 2D Graphics and Documentation
  * Scott Balneaves <sbalneav> : Programming
  * Roman C. <troman> : Programming and Scripting + Scripting-engine rewrite and AI
  * Denis Dupeyron <charun> : Programming
