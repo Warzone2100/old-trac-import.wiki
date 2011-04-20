@@ -1,11 +1,10 @@
 [[TOC]]
-## Grumblings
-* The script system needs to be redone from scratch, it has quite a few oddities.
-* Code that uses stats repeats pointer math all over the place instead of using the accessor functions.
-* The resource system and all the other Bison & flex stuff are pains to work with.
-* The mod system is more or less passive and delegates the majority of the functionality to PHYSFS.
-* HCI should probably be split into logically units rather than being a 7k LOC colossus.
-* The widget code could really beneft of being converted to OO/C++ (along with most of the other code...)
-* I'd like to see more memory poolsi.
-## Musings
-* I had started making a CMake build system which I should get back to working on (one of these days...)
+### TODO
+* Finish CMake build system:
+   * Add stack option checking.
+   * Build data archives.
+   * Tweak translation build dependency ordering.
+### WMIT TODO
+* Change from qmake to cmake.
+* Implement vertex re-ordering.
+* Implement tons of unfinished stuff.
