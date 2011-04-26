@@ -10,8 +10,13 @@ You will need Xcode version:
 
 Note: While compiling on 10.5 is supported, it is not tested with any regularity, for best results compile on 10.6 instead.
 
+## Get Qt
+The easiest way to get  Qt 4.7 is to get it at the [Qt website](http://qt.nokia.com/downloads/qt-for-open-source-cpp-development-on-mac-os-x).
+
+If you have it through [MacPorts](http://www.macports.org/install.php) or [fink](http://www.finkproject.org/download/) it will use that, however unless unless you already have it for something else you would be better off getting it from the Qt website as it would take a very long time to install.
+
 ## Get Git
-The easiest way to get Git is through [MacPorts](http://www.macports.org/install.php). (If you have fink you can use it instead.)  Once MacPorts is installed open `Terminal.app` and run:
+The easiest way to get Git is through [MacPorts](http://www.macports.org/install.php). (If you have [fink](http://www.finkproject.org/download/) you can use it instead.)  Once MacPorts is installed open `Terminal.app` and run:
 
 ```
 sudo port install git
