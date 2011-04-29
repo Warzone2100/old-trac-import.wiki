@@ -50,13 +50,16 @@ For more information about the tokens (and the translation process in general), 
 If "General_Patton" would transfer technology documents to someone, a german player would see it as "General_Patton gibt Ihnen Technologiedokumente", while an english player would get to read "General_Patton Gives You Technology Documents".
 
 ## Getting your changes published
-When you are finished, or at least when you have made some progress and wish to stop for the time being, send it back to the developers to be included in the game. This can be done in a few ways:
+When you are finished, or when you have made some progress and wish to stop for the time being, send the po file back to be included in the game (patches or mo files are both more work to apply, please don't use those). This can be done in a few ways:
  * Preferred: Open a [/newticket?component=Data%3A+Translation&type=patch ticket] and attach it to that
  * Post it in the forums as an attachment
  * email it to warzone-dev at gna dot org
 For a new language, please include the translated language name for the options menu in your message.
 
 Make sure you are adding to the latest translation file, so that you aren't duplicating work that other people have already done. So after your changes got committed (or when there was a bigger amount of time between you last downloaded the translation file), you should redownload the file. Note that you don't need to wait with updates for us to commit your file, you can just post a newer file with more translations and we'll use the latest one.
+
+## Updating translations in other branches
+With the above procedure, you'll have the current stable branch (2.3) translated. The development branch will probably have some more strings that need to be translated as well, though most are the same as in 2.3. When you're finished with the 2.3 translation, you can download the po file from [https://github.com/Warzone2100/warzone2100/tree/master/po/](https://github.com/Warzone2100/warzone2100/tree/master/po/) and translate the remaining strings, then post it in a ticket, with a note that it is for master. 
 
 ## Keeping translations up to date
 The original strings in the source code change with time, which requires updating the translations. From time to time we commit updated translation files to the repository (usually as "Updated translations"). On Linux, you can do the update yourself by running "make -Cpo update-po", else redownload the translation file ([https://github.com/Warzone2100/warzone2100/tree/2.3/po/](https://github.com/Warzone2100/warzone2100/tree/2.3/po/)). When you click there on a file, there's a "history" link (e.g. [https://github.com/Warzone2100/warzone2100/commits/2.3/po/de.po](https://github.com/Warzone2100/warzone2100/commits/2.3/po/de.po)) that shows its updates.
