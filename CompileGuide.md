@@ -25,7 +25,6 @@ Different operating systems have different compile guides:
 
 ## Runtime Dependencies
 You might also need these:
- * [SDL](http://libsdl.org/)
  * [OpenAL](http://openal.org/)
  * [OpenGL](http://opengl.org/)
  * [GNU gettext](http://gnu.org/software/gettext/)
