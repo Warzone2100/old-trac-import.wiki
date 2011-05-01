@@ -31,6 +31,7 @@ You might also need these:
  * [GNU gettext](http://gnu.org/software/gettext/)
  * [DejaVu Fonts](http://dejavu.sourceforge.net/)
  * [PhysicsFS](http://icculus.org/physfs/)
+ * [Qt](http://qt.nokia.com/)
 
 ## Buildtime Dependencies
 As above, and these in addition:
