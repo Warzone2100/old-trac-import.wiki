@@ -28,12 +28,11 @@ You might also need these:
  * [SDL](http://libsdl.org/)
  * [OpenAL](http://openal.org/)
  * [OpenGL](http://opengl.org/)
- * [OpenGLC](http://opengl.org/) -- We use the [QuesoGLC ](https://github.com/Warzone2100/old-trac-import/wiki/QuesoGLC#) implementation
  * [GNU gettext](http://gnu.org/software/gettext/)
  * [DejaVu Fonts](http://dejavu.sourceforge.net/)
  * [PhysicsFS](http://icculus.org/physfs/)
 
 ## Buildtime Dependencies
-And these:
+As above, and these in addition:
  * [Bison](http://gnu.org/software/bison/)
  * [Flex](http://gnu.org/software/flex/)
