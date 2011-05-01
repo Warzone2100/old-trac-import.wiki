@@ -1,14 +1,16 @@
 # Mac OS X Compile Guide
 [[TOC]]
+This guide is for compiling the current [master](https://github.com/Warzone2100/warzone2100/tree/) for earlier versions see:
+
+ * **[CompileGuideMac/2.1](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideMac/2.1#)**
+ * **[CompileGuideMac/2.3](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideMac/2.3#)**
+
 ## Obtain Xcode
-Obtain Xcode from the [Apple developer website](http://developer.apple.com/technologies/xcode.html) ([free account](http://developer.apple.com/programs/register/) required).
+Obtain Xcode from the [Apple developer website](http://developer.apple.com/devcenter/mac/index.action) ([free account](http://developer.apple.com/programs/register/) required).
 
 You will need Xcode version:
 
- * **3.1+** if using 10.5 (3.0 will not work due to [this bug](http://developer.apple.com/qa/qa2007/qa1567.html), even with the workaround)
- * **3.2+** if using 10.6
-
-Note: While compiling on 10.5 is supported, it is not tested with any regularity, for best results compile on 10.6 instead.
+ * **3.2+** Running on at least 10.6
 
 ## Get Qt
 The easiest way to get  Qt 4.7 is to get it at the [Qt website](http://qt.nokia.com/downloads/qt-for-open-source-cpp-development-on-mac-os-x).
@@ -24,7 +26,7 @@ sudo port install git
 
 ## Build
 
-Once you have Xcode and git installed, download [attachment:OneStepWZTrunkBuild.zip OneStepWZTrunkBuild] and put it in the folder where you want the warzone source to be downloaded.  Then, run the script; this will download the source and build a release version of trunk.
+Once you have Xcode and git installed, download [attachment:OneStepWZMasterBuild.zip OneStepWZMasterBuild] and put it in the folder where you want the warzone source to be downloaded.  Then, run the script; this will download the source and build a release version of master.
 
 The outputted .app file will be placed:
 ```
@@ -39,14 +41,6 @@ If there are any errors during the build this line will be printed before exitin
 The build has failed with the preceding error.
 ```
 Be sure note the error and report it if it still happens after trying a second time.
-
-If you get the following error when you start warzone, then X11 is not properly installed; you can reinstall it from the OS disk.
-```
-dyld: Library not loaded: /usr/X11R6/lib/libfontconfig.1.dylib
- Referenced from: Warzone.app/Contents/MacOS/../Frameworks/QuesoGLC.framework/Versions/A/QuesoGLC
- Reason: image not found 
-```
-
 
 ## Additional Notes
 
