@@ -42,6 +42,8 @@ A heightmap is a grayscale bitmap (image), the color of each point of which repr
 
 After you're done with the image, just import it into the FlaME. It should be in .PNG or .BMP format. When you want to modify the heightmap, you can either use built-in tools or export the heightmap back into .BMP file and then re-import it. 
 
+One thing about painting heightmaps: it's good when it looks beautiful! Even before you import it into FlaME, it's good when it looks beautiful by itself, as a grayscale picture ;)
+
 ### Off-by-one tips and tricks
 
 The first thing you should know about heightmaps is that a NxN pixel heightmap creates an (N-1)x(N-1) map. This is because the heightmap's pixels don't represent the height of tiles, but of their vertices (of their top left vertex, to be exact). This image is supposed to clarify it:
@@ -84,8 +86,6 @@ The easiest way to paint the map is to start with filling it with some default t
 
 But for this trick to work, the default terrain should support painting cliffs on it. This works with red sand of Arizona, grey ground of Urban, and you can choose from gravel, gravel snow and snow in Rockies. 
 
-
-
 ----
 
 ## Manual texturing
@@ -107,6 +107,15 @@ The manual texturing tradition of classic Warzone 2100 maps (like campaign maps,
 ----
 
 ## Most common map errors
+
+This section is merely a checklist of what you should look at while testing your map.
+
+* Oils beyond the scroll limits. If an oil resource is placed too close to the edge of map, one can't build on it. You should be especially careful with pre-built oil derricks, because you might forget about them while testing the game with pre-built bases (and bases are usually very close to the edge of map, too). Don't stop testing unless you see all possible derricks built. If you use symmetry and don't consider [[MappingTips#Off-by-onetipsandtricks|off-by-one problems]], you shouldn't be satisfied with just one side's being able to build all derricks. 
+
+* Factory priority. If you're making a symmetric map, and play at medium bases, symmetric players should have same factories/labs initially removed. Since FlaME 1.17, this can be controlled with the "priority" object property.
+
+* Cliff tiles. Even though a few defects in texturing don't really matter, it might be rather painful when it comes to cliff tiles, so watch them carefully. Even one forgotten cliff tile can affect the topology of the map. Using fast cliff painting techniques discussed in this article usually gives good results. If you care about putting diagonal cliff tiles correctly (which is possible on [[MappingTipsArizona#Manualtexturing|Arizona]] and [[MappingTipsRockies#Manualtexturing|Rockies]]), you should remember to check all complicated mountains in-game (because it's more convenient to navigate and look around the map in game).
+
 
 ----
 
