@@ -108,7 +108,7 @@ The manual texturing tradition of classic Warzone 2100 maps (like campaign maps,
 
 ## Most common map errors
 
-This section is merely a checklist of what you should look at while testing your map.
+This section is supposed to be a checklist of what you should look at while testing your map.
 
 * Oils beyond the scroll limits. If an oil resource is placed too close to the edge of map, one can't build on it. You should be especially careful with pre-built oil derricks, because you might forget about them while testing the game with pre-built bases (and bases are usually very close to the edge of map, too). Don't stop testing unless you see all possible derricks built. If you use symmetry and don't consider [[MappingTips#Off-by-onetipsandtricks|off-by-one problems]], you shouldn't be satisfied with just one side's being able to build all derricks. 
 
@@ -116,10 +116,17 @@ This section is merely a checklist of what you should look at while testing your
 
 * Cliff tiles. Even though a few defects in texturing don't really matter, it might be rather painful when it comes to cliff tiles, so watch them carefully. Even one forgotten cliff tile can affect the topology of the map. Using fast cliff painting techniques discussed in this article usually gives good results. If you care about putting diagonal cliff tiles correctly (which is possible on [[MappingTipsArizona#Manualtexturing|Arizona]] and [[MappingTipsRockies#Manualtexturing|Rockies]]), you should remember to check all complicated mountains in-game (because it's more convenient to navigate and look around the map in game).
 
-
 ----
 
 ## Map design tips
+
+This is probably the most questionable part of this guide, since the very definition of a good map is rather subjective. 
+
+Yet, one thing that seems to be commonly accepted by good players is that a good map should *allow different strategies*. Another important thing is to make the victory depend on skill more than on chances. On massively multiplayer maps, it is also important to assure the game isn't affected too much by player placement (which makes quite a difference when the map is used in randomly arranged lobby games). 
+
+Anyway, it's perfectly ok to make maps that go against the tips given in this section. But you should still consider following them. People may critisize you if you don't!
+
+TODO: Finish this
 
 ----
 
