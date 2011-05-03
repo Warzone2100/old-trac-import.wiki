@@ -26,6 +26,7 @@ Developers:
  * -- <Safety0ff> : Programming, Tool Maintenance
  * Giel van Schijndel <Giel> : Programming and Debian Linux and Windows Packaging
  * Freddie Witherden <EvilGuru> : Programming
+ * Rene Jochum <Fastdeath, pcdummy> : Programming and Webmaster
 
 Artists:
 
@@ -67,7 +68,3 @@ Former contributors:
  * Dmitri Shuralyov <shurcool> : Programming
  * Rodolphe Suescun <rodzilla> : Programming
  * -- <vs2k5> : Programming
-
-Webmaster:
-
- * -- <Fastdeath> : Webmaster
