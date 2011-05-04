@@ -18,8 +18,8 @@ make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora sdl physfs JOBS=8
 ```
 Note: Using make -jN will increase the amount of these packages may be build concurrently, but due to dependencies, it is likely better to specify JOBS rather than -jN.
 
-**Qt branch:** Append "qt" to the above make command and skip step 3.
-3. Manually build and install quesoglc.
+**2.3 or old master:** Replace qt with sdl in the above make command.
+2. b) **2.3 or old master:** Manually build and install quesoglc.
 First you need to build the prerequisites (from /mingw-cross-env-dir):
 ```
 make freetype fontconfig
@@ -30,11 +30,12 @@ The configure command should look something like this (from the directory contai
 ```
 Then install it along with it's pkg-config data (you will need to remove an extraneous comma from quesoglc.pc for it to link).
 
-4. Copy libdbghelp.a, dbghelp.dll and it's header from http://download.gna.org/warzone/development/devpkg/ to /mingw-cross-env-dir/usr/i686-pc-mingw32/lib.
+3. Copy libdbghelp.a, dbghelp.dll and it's header from http://download.gna.org/warzone/development/devpkg/ to /mingw-cross-env-dir/usr/i686-pc-mingw32/lib.
 
-5. Execute autogen.sh then configure like so (in the build directory / warzone directory for in-tree builds):
+4. Execute autogen.sh then configure like so (in the build directory / warzone directory for in-tree builds):
 ```
  ./configure --host=i686-pc-mingw32 --enable-static PKG_CONFIG=i686-pc-mingw32-pkg-config --enable-debug=relaxed CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++"
-```# Attachments
+```
+**Note:** To build the installer you'll have to copy other files (fonts, etc) to the /mingwdirectory/usr/i686-pc-mingw32/* directories.# Attachments
 
 - [mxe_files.tar.xz](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/CompileGuideWindows/Cross/mxe_files.tar.xz)
