@@ -10,13 +10,13 @@ For example from /mingw-cross-env-dir:
 ```
 make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs
 ```
-For multiprocessors, specify JOBS to (potentially) increase build speed.
+For multiprocessors, specifying JOBS can (potentially) increase build speed.
 
 e.g.
 ```
 make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs JOBS=8
 ```
-Note: Using make -jN will increase the amount of these packages may be build concurrently, but due to dependencies, it is likely better to specify JOBS rather than -jN.
+Note: Using make -jN will increase the amount of these packages that might be build concurrently, but due to dependencies it is almost always better to specify JOBS rather than -jN.
 
 **2.3 or old master:** Replace qt with sdl in the above make command.
 2. b) **2.3 or old master:** Manually build and install quesoglc.
