@@ -3,7 +3,7 @@ Steps for using Mingw-cross-env:
 
 **Note:** In the commands below, I've written /mingw-cross-env-dir for the directory, substitute this for whichever directory you've chosen. For example, I'm using /opt/mingw for my directory.
 
-**Second note:** The install step includes setting your PATH variable to include /mingw-cross-env-dir/usr/bin, whichever way you choose to set it.
+**Second note:** The install step includes setting your PATH variable to include /mingw-cross-env-dir/usr/bin.
 2. Build gcc and Warzone requirements.
 For example from /mingw-cross-env-dir:
 
