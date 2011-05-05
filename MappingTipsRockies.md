@@ -40,7 +40,7 @@ Rocky tileset is rather similar to [[MappingTipsArizona#Roadsandtracks|Arizona]]
 
 ### Icecaps
 
-This is probably the best part of it. Rocky mountain tileset has an excellent support for monolithic mountains, unlike other tilesets which tend to focus on classic cliffs-and-ramps layouts. With tiles number 54, 62, 76 and 77, you can paint icecaps on high mountains. Take your time to observe the 'Mountain' map bundled with the game:
+This is probably the best part of it. Rocky mountain tileset has an excellent support for monolithic mountains, unlike other tilesets which tend to focus on classic cliffs-and-ramps layouts. With tiles number 54, 62, 76 and 77, you can paint icecaps on high mountains. Before calling any map beautiful, take your time to observe the 'Mountain' map bundled with the game:
 
 ![http://i51.tinypic.com/6pvsbs.jpg](http://i51.tinypic.com/6pvsbs.jpg)
 
