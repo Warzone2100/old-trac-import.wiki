@@ -124,9 +124,7 @@ This is probably the most questionable part of this guide, since the very defini
 
 Yet, one thing that seems to be commonly accepted by good players is that a good map should *allow different strategies*. Another important thing is to make the victory depend on skill more than on chances. On massively multiplayer maps, it is also important to assure the game isn't affected too much by player placement (which makes quite a difference when the map is used in randomly arranged lobby games). 
 
-Anyway, it's perfectly ok to make maps that go against the tips given in this section. But you should still consider following them. People may critisize you if you don't!
-
-TODO: Finish this
+Anyway, it's perfectly ok to make maps that go against the tips given in this section. But you should still consider following them. People may critisize you if you don't! For example, if you make a map with only one winning strategy (for instance, on UrbanChaos, whoever turtles up the middle first wins), then you will get feedback like "ooooh, not this map again, it always boils down to (...)".
 
 ----
 
