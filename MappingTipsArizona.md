@@ -22,7 +22,11 @@ Transitioning sand-to-green-via-brown-near-water is also possible, but requires 
 
 ## Manual texturing
 
+### Craters
+
 Arizona tileset has an excellent support for craters. They can be placed on red, yellow, brown and green (the yellow crater looks well both on yellow and sand), and double craters can be placed on yellow/sand and red. To make 2x2 crater painting easy, disable the "Randomize" checkbox; but don't forget to enable it when painting 1x1 craters, or all your craters will look identical. Of course, you can manually rotate them later. Rotating 2x2 craters can also be done by copy-paste'ing. 
+
+### Diagonal cliff tile
 
 Arizona tileset also offers a diagonal cliff tile (that is, tile No.18), that can be used for connecting three-way cliffs; even though the cliff brush doesn't use this tile, it should be used in quite a few places to make mountains look properly:
 
@@ -34,15 +38,21 @@ Tile No.18 can also be used for painting the whole mountain with cliff texture; 
 
 ![http://i55.tinypic.com/2ln8zlt.jpg](http://i55.tinypic.com/2ln8zlt.jpg)
 
+### Water-sand-green transitions
+
 With tiles No.13 and No.30 you can make sand-to-green transitions at the coast. 
 
 ![http://i54.tinypic.com/2ns4ai1.jpg](http://i54.tinypic.com/2ns4ai1.jpg)
+
+### Roads and tracks
 
 Tile No.37 can help you in connecting roads and tracks, even though road and track painting tools are unaware of it; but even when you don't place tracks nearby, this tile can help you make your road look a bit dusty. Another nice way of making dusty roads is breaking them from time to time. You should  also consider using tiles No.60 and No.61: they are usually painted near roads, parallel to them, making the road more bright and sunken. Here is an example of a well-painted road (from the Startup map again):
 
 ![http://i55.tinypic.com/2im5oic.jpg](http://i55.tinypic.com/2im5oic.jpg)
 
-Last but not least, the red sand itself can be made pretty varied. For example, tiles No.44 and No.74 are rather different from other red tiles.
+### Abundance of tiles
+
+Last but not least, the red sand itself can be made pretty varied. For example, tiles No.44 and No.74 are rather different from other red tiles. The cliffs also allow some variation: compare tiles No.45/46 with No.71/75; the cliff brushes use only one pair. 
 
 ## Features
 
