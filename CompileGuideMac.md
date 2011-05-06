@@ -24,6 +24,8 @@ The easiest way to get Git is through [MacPorts](http://www.macports.org/install
 sudo port install git
 ```
 
+**Note:** If you are interested in contributing please read the [CommitGuidelines](https://github.com/Warzone2100/old-trac-import/wiki/CommitGuidelines#); also you may want to consider a gui, I recommend [GitX](http://gitx.laullon.com/).
+
 ## Build
 
 Once you have Xcode and git installed, download [attachment:OneStepWZMasterBuild.zip OneStepWZMasterBuild] and put it in the folder where you want the warzone source to be downloaded.  Then, run the script; this will download the source and build a release version of master.
