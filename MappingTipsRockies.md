@@ -47,9 +47,17 @@ This is probably the best part of it. Rocky mountain tileset has an excellent su
 
 ## Features
 
+Trees, trees, trees! You have 6 kinds of trees here to spice things up. The most important thing here is to be sure that every 2x2 tree is placed strictly on a flat ground; otherwise some trees will be hanging above the ground. 
+
+As a nice effect, you can put some terrain effects above trees, like using 1x1 snow decal around a snowy tree, or a single snow brush click around a 2x2 tree.
+
 ## Making maps for v3.0+
 
-TODO: Finish this# Attachments
+Current v3.0 texture set is extremely beautiful, but suffers a few playability problems. The similarity between gravel and cliff is especially painful. [This map](http://addons.wz2100.net/map/milkyway) is a good example of what you should **not** do, even though it looks well in v2.3.
+
+[Here](http://addons.wz2100.net/map/starfish) is an example of a map created specially for the new renderer. It makes use of direct grass-to-cliff transitions and avoids the use of gravel as much as possible. Also, with the new renderer, you loose your [[MappingTipsRockies#Icecaps|icecaps]] painting capabilities, but you can still freely mix snow and snowy cliffs into the mountains.
+
+Another nice example is given [here](http://forums.wz2100.net/viewtopic.php?f=10&t=7687#p78850). This time, the map consists only of snow and water, which turns it into a beautiful winter landscape.# Attachments
 
 - [28la0ax.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsRockies/28la0ax.jpg)
 - [28w1d8k.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsRockies/28w1d8k.jpg)
