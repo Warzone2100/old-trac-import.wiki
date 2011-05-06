@@ -59,7 +59,9 @@ Current v3.0 texture set is extremely beautiful, but suffers a few playability p
 
 [Here](http://addons.wz2100.net/map/starfish) is an example of a map created specially for the new renderer. It makes use of direct grass-to-cliff transitions and avoids the use of gravel as much as possible. Also, with the new renderer, you loose your [[MappingTipsRockies#Icecaps|icecaps]] painting capabilities, but you can still freely mix snow and snowy cliffs into the mountains.
 
-Another nice example is given [here](http://forums.wz2100.net/viewtopic.php?f=10&t=7687#p78850). This time, the map consists only of snow and water, which turns it into a beautiful winter landscape.# Attachments
+Another nice example is given [here](http://forums.wz2100.net/viewtopic.php?f=10&t=7687#p78850). This time, the map consists only of snow and water, which turns it into a beautiful winter landscape.
+
+[This map](http://forums.wz2100.net/viewtopic.php?f=10&t=7664#p78721) provides an example of using urban buildings in rockies tileset, which is possible in current master builds.# Attachments
 
 - [28la0ax.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsRockies/28la0ax.jpg)
 - [28w1d8k.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsRockies/28w1d8k.jpg)
