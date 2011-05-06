@@ -51,6 +51,8 @@ Trees, trees, trees! You have 6 kinds of trees here to spice things up. The most
 
 As a nice effect, you can put some terrain effects above trees, like using 1x1 snow decal around a snowy tree, or a single snow brush click around a 2x2 tree.
 
+Snowy trees are traditionally put into snowy areas, and green trees are usually placed over grass and dirt.
+
 ## Making maps for v3.0+
 
 Current v3.0 texture set is extremely beautiful, but suffers a few playability problems. The similarity between gravel and cliff is especially painful. [This map](http://addons.wz2100.net/map/milkyway) is a good example of what you should **not** do, even though it looks well in v2.3.
