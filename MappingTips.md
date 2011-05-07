@@ -9,13 +9,15 @@ This guide contains only general map making hints; Tileset-specific tips are sep
 * [[MappingTipsUrban|Mapping Tips: Urban]]
 * [[MappingTipsRockies|Mapping Tips: Rockies]]
 
+For a few hints on designing maps that are interesting and fun to play, see [[MappingTipsDesign|Mapping Tips: Design]].
+
 ----
 
 ## Map editors
 
 [FlaME](http://forums.wz2100.net/viewtopic.php?f=5&t=5309) seems to be the easiest choice so far; this guide is mostly FlaME-specific. You may also consider using [[EditWorld]]. 
 
-Unfortunately, both of them run only on Windows. FlaME can be run in VirtualBox, but no success of running it under wine or mono is reported yet. There [was](http://forums.wz2100.net/viewtopic.php?f=5&t=4630&start=292) an earlier version of FlaME that worked on linux and MacOS via mono, but it's outdated and has several bad bugs. There is also an [unfinished project](http://sourceforge.net/projects/wz2100mapeditor/) of a cross-platform map editor in Qt.
+Unfortunately, both of them run only on Windows. FlaME can be run in VirtualBox, but no success of running it under wine or mono is reported yet. There [was](http://forums.wz2100.net/viewtopic.php?f=5&t=4630&start=292) an earlier version of FlaME that worked on linux and MacOS via mono, but it's outdated and has several bad bugs; the current state of using FlaME in mono is monitored in [this forum thread](http://forums.wz2100.net/viewtopic.php?f=5&t=7761). There is also an [unfinished project](http://sourceforge.net/projects/wz2100mapeditor/) of a cross-platform map editor in Qt.
 
 ----
 
@@ -115,16 +117,6 @@ This section is supposed to be a checklist of what you should look at while test
 * Factory priority. If you're making a symmetric map, and play at medium bases, symmetric players should have same factories/labs initially removed. Since FlaME 1.17, this can be controlled with the "priority" object property.
 
 * Cliff tiles. Even though a few defects in texturing don't really matter, it might be rather painful when it comes to cliff tiles, so watch them carefully. Even one forgotten cliff tile can affect the topology of the map. Using fast cliff painting techniques discussed in this article usually gives good results. If you care about putting diagonal cliff tiles correctly (which is possible on [[MappingTipsArizona#Manualtexturing|Arizona]] and [[MappingTipsRockies#Manualtexturing|Rockies]]), you should remember to check all complicated mountains in-game (because it's more convenient to navigate and look around the map in game).
-
-----
-
-## Map design tips
-
-This is probably the most questionable part of this guide, since the very definition of a good map is rather subjective. 
-
-Yet, one thing that seems to be commonly accepted by good players is that a good map should *allow different strategies*. Another important thing is to make the victory depend on skill more than on chances. On massively multiplayer maps, it is also important to assure the game isn't affected too much by player placement (which makes quite a difference when the map is used in randomly arranged lobby games). 
-
-Anyway, it's perfectly ok to make maps that go against the tips given in this section. But you should still consider following them. People may critisize you if you don't! For example, if you make a map with only one winning strategy (for instance, on UrbanChaos, whoever turtles up the middle first wins), then you will get feedback like "ooooh, not this map again, it always boils down to (...)".
 
 ----
 
