@@ -8,7 +8,7 @@ This guide assumes some familiarity with Linux/Unix systems and their command li
 
 ## Introduction
 
-Warzone 2100 uses the common autotools build system, so the basic procedure is just "`./configure && make`" from the source tree, then you can run the game with "`src/warzone2100`". Note that we _strongly discourage_ running "`make install`" unless you gave a custom prefix to `./configure` (not `/usr/` or `/usr/local/`, e.g. "`./configure --prefix=/home/user/warzone`"), since the game can be confused by old data when you install a newer version and haven't removed all old files first.
+Warzone 2100 uses the common autotools build system, so the basic procedure is just "`./configure && make`" from the source tree, then you can run the game with "`src/warzone2100`". Note that we _strongly discourage_ running "`make install`" unless you gave a custom prefix to `./configure` (not `/usr/` or `/usr/local/`, e.g. "`./configure --prefix=/home/user/warzone`"), since the game can be confused by old data when you install a newer version and haven't removed all old files first. In this page, two different ways of compiling the game will be presented.
 
 ## Generic Build Instructions
 
@@ -34,7 +34,7 @@ Now comes the time for the configure script. If you got the source from Git, run
 
 ### Compiling
 
-Compiling is done with a simple "`make`", maybe using the `-jX` option to run X processes in parallel (if possible).
+Compiling is done with a simple "`make`", maybe using the `-jX` option to run X processes in parallel (if possible). This will generate the executable "`./src/warzone2100`" that launches the game. You can add videos by downloading them [http://wz2100.net/download](http://wz2100.net/download), then by putting them in the hidden folder that will have been created at `~/` (your home folder)
 
 ### Installing
 
@@ -46,6 +46,10 @@ If you want to install a new version into the same prefix as an older one, make 
 
 ## Building Debian/Ubuntu Packages
 
-Current master and 2.3 have dpkg scripts to build .debs of Warzone. Get the source and dependencies as above, if you're building from git run "`./autogen.sh`". Then run "`ln -s pkg/dpkg debian`" so dpkg can find the files (having them in `debian` directly makes life for the packagers harder). Since the package version number isn't kept up to date, you need to adjust debian/changelog, the easiest way is to run e.g. "dch -v 2.3.6" for version 2.3.6.
+This is another way of compiling the game from the source code, based on the Debian packages.
 
-To build the packages themselves, run "`dpkg-buildpackage -uc -b`" (you need to have the abovementioned dependencies installed, but if something is missing, it'll tell you the package names). This will create `warzone2100`, `warzone2100-data` and `warzone2100-music` packages in the parent folder which you can then install with `dpkg -i` (-music is optional). If you want to have videos as well, you can use http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/warzone2100-video_2.3-1_all.deb/download for the good English videos. Or download the `sequences.wz` you want to use (low-quality English and German are the two other options at the moment), put it into "`pkg/dpkg/videos`" and run "`dpkg-buildpackage -uc -b`" from there. The videos probably won't change in the foreseeable future, so you won't have to update that package for newer versions of the game.
+Current master and 2.3 have dpkg scripts to build .debs of Warzone. To begin with, get the source and dependencies as above, if you're building from git run "`./autogen.sh`". Then run "`ln -s pkg/dpkg debian`", this will create a symbolic link between the two directories, so dpkg can find the files (having them in `debian` directly makes life for the packagers harder). Since the package version number isn't kept up to date, you need to adjust debian/changelog, the easiest way is to run e.g. "dch -v 2.3.6" for version 2.3.6.
+
+To build the packages themselves, run "`dpkg-buildpackage -uc -b`" (you need to have the abovementioned dependencies installed, but if something is missing, it'll tell you the package names). This will create three packages : `warzone2100`, `warzone2100-data` and `warzone2100-music` that will be located in the parent folder. Go to this folder, then install these three packages using the command "`dpkg -i oneOfTheThreeFiles.deb`" (-warzone2100music is optional). If you want to have videos as well, you can use http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/warzone2100-video_2.3-1_all.deb/download for the good English videos. Or download the `sequences.wz` you want to use (low-quality English and German are the two other options at the moment), put it into "`pkg/dpkg/videos`" and run "`dpkg-buildpackage -uc -b`" from there. Then, once again, go to the parent folder and install the package with "`dpkg -i theVideoFile.deb`". The videos probably won't change in the foreseeable future, so you won't have to update that package for newer versions of the game.
+
+To launch the game, simply type `warzone2100` in the command line.
