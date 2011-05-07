@@ -2,22 +2,22 @@
 
 # Mapping Tips
 
-This is a (unfinished) collection of tips and tricks that might help you to make beautiful maps quickly and efficienly. 
+This is a (unfinished) collection of tips and tricks that might help you to make beautiful maps quickly and efficiently. 
 
 This guide contains only general map making hints; Tileset-specific tips are separated into their own documents: 
-* [[MappingTipsArizona|Mapping Tips: Arizona]]
-* [[MappingTipsUrban|Mapping Tips: Urban]]
-* [[MappingTipsRockies|Mapping Tips: Rockies]]
+* [Mapping Tips: Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#)
+* [Mapping Tips: Urban](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsUrban#)
+* [Mapping Tips: Rockies](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#)
 
-For a few hints on designing maps that are interesting and fun to play, see [[MappingTipsDesign|Mapping Tips: Design]].
+For a few hints on designing maps that are interesting and fun to play, see [Mapping Tips: Design](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsDesign#).
 
 ----
 
 ## Map editors
 
-[FlaME](http://forums.wz2100.net/viewtopic.php?f=5&t=5309) seems to be the easiest choice so far; this guide is mostly FlaME-specific. You may also consider using [[EditWorld]]. 
+[WarzoneForum:5309 FlaME] seems to be the easiest choice so far; this guide is mostly FlaME-specific. You may also consider using [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld#). 
 
-Unfortunately, both of them run only on Windows. FlaME can be run in VirtualBox, but no success of running it under wine or mono is reported yet. There [was](http://forums.wz2100.net/viewtopic.php?f=5&t=4630&start=292) an earlier version of FlaME that worked on linux and MacOS via mono, but it's outdated and has several bad bugs; the current state of using FlaME in mono is monitored in [this forum thread](http://forums.wz2100.net/viewtopic.php?f=5&t=7761). There is also an [unfinished project](http://sourceforge.net/projects/wz2100mapeditor/) of a cross-platform map editor in Qt.
+Unfortunately, both of them run only on Windows. FlaME can be run in VirtualBox, but no success of running it under wine or mono is reported yet. There [WarzoneForum:4630&start=292 was] an earlier version of FlaME that worked on linux and MacOS via mono, but it's outdated and has several bad bugs; the current state of using FlaME in mono is monitored in [WarzoneForum:7761 this forum thread]. There is also an [unfinished project](http://sourceforge.net/projects/wz2100mapeditor/) of a cross-platform map editor in Qt.
 
 ----
 
@@ -50,23 +50,23 @@ One thing about painting heightmaps: it's good when it looks beautiful! Even bef
 
 The first thing you should know about heightmaps is that a NxN pixel heightmap creates an (N-1)x(N-1) map. This is because the heightmap's pixels don't represent the height of tiles, but of their vertices (of their top left vertex, to be exact). This image is supposed to clarify it:
 
-![http://i53.tinypic.com/2nsnp4y.png](http://i53.tinypic.com/2nsnp4y.png)
+![2nsnp4y.png](/MappingTips/2nsnp4y.png)
 
 This is especially important in the case you're trying to make a **symmetric** map. In this case, you should explicitly add a one pixel wide line on the right and bottom of the heightmap. The following image is a perfectly symmetric heightmap; it's 97x97, so the map will be 96x96 tiles, and the black borderline on right and bottom is a necessary part of it. Without it, the borders of the map would have been unfair, giving the top left player more space to build. The image is 2x zoomed for conveinence.
 
-![http://i56.tinypic.com/107uafq.png](http://i56.tinypic.com/107uafq.png)
+![107uafq.png](/MappingTips/107uafq.png)
 
 Another issue you should be aware of is that canyons and walls you paint on the heightmap will be one tile narrower than you actually see. 
 
-![http://i51.tinypic.com/2nk8h1d.png](http://i51.tinypic.com/2nk8h1d.png)
+![2nk8h1d.png](/MappingTips/2nk8h1d.png)
 
 ### Provisional heightmap technique
 
-The FlaME's cliff brush automatically finds tiles suitable for cliffs by analyzing the heightmap. But it is not perfect; if you paint a very complicated heightmap with a lot of noise, even a human won't be sure where the cliffs are supposed to be on it. Thus, it is a good idea to create a simplier version of the heightmap especially to simplify the cliff painting process. Once you have such a heightmap, you can paint the whole map's cliffs with one click ([MappingTips#Easycliffpainting see below]). After cliffs are fixed, you can work more on the heightmap, adding more little hills and pits that don't need cliffs around them.
+The FlaME's cliff brush automatically finds tiles suitable for cliffs by analyzing the heightmap. But it is not perfect; if you paint a very complicated heightmap with a lot of noise, even a human won't be sure where the cliffs are supposed to be on it. Thus, it is a good idea to create a simplier version of the heightmap especially to simplify the cliff painting process. Once you have such a heightmap, you can paint the whole map's cliffs with one click ([see below](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#easycliffpainting)). After cliffs are fixed, you can work more on the heightmap, adding more little hills and pits that don't need cliffs around them.
 
-Here is an example illustrating this technique. The images are 2x zoomed for conveinence.
+Here is an example illustrating this technique. The images are 2x zoomed for convenience.
 
-![http://i55.tinypic.com/30ng954.png](http://i55.tinypic.com/30ng954.png)
+![30ng954.png](/MappingTips/30ng954.png)
 
 ----
 
@@ -76,15 +76,15 @@ Even though all textures can be painted manually, FlaME's "Terrain painter" tab 
 
 The main problem is that you can't paint any terrain on any terrain. That is, there is no way of painting snow on top of concrete in the Rocky Mountains tileset, because the transition tiles from concrete to snow are missing in game, and thus in FlaME. 
 
-Tileset-specific pages ([[MappingTipsArizona#Brushesandcliffs|Arizona]], [[MappingTipsUrban#Brushesandcliffs|Urban]], [[MappingTipsRockies#Brushesandcliffs|Rockies]]) provide you with a little set of hints on using brushes in different tilesets. **Note:** this situation changes dramatically with the introduction of the new terrain renderer. New-renderer-specific texturing will be discussed later.
+Tileset-specific pages ([Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#brushesandcliffs), [Urban](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsUrban#brushesandcliffs), [Rockies](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#brushesandcliffs)) provide you with a little set of hints on using brushes in different tilesets. **Note:** this situation changes dramatically with the introduction of the new terrain renderer. New-renderer-specific texturing will be discussed later.
 
 ----
 
 ## Easy cliff painting
 
-The easiest way to paint the map is to start with filling it with some default terrain type, and then use an extremely-big cliff brush to paint all cliffs on it with one click, like on the picture below. The cliff brush is not perfect, so you'd have to fix a few tiles manually (for example, by trying different angle value on each tile), but it's pretty easy anyway (especially if [[MappingTips#Provisionalheightmaptechnique|a provisional heightmap]] is used). 
+The easiest way to paint the map is to start with filling it with some default terrain type, and then use an extremely-big cliff brush to paint all cliffs on it with one click, like on the picture below. The cliff brush is not perfect, so you'd have to fix a few tiles manually (for example, by trying different angle value on each tile), but it's pretty easy anyway (especially if [a provisional heightmap](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#provisionalheightmaptechnique) is used). 
 
-![http://i52.tinypic.com/103tu7d.png](http://i52.tinypic.com/103tu7d.png)
+![103tu7d.png](/MappingTips/103tu7d.png)
 
 But for this trick to work, the default terrain should support painting cliffs on it. This works with red sand of Arizona, grey ground of Urban, and you can choose from gravel, gravel snow and snow in Rockies. 
 
@@ -100,11 +100,11 @@ For convenience, in this text we will refer to the tiles by their numbers. To se
 
 This is how the "Textures" tab should normally look with all info shown:
 
-![http://i51.tinypic.com/51aidt.png](http://i51.tinypic.com/51aidt.png)
+![51aidt.png](/MappingTips/51aidt.png)
 
 Every time you finish with any major manual texturing, you should use the "Reinterpret terrain" button, so that FlaME brushes were aware of the changes you made; you can also use this button when you're importing a compiled (*.wz) map, so that brushes could work on it.
 
-The manual texturing tradition of classic Warzone 2100 maps (like campaign maps, or skirmish maps included with the game) is rather complicated and, in fact, easier observed than explained. Still, when you don't look for these techniques explicitly, they can be hard to notice. Tileset-specific pages ([[MappingTipsArizona#Manualtexturing|Arizona]], [[MappingTipsUrban#Manualtexturing|Urban]], [[MappingTipsRockies#Manualtexturing|Rockies]]) may give you a few hints on how it is done.
+The manual texturing tradition of classic Warzone 2100 maps (like campaign maps, or skirmish maps included with the game) is rather complicated and, in fact, easier observed than explained. Still, when you don't look for these techniques explicitly, they can be hard to notice. Tileset-specific pages ([Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#manualtexturing), [Urban](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsUrban#manualtexturing), [Rockies](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#manualtexturing)) may give you a few hints on how it is done.
 
 ----
 
@@ -112,11 +112,11 @@ The manual texturing tradition of classic Warzone 2100 maps (like campaign maps,
 
 This section is supposed to be a checklist of what you should look at while testing your map.
 
-* Oils beyond the scroll limits. If an oil resource is placed too close to the edge of map, one can't build on it. You should be especially careful with pre-built oil derricks, because you might forget about them while testing the game with pre-built bases (and bases are usually very close to the edge of map, too). Don't stop testing unless you see all possible derricks built. If you use symmetry and don't consider [[MappingTips#Off-by-onetipsandtricks|off-by-one problems]], you shouldn't be satisfied with just one side's being able to build all derricks. 
+* Oils beyond the scroll limits. If an oil resource is placed too close to the edge of map, one can't build on it. You should be especially careful with pre-built oil derricks, because you might forget about them while testing the game with pre-built bases (and bases are usually very close to the edge of map, too). Don't stop testing unless you see all possible derricks built. If you use symmetry and don't consider [off-by-one problems](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#off-by-onetipsandtricks), you shouldn't be satisfied with just one side's being able to build all derricks. 
 
 * Factory priority. If you're making a symmetric map, and play at medium bases, symmetric players should have same factories/labs initially removed. Since FlaME 1.17, this can be controlled with the "priority" object property.
 
-* Cliff tiles. Even though a few defects in texturing don't really matter, it might be rather painful when it comes to cliff tiles, so watch them carefully. Even one forgotten cliff tile can affect the topology of the map. Using fast cliff painting techniques discussed in this article usually gives good results. If you care about putting diagonal cliff tiles correctly (which is possible on [[MappingTipsArizona#Manualtexturing|Arizona]] and [[MappingTipsRockies#Manualtexturing|Rockies]]), you should remember to check all complicated mountains in-game (because it's more convenient to navigate and look around the map in game).
+* Cliff tiles. Even though a few defects in texturing don't really matter, it might be rather painful when it comes to cliff tiles, so watch them carefully. Even one forgotten cliff tile can affect the topology of the map. Using fast cliff painting techniques discussed in this article usually gives good results. If you care about putting diagonal cliff tiles correctly (which is possible on [Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#manualtexturing) and [Rockies](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#manualtexturing)), you should remember to check all complicated mountains in-game (because it's more convenient to navigate and look around the map in game).
 
 ----
 
