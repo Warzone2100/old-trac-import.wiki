@@ -4,17 +4,17 @@
 
 This is a (unfinished) collection of Rockies-tileset-specific tips and tricks that might help you to make beautiful Rocky Mountains maps. 
 
-For general map making tips, see [[MappingTips|Mapping Tips]].
+For general map making tips, see [MappingTips](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#).
 
 ## Brushes and cliffs
 
 The best thing about rockies tileset is the ability to smoothly connect any two of the three different terrain types - gravel, gravel snow and snow - using cliffs. You don't even need any manual texturing for this; you just make cliff first, and then, for example, paint snow brush on the top and gravel brush on the bottom:
 
-![http://i56.tinypic.com/28w1d8k.jpg](http://i56.tinypic.com/28w1d8k.jpg)
+![28w1d8k.jpg](/MappingTipsRockies/28w1d8k.jpg)
 
 Three-way transitions between cliffs and any two of these three snow densities are unavailable, but you see the picture below for possible workarounds (this sometimes requires manually fixing the direction of a few tiles).
 
-![http://i54.tinypic.com/28la0ax.jpg](http://i54.tinypic.com/28la0ax.jpg)
+![28la0ax.jpg](/MappingTipsRockies/28la0ax.jpg)
 
 The water can be painted on grey and on grass. So, gray supports both water and cliffs; it is an obvious choice for default terrain, unless you have something very specific in mind. Unfortunately, three-way water-grey-grass transitions are unavailable. 
 
@@ -36,13 +36,13 @@ The use of diagonal cliff tiles is rather similar to [[MappingTipsArizona#Diagon
 
 ### Roads and tracks
 
-Rocky tileset is rather similar to [[MappingTipsArizona#Roadsandtracks|Arizona]] in this aspect. 
+Rocky tileset is rather similar to [Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#roadsandtracks) in this aspect. 
 
 ### Icecaps
 
 This is probably the best part of it. Rocky mountain tileset has an excellent support for monolithic mountains, unlike other tilesets which tend to focus on classic cliffs-and-ramps layouts. With tiles number 54, 62, 76 and 77, you can paint icecaps on high mountains. Before calling any map beautiful, take your time to observe the 'Mountain' map bundled with the game:
 
-![http://i51.tinypic.com/6pvsbs.jpg](http://i51.tinypic.com/6pvsbs.jpg)
+![6pvsbs.jpg](/MappingTipsRockies/6pvsbs.jpg)
 
 
 ## Features
@@ -59,11 +59,11 @@ Another thing you should definitely consider using is snowy huts aka log cabins.
 
 Current v3.0 texture set is extremely beautiful, but suffers a few playability problems. The similarity between gravel and cliff is especially painful. [This map](http://addons.wz2100.net/map/milkyway) is a good example of what you should **not** do, even though it looks well in v2.3.
 
-[Here](http://addons.wz2100.net/map/starfish) is an example of a map created specially for the new renderer. It makes use of direct grass-to-cliff transitions and avoids the use of gravel as much as possible. Also, with the new renderer, you loose your [[MappingTipsRockies#Icecaps|icecaps]] painting capabilities, but you can still freely mix snow and snowy cliffs into the mountains.
+[Here](http://addons.wz2100.net/map/starfish) is an example of a map created specially for the new renderer. It makes use of direct grass-to-cliff transitions and avoids the use of gravel as much as possible. Also, with the new renderer, you loose your [icecaps](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#icecaps) painting capabilities, but you can still freely mix snow and snowy cliffs into the mountains.
 
-Another nice example is given [here](http://forums.wz2100.net/viewtopic.php?f=10&t=7687#p78850). This time, the map consists only of snow and water, which turns it into a beautiful winter landscape.
+Another nice example is given [WarzoneForum:7687#p78850 here]. This time, the map consists only of snow and water, which turns it into a beautiful winter landscape.
 
-[This map](http://forums.wz2100.net/viewtopic.php?f=10&t=7664#p78531) provides an example of using urban buildings in rockies tileset, which is possible in current master builds.# Attachments
+[WarzoneForum:7664#p78531 This map] provides an example of using urban buildings in rockies tileset, which is possible in current master builds.# Attachments
 
 - [28la0ax.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsRockies/28la0ax.jpg)
 - [28w1d8k.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsRockies/28w1d8k.jpg)
