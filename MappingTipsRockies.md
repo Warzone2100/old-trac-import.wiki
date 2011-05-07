@@ -61,7 +61,7 @@ Current v3.0 texture set is extremely beautiful, but suffers a few playability p
 
 Another nice example is given [here](http://forums.wz2100.net/viewtopic.php?f=10&t=7687#p78850). This time, the map consists only of snow and water, which turns it into a beautiful winter landscape.
 
-[This map](http://forums.wz2100.net/viewtopic.php?f=10&t=7664#p78721) provides an example of using urban buildings in rockies tileset, which is possible in current master builds.# Attachments
+[This map](http://forums.wz2100.net/viewtopic.php?f=10&t=7664#p78531) provides an example of using urban buildings in rockies tileset, which is possible in current master builds.# Attachments
 
 - [28la0ax.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsRockies/28la0ax.jpg)
 - [28w1d8k.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsRockies/28w1d8k.jpg)
