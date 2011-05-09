@@ -2,7 +2,7 @@
 
 # Map design tips
 
-This page is a set of hints collected by [WarzoneForum:7607 Iluvalar] that may help you in making interesting maps that are fun to play on. 
+This page is a set of hints collected by [WarzoneForum:7607 Iluvalar] that may help you in making interesting maps that are fun to play on. For technical map making tips, see [Mapping Tips](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#).
 
 One thing that seems to be commonly accepted by good players is that a good map should *allow different strategies*. Another important thing is to make the victory depend on skill more than on chances. On massively multiplayer maps, it is also important to assure the game isn't affected too much by player placement (which makes quite a difference when the map is used in randomly arranged lobby games). 
 
