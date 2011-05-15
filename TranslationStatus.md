@@ -2,36 +2,36 @@
 
 ## 2.3
 ```
-ca_ES.po: 98.8296% done - 2702 translated messages, 30 fuzzy translations, 2 untranslated messages.
-cs.po: 11.6313% done - 318 translated messages, 152 fuzzy translations, 2264 untranslated messages.
-da.po: 11.741% done - 321 translated messages, 422 fuzzy translations, 1991 untranslated messages.
-de.po: 100% done - 2734 translated messages.
-en_GB.po: 73.8478% done - 2019 translated messages, 415 fuzzy translations, 300 untranslated messages.
-es.po: 99.7805% done - 2728 translated messages, 4 fuzzy translations, 2 untranslated messages.
-et_EE.po: 93.4528% done - 2555 translated messages, 48 fuzzy translations, 131 untranslated messages.
-fi.po: 5.7425% done - 157 translated messages, 42 fuzzy translations, 2535 untranslated messages.
-fr.po: 86.7959% done - 2373 translated messages, 162 fuzzy translations, 199 untranslated messages.
-fy.po: 6.14484% done - 168 translated messages, 54 fuzzy translations, 2512 untranslated messages.
-ga.po: 2.19459% done - 60 translated messages, 31 fuzzy translations, 2643 untranslated messages.
-hr.po: 58.632% done - 1603 translated messages, 69 fuzzy translations, 1062 untranslated messages.
-hu.po: 16.6057% done - 454 translated messages, 2280 untranslated messages.
-it.po: 99.9268% done - 2732 translated messages, 2 untranslated messages.
-ko.po: 99.8903% done - 2731 translated messages, 1 fuzzy translation, 2 untranslated messages.
-la.po: 0.182882% done - 5 translated messages, 48 fuzzy translations, 2681 untranslated messages.
-lt.po: 2.0117% done - 55 translated messages, 33 fuzzy translations, 2646 untranslated messages.
-nb.po: 5.37674% done - 147 translated messages, 99 fuzzy translations, 2488 untranslated messages.
-nl.po: 43.8552% done - 1199 translated messages, 277 fuzzy translations, 1258 untranslated messages.
-pl.po: 99.8903% done - 2731 translated messages, 1 fuzzy translation, 2 untranslated messages.
-pt_BR.po: 99.9268% done - 2732 translated messages, 2 untranslated messages.
-pt.po: 88.9173% done - 2431 translated messages, 219 fuzzy translations, 84 untranslated messages.
-ro.po: 54.5355% done - 1491 translated messages, 1243 untranslated messages.
-ru.po: 99.8903% done - 2731 translated messages, 1 fuzzy translation, 2 untranslated messages.
-sk.po: 17.447% done - 477 translated messages, 20 fuzzy translations, 2237 untranslated messages.
-sl.po: 83.3211% done - 2278 translated messages, 211 fuzzy translations, 245 untranslated messages.
-tr.po: 99.744% done - 2727 translated messages, 5 fuzzy translations, 2 untranslated messages.
-uk_UA.po: 89.466% done - 2446 translated messages, 73 fuzzy translations, 215 untranslated messages.
-zh_CN.po: 15.289% done - 418 translated messages, 196 fuzzy translations, 2120 untranslated messages.
-zh_TW.po: 80.3219% done - 2196 translated messages, 262 fuzzy translations, 276 untranslated messages.
+ca_ES.po: 98.7573% done - 2702 translated messages, 30 fuzzy translations, 4 untranslated messages.
+cs.po: 11.6228% done - 318 translated messages, 152 fuzzy translations, 2266 untranslated messages.
+da.po: 11.7325% done - 321 translated messages, 422 fuzzy translations, 1993 untranslated messages.
+de.po: 99.9269% done - 2734 translated messages, 2 untranslated messages.
+en_GB.po: 73.7939% done - 2019 translated messages, 415 fuzzy translations, 302 untranslated messages.
+es.po: 99.7076% done - 2728 translated messages, 4 fuzzy translations, 4 untranslated messages.
+et_EE.po: 93.3845% done - 2555 translated messages, 48 fuzzy translations, 133 untranslated messages.
+fi.po: 5.7383% done - 157 translated messages, 42 fuzzy translations, 2537 untranslated messages.
+fr.po: 86.7325% done - 2373 translated messages, 162 fuzzy translations, 201 untranslated messages.
+fy.po: 6.14035% done - 168 translated messages, 54 fuzzy translations, 2514 untranslated messages.
+ga.po: 2.19298% done - 60 translated messages, 31 fuzzy translations, 2645 untranslated messages.
+hr.po: 58.5892% done - 1603 translated messages, 69 fuzzy translations, 1064 untranslated messages.
+hu.po: 16.5936% done - 454 translated messages, 2282 untranslated messages.
+it.po: 99.8538% done - 2732 translated messages, 4 untranslated messages.
+ko.po: 99.8173% done - 2731 translated messages, 1 fuzzy translation, 4 untranslated messages.
+la.po: 0.182749% done - 5 translated messages, 48 fuzzy translations, 2683 untranslated messages.
+lt.po: 2.01023% done - 55 translated messages, 33 fuzzy translations, 2648 untranslated messages.
+nb.po: 5.37281% done - 147 translated messages, 99 fuzzy translations, 2490 untranslated messages.
+nl.po: 43.9693% done - 1203 translated messages, 277 fuzzy translations, 1256 untranslated messages.
+pl.po: 99.8173% done - 2731 translated messages, 1 fuzzy translation, 4 untranslated messages.
+pt_BR.po: 99.8538% done - 2732 translated messages, 4 untranslated messages.
+pt.po: 88.8523% done - 2431 translated messages, 219 fuzzy translations, 86 untranslated messages.
+ro.po: 54.4956% done - 1491 translated messages, 1245 untranslated messages.
+ru.po: 99.8173% done - 2731 translated messages, 1 fuzzy translation, 4 untranslated messages.
+sk.po: 17.4342% done - 477 translated messages, 20 fuzzy translations, 2239 untranslated messages.
+sl.po: 83.2602% done - 2278 translated messages, 211 fuzzy translations, 247 untranslated messages.
+tr.po: 99.6711% done - 2727 translated messages, 5 fuzzy translations, 4 untranslated messages.
+uk_UA.po: 89.4006% done - 2446 translated messages, 73 fuzzy translations, 217 untranslated messages.
+zh_CN.po: 15.2778% done - 418 translated messages, 196 fuzzy translations, 2122 untranslated messages.
+zh_TW.po: 80.2632% done - 2196 translated messages, 262 fuzzy translations, 278 untranslated messages.
 ```
 
 ## master
@@ -54,7 +54,7 @@ ko.po: 97.7298% done - 2669 translated messages, 39 fuzzy translations, 23 untra
 la.po: 0.183083% done - 5 translated messages, 49 fuzzy translations, 2677 untranslated messages.
 lt.po: 1.9773% done - 54 translated messages, 52 fuzzy translations, 2625 untranslated messages.
 nb.po: 5.34603% done - 146 translated messages, 124 fuzzy translations, 2461 untranslated messages.
-nl.po: 43.4639% done - 1187 translated messages, 303 fuzzy translations, 1241 untranslated messages.
+nl.po: 43.6104% done - 1191 translated messages, 303 fuzzy translations, 1237 untranslated messages.
 pl.po: 98.0959% done - 2679 translated messages, 31 fuzzy translations, 21 untranslated messages.
 pt_BR.po: 98.3523% done - 2686 translated messages, 26 fuzzy translations, 19 untranslated messages.
 pt.po: 87.4039% done - 2387 translated messages, 239 fuzzy translations, 105 untranslated messages.
