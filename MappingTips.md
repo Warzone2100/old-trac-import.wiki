@@ -9,7 +9,8 @@ This guide contains only general map making hints; Tileset-specific tips are sep
 * [Mapping Tips: Urban](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsUrban#)
 * [Mapping Tips: Rockies](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#)
 
-For a few hints on designing maps that are interesting and fun to play, see [Mapping Tips: Design](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsDesign#).
+For a few hints on designing maps that are interesting and fun to play, see 
+* [Mapping Tips: Design](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsDesign#).
 
 ----
 
@@ -108,6 +109,16 @@ The manual texturing tradition of classic Warzone 2100 maps (like campaign maps,
 
 ----
 
+## Features
+
+Different neutral units on the map, like huts, crushed cars, buildings, ruins, trees, boulders, are usually referred to as "features". Usually they are simply a decoration of the map, but you can also use them to make destroyable barriers on your map.
+
+As you may or may not know, some features work well on every tileset, while other seem to be missing textures when used with tileset different from native. This issue is already fixed in the alpha game versions, where you can freely use any feature on any tileset, and also a few new features are introduced. 
+
+Tileset-specific pages ([Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#features), [Urban](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsUrban#features), [Rockies](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#features)) include some hints on feature placing traditions.
+
+----
+
 ## Most common map errors
 
 This section is supposed to be a checklist of what you should look at while testing your map.
@@ -116,7 +127,7 @@ This section is supposed to be a checklist of what you should look at while test
 
 * Factory priority. If you're making a symmetric map, and play at medium bases, symmetric players should have same factories/labs initially removed. Since FlaME 1.17, this can be controlled with the "priority" object property.
 
-* Cliff tiles. Even though a few defects in texturing don't really matter, it might be rather painful when it comes to cliff tiles, so watch them carefully. Even one forgotten cliff tile can affect the topology of the map. Using fast cliff painting techniques discussed in this article usually gives good results. If you care about putting diagonal cliff tiles correctly (which is possible on [Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#manualtexturing) and [Rockies](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#manualtexturing)), you should remember to check all complicated mountains in-game (because it's more convenient to navigate and look around the map in game).
+* Cliff tiles. Even though a few defects in texturing don't really matter, it might be rather painful when it comes to cliff tiles, so watch them carefully. Even one forgotten cliff tile can affect the *topology* of the map. Using fast cliff painting techniques discussed in this article usually gives good results. If you care about putting diagonal cliff tiles correctly (which is possible on [Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#manualtexturing) and [Rockies](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#manualtexturing)), you should remember to check all complicated mountains in-game (because it's more convenient to navigate and look around the map in game).
 
 ----
 
