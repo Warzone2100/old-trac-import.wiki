@@ -1,5 +1,6 @@
 [[TOC]]
 ### TODO
+* OpenGL and renderer refactoring/cleanup
 * Finish CMake build system:
    * Add stack option checking.
    * Build data archives.
