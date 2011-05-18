@@ -1,4 +1,4 @@
-The graphics renderer in Warzone is old and has severe limitations that prevents it from exploiting modern graphics hardware properly. It currently uses immediate mode OpenGL, which is about to be phased out with OpenGL version 3.0 and beyond.
+The graphics renderer in Warzone is old and has severe limitations that prevents it from exploiting modern graphics hardware properly. It currently uses immediate mode OpenGL, which is about to be phased out with OpenGL version 2.0 and beyond.
 
 We should change the renderer to draw from static arrays of data that are kept in graphics memory on the GPU. Such arrays are often called VAs (vertex arrays) when kept locally in system memory, and VBOs (vertex buffer objects) when kept in the GPU memory. Solving the problem for VAs is one step toward solving it for VBOs, the difference is that VBOs need an extra step to synchronize changes locally with the buffer in GPU memory. Changes to VBOs should be done rarely, since this is slow (for non-dynamic-write VBOs).
 
