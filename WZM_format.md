@@ -1,4 +1,4 @@
-# The WMZ ASCII file format
+# The WZM ASCII file format
 ## Description
 
 WZM is a ASCII text file used to specify model.  Those model can have multiple meshes, with supports for both texture animation and "joint-less" bone animation ("bone heap" animation).
