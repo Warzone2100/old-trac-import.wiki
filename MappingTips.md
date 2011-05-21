@@ -111,7 +111,9 @@ The manual texturing tradition of classic Warzone 2100 maps (like campaign maps,
 
 ## Features
 
-Different neutral units on the map, like huts, crushed cars, buildings, ruins, trees, boulders, are usually referred to as "features". Usually they are simply a decoration of the map, but you can also use them to make destroyable barriers on your map.
+Different neutral units on the map, like huts, crushed cars, buildings, ruins, trees, boulders, are usually referred to as "features". Usually they are simply a decoration of the map, but you can also use them to make destroyable barriers on your map, like on the picture below, huts are blocking trucks from taking oil; don't overuse this though, because it's a bit annoying; still, it adds up to the fun when used with taste. 
+
+![huts.jpg](/MappingTips/huts.jpg)
 
 As you may or may not know, some features work well on every tileset, while other seem to be missing textures when used with tileset different from native. This issue is already fixed in the alpha game versions, where you can freely use any feature on any tileset, and also a few new features are introduced. 
 
