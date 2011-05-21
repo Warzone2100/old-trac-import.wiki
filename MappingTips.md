@@ -143,7 +143,9 @@ This section covers only the default AI included in Warzone 2100 v2.3; custom AI
 
 * Start location placement. The initial command center should be more or less in the middle of the buildable area, because the AI's base will form a circle around the command center. Trucks should also be somewhere in the middle, for they serve as starting location when no command center is available. 
 
-* Gateways. Gateways are virtual one-tile-wide line segments on the map that hint AIs to build defenses on them. Gateways are usually stretched across the chokepoints. AI will build hardpoints on every tile of the gateway, except exactly two middle tiles; thus, if you make a gateway with odd number of tiles, it is not clear which two of these tiles will be left open. To paint gateways, use FlaME's gateway tool; delete them with shift+clicking. 
+* Gateways. Gateways are virtual one-tile-wide line segments on the map that hint AIs to build defenses on them. Gateways are usually stretched across the chokepoints. AI will build hardpoints on every tile of the gateway, except exactly two middle tiles; thus, if you make a gateway with odd number of tiles, it is not clear which two of these tiles will be left open. To paint gateways, use FlaME's gateway tool; delete them with shift+clicking. The following picture shows two gateway lines and the way bots will place hardpoints on it. 
+
+![gateways.jpg](/MappingTips/gateways.jpg)
 
 
 
