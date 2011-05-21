@@ -135,6 +135,18 @@ This section is supposed to be a checklist of what you should look at while test
 
 ## Bots and gateways
 
+If you want your map to be suitable for skirmish/compstomp games, you should play-test the map several times to observe how AI behaves on it and probably do some tweaks. Even though there are not many things you can control in FlaME (since Warzone 2100 v2.3.8, you can try packing your map with custom AI scripts, but it's pretty complicated), here are a few things you should take into account.
+
+This section covers only the default AI included in Warzone 2100 v2.3; custom AI scripts may have a different behavior.
+
+* Base size. If the initial base lacks space, AI will have to expand and take more room on the open ground, which will look ugly and be poorly protected. 
+
+* Start location placement. The initial command center should be more or less in the middle of the buildable area, because the AI's base will form a circle around the command center. Trucks should also be somewhere in the middle, for they serve as starting location when no command center is available. 
+
+* Gateways. Gateways are virtual one-tile-wide line segments on the map that hint AIs to build defenses on them. Gateways are usually stretched across the chokepoints. AI will build hardpoints on every tile of the gateway, except exactly two middle tiles; thus, if you make a gateway with odd number of tiles, it is not clear which two of these tiles will be left open. To paint gateways, use FlaME's gateway tool; delete them with shift+clicking. 
+
+
+
 ----
 
 ## Making maps for v3.0+
