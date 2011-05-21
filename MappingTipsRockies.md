@@ -36,7 +36,7 @@ The use of diagonal cliff tiles is rather similar to [[MappingTipsArizona#Diagon
 
 ### Roads and tracks
 
-Rocky tileset is rather similar to [Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#roadsandtracks) in this aspect. 
+Rocky tileset is rather similar to [Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#roadsandtracks) in this aspect. Roads can only be painted on brown dirt.
 
 ### Icecaps
 
