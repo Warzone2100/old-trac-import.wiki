@@ -8,9 +8,10 @@
 
 
 ## Guidelines for Non Member Contributions
- 1. [Install git](http://help.github.com/git-installation-redirect)
- 2. Read the [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide) (and the guide for your operating system)
- 3. Get setup on [github](http://github.com/)
+ 0. [Install git](http://help.github.com/git-installation-redirect) if it is not already installed.
+ 1. If you have no idea how to use git you may want to read [Git for beginners: The definitive practical guide](http://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide) and our [GitHowto](https://github.com/Warzone2100/old-trac-import/wiki/GitHowto#); the rest of these steps assume some basic knowledge of git and the presence of a local clone made as described on the [GitHowto](https://github.com/Warzone2100/old-trac-import/wiki/GitHowto#geta-local-copy).
+ 2. Read the [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide) (and the guide for your operating system).
+ 3. Get setup on [github](http://github.com/).
   1. If you do not already have a github account, [get one](http://github.com/signup).
   2. [Generate a keypair](http://help.github.com/key-setup-redirect).
   3. [Set your user and email in git](http://help.github.com/git-email-settings); this is very important because it controls how you get credited!
