@@ -78,7 +78,7 @@ This isn't bad, but [off-by-one troubles](http://developer.wz2100.net/wiki/Mappi
 
 It is [possible](http://forums.wz2100.net/viewtopic.php?f=10&t=6005&start=180#p77967) to create pretty beautiful and blossoming abandoned cities on Arizona using the green terrain combined with urban buildings and trees: 
 
-TODO: Finish this# Attachments
+![gear.jpg](/MappingTipsArizona/gear.jpg)# Attachments
 
 - [brown-and-sand.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsArizona/brown-and-sand.jpg)
 - [gear.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTipsArizona/gear.jpg)
