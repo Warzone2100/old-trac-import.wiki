@@ -54,9 +54,23 @@ Tile No.37 can help you in connecting roads and tracks, even though road and tra
 
 Last but not least, the red sand itself can be made pretty varied. For example, tiles No.44 and No.74 are rather different from other red tiles. The cliffs also allow some variation: compare tiles No.45/46 with No.71/75; the cliff brushes use only one pair. 
 
+### Sand-and-brown technique
+
+There is a non-canonical, but rather effective alternative use of the Arizona tileset. The idea is to use brown terrain for cliffs and mountains, and use sand as the default terrain. Brown tile type is [[MappingTips#Reassigningtiletypes|reassigned]] to cliff, so those brown mountains on the screenshot below (taken from [WarzoneForum:7015 this map]) are actually unpassable.
+
+![brown-and-sand.jpg](/MappingTipsArizona/brown-and-sand.jpg)
+
 ## Features
 
+**Boulders**. Throw a few boulders randomly on your map to make the dull desert a bit less dull. Be aware though, that boulders can't be moved through and can't be destroyed, so even though it may look nice to put the boulder at some place, be aware that the player might want to build a tower at this place for the same reason :)
+
+**Huts**. There are five types of ruined scavenger huts and just one type of a normal hut.
+
+**Cars**. A lot of broken cars and trucks to choose from. They can just lie randomly along the road, but they can also be used as barricades around a scavenger outpost. 
+
 ## Making maps for v3.0+
+
+
 
 TODO: Finish this# Attachments
 
