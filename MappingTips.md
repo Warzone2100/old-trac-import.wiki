@@ -159,7 +159,9 @@ The new terrain renderer, that is only in alpha stage so far and is planned to b
 
 With the new renderer, you no longer think about terrain smoothing. You can paint any terrain near any other terrain, and it will be smoothed properly in game. But not in FlaME; in FlaME it would still look ugly. You will not find all those transitional tiles useful; you would prefer manual texturing to brushes for this very reason. 
 
-With the new renderer, you no longer think about different tiles of the same terrain, or tile directions. There is just one texture for sand, and all different sand tiles will be exactly the same in-game. That's why you would use only very few different tiles on your map. This also allows you to effectively [[#Reassigningtiletypes|reassign tile types]]; you can mix all the textures up and even use the same texture both as roads and as cliffs (as long as you have at least two different tiles that represent this texture). 
+With the new renderer, you no longer think about different tiles of the same terrain, or tile directions. There is just one texture for sand, and all different sand tiles will be exactly the same in-game. That's why you would use only very few different tiles on your map. This also allows you to effectively [[#Reassigningtiletypes|reassign tile types]]; you can mix all the textures up and even use the same texture both as roads and as cliffs (as long as you have at least two different tiles that represent this texture). This is how an absolutely normal v3.0+ map may look in FlaME:
+
+![newtiles.png](/MappingTips/newtiles.png)
 
 With the new renderer, you still need to think about decals. All those craters and roads are placed on the map "as is"; they are the same in v2.* and v3.0+
 
@@ -184,7 +186,6 @@ This section is supposed to be a checklist of what you should look at while test
 * **Factory priority.** If you're making a symmetric map, and play at medium bases, symmetric players should have same factories/labs initially removed. Since FlaME 1.17, this can be controlled with the "priority" object property.
 
 * **Cliff tiles.** Even though a few defects in texturing don't really matter, it might be rather painful when it comes to cliff tiles, so watch them carefully. Even one forgotten cliff tile can affect the *topology* of the map. Using fast cliff painting techniques discussed in this article usually gives good results. If you care about putting diagonal cliff tiles correctly (which is possible on [Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#manualtexturing) and [Rockies](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#manualtexturing)), you should remember to check all complicated mountains in-game (because it's more convenient to navigate and look around the map in game).
-
 # Attachments
 
 - [103tu7d.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTips/103tu7d.png)
