@@ -14,7 +14,7 @@ Red is obvious choice for default terrain. It is also the only terrain that supp
 
 Also, there are no three-way transitions between red, sand and yellow, even though all pairwise transitions are good enough. Still, yellow and sand colors are very similar, and the eye doesn't notice a lack of a few transitional tiles between them, so in fact it's possible to mix them. The screenshot below is taken on a stock map, Startup; you can easily see cheap yellow-to-sand transitions here.
 
-![http://i54.tinypic.com/2emd0zt.jpg](http://i54.tinypic.com/2emd0zt.jpg)
+![startup2.jpg](/MappingTipsArizona/startup2.jpg)
 
 Also, don't forget about brown-to-sand and brown-to-yellow. They can look really great. 
 
@@ -30,25 +30,25 @@ Arizona tileset has an excellent support for craters. They can be placed on red,
 
 Arizona tileset also offers a diagonal cliff tile (that is, tile No.18), that can be used for connecting three-way cliffs; even though the cliff brush doesn't use this tile, it should be used in quite a few places to make mountains look properly:
 
-![http://i51.tinypic.com/2hci05l.jpg](http://i51.tinypic.com/2hci05l.jpg)
+![twc.jpg](/MappingTipsArizona/twc.jpg)
 
 When painting cliffs, you should always try to make the stripes of the cliff texture parallel to the gradient of the heightmap. This is true for this diagonal cliff tile too. 
 
 Tile No.18 can also be used for painting the whole mountain with cliff texture; the latter is a bit non-canon (not used on stock maps) and doesn't look very well in FlaME, but looks nice and curious in-game:
 
-![http://i55.tinypic.com/2ln8zlt.jpg](http://i55.tinypic.com/2ln8zlt.jpg)
+![megahill.jpg](/MappingTipsArizona/megahill.jpg)
 
 ### Water-sand-green transitions
 
 With tiles No.13 and No.30 you can make sand-to-green transitions at the coast. 
 
-![http://i54.tinypic.com/2ns4ai1.jpg](http://i54.tinypic.com/2ns4ai1.jpg)
+![river.jpg](/MappingTipsArizona/river.jpg)
 
 ### Roads and tracks
 
 Tile No.37 can help you in connecting roads and tracks, even though road and track painting tools are unaware of it; but even when you don't place tracks nearby, this tile can help you make your road look a bit dusty. Another nice way of making dusty roads is breaking them from time to time. You should  also consider using tiles No.60 and No.61: they are usually painted near roads, parallel to them, making the road more bright and sunken. Here is an example of a well-painted road (from the Startup map again):
 
-![http://i55.tinypic.com/2im5oic.jpg](http://i55.tinypic.com/2im5oic.jpg)
+![road.jpg](/MappingTipsArizona/road.jpg)
 
 ### Abundance of tiles
 
