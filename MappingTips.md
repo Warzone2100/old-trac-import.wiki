@@ -10,7 +10,7 @@ This guide contains only general map making hints; Tileset-specific tips are sep
 * [Mapping Tips: Rockies](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#)
 
 For a few hints on designing maps that are interesting and fun to play, see 
-* [Mapping Tips: Design](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsDesign#).
+* [Mapping Tips: Design](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsDesign#)
 
 ----
 
