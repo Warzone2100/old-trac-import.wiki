@@ -121,18 +121,6 @@ Tileset-specific pages ([Arizona](https://github.com/Warzone2100/old-trac-import
 
 ----
 
-## Most common map errors
-
-This section is supposed to be a checklist of what you should look at while testing your map.
-
-* Oils beyond the scroll limits. If an oil resource is placed too close to the edge of map, one can't build on it. You should be especially careful with pre-built oil derricks, because you might forget about them while testing the game with pre-built bases (and bases are usually very close to the edge of map, too). Don't stop testing unless you see all possible derricks built. If you use symmetry and don't consider [off-by-one problems](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#off-by-onetipsandtricks), you shouldn't be satisfied with just one side's being able to build all derricks. 
-
-* Factory priority. If you're making a symmetric map, and play at medium bases, symmetric players should have same factories/labs initially removed. Since FlaME 1.17, this can be controlled with the "priority" object property.
-
-* Cliff tiles. Even though a few defects in texturing don't really matter, it might be rather painful when it comes to cliff tiles, so watch them carefully. Even one forgotten cliff tile can affect the *topology* of the map. Using fast cliff painting techniques discussed in this article usually gives good results. If you care about putting diagonal cliff tiles correctly (which is possible on [Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#manualtexturing) and [Rockies](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#manualtexturing)), you should remember to check all complicated mountains in-game (because it's more convenient to navigate and look around the map in game).
-
-----
-
 ## Bots and gateways
 
 If you want your map to be suitable for skirmish/compstomp games, you should play-test the map several times to observe how AI behaves on it and probably do some tweaks. Even though there are not many things you can control in FlaME (since Warzone 2100 v2.3.8, you can try packing your map with custom AI scripts, but it's pretty complicated), here are a few things you should take into account.
@@ -149,13 +137,41 @@ This section covers only the default AI included in Warzone 2100 v2.3; custom AI
 
 ![gateways.jpg](/MappingTips/gateways.jpg)
 
-
-
 ----
 
 ## Making maps for v3.0+
 
-TODO: Finish this# Attachments
+The new terrain renderer, that is only in alpha stage so far and is planned to be introduced in Warzone2100 v3.0, provides a completely different terrain painting experience; unfortunately, currently there are no map editors that are aware of this new ideology. Most importantly, v3.0 really needs a new map format; it's able to open old maps, of course, but the current map format is overdetailed for the new renderer. Thus, creating anything v3.0-specific in FlaME is still rather inconvenient, but it's worth a try. 
+
+### What is it good for?
+
+With the new renderer, you no longer think about terrain smoothing. You can paint any terrain near any other terrain, and it will be smoothed properly in game. But not in FlaME; in FlaME it would still look ugly. You will not find all those transitional tiles useful; you would prefer manual texturing to brushes for this very reason. 
+
+With the new renderer, you no longer think about different tiles of the same terrain, or tile directions. There is just one texture for sand, and all different sand tiles will be exactly the same in-game. That's why you would use only very few different tiles on your map. This also allows you to effectively reassign tile types; you can mix all the textures up and even use the same texture both as roads and as cliffs (as long as you have at least two different tiles that represent this texture). 
+
+With the new renderer, you still need to think about decals. All those craters and roads are placed on the map "as is"; they are the same in v2.* and v3.0+
+
+Within v3.0+, you no longer think about feature-tileset compatibility. You can put urban buildings on Rocky Mountain tileset, or plant snowy trees in Arizona. This can be very beautiful.
+
+Tileset-specific pages ([Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#makingmapsforv3.0), [Urban](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsUrban#makingmapsforv3.0), [Rockies](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#makingmapsforv3.0)) contain several ideas of abusing the new renderer capabilities to make your map look good with the new renderer and add fresh looks to the game.
+
+### Off-by-one problems
+
+Current version of the new terrain renderer has the following off-by-one problem. Tile colors on the map are assigned in-game to map vertices, not to map tiles. This shifts everythig you paint to top left by 0.5 tiles. This doesn't apply to cliffs and water, for they are bound to be exact, but this might still be rather inconvenient when you want to achieve some exact look of your map. 
+
+----
+
+## Most common map errors
+
+This section is supposed to be a checklist of what you should look at while testing your map.
+
+* Oils beyond the scroll limits. If an oil resource is placed too close to the edge of map, one can't build on it. You should be especially careful with pre-built oil derricks, because you might forget about them while testing the game with pre-built bases (and bases are usually very close to the edge of map, too). Don't stop testing unless you see all possible derricks built. If you use symmetry and don't consider [off-by-one problems](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#off-by-onetipsandtricks), you shouldn't be satisfied with just one side's being able to build all derricks. 
+
+* Factory priority. If you're making a symmetric map, and play at medium bases, symmetric players should have same factories/labs initially removed. Since FlaME 1.17, this can be controlled with the "priority" object property.
+
+* Cliff tiles. Even though a few defects in texturing don't really matter, it might be rather painful when it comes to cliff tiles, so watch them carefully. Even one forgotten cliff tile can affect the *topology* of the map. Using fast cliff painting techniques discussed in this article usually gives good results. If you care about putting diagonal cliff tiles correctly (which is possible on [Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#manualtexturing) and [Rockies](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#manualtexturing)), you should remember to check all complicated mountains in-game (because it's more convenient to navigate and look around the map in game).
+
+# Attachments
 
 - [103tu7d.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTips/103tu7d.png)
 - [107uafq.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/MappingTips/107uafq.png)
