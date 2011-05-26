@@ -151,7 +151,7 @@ The new terrain renderer, that is only in alpha stage so far and is planned to b
 
 With the new renderer, you no longer think about terrain smoothing. You can paint any terrain near any other terrain, and it will be smoothed properly in game. But not in FlaME; in FlaME it would still look ugly. You will not find all those transitional tiles useful; you would prefer manual texturing to brushes for this very reason. 
 
-With the new renderer, you no longer think about different tiles of the same terrain, or tile directions. There is just one texture for sand, and all different sand tiles will be exactly the same in-game. That's why you would use only very few different tiles on your map. This also allows you to effectively reassign tile types; you can mix all the textures up and even use the same texture both as roads and as cliffs (as long as you have at least two different tiles that represent this texture). 
+With the new renderer, you no longer think about different tiles of the same terrain, or tile directions. There is just one texture for sand, and all different sand tiles will be exactly the same in-game. That's why you would use only very few different tiles on your map. This also allows you to effectively [[#Reassigningtiletypes|reassign tile types]]; you can mix all the textures up and even use the same texture both as roads and as cliffs (as long as you have at least two different tiles that represent this texture). 
 
 With the new renderer, you still need to think about decals. All those craters and roads are placed on the map "as is"; they are the same in v2.* and v3.0+
 
