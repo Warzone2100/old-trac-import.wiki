@@ -70,7 +70,13 @@ There is a non-canonical, but rather effective alternative use of the Arizona ti
 
 ## Making maps for v3.0+
 
+Usually old-style maps look well with v3.0+, and there were not many experiments of using the new renderer. [Here](http://forums.wz2100.net/viewtopic.php?f=10&t=6005&p=74808#p75005) is an attempt to use brown cliffs together with classic cliffs:
 
+![monocot.jpg](/MappingTipsArizona/monocot.jpg)
+
+This isn't bad, but [off-by-one troubles](http://developer.wz2100.net/wiki/MappingTips#Off-by-oneproblems) are obvious, and it would have taken quite some effort to get rid of them.
+
+It is [possible](http://forums.wz2100.net/viewtopic.php?f=10&t=6005&start=180#p77967) to create pretty beautiful and blossoming abandoned cities on Arizona using the green terrain combined with urban buildings and trees: 
 
 TODO: Finish this# Attachments
 
