@@ -95,7 +95,7 @@ But for this trick to work, the default terrain should support painting cliffs o
 
 Manual texturing is modifying map tile-by-tile using the "Textures" tab. You should only use this to do things that are impossible with the brushes provided by the "Terrain painter" tab. The "Textures" tab can be used to both break the tileset rules and make use of the tileset's extra features. 
 
-This tab also allows you to reassign tile types. This means that you can make, for example, all crater tiles to be considered to be cliffs, and thus become unpassable and unbuildable. There are other tricks you can do with it as well. To see the current tile types, use the "Display tile types" checkbox at the bottom of this tab.
+To see the tile types (cliff, road, water, etc), use the "Display tile types" checkbox at the bottom of this tab.
 
 For convenience, in this text we will refer to the tiles by their numbers. To see the tile numbers, use the "Display tile numbers" checkbox.
 
@@ -109,7 +109,7 @@ The manual texturing tradition of classic Warzone 2100 maps (like campaign maps,
 
 ### Reassigning tile types
 
-On the texture tab shown on the screenshot above, you can not only see the types (cliff, road, water, etc) of every tile, but also reassign those tile types using this "Tile type:" combobox. This changes the type of all map tiles that have this texture. For example, you can click on the picture of some crater on this tab, and change its type to "Cliff face"; after that, the player won't be able to move units through this sort of craters. 
+On the texture tab shown on the screenshot above, you are able not only to see the types of every tile, but also to reassign those tile types using this "Tile type:" combobox. This changes the type of all map tiles that have this texture. For example, you can click on the picture of some crater on this tab, and change its type to "Cliff face"; after that, the player won't be able to move units through this sort of craters. 
 
 ----
 
