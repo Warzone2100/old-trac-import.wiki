@@ -107,6 +107,10 @@ Every time you finish with any major manual texturing, you should use the "Reint
 
 The manual texturing tradition of classic Warzone 2100 maps (like campaign maps, or skirmish maps included with the game) is rather complicated and, in fact, easier observed than explained. Still, when you don't look for these techniques explicitly, they can be hard to notice. Tileset-specific pages ([Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#manualtexturing), [Urban](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsUrban#manualtexturing), [Rockies](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#manualtexturing)) may give you a few hints on how it is done.
 
+### Reassigning tile types
+
+On the texture tab shown on the screenshot above, you can not only see the types (cliff, road, water, etc) of every tile, but also reassign those tile types using this "Tile type:" combobox. This changes the type of all map tiles that have this texture. For example, you can click on the picture of some crater on this tab, and change its type to "Cliff face"; after that, the player won't be able to move units through this sort of craters. 
+
 ----
 
 ## Features
