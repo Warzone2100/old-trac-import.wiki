@@ -55,6 +55,8 @@ Snowy trees are traditionally put into snowy areas, and green trees are usually 
 
 Another thing you should definitely consider using is snowy huts aka log cabins. They are of different size, and they may look even better when rotated on arbitrary angles. 
 
+![snowhuts.jpg](/MappingTipsRockies/snowhuts.jpg)
+
 ## Making maps for v3.0+
 
 Current v3.0 texture set is extremely beautiful, but suffers a few playability problems. The similarity between gravel and cliff is especially painful. [This map](http://addons.wz2100.net/map/milkyway) is a good example of what you should **not** do, even though it looks well in v2.3.
