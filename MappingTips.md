@@ -159,6 +159,8 @@ Tileset-specific pages ([Arizona](https://github.com/Warzone2100/old-trac-import
 
 Current version of the new terrain renderer has the following off-by-one problem. Tile colors on the map are assigned in-game to map vertices, not to map tiles. This shifts everythig you paint to top left by 0.5 tiles. This doesn't apply to cliffs and water, for they are bound to be exact, but this might still be rather inconvenient when you want to achieve some exact look of your map. 
 
+![offby1_newr.png](/MappingTips/offby1_newr.png)
+
 ----
 
 ## Most common map errors
