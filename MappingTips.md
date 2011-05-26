@@ -131,15 +131,23 @@ If you want your map to be suitable for skirmish/compstomp games, you should pla
 
 This section covers only the default AI included in Warzone 2100 v2.3; custom AI scripts may have a different behavior.
 
-* Base size. If the initial base lacks space, AI will have to expand and take more room on the open ground, which will look ugly and be poorly protected. 
+* **Base size.** If the initial base lacks space, AI will have to expand and take more room on the open ground, which will look ugly and be poorly protected. 
 
-* Start location placement. The initial command center should be more or less in the middle of the buildable area, because the AI's base will form a circle around the command center. Trucks should also be somewhere in the middle, for they serve as starting location when no command center is available. 
+* **Start location placement.** The initial command center should be more or less in the middle of the buildable area, because the AI's base will form a circle around the command center. Trucks should also be somewhere in the middle, for they serve as starting location when no command center is available. 
 
-* Chokepoints and curved terrain. If the cliff lines are not convex enough, many AI units may get stuck, causing AI to play badly and, most importantly, causing the game to slow down and lag. No need to say that AI doesn't really work well on hover-only and VTOL-only maps. 
+* **Chokepoints and curved terrain.** If the cliff lines are not convex enough, many AI units may get stuck, causing AI to play badly and, most importantly, causing the game to slow down and lag. No need to say that AI doesn't really work well on hover-only and VTOL-only maps. 
 
-* Gateways. Gateways are virtual one-tile-wide line segments on the map that hint AIs to build defenses on them. Gateways are usually stretched across the chokepoints. AI will build hardpoints on every tile of the gateway, except exactly two middle tiles; thus, if you make a gateway with odd number of tiles, it is not clear which two of these tiles will be left open. To paint gateways, use FlaME's gateway tool; delete them with shift+clicking. The following picture shows two gateway lines and the way bots will place hardpoints on it. 
+* **Gateways.** Gateways are virtual one-tile-wide line segments on the map that hint AIs to build defenses on them. Gateways are usually stretched across the chokepoints. AI will build hardpoints on every tile of the gateway, except exactly two middle tiles; thus, if you make a gateway with odd number of tiles, it is not clear which two of these tiles will be left open. To paint gateways, use FlaME's gateway tool; delete them with shift+clicking. The following picture shows two gateway lines and the way bots will place hardpoints on it. 
 
 ![gateways.jpg](/MappingTips/gateways.jpg)
+
+### Scavengers
+
+Scavengers can be placed instead of player #7 on 2-player and 4-player maps. Scavenger AI starts working when you place scavenger factories on the map for player 7. Each factory produces a constant stream of scavenger tanks. You can also put other units for scavengers, like defenses, oil derricks and power generators, research facilities, etc. Don't put too many scavengers though, because they tend to slow down the game. 
+
+Scavenger AI is rather weird nowadays. It just produces units, and when you attack some scavenger base, it sends units from other bases to protect it. Players can thus provoke scavengers to make them move a pretty huge amount of their units through another player's territory, which may be pretty painful in the early game.
+
+AI is not very good in defeating scavengers. Usually putting scavengers on the map makes the map easier for human players.
 
 ----
 
@@ -171,11 +179,11 @@ Current version of the new terrain renderer has the following off-by-one problem
 
 This section is supposed to be a checklist of what you should look at while testing your map.
 
-* Oils beyond the scroll limits. If an oil resource is placed too close to the edge of map, one can't build on it. You should be especially careful with pre-built oil derricks, because you might forget about them while testing the game with pre-built bases (and bases are usually very close to the edge of map, too). Don't stop testing unless you see all possible derricks built. If you use symmetry and don't consider [off-by-one problems](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#off-by-onetipsandtricks), you shouldn't be satisfied with just one side's being able to build all derricks. 
+* **Oils beyond the scroll limits.** If an oil resource is placed too close to the edge of map, one can't build on it. You should be especially careful with pre-built oil derricks, because you might forget about them while testing the game with pre-built bases (and bases are usually very close to the edge of map, too). Don't stop testing unless you see all possible derricks built. If you use symmetry and don't consider [off-by-one problems](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#off-by-onetipsandtricks), you shouldn't be satisfied with just one side's being able to build all derricks. 
 
-* Factory priority. If you're making a symmetric map, and play at medium bases, symmetric players should have same factories/labs initially removed. Since FlaME 1.17, this can be controlled with the "priority" object property.
+* **Factory priority.** If you're making a symmetric map, and play at medium bases, symmetric players should have same factories/labs initially removed. Since FlaME 1.17, this can be controlled with the "priority" object property.
 
-* Cliff tiles. Even though a few defects in texturing don't really matter, it might be rather painful when it comes to cliff tiles, so watch them carefully. Even one forgotten cliff tile can affect the *topology* of the map. Using fast cliff painting techniques discussed in this article usually gives good results. If you care about putting diagonal cliff tiles correctly (which is possible on [Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#manualtexturing) and [Rockies](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#manualtexturing)), you should remember to check all complicated mountains in-game (because it's more convenient to navigate and look around the map in game).
+* **Cliff tiles.** Even though a few defects in texturing don't really matter, it might be rather painful when it comes to cliff tiles, so watch them carefully. Even one forgotten cliff tile can affect the *topology* of the map. Using fast cliff painting techniques discussed in this article usually gives good results. If you care about putting diagonal cliff tiles correctly (which is possible on [Arizona](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsArizona#manualtexturing) and [Rockies](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#manualtexturing)), you should remember to check all complicated mountains in-game (because it's more convenient to navigate and look around the map in game).
 
 # Attachments
 
