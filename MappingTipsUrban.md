@@ -4,7 +4,7 @@
 
 This is a (unfinished) collection of Urban-tileset-specific tips and tricks that might help you to make beautiful Chicago maps. 
 
-For general map making tips, see [[MappingTips|Mapping Tips]].
+For general map making tips, see [MappingTips](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#).
 
 ## Brushes and cliffs
 
@@ -30,7 +30,7 @@ Don't be afraid of putting too many decals in urban, because here's the first th
 
 ![blobs.jpg](/MappingTipsUrban/blobs.jpg)
 
-Even more curious is the way you can use special concrete tiles to paint *cliffs*. For example, in several places in campaign, you can see extra-large concrete tile (No. 19) to be used as a cliff tile, like on the picture below; this requires [[MappingTips#Reassigningtiletypes|reassigning tile types]], because this tile is passable by default. 
+Even more curious is the way you can use special concrete tiles to paint *cliffs*. For example, in several places in campaign, you can see extra-large concrete tile (No. 19) to be used as a cliff tile, like on the picture below; this requires [reassigning tile types](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#reassigningtiletypes), because this tile is passable by default. 
 
 ![concretewall.jpg](/MappingTipsUrban/concretewall.jpg)
 
@@ -50,7 +50,7 @@ First of all: Urban tileset looks extremely beautiful in v3.0+. Even if you simp
 
 ### Twilight tileset
 
-This is a rather curious tile type remix. Blue ground is [[MappingTips#Reassigningtiletypes|used as cliffs]], and cliff texture can is painted as one of the different ground types. Its cliffs still suffer from [[MappingTips#Off-by-oneproblems|v3.0+ off-by-one problems]], but blue looks pretty crisp anyway. [This map](http://addons.wz2100.net/map/monocot) serves as an example:
+This is a rather curious tile type remix. Blue ground is [used as cliffs](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#reassigningtiletypes), and cliff texture can is painted as one of the different ground types. Its cliffs still suffer from [v3.0+ off-by-one problems](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#off-by-oneproblems), but blue looks pretty crisp anyway. [This map](http://addons.wz2100.net/map/monocot) serves as an example:
 
 ![twilight.jpg](/MappingTipsUrban/twilight.jpg)# Attachments
 
