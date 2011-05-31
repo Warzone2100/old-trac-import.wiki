@@ -30,7 +30,7 @@ Don't be afraid of putting too many decals in urban, because here's the first th
 
 ![blobs.jpg](/MappingTipsUrban/blobs.jpg)
 
-Even more curious is the way you can use special concrete tiles to paint *cliffs*. For example, in several places in campaign, you can see extra-large concrete tile (No. 19) to be used as a cliff tile, like on the picture below; this requires reassigning tile types, because this tile is passable by default. 
+Even more curious is the way you can use special concrete tiles to paint *cliffs*. For example, in several places in campaign, you can see extra-large concrete tile (No. 19) to be used as a cliff tile, like on the picture below; this requires [[MappingTips#Reassigningtiletypes|reassigning tile types]], because this tile is passable by default. 
 
 ![concretewall.jpg](/MappingTipsUrban/concretewall.jpg)
 
