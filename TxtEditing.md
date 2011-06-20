@@ -99,8 +99,8 @@ WeaponName, techLevel, buildPower, buildPoints, weight, hitPoints, systemPoints,
 | movement | Weapon's movement type: DIRECT, INDIRECT, HOMING-DIRECT, and ERRATIC-DIRECT |
 | weaponEffect | Weapon type. Controls what targets it's effective against (modifiers). |
 | rotate | Turret rotation limits of weapon. |
-| maxElevation | Max pitch of turret. |
-| minElevation | Min pitch of turret. |
+| maxElevation | Max pitch of turret. Range: [0,90] |
+| minElevation | Min pitch of turret. Range:  [0,-90] |
 | facePlayer | YES # HitGfx, MissGfx and WaterGfx always face player view; NO impact Gfx do not face player view |
 | faceInFlight |  YES # projectile always face player view; NO projectile always not face player view |
 | recoilValue | Recoil value of turret. |
