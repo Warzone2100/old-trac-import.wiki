@@ -30,7 +30,7 @@ The configure command should look something like this (from the directory contai
 ```
 Then install it along with it's pkg-config data (you will need to remove an extraneous comma from quesoglc.pc for it to link).
 
-3. Copy libdbghelp.a, dbghelp.dll and it's header from http://download.gna.org/warzone/development/devpkg/ to /mingw-cross-env-dir/usr/i686-pc-mingw32/lib.
+3. Copy dbghelp.dll.license.txt libdbghelp.a, dbghelp.dll and it's header from http://download.gna.org/warzone/development/devpkg/2.3-cross/20100127-devpkg_tarbomb-2.3.tar.bz2 to /mingw-cross-env-dir/usr/i686-pc-mingw32/lib.
 
 4. Execute autogen.sh then configure like so (in the build directory / warzone directory for in-tree builds):
 ```
