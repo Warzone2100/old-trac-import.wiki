@@ -7,6 +7,9 @@
     cd src/
     wget http://wz2100.net/~wz2100/mingw_cc/qjson.mk
     wget http://wz2100.net/~wz2100/mingw_cc/qjson-1-static.patch
+    cd ../pkg
+    curl http://downloads.sourceforge.net/project/libpng/libpng15/older-releases/1.5.1/libpng-1.5.1.tar.xz?r=&ts=1310970622&use_mirror=mesh -o libpng-1.5.1.tar.xz
+    cd ..
     ```
     **Note:** In the commands below, I've written /mingw-cross-env-dir for the directory, substitute this for whichever directory you've chosen. For example, I'm using /opt/mingw for my directory.
 
