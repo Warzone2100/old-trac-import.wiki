@@ -8,20 +8,25 @@ Steps for using Mingw-cross-env:
 For example from /mingw-cross-env-dir:
 
 ```
-make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs glew qjson freetype fontconfig
+make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs glew qjson
 ```
 For multiprocessors, specifying JOBS can (potentially) increase build speed.
 
 e.g.
 ```
-make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs glew qjson freetype fontconfig JOBS=8
+make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs glew qjson JOBS=8
 ```
 Note: Using make -jN will increase the amount of these packages that might be build concurrently, but due to dependencies it is almost always better to specify JOBS rather than -jN.
 
 
-**2.3 or old master:** Replace qt with sdl in the above make command.
+**Warzone 2100 2.3 or old master:** Replace qt with sdl in the above make command.
 3. Manually build and install quesoglc.
-The configure command should look something like this (from the directory containting quesoglc source).
+a. Install it dependencies:
+
+```
+make freetype fontconfig
+```
+b. The configure command should look something like this (from the directory containting quesoglc source).
 ```
 ./configure --host=i686-pc-mingw32 --enable-static --disable-shared --prefix=/mingw-cross-env-dir/usr/i686-pc-mingw32/ CPPFLAGS="-DGLEW_STATIC" PKG_CONFIG_PATH=/mingw-cross-env-dir/usr/i686-pc-mingw32/lib/pkgconfig --disable-executables --without-x --without-glew --without-fribidi --disable-tls ac_cv_func_malloc_0_nonnull=yes ac_cv_func_realloc_0_nonnull=yes
 ```
