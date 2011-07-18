@@ -8,34 +8,50 @@ Steps for using Mingw-cross-env:
 For example from /mingw-cross-env-dir:
 
 ```
-make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs glew qjson
+make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs glew qjson freetype fontconfig
 ```
 For multiprocessors, specifying JOBS can (potentially) increase build speed.
 
 e.g.
 ```
-make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs glew qjson JOBS=8
+make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs glew qjson freetype fontconfig JOBS=8
 ```
 Note: Using make -jN will increase the amount of these packages that might be build concurrently, but due to dependencies it is almost always better to specify JOBS rather than -jN.
 
+
 **2.3 or old master:** Replace qt with sdl in the above make command.
-2. b) **2.3 or old master:** Manually build and install quesoglc.
-First you need to build the prerequisites (from /mingw-cross-env-dir):
-```
-make freetype fontconfig
-```
+3. Manually build and install quesoglc.
 The configure command should look something like this (from the directory containting quesoglc source).
 ```
 ./configure --host=i686-pc-mingw32 --enable-static --disable-shared --prefix=/mingw-cross-env-dir/usr/i686-pc-mingw32/ CPPFLAGS="-DGLEW_STATIC" PKG_CONFIG_PATH=/mingw-cross-env-dir/usr/i686-pc-mingw32/lib/pkgconfig --disable-executables --without-x --without-glew --without-fribidi --disable-tls ac_cv_func_malloc_0_nonnull=yes ac_cv_func_realloc_0_nonnull=yes
 ```
 Then install it along with it's pkg-config data (you will need to remove an extraneous comma from quesoglc.pc for it to link).
 
-3. Copy dbghelp.dll.license.txt libdbghelp.a, dbghelp.dll and it's header from http://download.gna.org/warzone/development/devpkg/2.3-cross/20100127-devpkg_tarbomb-2.3.tar.bz2 to /mingw-cross-env-dir/usr/i686-pc-mingw32/lib.
+3. Copy:
+
+```
+bin/dbghelp.dll.license.txt 
+bin/dbghelp.dll
+bin/oalinst.exe
+etc/fonts/*
+
+lib/libdbghelp.a
+lib/dbghelp.dll
+
+include/dbghelp.h 
+```    
+from http://download.gna.org/warzone/development/devpkg/2.3-cross/20100127-devpkg_tarbomb-2.3.tar.bz2 to /mingw-cross-env-dir/usr/i686-pc-mingw32/*
 
 4. Execute autogen.sh then configure like so (in the build directory / warzone directory for in-tree builds):
 ```
- ./configure --host=i686-pc-mingw32 --enable-static PKG_CONFIG=i686-pc-mingw32-pkg-config --enable-debug=relaxed CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++"
+./configure --host=i686-pc-mingw32 --enable-static PKG_CONFIG=i686-pc-mingw32-pkg-config CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++" \
+        CFLAGS="-pipe -m32 -march=i686 -O2 -g -gstabs -g3" \
+        CXXFLAGS="-pipe -m32 -march=i686 -O2 -g -gstabs -g3 -fno-exceptions" \
+        --enable-installer --with-installer-extdir="/mingw-cross-env-dir/mingw/usr/i686-pc-mingw32" \
+        --with-installer-version="2.46.0.0" --disable-debug
 ```
+And run "make" after.
+
 **Note:** To build the installer you'll have to copy other files (fonts, etc) to the /mingwdirectory/usr/i686-pc-mingw32/* directories.# Attachments
 
 - [mxe_files.tar.xz](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/CompileGuideWindows/Cross/mxe_files.tar.xz)
