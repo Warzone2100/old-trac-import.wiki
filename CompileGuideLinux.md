@@ -18,7 +18,7 @@ You need to get the source for Warzone, either from a release tarball or Git. Yo
 
 #### Getting The Dependencies
 
-As mentioned, Warzone needs the various autotools to compile, as well as Flex, Bison, and various libraries. On a current Debian/Ubuntu system, you can install the needed packages with "`apt-get build-dep warzone2100`". That should install all needed packages, to do that manually, run **`apt-get install build-essential automake flex bison libpng12-dev libsdl1.2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev libglew1.5-dev libxrandr-dev zip unzip`"**, plus the OpenGL development packages for your graphics driver (`libgl1-mesa-dev` for the open source drivers, `nvidia-glx-dev` for the binary Nvidia driver). For 2.3, you also need the `libpopt-dev` package, and `bisonc++` on Ubuntu.
+As mentioned, Warzone needs the various autotools to compile, as well as Flex, Bison, and various libraries. On a current Debian/Ubuntu system, you can install the needed packages with "`apt-get build-dep warzone2100`". That should install all needed packages, to do that manually, run **`apt-get install build-essential automake flex bison libpng12-dev libsdl1.2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev libglew1.5-dev libxrandr-dev zip unzip libqt4-opengl-dev libqt4-network libqjson-dev`"**, plus the OpenGL development packages for your graphics driver (`libgl1-mesa-dev` for the open source drivers, `nvidia-glx-dev` for the binary Nvidia driver). For 2.3, you also need the `libpopt-dev` package, and `bisonc++` on Ubuntu.
 
 #### Getting The Source From A Tarball
 
