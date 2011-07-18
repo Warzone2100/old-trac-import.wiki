@@ -1,6 +1,13 @@
 ## Steps for using Mingw-cross-env
-1. Download/extract mingw-cross-env (http://mingw-cross-env.nongnu.org/#tutorial), you'll need the latest development version.
+1. Download/extract mingw-cross-env rev. 4e72bd7824b6
 
+    ```
+    hg clone http://hg.savannah.nongnu.org/hgweb/mingw-cross-env -b stable
+    hg revert --all --rev 4e72bd7824b6
+    cd src/
+    wget http://wz2100.net/~wz2100/mingw_cc/qjson.mk
+    wget http://wz2100.net/~wz2100/mingw_cc/qjson-1-static.patch
+    ```
     **Note:** In the commands below, I've written /mingw-cross-env-dir for the directory, substitute this for whichever directory you've chosen. For example, I'm using /opt/mingw for my directory.
 
     **Second note:** The install step includes setting your PATH variable to include /mingw-cross-env-dir/usr/bin.
@@ -28,7 +35,7 @@
     ```
     make freetype fontconfig
     ```
-    Use OUR copy: http://www.wz2100.net/~wz2100/quesoglc.tar.gz     
+    Use OUR copy: http://wz2100.net/~wz2100/mingw_cc/quesolgc.tar.gz
     
     c.The configure command should look something like this (from the directory containting quesoglc source).
     ```
