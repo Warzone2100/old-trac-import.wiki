@@ -32,7 +32,7 @@
     ```
     ./configure --host=i686-pc-mingw32 --enable-static --disable-shared --disable-executables\
         --without-x --with-glew --without-fribidi --disable-tls \
-        --prefix=--prefix=/mingw-cross-env-dir/usr/i686-pc-mingw32/ CPPFLAGS="-DGLEW_STATIC" \
+        --prefix=/mingw-cross-env-dir/usr/i686-pc-mingw32/ CPPFLAGS="-DGLEW_STATIC" \
         PKG_CONFIG_PATH=/mingw-cross-env-dir/usr/i686-pc-mingw32/lib/pkgconfig \
         ac_cv_func_malloc_0_nonnull=yes ac_cv_func_realloc_0_nonnull=yes ac_cv_lib_GLEW_glewInit=yes
     ```
