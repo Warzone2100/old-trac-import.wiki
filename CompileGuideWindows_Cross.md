@@ -28,31 +28,45 @@
     ```
     make freetype fontconfig
     ```
-    b. The configure command should look something like this (from the directory containting quesoglc source).
+    Use OUR copy: http://www.wz2100.net/~wz2100/quesoglc.tar.gz     
+    
+    c.The configure command should look something like this (from the directory containting quesoglc source).
     ```
     ./configure --host=i686-pc-mingw32 --enable-static --disable-shared --disable-executables\
         --without-x --with-glew --without-fribidi --disable-tls \
         --prefix=/mingw-cross-env-dir/usr/i686-pc-mingw32/ CPPFLAGS="-DGLEW_STATIC" \
-        PKG_CONFIG_PATH=/mingw-cross-env-dir/usr/i686-pc-mingw32/lib/pkgconfig \
+        PKG_CONFIG_PATH=/mingw-cross-env-dir/usr/i686-pc-mingw32/usr/i686-pc-mingw32/lib/pkgconfig \
         ac_cv_func_malloc_0_nonnull=yes ac_cv_func_realloc_0_nonnull=yes ac_cv_lib_GLEW_glewInit=yes
     ```
     Then install it along with it's pkg-config data (you will need to remove an extraneous comma from quesoglc.pc for it to link).
 
 4. Copy:
 
+    **from http://download.gna.org/warzone/development/devpkg/2.3-cross/20100127-devpkg_tarbomb-2.3.tar.bz2**
     ```
     bin/dbghelp.dll.license.txt 
     bin/dbghelp.dll
     bin/oalinst.exe
-    etc/fonts/*
 
     lib/libdbghelp.a
     lib/dbghelp.dll
-
+    
     include/dbghelp.h 
+    ```        
+    to **to /mingw-cross-env-dir/usr/i686-pc-mingw32/<dir>/<file>**
+    
+    
+    **From your warzone clone:**
     ```    
-    from http://download.gna.org/warzone/development/devpkg/2.3-cross/20100127-devpkg_tarbomb-2.3.tar.bz2 
-    to /mingw-cross-env-dir/usr/i686-pc-mingw32/*
+    pkg/nsis/fonts.conf.wd_*
+    ```
+     
+    **From your system:**
+    ```
+    /usr/share/fonts/truetype/ttf-dejavu/DejaVuSans.ttf 
+    /usr/share/fonts/truetype/ttf-dejavu/DejaVuSans-Bold.ttf
+    ```
+    to **/mingw-cross-env-dir/usr/i686-pc-mingw32/etc/fonts/**
 
 5. Execute autogen.sh then configure like so (in the build directory / warzone directory for in-tree builds):
     ```
@@ -60,7 +74,7 @@
             CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++" \
             CFLAGS="-pipe -m32 -march=i686 -O2 -g -gstabs -g3" \
             CXXFLAGS="-pipe -m32 -march=i686 -O2 -g -gstabs -g3 -fno-exceptions" \
-            --enable-installer --with-installer-extdir="/mingw-cross-env-dir/mingw/usr/i686-pc-mingw32" \
+            --enable-installer --with-installer-extdir="/mingw-cross-env-dir/usr/i686-pc-mingw32" \
             --with-installer-version="2.46.0.0" --disable-debug
     ```
     And run 
