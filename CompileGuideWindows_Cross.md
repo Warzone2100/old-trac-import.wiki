@@ -30,12 +30,11 @@
     ```
     b. The configure command should look something like this (from the directory containting quesoglc source).
     ```
-    ./configure --host=i686-pc-mingw32 --enable-static --disable-shared --disable-executables --disable-tls \
-                --prefix=/mingw-cross-env-dir/usr/i686-pc-mingw32/ \
-                CPPFLAGS="-DGLEW_STATIC" \
-                PKG_CONFIG_PATH=/mingw-cross-env-dir/usr/i686-pc-mingw32/lib/pkgconfig \
-                --without-x --without-glew --without-fribidi \
-                ac_cv_func_malloc_0_nonnull=yes ac_cv_func_realloc_0_nonnull=yes
+    ./configure --host=i686-pc-mingw32 --enable-static --disable-shared --disable-executables\
+        --without-x --with-glew --without-fribidi --disable-tls \
+        --prefix=/home/safety0ff/test/glc CPPFLAGS="-DGLEW_STATIC" \
+        PKG_CONFIG_PATH=/mingw-cross-env-dir/usr/i686-pc-mingw32/lib/pkgconfig \
+        ac_cv_func_malloc_0_nonnull=yes ac_cv_func_realloc_0_nonnull=yes ac_cv_lib_GLEW_glewInit=yes
     ```
     Then install it along with it's pkg-config data (you will need to remove an extraneous comma from quesoglc.pc for it to link).
 
