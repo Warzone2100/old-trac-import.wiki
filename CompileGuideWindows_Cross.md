@@ -1,5 +1,5 @@
 Steps for using Mingw-cross-env:
-1. Download/extract mingw-cross-env (http://mingw-cross-env.nongnu.org/#tutorial), you'll need the latest development version to avoid extra steps.
+1. Download/extract mingw-cross-env (http://mingw-cross-env.nongnu.org/#tutorial), you'll need the latest development version.
 
 **Note:** In the commands below, I've written /mingw-cross-env-dir for the directory, substitute this for whichever directory you've chosen. For example, I'm using /opt/mingw for my directory.
 
@@ -8,13 +8,13 @@ Steps for using Mingw-cross-env:
 For example from /mingw-cross-env-dir:
 
 ```
-make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs glew
+make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs glew qjson
 ```
 For multiprocessors, specifying JOBS can (potentially) increase build speed.
 
 e.g.
 ```
-make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs glew JOBS=8
+make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs glew qjson JOBS=8
 ```
 Note: Using make -jN will increase the amount of these packages that might be build concurrently, but due to dependencies it is almost always better to specify JOBS rather than -jN.
 
