@@ -1,5 +1,6 @@
 ## Steps for using Mingw-cross-env
-1. Download/extract mingw-cross-env rev. 4e72bd7824b6
+1.  Install Mingw cross-env requirements: http://mingw-cross-env.nongnu.org/#requirements
+2.  Download/extract mingw-cross-env rev. 4e72bd7824b6
 
     ```
     hg clone http://hg.savannah.nongnu.org/hgweb/mingw-cross-env -b stable
@@ -15,7 +16,8 @@
 
     **Second note:** The install step includes setting your PATH variable to include /mingw-cross-env-dir/usr/bin.
 
-2. Build gcc and Warzone requirements.
+    
+3. Build gcc and Warzone requirements.
     For example from /mingw-cross-env-dir:
 
     ```
@@ -32,7 +34,7 @@
 
     **Warzone 2100 2.3 or old master:** Replace qt with sdl in the above make command.
 
-3. Manually build and install quesoglc.
+4. Manually build and install quesoglc.
     a. Install it dependencies:
 
     ```
@@ -50,7 +52,7 @@
     ```
     Then install it along with it's pkg-config data (you will need to remove an extraneous comma from quesoglc.pc for it to link).
 
-4. Copy:
+5. Copy:
 
     **from http://download.gna.org/warzone/development/devpkg/2.3-cross/20100127-devpkg_tarbomb-2.3.tar.bz2**
     ```
@@ -78,7 +80,7 @@
     ```
     to **/mingw-cross-env-dir/usr/i686-pc-mingw32/etc/fonts/**
 
-5. Execute autogen.sh then configure like so (in the build directory / warzone directory for in-tree builds):
+6. Execute autogen.sh then configure like so (in the build directory / warzone directory for in-tree builds):
     ```
     ./configure --host=i686-pc-mingw32 --enable-static PKG_CONFIG=i686-pc-mingw32-pkg-config \
             CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++" \
