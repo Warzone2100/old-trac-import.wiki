@@ -44,9 +44,17 @@ There are 14 sorts of buildings you can place on your map. It's ok to place *a l
 
 Be aware that, unlike other features, buildings are pretty hard to destroy, especially early in the game. On [this map](http://addons.wz2100.net/map/meronewyork) buildings make the early game space rather anisotropic. 
 
+That's how you use the broken bridges feature: 
+
+![bridge.jpg](/MappingTipsUrban/bridge.jpg)
+
+That's how you use pipe feature:
+
+![pipe.jpg](/MappingTipsUrban/pipe.jpg)
+
 ## Making maps for v3.0+
 
-First of all: Urban tileset looks extremely beautiful in v3.0+. Even if you simply touch it a little with a few trees, it is already a great look. 
+First of all: Urban tileset looks extremely beautiful in v3.0+. Even if you simply touch it a little with a few trees, it is already a great look. In fact, it's quite a pity you can't use trees in v2. 
 
 ### Twilight tileset
 
