@@ -52,6 +52,8 @@ That's how you use pipe feature:
 
 ![pipe.jpg](/MappingTipsUrban/pipe.jpg)
 
+When using those pipes, you need to make sure the cliff is steep enough, otherwise the pipe will be just hanging in the air. 
+
 ## Making maps for v3.0+
 
 First of all: Urban tileset looks extremely beautiful in v3.0+. Even if you simply touch it a little with a few trees, it is already a great look. In fact, it's quite a pity you can't use trees in v2. 
