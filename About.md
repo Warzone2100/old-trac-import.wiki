@@ -19,21 +19,15 @@ Developers:
  * -- <Cyp> : Programming
  * -- <dak180> : MacOSX Packaging
  * Rene Jochum <Fastdeath, pcdummy> : Programming and Webmaster
- * Gerard Krol <gerard_> : Programming, Textures
  * Guangcong Luo <Zarel> : Programming, Balancing, 2D Graphics and Documentation
  * Per I. Mathisen <per> : Programming
  * Christian Ohm <cybersphinx> : Programming
  * -- <Safety0ff> : Programming, Tool Maintenance
- * Giel van Schijndel <Giel> : Programming and Debian Linux and Windows Packaging
- * Freddie Witherden <EvilGuru> : Programming
  * -- <vexed> : Programming
 
 Artists:
 
- * Bruce V. Edwards <cathuria> : 2D/3D Graphics
- * Elio Gubser <elio, ohyeh> : 2D Graphics
  * Thomas Barlow <Mysteryem> : 3D Graphics
- * Garrett Wiens-Kind <Neuralize> : Logo
 
 Documentation:
 
@@ -42,29 +36,35 @@ Documentation:
 
 Former contributors:
 
- * Tim P. <kamaze> : Webmaster
  * Scott Balneaves <sbalneav> : Programming
  * Roman C. <troman> : Programming and Scripting + Scripting-engine rewrite and AI
  * Denis Dupeyron <charun> : Programming
+ * Bruce V. Edwards <cathuria> : 2D/3D Graphics
  * Don Edwards : 2D Graphics support
  * Mike Gilmore <Chojun> : Programming
+ * Elio Gubser <elio, ohyeh> : 2D Graphics
  * -- <Hatsjoe> : 2D Graphics
  * Carl Hee <Watermelon> : Programming + Multiturrets
  * Adam Holland
  * Stefan Huehner <shuehner> : Programming + original 64bit support
  * Ari Johnson <iamtheari> : Programming and MacOSX Packaging + original MacOSX port
  * Martin Koller <mkoller> : Programming
+ * Gerard Krol <gerard_> : Programming, Textures
  * Angus Lees <gus> : Debian Packaging
  * Dennis Luxen <pret> : Programming
  * Kevin Malec <Kevin`> : Websupport
  * Dion Mendel <noid> : Programming, original Linux port
  * Phil Procario <GrimMoroe, grimandmandy> : 3D Graphics
  * Marcus Rast <charon> : Programming
+ * Tim P. <kamaze> : Webmaster
  * -- <Pseudonym404> : Programming + original 64bit support
  * Victor Qamly <vqamly> : Programming
  * Ben Russon <grizzly> : Support
  * Hylke van der Schaaf <TheNoid> : Programming
+ * Giel van Schijndel <Giel> : Programming and Debian Linux and Windows Packaging
  * Dennis Schridde <devurandom> : Programming and general Linux and Windows Packaging
  * Dmitri Shuralyov <shurcool> : Programming
  * Rodolphe Suescun <rodzilla> : Programming
+ * Garrett Wiens-Kind <Neuralize> : Logo
+ * Freddie Witherden <EvilGuru> : Programming
  * -- <vs2k5> : Programming
