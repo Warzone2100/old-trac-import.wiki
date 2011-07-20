@@ -16,9 +16,9 @@ See [Contact](http://wz2100.net/contact)
 
 Developers:
 
- * -- <Buginator> : Programming
  * -- <Cyp> : Programming
  * -- <dak180> : MacOSX Packaging
+ * Rene Jochum <Fastdeath, pcdummy> : Programming and Webmaster
  * Gerard Krol <gerard_> : Programming, Textures
  * Guangcong Luo <Zarel> : Programming, Balancing, 2D Graphics and Documentation
  * Per I. Mathisen <per> : Programming
@@ -26,7 +26,7 @@ Developers:
  * -- <Safety0ff> : Programming, Tool Maintenance
  * Giel van Schijndel <Giel> : Programming and Debian Linux and Windows Packaging
  * Freddie Witherden <EvilGuru> : Programming
- * Rene Jochum <Fastdeath, pcdummy> : Programming and Webmaster
+ * -- <vexed> : Programming
 
 Artists:
 
