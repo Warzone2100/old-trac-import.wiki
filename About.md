@@ -18,7 +18,7 @@ Developers:
 
  * -- <Cyp> : Programming
  * -- <dak180> : MacOSX Packaging
- * Rene Jochum <Fastdeath, pcdummy> : Programming and Webmaster
+ * Rene Jochum <Fastdeath, pcdummy> : Programming
  * Guangcong Luo <Zarel> : Programming, Balancing, 2D Graphics and Documentation
  * Per I. Mathisen <per> : Programming
  * Christian Ohm <cybersphinx> : Programming
