@@ -5,7 +5,7 @@
    * Change terrain culling.
    * Pass around const references of the class instance to different rendering functions for camera relative rendering.
   * Add automatic far depth value adjustement so that zooming looks right (might require changing camera interface).
- * Use pointtree instead of looping over all units.
+  * Use pointtree instead of looping over all units.
 * Fix audio system.
 * Finish CMake build system:
  * Add stack option checking.
