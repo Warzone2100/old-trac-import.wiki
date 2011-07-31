@@ -6,7 +6,7 @@ The first thing to do is make a temporary branch to hold your changes:
 
 ```
 git checkout -b todo/3.0_beta2
-git push origin todo/3.0_beta2
+git push {YourPersonalFork} todo/3.0_beta2
 ```
 Where `3.0_beta2` is the name of the tag you want to make.
 
@@ -26,7 +26,7 @@ The following files need editing to have the correct version.
 ### ChangeLog
 Edit the ChangeLog to be in sync with the latest changes. Also make sure to put the correct date and version there (the date that you make the release of course).
 
-### [configure.ac](https://github.com/Warzone2100/warzone2100/tree/master/configure.ac)
+### [configure.ac](https://github.com/Warzone2100/warzone2100/tree/configure.ac)
 Make sure to put the correct version number in the second parameter of AC_INIT. The AC_INIT directive should be somewhere at the top of the file.
 
 ```
@@ -41,7 +41,7 @@ cd pkg/dpkg
 will add a new entry for version X.Y.Z with the correct date and email address. For the text, just the version number should be enough.
 
 
-### [autorevision.conf](https://github.com/Warzone2100/warzone2100/tree/master/autorevision.conf)
+### [autorevision.conf](https://github.com/Warzone2100/warzone2100/tree/autorevision.conf)
 ```
 wc_uri=tags/<tagname>
 ```
@@ -68,7 +68,7 @@ AC_MSG_RESULT([${enable_debug}])
  
 
 
-### [win32/warzone2100.rc](https://github.com/Warzone2100/warzone2100/tree/master/win32/warzone2100.rc)
+### [win32/warzone2100.rc](https://github.com/Warzone2100/warzone2100/tree/win32/warzone2100.rc)
 Put the correct version number after the FILEVERSION and PRODUCTVERSION directives. This *must* be four numbers separated by commas, for example, for 2.0.8 this would be:
 ```
 FILEVERSION 2,0,8,0
@@ -83,7 +83,7 @@ Then secondly in the version table modify the "FileVersion" and "ProductVersion"
 ```
 
 
-### [lib/framework/config-macosx.h](https://github.com/Warzone2100/warzone2100/tree/master/lib/framework/config-macosx.h)
+### [lib/framework/config-macosx.h](https://github.com/Warzone2100/warzone2100/tree/lib/framework/config-macosx.h)
 Modify the PACKAGE_STRING macro to "Warzone 2100 <version>", the PACKAGE_VERSION macro to "<version>" and the VERSION macro to "<version>". E.g. for 2.0.8 this would be:
 ```
 #!c
@@ -92,7 +92,7 @@ Modify the PACKAGE_STRING macro to "Warzone 2100 <version>", the PACKAGE_VERSION
 #define VERSION "2.0.8"
 ```
 
-### lib/netplay/netplay.c
+### [lib/netplay/netplay.cpp](https://github.com/Warzone2100/warzone2100/tree/lib/netplay/netplay.cpp)
  * if the network protocol has changed, do not forget to bump the NETCODE_VERSION_* version(s).
  * the VersionString is used for lobby display only.
 ```
@@ -107,7 +107,7 @@ static int NETCODE_VERSION_MINOR = 68;               // minor netcode version, u
 
 Mac builds are run from the [wz2100Release.sh](http://bitbucket.org/dak180/wzxcodescripts/src/tip/%20Helper%20Scripts/wz2100Release.sh) script.
 
-Before building the [Make DMGs for Release](http://bitbucket.org/dak180/wzxcodescripts/src/tip/Make%20DMGs%20for%20Release.sh) script needs to have the proper sections (un)commented; as this script is embedded in the Xcode project file it should always be edited though Xcode and never by hand.
+Before building the [Make DMGs for Release](https://github.com/Warzone2100/warzone2100/tree/macosx/configs/mkdmgs.sh) script needs to have the proper sections (un)commented.
 
  * The "high qual seq" section should be uncommented for stable releases
  * The "low qual seq" should be commented out for special builds
@@ -154,7 +154,7 @@ Copy the newly created changelog section over to trunk's Debian changelog. Make 
 ### Create an NSIS installer 
  * The !__BUILD_SCRIPT will auto-download all the packages you need.
 
-Installer is easiest created using the [__BUILD_SCRIPT](https://github.com/Warzone2100/warzone2100/tree/master/__BUILD_SCRIPT) via
+Installer is easiest created using the [__BUILD_SCRIPT](https://github.com/Warzone2100/warzone2100/tree/__BUILD_SCRIPT) via
  * **./!__BUILD_SCRIPT** **--enable-installer** **--with-distributor="wz2100.net"** in win32 directory
 
 
