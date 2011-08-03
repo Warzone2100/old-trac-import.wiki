@@ -145,7 +145,7 @@ This section covers only the default AI included in Warzone 2100 v2.3; custom AI
 
 ### Scavengers
 
-Scavengers can be placed instead of player #7 on 2-player and 4-player maps. Scavenger AI starts working when you place scavenger factories on the map for player 7. Each factory produces a constant stream of scavenger tanks. You can also put other units for scavengers, like defenses, oil derricks and power generators, research facilities, etc. Don't put too many scavengers though, because they tend to slow down the game. 
+Scavengers can be placed instead of player 7 on 2-player and 4-player maps. Scavenger AI starts working when you place scavenger factories on the map for player 7. Each factory produces a constant stream of scavenger tanks. You can also put other units for scavengers, like defenses, oil derricks and power generators, research facilities, etc. Don't put too many scavengers though, because they tend to slow down the game. 
 
 Scavenger AI is rather weird nowadays. It just produces units, and when you attack some scavenger base, it sends units from other bases to protect it. Players can thus provoke scavengers to make them move a pretty huge amount of their units through another player's territory, which may be pretty painful in the early game.
 
