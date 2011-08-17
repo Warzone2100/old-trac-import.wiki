@@ -52,7 +52,7 @@ Tile No.37 can help you in connecting roads and tracks, even though road and tra
 
 ### Abundance of tiles
 
-Last but not least, the red sand itself can be made pretty varied. For example, tiles No.44 and No.74 are rather different from other red tiles. The cliffs also allow some variation: compare tiles No.45/46 with No.71/75; the cliff brushes use only one pair. 
+Last but not least, the red sand itself can be made pretty varied. For example, tiles No.44 and No.74 are rather different from other red tiles. In fact, tile No.44 is widely used in old maps to paint the sand in the middle of the desert, far from cliffs and water. This may even be considered to be some sort of extra terrain color, which might be known as "the pink brush". The cliffs also allow some variation: compare tiles No.45/46 with No.71/75; the cliff brushes use only one pair. 
 
 ### Sand-and-brown technique
 
