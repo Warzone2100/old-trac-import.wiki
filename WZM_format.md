@@ -148,3 +148,4 @@ CONNECTORS 0
 
 # See also
 [PIE format ](https://github.com/Warzone2100/old-trac-import/wiki/PIE_format#)
+[Jorzi's new model format proposal ](https://github.com/Warzone2100/old-trac-import/wiki/Jorzi's_proposal#)
