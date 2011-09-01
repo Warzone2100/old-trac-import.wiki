@@ -10,9 +10,6 @@ git clone git://github.com/Warzone2100/warzone2100.git
 
 [[GitHowto]]
 
-### ~~SVN~~
-Our old SVN repository is still available at `https://warzone2100.svn.sourceforge.net/svnroot/warzone2100` for historical purposes, but that won't get any updates, and all the history should be in git as well.
-
 ## Compile Guides
 Different operating systems have different compile guides:
  * [Windows Compile Guide (MSVC) ](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideWindows/MSVC#)
