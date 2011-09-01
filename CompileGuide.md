@@ -1,9 +1,7 @@
 # Compile Guide
 [[TOC]]
 ## Obtaining the source
-The source as we are working on it can be obtained from our official Git repository.
-### Git
-We are now using Git. The Github project can be found at https://github.com/Warzone2100. The mainline Git repository can be cloned with:
+We are now using Git. The source as we are working on it can be obtained from our official Github repository at https://github.com/Warzone2100 and can be cloned with:
 ```
 git clone git://github.com/Warzone2100/warzone2100.git
 ```
