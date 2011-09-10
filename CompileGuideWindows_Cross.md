@@ -40,7 +40,7 @@
     ```
     make freetype fontconfig
     ```
-    Use OUR copy: http://wz2100.net/~wz2100/mingw_cc/quesolgc.tar.gz
+    Use OUR copy: http://wz2100.net/~wz2100/mingw_cc/quesoglc.tar.gz
     
     c.The configure command should look something like this (from the directory containting quesoglc source).
     ```
