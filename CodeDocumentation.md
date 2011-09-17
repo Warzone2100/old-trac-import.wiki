@@ -12,4 +12,4 @@ Code Related Documentation, new and old
  * [Fun Quotes](https://github.com/Warzone2100/old-trac-import/wiki/FunQuotes#)
 
 ## See also
-[doxygen:index.html Doxygen generated documentation]
+[Doxygen generated (once daily) documentation](http://buildbot.wz2100.net/files/doxygen/) (not well maintained though at the moment).
