@@ -1,12 +1,14 @@
 Warzone 2100 offers the opportunity to add lots of new things to the game. Mostly people will create maps and mods which are shared as .wz-files.
 
 ## Maps
-There are lots of maps for Warzone 2100 out there. Unfortunately older maps are not compatible with 2.1 and maps that come in [.wdg-files need to be converted to .wz-files ](https://github.com/Warzone2100/old-trac-import/wiki/Converting_Old_Maps#).
 
-The .wz-file contains at least a .addon.lev-file and a directory 'multiplay'. To be able to use the map it must be placed in the maps-directory ~/.warzone2100/maps. You should be able to select the map for skirmish and multi player games then.
+Maps can be created and edited using [flaME](http://forums.wz2100.net/viewtopic.php?f=5&t=5309) or [[EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld#)(https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)]. Put downloaded maps into the map folder (see [the FAQ](http://guide.wz2100.net/faq#installmap)), then they'll be available for skirmish and multiplayer games.
+
+There are lots of maps for Warzone 2100 out there. Unfortunately older maps are not compatible with 2.1+ and maps that come in [.wdg-files need to be converted to .wz-files ](https://github.com/Warzone2100/old-trac-import/wiki/ConvertingOldMaps#).
 
 ## Mods
-Mods also come in .wz-files, but which files are contained in the .wz-file is highly dependent on what the mod does. With a mod wide areas of the game can be changed:
+A mod is just a set of files that will replace the default ones. 
+Mods come in .wz-files, but which files are contained in the .wz-file is highly dependent on what the mod does. With a mod wide areas of the game can be changed:
  * Graphics (Textures)
  * Units
  * Buildings
@@ -15,6 +17,8 @@ Mods also come in .wz-files, but which files are contained in the .wz-file is hi
  * Research Topics
  * Game Play
 
-To activate a mod you have to use [Command Line Options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#).
+Making a mod often involves [TxtEditing](https://github.com/Warzone2100/old-trac-import/wiki/TxtEditing) (using the CSV format) and [scripting](https://github.com/Warzone2100/old-trac-import/wiki/ScriptingIntroduction#) (using a custom C-like language called WZScript, soon to be replaced with JavaScript).
+
+To activate a mod, see the [FAQ](http://wz2100.net/faq).
 
 [Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
