@@ -15,11 +15,11 @@ Most developer communication happens in the [/report/1 issue tracker], on IRC an
 
 We use the Freenode IRC network. The IRC channel to frequent for gamers is `#warzone2100`, while the developer talk happens on `#warzone2100-dev`
 
-## Feature requests
+## Feature Requests and Bug Reports
 
 Want to see Warzone improved in some way? Check if it is already on our [official to do list](https://github.com/Warzone2100/old-trac-import/wiki/ToDoList#). If it is not, feel free to discuss it in the [Suggestions forum](http://forums.wz2100.net/viewforum.php?f=30), and, once it is complete, suggest it in [IdeaTorrent](http://sourceforge.net/apps/ideatorrent/warzone2100/).
 
-Please do not add feature requests to the bug tracker unless you have a working patch you want us to consider.
+For bug reports, see [How to report bugs](https://github.com/Warzone2100/old-trac-import/wiki/BugReporting#). Please do not add feature requests to the bug tracker unless you have a working patch you want us to consider.
 
 ## Mods and Maps
 
@@ -35,26 +35,11 @@ Warzone can be [translated](https://github.com/Warzone2100/old-trac-import/wiki/
 
 ## AI
 
-If you want to improve the AI, it is best to start with the [AiTutorial](https://github.com/Warzone2100/old-trac-import/wiki/AiTutorial#).
-
-The [semperfi](https://github.com/Warzone2100/old-trac-import/wiki/semperfi#) AI has its own wiki page.
-
-## Submitting a bug report
-
-See [how to report bugs](https://github.com/Warzone2100/old-trac-import/wiki/BugReporting#).
+If you want to improve the AI, it is best to start with the [AiTutorial](https://github.com/Warzone2100/old-trac-import/wiki/AiTutorial#). The [semperfi](https://github.com/Warzone2100/old-trac-import/wiki/semperfi#) AI has its own wiki page.
 
 ## Programming
 
-Warzone is written in C++. If you want to contribute to the code, first [compile the game from source](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide#). Then take a look at [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) for how to proceed.
-
-There exists a good article providing information on participating in open source projects in general. It is published in German on Heise under the title ["Totalitäre Open-Source-Entwicklung"](http://www.heise.de/open/artikel/142116).
-
-Our GIT repository is at:
-
-```
-git clone git://github.com/Warzone2100/warzone2100.git
-```
-
+See [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#).
 
 ## Creating & Editing Wiki pages
 
