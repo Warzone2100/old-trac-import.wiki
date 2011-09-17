@@ -21,29 +21,13 @@ Want to see Warzone improved in some way? Check if it is already on our [officia
 
 Please do not add feature requests to the bug tracker unless you have a working patch you want us to consider.
 
-## Maps
+## Mods and Maps
 
-Maps can be edited using [flaME](http://forums.wz2100.net/viewtopic.php?f=5&t=5309) or [[EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld#)(https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)]. If you have old maps for the retail version you can [convert](https://github.com/Warzone2100/old-trac-import/wiki/ConvertingOldMaps#) them.
+See [ModsAndMaps](https://github.com/Warzone2100/old-trac-import/wiki/ModsAndMaps).
 
 ## Artwork/Models
 
 Visit the [Artwork](https://github.com/Warzone2100/old-trac-import/wiki/Artwork#) page for more information.
-
-## Mods
-
-A mod is just a set of files that will replace the default ones. 
-Mods come in .wz-files, but which files are contained in the .wz-file is highly dependent on what the mod does. With a mod wide areas of the game can be changed:
- * Graphics (Textures)
- * Units
- * Buildings
- * Sounds
- * Research Tree
- * Research Topics
- * Game Play
-
-Making a mod often involves [TxtEditing](https://github.com/Warzone2100/old-trac-import/wiki/TxtEditing) (using the CSV format) and [scripting](https://github.com/Warzone2100/old-trac-import/wiki/ScriptingIntroduction#) (using a custom C-like language called WZScript, soon to be replaced with Lua).
-
-To activate a mod, see the [FAQ](http://wz2100.net/faq).
 
 ## Translations
 
