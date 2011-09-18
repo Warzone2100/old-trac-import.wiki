@@ -1,14 +1,11 @@
 # Welcome to the Warzone 2100 Trac and Wiki
 
-[[TOC]]
-
-Useful links:
-
-[CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide) | [/timeline?daysback=5&wiki=on Wiki timeline] | [/timeline?daysback=5&ticket=on&ticket_details=on Ticket timeline] | [/timeline?daysback=5&changeset=on Checkin timeline] | [TitleIndex Index of all Wiki pages]
-
-
-Interested in contributing to Warzone? Here's how you can help.
-
+```
+#!div align="center"
+Useful links: [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide) | [/timeline?daysback=5&wiki=on Wiki timeline] | [/timeline?daysback=5&ticket=on&ticket_details=on Ticket timeline] | [/timeline?daysback=5&changeset=on Checkin timeline] | [WikiHelp](https://github.com/Warzone2100/old-trac-import/wiki/WikiHelp#) | [TitleIndex Index of all Wiki pages]
+```
+```
+#!div style="float:left;width:45%"
 ## Communication
 
 Most developer communication happens in the [/report/1 issue tracker], on IRC and on the [forums](http://forums.wz2100.net/). There is also a [low-volume email list](https://mail.gna.org/listinfo/warzone-dev) that is used for important communications. All new tickets in the issue tracker are also sent to the email list.
@@ -20,7 +17,9 @@ We use the Freenode IRC network. The IRC channel to frequent for gamers is `#war
 Want to see Warzone improved in some way? Check if it is already on our [official to do list](https://github.com/Warzone2100/old-trac-import/wiki/ToDoList#). If it is not, feel free to discuss it in the [Suggestions forum](http://forums.wz2100.net/viewforum.php?f=30), and, once it is complete, suggest it in [IdeaTorrent](http://sourceforge.net/apps/ideatorrent/warzone2100/).
 
 For bug reports, see [How to report bugs](https://github.com/Warzone2100/old-trac-import/wiki/BugReporting#). Please do not add feature requests to the bug tracker unless you have a working patch you want us to consider.
-
+```
+```
+#!div style="float:right;width:45%"
 ## Mods and Maps
 
 See [ModsAndMaps](https://github.com/Warzone2100/old-trac-import/wiki/ModsAndMaps).
@@ -40,16 +39,4 @@ If you want to improve the AI, it is best to start with the [AiTutorial](https:/
 ## Programming
 
 See [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#).
-
-## Creating & Editing Wiki pages
-
- * You need to [/login log in with your forum account] before you can edit pages
- * **Before** creating new pages, please [/search?wiki=on search] if such a page doesn't already exist.
- * Make use of the [wiki markup](https://github.com/Warzone2100/old-trac-import/wiki/WikiFormatting#) where it is necessary and useful.
- * **Always** write a change information, when editing or creating a Wiki page.
- * Make sure that your page or edit follows our [WikiStyleGuide](https://github.com/Warzone2100/old-trac-import/wiki/WikiStyleGuide).
-
-### Wiki troubleshooting
-
- * If you can't edit or create a wiki page, make sure that you're [/login logged in].
- * If you're logged in but there is no "Edit this page" button at the bottom, check if you're trying to edit one of our [RestrictedWikiPages](https://github.com/Warzone2100/old-trac-import/wiki/RestrictedWikiPages).
+```
