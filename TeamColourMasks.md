@@ -19,7 +19,7 @@ After you've identified some area that will use team coloration make this area m
 Diffuse texture
 
 
-![http://forums.wz2100.net/download/file.php?id=5937](http://forums.wz2100.net/download/file.php?id=5937)
+![page-16-droid-drives.png](/TeamColourMasks/page-16-droid-drives.png)
 
 
 Using the same area you'll need to create a special TCMask texture. It will only utilize alpha channel:
@@ -29,7 +29,7 @@ Using the same area you'll need to create a special TCMask texture. It will only
 TCMask texture
 
 
-![http://forums.wz2100.net/download/file.php?id=8042](http://forums.wz2100.net/download/file.php?id=8042)
+![page-16_tcmask.png](/TeamColourMasks/page-16_tcmask.png)
 
 
 You may save it as 1-bit alpha .png file.
