@@ -17,6 +17,11 @@ Now you should prepare a diffuse texture. For example I'll take some standard Wa
 After you've identified some area that will use team coloration make this area monochrome (try to keep you color range with decimal values 96+-48). In fact, this feature could take 3-rd frame from old team animation and give you all the other colors. Here I've converted 1-st 'green team' frame to monochrome colors:
 
 Diffuse texture
+
+
+![http://forums.wz2100.net/download/file.php?id=5937](http://forums.wz2100.net/download/file.php?id=5937)
+
+
 page-16-droid-drives.png (41.78 KiB) Viewed 2751 times
 
 
@@ -25,6 +30,11 @@ Using the same area you'll need to create a special TCMask texture. It will only
 * All other pixels should be completely transparent !#00000000
 
 TCMask texture
+
+
+![http://forums.wz2100.net/download/file.php?id=8042](http://forums.wz2100.net/download/file.php?id=8042)
+
+
 page-16_tcmask.png (370 Bytes) Viewed 954 times
 
 You may save it as 1-bit alpha .png file.
