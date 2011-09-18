@@ -40,3 +40,6 @@ If you want to improve the AI, it is best to start with the [AiTutorial](https:/
 
 See [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#).
 ```
+```
+#!div style="clear:both"
+```
