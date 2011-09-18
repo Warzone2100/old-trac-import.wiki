@@ -4,7 +4,7 @@
 ## Current State
 Warzone's original graphics were state of the art in 1999 when it was commercially released.
 We intend to improve the quality of the originals keeping it's original style
-There's a [style guide](https://github.com/Warzone2100/old-trac-import/wiki/Style_guide#) which may help you aligning with warzone's style. Also see the [PIE model description](https://github.com/Warzone2100/old-trac-import/wiki/PIE_models#).
+There's a [style guide](https://github.com/Warzone2100/old-trac-import/wiki/Style_guide#) which may help you aligning with warzone's style. Also see the [PIE model description](https://github.com/Warzone2100/old-trac-import/wiki/PIE_models#). Models for master need [TeamColourMasks](https://github.com/Warzone2100/old-trac-import/wiki/TeamColourMasks#).
 
 ## New Artwork
  * [Recreating of the base structures](https://github.com/Warzone2100/old-trac-import/wiki/NewBaseStructures#)
