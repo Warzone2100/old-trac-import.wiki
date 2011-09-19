@@ -30,7 +30,7 @@ Visit the [Artwork](https://github.com/Warzone2100/old-trac-import/wiki/Artwork#
 
 ## Translations
 
-Warzone can be [translated](https://github.com/Warzone2100/old-trac-import/wiki/Translation#) into every language. We don't speak all of those, so we need your help.
+Warzone can be [translated](https://github.com/Warzone2100/old-trac-import/wiki/Translation#) into other languages. We don't speak all of those, so we need your help.
 
 ## AI
 
