@@ -2,7 +2,7 @@
 
 ```
 #!div align="center"
-Useful links: [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide) | [/timeline?daysback=5&wiki=on Wiki timeline] | [/timeline?daysback=5&ticket=on&ticket_details=on Ticket timeline] | [/timeline?daysback=5&changeset=on Checkin timeline] | [WikiHelp](https://github.com/Warzone2100/old-trac-import/wiki/WikiHelp#) | [TitleIndex Index of all Wiki pages]
+Useful links: [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide) • [/timeline?daysback=5&wiki=on Wiki timeline] • [/timeline?daysback=5&ticket=on&ticket_details=on Ticket timeline] • [/timeline?daysback=5&changeset=on Checkin timeline] • [WikiHelp](https://github.com/Warzone2100/old-trac-import/wiki/WikiHelp#) • [TitleIndex Index of all Wiki pages]
 ```
 ```
 #!div style="float:left;width:45%"
