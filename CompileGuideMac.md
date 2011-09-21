@@ -11,7 +11,7 @@ Obtain Xcode from the [Apple developer website](http://developer.apple.com/devce
 You will need Xcode version:
 
  * **3.2+** Running on at least 10.6
- * **4.0+** Running on at least 10.6 (Additionally you will need to install the 10.5 SDK and restore PPC builds [see this guide for details on doing that](http://stackoverflow.com/questions/5333490/how-can-we-restore-ppc-ppc64-as-well-as-full-10-4-10-5-sdk-support-to-xcode-4).)
+ * **4.0+** Running on at least 10.6 (Additionally you will need to install the 10.5 SDK and restore PPC builds [see this guide for details on doing that](http://stackoverflow.com/questions/5333490/how-can-we-restore-ppc-ppc64-as-well-as-full-10-4-10-5-sdk-support-to-xcode-4/5333500#5333500). If you are on 10.7 you will need to also see [the guide for installing xcode 3.2.6 on 10.7](http://stackoverflow.com/questions/7137480/how-do-i-add-ppc-ppc64-support-back-to-xcode-4-2-under-lion/7263776#7263776).)
 
 ## Get Qt
 The easiest way to get  Qt 4.7 is to get it at the [Qt website](http://qt.nokia.com/downloads/qt-for-open-source-cpp-development-on-mac-os-x).
