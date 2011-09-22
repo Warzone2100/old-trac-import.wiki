@@ -782,8 +782,8 @@ With a complex object it is possible to access information specific to the insta
    This function checks for when a structure belonging to a player is in a square area. PLAYER is the id of the player whose droid is checked for in area. X1, Y1, X2, Y2 is the area to check in world coords. X1, Y1 should be smaller than X2, Y2.
  `bool structInRange(PLAYER, X, Y, RANGE)`::
    This function checks for when a structure belonging to a player is within range of a position. PLAYER is the id of the player whose unit is checked for in range. X, Y is the position to check from in world coords. RANGE is in world coords - 128 units = 1 tile.
- `setAssemblyPoint(X, Y, STRUCTURE)`::
-   This sets the location of where new units assemble at for a specific factory. X, Y are the x and y in world coordinates. STRUCTURE is a valid structure defined by ID.
+ `setAssemblyPoint(STRUCTURE, X, Y, )`::
+   This sets the location of where new units assemble at for a specific factory. X, Y are the x and y in world coordinates. STRUCTURE is a valid structure defined by ID. Variables do NOT work -- MUST be a number for X and Y.
  `STRUCTURE addStructure(STRUCTURESTAT, PLAYER, X, Y)`::
    Builds a structure belonging to PLAYER centred at (X, Y). The structure must be previously enabled via enableStructure(). The structure identifier is returned - this can be used in e.g. destroyStructure.
  `destroyStructure(STRUCTURE)`::
