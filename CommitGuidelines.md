@@ -28,7 +28,7 @@ git push <name>
 ```
  6. **Make a [/newticket?type=patch ticket] that gives a high level overview of your changes.**
   * Or add it to an existing ticket as appropriate.
-  * Attach your patch as either a diff or a patch serial to the ticket.
+  * Create and attach your patch as either a diff or a patch serial to the ticket.
   * Include a descriptive summary of the changes, and also a short sentence that can be used in the changelog.
 
 
