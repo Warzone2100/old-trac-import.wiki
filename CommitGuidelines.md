@@ -26,10 +26,11 @@ git remote add --mirror <name> <ssh-url-to-your-fork>
 ```
 git push <name>
 ```
- 6. Make a [pull request](http://help.github.com/pull-requests) on github.
-  * Be sure to link to your pull request from a ticket
- 7. Make a [/newticket?type=patch ticket] that gives a high level overview of your changes.
+ 6. **Make a [/newticket?type=patch ticket] that gives a high level overview of your changes.**
   * Or add it to an existing ticket as appropriate.
+  * Attach your patch as either a diff or a patch serial to the ticket.
+  * Include a descriptive summary of the changes, and also a short sentence that can be used in the changelog.
+
 
 Once you have done this your changes will be reviewed; they may be accepted as is or modification and/or clarification may be requested before they are merged in.
 
