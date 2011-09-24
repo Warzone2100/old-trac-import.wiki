@@ -16,9 +16,11 @@ Three-way transitions between cliffs and any two of these three snow densities a
 
 ![28la0ax.jpg](/MappingTipsRockies/28la0ax.jpg)
 
-The water can be painted on grey and on grass. So, gray supports both water and cliffs; it is an obvious choice for default terrain, unless you have something very specific in mind. Unfortunately, three-way water-grey-grass transitions are unavailable. 
+The water can be painted on grey and on grass. So, gray supports both water and cliffs; it is an obvious choice for default terrain, unless you have something very specific in mind. Unfortunately, three-way water-gravel-grass transitions are unavailable. Fortunately, here is a possible workaround:
 
-Thus, you'd have to use grey as your default terrain most of the time, and when your heightmap is just finished, and you see your map in FlaME for the first time, it's most likely all dull and gray. In fact, *you'll hate your Rockies map until it's almost finished*; it's all right, no need to worry about that. 
+![mappingtips4-watergravelgrass.jpg](/MappingTipsRockies/mappingtips4-watergravelgrass.jpg)
+
+Anyhow, you'd have to use grey as your default terrain most of the time, and when your heightmap is just finished, and you see your map in FlaME for the first time, it's most likely all dull and gray. In fact, *you'll hate your Rockies map until it's almost finished*; it's all right, no need to worry about that. 
 
 Roads and concrete can only be painted on dirt. 
 
