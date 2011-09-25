@@ -26,6 +26,8 @@ Roads and concrete can only be painted on dirt.
 
 Much like in Arizona, you can be a little slack about 3-way transitions between gravel, grass and dirt, supposed the borders of gravel are perfect. 
 
+One more thing about grass snow. You can't transition grass snow to snow, which is a pity. One of the workarounds is to make hard transition from grass snow to gravel snow (since they look similar, this transition will be hard to notice, even though no transition tiles are available for this), and then make the transition to snow.
+
 ## Manual texturing
 
 ### Decals and craters
