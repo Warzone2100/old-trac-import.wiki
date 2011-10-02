@@ -4,7 +4,7 @@
 
 ```
 #!html
-<h1 style="color:red">Warning: These instructions don't work for trunk</h1>
+<h1 style="color:red">Warning: These instructions don't work for master! Since the mingw build was not maintained, the respective makefiles have been removed.</h1>
 <p>
 The latest released version of the MinGW compiler for Windows is not compatible with the more recent versions of libraries which we use for trunk (though they're enough for 2.3) - see <a href="http://forums.wz2100.net/viewtopic.php?f=6&t=4991">forums.wz2100.net/viewtopic.php?f=6&t=4991</a>
 </p>
