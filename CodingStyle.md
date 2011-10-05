@@ -53,6 +53,70 @@ More things to do:
 
 Make sure your patch does not add any new compiler warnings.
 
+## Commenting and doxygen documentation
+
+We are implementing a doxygen documentation on the code, which can be accessed [here](http://buildbot.wz2100.net/files/doxygen/).
+To the documentation be congruent, the following style is being used:
+
+* use the following header after the license:
+```
+/**
+ *
+ * @file
+ * File description
+ *
+ */
+```
+
+* Use javaDoc style:
+```
+/** I'm a single line comment, commenting something.*/
+
+/**< I'm an inline comment, commenting something like struct/class members.*/
+
+/**
+ *  I'm a multi line comment, commenting some struct/class or some function.
+ */
+```
+
+ - if documenting a header file (.h), the following style is used (order.h example)
+
+```
+/** Retreat positions for the players. This is a global instance of RUN_DATA.*/
+extern RUN_DATA asRunData[MAX_PLAYERS];
+
+/** \brief Gives the droid an order.*/
+extern void orderDroidBase(DROID *psDroid, DROID_ORDER_DATA *psOrder);
+
+/** \brief Initializes the global instance of RUN_DATA.*/
+extern void initRunData(void);
+```
+
+* use \brief on the functions to tell that this is a small description of the function (is describing its interface).
+* don't make too long descriptions, as they are meant only to be brief.
+* only describe parameters that are not obvious, or aren't obvious when the function is called (bools are some important examples).
+* use one line to separate the comment from the previous declaration.
+
+- If documenting a source (.cpp) file, the following style should used (order.cpp example):
+
+```
+/** This function compares the current droid's order to the order.
+ * Returns true if they are the same, false else.
+ */
+bool orderState(DROID *psDroid, DROID_ORDER order)
+{...}
+
+/** This function returns true if the order is an acceptable order to give for a given location on the map.*/
+bool validOrderForLoc(DROID_ORDER order)
+{...}
+```
+
+* the documentation on the source is meant to the reader understands what the function does on the implementation point of view.
+* you don't need to strictly tell what the function's arguments mean.
+* use two lines separation between the comment and the previous function implementation.
+* don't doxygen document comments about specific code inside the implementation, as they are to be read along with code.
+
+You can find documentation examples on order.h, order.cpp and orderdef.h.
 ## GNU Indent
 
 For gnu indent, you can use the following switches:
