@@ -5,7 +5,7 @@
 1. Install all the libraries you might need :
 **apt-get install build-essential automake flex bison libpng12-dev libsdl1.2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev libglew1.5-dev libxrandr-dev zip unzip libqt4-opengl-dev libqt4-network libqjson-dev**
 
-2. Unzip the downloaded file and enter the main folder.
+2. Extract the downloaded file and enter the main folder.
 
 3. Compile :
 **./autogen.sh && ./configure && make**
