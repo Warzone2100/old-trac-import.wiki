@@ -1,7 +1,19 @@
 # Linux Compile Guide
 
 [[TOC]]
+## In Short
+1. Install all the libraries you might need :
+**apt-get install build-essential automake flex bison libpng12-dev libsdl1.2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev libglew1.5-dev libxrandr-dev zip unzip libqt4-opengl-dev libqt4-network libqjson-dev**
 
+2. Unzip the downloaded file and enter the main folder.
+
+3. Compile :
+**./autogen.sh && ./configure && make**
+
+4. launch the game :
+**./src/warzone2100**
+
+If you encounter any problem please first read this page entirely.
 ## Preface
 
 This guide assumes some familiarity with Linux/Unix systems and their command line, for example how to run commands that install packages as root. The author uses a Debian system, so users of other distributions might have to adapt some commands, like for the package manager. It was completely rewritten in 2010/08, the old version can be seen at [CompileGuideLinux?version=38](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideLinux?version=38#).
