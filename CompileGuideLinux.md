@@ -2,7 +2,7 @@
 
 [[TOC]]
 ## In Short
-1. Install all the libraries you might need :
+1. Install all the libraries you might need:
 ```
 apt-get install build-essential automake flex bison libpng12-dev libsdl1.2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev libglew1.5-dev libxrandr-dev zip unzip libqt4-opengl-dev libqt4-network libqjson-dev
 ```
@@ -11,13 +11,13 @@ apt-get install build-essential automake flex bison libpng12-dev libsdl1.2-dev l
 
 2. Extract the downloaded file and enter the main folder.
 
-3. Compile :
+3. Compile:
 ```
 ./autogen.sh && ./configure && make
 ```
 
 
-4. launch the game :
+4. Launch the game:
 ```
 ./src/warzone2100
 ```
