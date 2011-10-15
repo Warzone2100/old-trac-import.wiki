@@ -1015,7 +1015,7 @@ if (myNewTemplate == NULLTEMPLATE)
 }
 ```
 
- `bool addTemplate(TEMPLATE, int player)`::
+ `TEMPLATE addTemplate(TEMPLATE, int player)`::
    Given a template, gives the player the template so that build droid can be used. At least one player must have the template.
  `bool skCanBuildTemplate (int pl, STRUCTURE str, TEMPLATE tem)`::
    True when player pl can build design `tem` with structure `str`.
