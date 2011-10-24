@@ -34,6 +34,13 @@
 
     **Warzone 2100 2.3 or old master:** Replace qt with sdl in the above make command.
 
+    Add mingw-cross-env-dir/usr/bin to the PATH.
+
+    e.g.
+    ```
+    export PATH=/your/path/to/mingw-cross-env-dir/usr/bin:$PATH
+    ```
+
 4. Manually build and install quesoglc.
     a. Install it dependencies:
 
