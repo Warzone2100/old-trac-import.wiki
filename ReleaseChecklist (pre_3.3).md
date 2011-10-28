@@ -182,6 +182,8 @@ While waiting, the items on the [Testing](https://github.com/Warzone2100/old-tra
 ## Finalise the Tag
 First make sure that you are on the tip of temp branch you have made and that no one has any more commits to make to it.  Once that is done make the final tag:
 
+**NOTE:** Use of the `-v` option instead of `-a` is preferred (it requires gpg to be installed), but use of at least `-a` if `-v` cannot be used is ***required***.
+
 ```
 git tag -a v3.0_beta2
 ```
