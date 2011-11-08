@@ -18,10 +18,8 @@ A Warzone 2100 map is made up of a height map, a tile map, gateway information, 
 See also: [[EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld32Manual#)(https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Manual], [[EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorldTutorials#)(https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) Tutorials]
 
 ## Source
-You can check out the source code for [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld) from Subversion at https://warzone2100.svn.sourceforge.net/svnroot/warzone2100/trunk/tools/editworld or [browser:/trunk/tools/editworld browse] the source in Trac. See log:/trunk/tools/editworld for a __long__ list of changes (just the last hundred or so).
+You can check out the source code for EditWorld from Git at [https://github.com/Warzone2100/warzone2100/tree/master/tools/editworld](https://github.com/Warzone2100/warzone2100/tree/master/tools/editworld) or [browser:/tools/editworld@master browse] the source in Trac. See [log:/tools/editworld@master] for a __long__ list of changes (just the last hundred or so).
 
-## Recent Changes
-[[ChangeLog(/trunk/tools/editworld, 5)]]
 
 ### Defects
 [[TicketQuery(status=!closed&component=Tools: [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld)&type=defect)]]
