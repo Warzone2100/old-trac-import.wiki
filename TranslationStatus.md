@@ -49,7 +49,7 @@ fy.po: 5.74128% done - 158 translated messages, 79 fuzzy translations, 2515 untr
 ga.po: 1.96221% done - 54 translated messages, 51 fuzzy translations, 2647 untranslated messages.
 hr.po: 55.9593% done - 1540 translated messages, 107 fuzzy translations, 1105 untranslated messages.
 hu.po: 94.6948% done - 2606 translated messages, 50 fuzzy translations, 96 untranslated messages.
-it.po: 99.9273% done - 2750 translated messages, 2 untranslated messages.
+it.po: 100% done - 2752 translated messages.
 ko.po: 96.439% done - 2654 translated messages, 54 fuzzy translations, 44 untranslated messages.
 la.po: 0.181686% done - 5 translated messages, 49 fuzzy translations, 2698 untranslated messages.
 lt.po: 1.96221% done - 54 translated messages, 55 fuzzy translations, 2643 untranslated messages.
