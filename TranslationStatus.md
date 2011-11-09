@@ -28,7 +28,7 @@ ro.po: 75.4476% done - 2065 translated messages, 1 fuzzy translation, 671 untran
 ru.po: 99.7077% done - 2729 translated messages, 3 fuzzy translations, 5 untranslated messages.
 sk.po: 17.3913% done - 476 translated messages, 22 fuzzy translations, 2239 untranslated messages.
 sl.po: 83.1567% done - 2276 translated messages, 213 fuzzy translations, 248 untranslated messages.
-tr.po: 99.9635% done - 2736 translated messages, 1 untranslated message.
+tr.po: 100% done - 2737 translated messages.
 uk_UA.po: 89.2948% done - 2444 translated messages, 75 fuzzy translations, 218 untranslated messages.
 zh_CN.po: 82.0972% done - 2247 translated messages, 297 fuzzy translations, 193 untranslated messages.
 zh_TW.po: 80.1608% done - 2194 translated messages, 264 fuzzy translations, 279 untranslated messages.
@@ -62,7 +62,7 @@ ro.po: 73.9462% done - 2035 translated messages, 39 fuzzy translations, 678 untr
 ru.po: 96.8387% done - 2665 translated messages, 39 fuzzy translations, 48 untranslated messages.
 sk.po: 16.7515% done - 461 translated messages, 54 fuzzy translations, 2237 untranslated messages.
 sl.po: 80.7413% done - 2222 translated messages, 241 fuzzy translations, 289 untranslated messages.
-tr.po: 99.891% done - 2749 translated messages, 3 untranslated messages.
+tr.po: 100% done - 2752 translated messages.
 uk_UA.po: 86.3735% done - 2377 translated messages, 115 fuzzy translations, 260 untranslated messages.
 zh_CN.po: 79.2878% done - 2182 translated messages, 330 fuzzy translations, 240 untranslated messages.
 zh_TW.po: 77.689% done - 2138 translated messages, 296 fuzzy translations, 318 untranslated messages.
