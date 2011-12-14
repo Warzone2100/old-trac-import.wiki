@@ -42,7 +42,7 @@ If you want to get a feel of how Warzone works, you may want to start looking at
 The network code had a major overhaul.
 
 ## Todo
-See the [TODO](https://github.com/Warzone2100/warzone2100/tree/TODO) file, and the task list on the gna.org project site. Warzone is a complete and mature game, but it still has great potential for improvement.
+See the [ToDoList Todo list]. Warzone is a complete and mature game, but it still has great potential for improvement.
 
 ## Release check-list
 [Release checklist](https://github.com/Warzone2100/old-trac-import/wiki/ReleaseChecklist#)
