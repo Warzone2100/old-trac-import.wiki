@@ -1,6 +1,6 @@
 When creating models, keep in mind that each tile is 128x128 units, and scale the model accordingly. All new models should only use triangle faces.
 
-You can currently contribute PIE models by either using [PieSlicer](http://www.angelfire.com/falcon/stratadrake/utils/) <!-- FIXME: Replace link to Strata's (slow) page with one to our mirror, as soon as the file is found... --> (only available on Windows), [PieToaster](https://github.com/Warzone2100/warzone2100/tree/master/tools/pietoaster), Blender using the [Blender PIE plugin](https://github.com/Warzone2100/warzone2100/tree/master/tools/blender) or the [3DS 2 PIE converter](https://github.com/Warzone2100/warzone2100/tree/master/tools/3ds2pie) ([compilation instructions](https://github.com/Warzone2100/old-trac-import/wiki/3ds2pie#)). It may still be possible to use 3DSMax with the 3DSMax plugin from the original source release. Let us know if you get this working.
+You can currently contribute PIE models by either using [PieSlicer](http://www.angelfire.com/falcon/stratadrake/utils/) <!-- FIXME: Replace link to Strata's (slow) page with one to our mirror, as soon as the file is found... --> (only available on Windows), [PieToaster](https://github.com/Warzone2100/warzone2100/tree/tools/pietoaster), Blender using the [Blender PIE plugin](https://github.com/Warzone2100/warzone2100/tree/tools/blender) or the [3DS 2 PIE converter](https://github.com/Warzone2100/warzone2100/tree/tools/3ds2pie) ([compilation instructions](https://github.com/Warzone2100/old-trac-import/wiki/3ds2pie#)). It may still be possible to use 3DSMax with the 3DSMax plugin from the original source release. Let us know if you get this working.
 
 Here are a number of old but useful tutorials on how to use PieSlicer: http://docs.wz2100.net/utilities/notyet.html
 
@@ -51,7 +51,7 @@ One 256x256 texture map for each model.
 ### Texture Animations
  * Texture animations may wrap around and occupy multiple "rows" in a texture.
  * Texture animations which wrap around must begin and wrap to the left side of the texture.
- * See: ![http://developer.wz2100.net/raw-attachment/wiki/PIE_models/page-24-fx.png](http://developer.wz2100.net/raw-attachment/wiki/PIE_models/page-24-fx.png) for examples.
+ * See: [data/base/texpages/page-24-fx.png@master](https://github.com/Warzone2100/warzone2100/tree/data/base/texpages/page-24-fx.png) for examples.
 
 [Category:Modding](https://github.com/Warzone2100/old-trac-import/wiki/Category:Modding#) [Category:Development](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)# Attachments
 
