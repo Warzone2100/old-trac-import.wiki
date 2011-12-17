@@ -50,7 +50,7 @@ This starts a list of polygon faces. As above, each line should be indented with
 ** Flags **
 The flags are in hexadecimal notation.
  * +200 means the polygon is textured. You will want to set this.
- * +2000 means that the polygon is not to be culled on its back side. (Should work for 2.3 and prior, but is obsolete for trunk. Use 'simplipie' (http://developer.wz2100.net/browser/trunk/tools/conversion/simplipie.c) tool to fix any issues that are caused by this change).
+ * +2000 means that the polygon is not to be culled on its back side. (Should work for 2.3 and prior, but is obsolete for trunk. Use 'simplipie' (http://developer.wz2100.net/browser/tools/conversion/simplipie.c) tool to fix any issues that are caused by this change).
  * +4000 means the polygon has a team colour or is animated. If this is set, you must fill out the animation data block. Otherwise this block is empty.
  * There are other flags (TODO: list them here) but they are obsolete and unused.
 Other flags:
