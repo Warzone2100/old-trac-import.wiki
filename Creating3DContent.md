@@ -2,11 +2,11 @@
 [[TOC]]
 
 ## Introduction
-This Text is a help for people who want to create new high-quality models and textures for the game. It isn't a noob tutorial. We're going to use [Wikipedia:Blender], and [Wikipedia:GIMP]
+This Text is a help for people who want to create new high-quality models and textures for the game. It isn't a noob tutorial. We're going to use [[Wikipedia:Blender_(software)|Blender]], and [Wikipedia:GIMP]
 I presume that you've already know them a bit. If not, then there are excellent tutorials available on the internet.
 
 ### Process overview
-We use [Wikipedia:Blender] for modeling and unwrapping the UV-Mesh and baking ambient occlusion onto a texture. Then proceed over to [Wikipedia:GIMP] and add wall, teamcolours, mud etc to the texture.
+We use [[Wikipedia:Blender_(software)|Blender]] for modeling and unwrapping the UV-Mesh and baking ambient occlusion onto a texture. Then proceed over to [Wikipedia:GIMP] and add wall, teamcolours, mud etc to the texture.
 
 In my opinion unwrapping the UV-Mesh is the most time consuming and boring part of all. But after that it goes very quickly.
 
