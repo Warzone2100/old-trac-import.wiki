@@ -13,10 +13,14 @@ You will need Xcode version:
  * **3.2+** Running on at least 10.6
  * **4.0+** Running on at least 10.6 (Additionally you will need to install the 10.5 SDK and restore PPC builds [see this guide for details on doing that](http://stackoverflow.com/questions/5333490/how-can-we-restore-ppc-ppc64-as-well-as-full-10-4-10-5-sdk-support-to-xcode-4/5333500#5333500). If you are on 10.7 you will need to also see [the guide for installing xcode 3.2.6 on 10.7](http://stackoverflow.com/questions/7137480/how-do-i-add-ppc-ppc64-support-back-to-xcode-4-2-under-lion/7263776#7263776).)
 
+<!--
+This would only be required if we needed to preprocess something which we do not with the SDL frontend currently.
 ## Get Qt
 The easiest way to get  Qt 4.7 is to get it at the [Qt website](http://qt.nokia.com/downloads/qt-for-open-source-cpp-development-on-mac-os-x).
 
 If you have it through [MacPorts](http://www.macports.org/install.php) or [fink](http://www.finkproject.org/download/) it will use that, however unless unless you already have it for something else you would be better off getting it from the Qt website as it would take a very long time to install.
+
+-->
 
 ## Get Git
 The easiest way to get Git is through [MacPorts](http://www.macports.org/install.php). (If you have [fink](http://www.finkproject.org/download/) you can use it instead.)  Once MacPorts is installed open `Terminal.app` and run:
