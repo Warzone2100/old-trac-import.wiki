@@ -10,7 +10,7 @@ Please note that translations that fall below ~80% will be disabled. New transla
 
 ## Introduction
 
-Translating Warzone is done by editing a small file that contains all the messages that would appear on screen if you were playing the game. 
+Translating Warzone is done by editing a so-called .po file that contains all the messages that would appear on screen if you were playing the game. 
 
 There are two main parts to the file: The English message that would appear on screen, and the message in the foreign language that you are trying to translate to. The file also contains the source file with line number where each string is used (to help in deciding on how to translate it).
 
@@ -19,7 +19,7 @@ To start translating, download the latest version of the translation file from t
 
 When you start working on a translation, please announce it in [WarzoneForum:4418], so others know who is currently working on what.
 
-The easiest way to edit the files is [Poedit](http://www.poedit.net/) (for Windows/Mac OS/Linux), that was made especially for editing translations and makes sure the files are in the right format. If you want to edit them by hand, you need to save them in UTF-8, so you need an editor that understands that (such as [Notepad++](http://notepad-plus.sourceforge.net/) for Windows, TextEdit or [TextWrangler](http://www.barebones.com/products/textwrangler/) for Mac OS X, Kate or Gedit for Linux).
+The easiest way to edit the files is [Poedit](http://www.poedit.net/) (for Windows/Mac OS/Linux), that was made especially for editing translations and makes sure the files are in the right format. If you want to edit them by hand, you need to save them in UTF-8, so you need an editor that understands that (such as [Notepad++](http://notepad-plus.sourceforge.net/) for Windows, TextEdit or [TextWrangler](http://www.barebones.com/products/textwrangler/) for Mac OS X, Kate or Gedit for Linux). If you're unsure about a translation leave it empty, only put the original text there if the translation actually is the same.
 
 ## String length limits
 
