@@ -21,7 +21,7 @@
     For example from /mingw-cross-env-dir:
 
     ```
-    make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs glew qjson
+    make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs glew qjson freetype fontconfig
     ```
     For multiprocessors, specifying JOBS can (potentially) increase build speed.
 
@@ -40,24 +40,6 @@
     ```
     export PATH=/your/path/to/mingw-cross-env-dir/usr/bin:$PATH
     ```
-
-4. Manually build and install quesoglc.
-    a. Install it dependencies:
-
-    ```
-    make freetype fontconfig
-    ```
-    Use OUR copy: http://wz2100.net/~wz2100/mingw_cc/quesoglc.tar.gz
-    
-    c.The configure command should look something like this (from the directory containting quesoglc source).
-    ```
-    ./configure --host=i686-pc-mingw32 --enable-static --disable-shared --disable-executables\
-        --without-x --with-glew --without-fribidi --disable-tls \
-        --prefix=/mingw-cross-env-dir/usr/i686-pc-mingw32/ CPPFLAGS="-DGLEW_STATIC" \
-        PKG_CONFIG_PATH=/mingw-cross-env-dir/usr/i686-pc-mingw32/usr/i686-pc-mingw32/lib/pkgconfig \
-        ac_cv_func_malloc_0_nonnull=yes ac_cv_func_realloc_0_nonnull=yes ac_cv_lib_GLEW_glewInit=yes
-    ```
-    Then install it along with it's pkg-config data (you will need to remove an extraneous comma from quesoglc.pc for it to link).
 
 5. Copy:
 
