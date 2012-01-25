@@ -5,10 +5,7 @@
     ```
     hg clone http://hg.savannah.nongnu.org/hgweb/mingw-cross-env -b stable
     hg revert --all --rev 4e72bd7824b6
-    cd src/
-    wget http://wz2100.net/~wz2100/mingw_cc/qjson.mk
-    wget http://wz2100.net/~wz2100/mingw_cc/qjson-1-static.patch
-    cd ../pkg
+    cd pkg
     curl http://downloads.sourceforge.net/project/libpng/libpng15/older-releases/1.5.1/libpng-1.5.1.tar.xz?r=&ts=1310970622&use_mirror=mesh -o libpng-1.5.1.tar.xz
     cd ..
     ```
@@ -21,18 +18,18 @@
     For example from /mingw-cross-env-dir:
 
     ```
-    make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs glew qjson freetype fontconfig
+    make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora sdl physfs glew freetype fontconfig
     ```
     For multiprocessors, specifying JOBS can (potentially) increase build speed.
 
     e.g.
     ```
-    make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt physfs glew qjson JOBS=8
+    make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora sdl physfs glew freetype fontconfig JOBS=8
     ```
     Note: Using make -jN will increase the amount of these packages that might be build concurrently, but due to dependencies it is almost always better to specify JOBS rather than -jN.
 
 
-    **Warzone 2100 2.3 or old master:** Replace qt with sdl in the above make command.
+    **Qt backend :** Replace sdl with qt in the above make command.
 
     Add mingw-cross-env-dir/usr/bin to the PATH.
 
