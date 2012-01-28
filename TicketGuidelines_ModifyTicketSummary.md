@@ -1,0 +1,1 @@
+***Provide an email address (will not be publicly visible) in the `Author` field or [register](http://forums.wz2100.net/ucp.php?mode=register) an account (uses your [forum account](http://forums.wz2100.net/ucp.php?mode=login)).***
