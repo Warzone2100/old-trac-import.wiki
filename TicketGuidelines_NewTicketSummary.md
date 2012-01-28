@@ -1,0 +1,23 @@
+Please make sure to **[/search?ticket=on search for existing tickets]** before reporting a new one!
+
+**Feature requests belong in the [forums](http://forums.wz2100.net/), not here! **
+
+***Provide an email address (will not be publicly visible) in the `Reporter` field or [register](http://forums.wz2100.net/ucp.php?mode=register) an account (uses your [forum account](http://forums.wz2100.net/ucp.php?mode=login)).***
+
+Please follow the bug reporting directions. [BugReporting How to Report Bugs correctly!]
+
+* Upload screenshots as a jpg or png.
+* Upload your [FileLocations#Savegames savegame(s)] so we can replicate your issue. (Using zip or tar/gzip)
+* Upload your [FileLocations#Crashdumps crash dump file].
+* Please be as detailed as possible. We need to replicate your bug to be able to fix it.
+* Make sure you have the latest version of the game, your bug may already have been fixed!
+* Leave the priority field alone, we will decide if it is a critical or a blocker issue.
+
+When you are pasting content, use the codetags 
+
+
+**```**
+
+[your paste here]
+
+**```**
