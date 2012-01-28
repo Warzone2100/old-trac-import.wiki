@@ -15,11 +15,15 @@ Translating Warzone is done by editing a so-called .po file that contains all th
 There are two main parts to the file: The English message that would appear on screen, and the message in the foreign language that you are trying to translate to. The file also contains the source file with line number where each string is used (to help in deciding on how to translate it).
 
 ## Getting started
-To start translating, download the latest version of the translation file from the [current release branch (2.3)](https://github.com/Warzone2100/warzone2100/tree/2.3/po/). The files are named according to the common two letter abbreviation for the language (fr for French, de for German, etc.), and the extension .po. If your language doesn't exist yet (translations below a certain amount are disabled and don't appear in the options, make sure you have a look at the existing files first), please don't reuse an existing .po file, but the warzone2100.pot from the above link. To download a file, click on it, then use the "raw" link (right-click and "save as").
+To start translating, download the latest version of the translation file from the [current release branch (3.1)](https://github.com/Warzone2100/warzone2100/tree/3.1/po/). The files are named according to the common two letter abbreviation for the language (fr for French, de for German, etc.), and the extension .po. If your language doesn't exist yet (translations below a certain amount are disabled and don't appear in the options, make sure you have a look at the existing files first), please don't reuse an existing .po file, but this [empty template](http://buildbot.wz2100.net/files/warzone2100.pot).
 
 When you start working on a translation, please announce it in [WarzoneForum:4418], so others know who is currently working on what.
 
-The easiest way to edit the files is [Poedit](http://www.poedit.net/) (for Windows/Mac OS/Linux), that was made especially for editing translations and makes sure the files are in the right format. If you want to edit them by hand, you need to save them in UTF-8, so you need an editor that understands that (such as [Notepad++](http://notepad-plus.sourceforge.net/) for Windows, TextEdit or [TextWrangler](http://www.barebones.com/products/textwrangler/) for Mac OS X, Kate or Gedit for Linux). If you're unsure about a translation leave it empty, only put the original text there if the translation actually is the same.
+If you're unsure about a translation leave it empty, only put the original text there if the translation actually is the same.
+
+If you work on an existing translation, some strings may be marked as fuzzy ("#,fuzzy"). That means the original string changed and the translation needs to be checked, it keeps the old translations for reference. Strings marked as fuzzy are not used in the game, you need to fix the translation, or at least remove the fuzzy attribute if the change didn't change the meaning (typo fixes etc.).
+
+The easiest way to edit the files is [Poedit](http://www.poedit.net/) (for Windows/Mac OS/Linux), that was made especially for editing translations and makes sure the files are in the right format. Editing by hand is not recommended, because then errors like missing quotes or tokens are not detected.
 
 ## String length limits
 
@@ -58,13 +62,11 @@ For a new language, please include the translated language name for the options 
 
 Make sure you are adding to the latest translation file, so that you aren't duplicating work that other people have already done. So after your changes got committed (or when there was a bigger amount of time between you last downloaded the translation file), you should redownload the file. Note that you don't need to wait with updates for us to commit your file, you can just post a newer file with more translations and we'll use the latest one.
 
-## Updating translations in other branches
-With the above procedure, you'll have the current stable branch (2.3) translated. The development branch will probably have some more strings that need to be translated as well, though most are the same as in 2.3. When you're finished with the 2.3 translation, you can download the po file from [https://github.com/Warzone2100/warzone2100/tree/master/po/](https://github.com/Warzone2100/warzone2100/tree/master/po/) and translate the remaining strings, then post it in a ticket, with a note that it is for master. 
-
 ## Keeping translations up to date
-The original strings in the source code change with time, which requires updating the translations. From time to time we commit updated translation files to the repository (usually as "Updated translations"). On Linux, you can do the update yourself by running "make -Cpo update-po", else redownload the translation file ([https://github.com/Warzone2100/warzone2100/tree/2.3/po/](https://github.com/Warzone2100/warzone2100/tree/2.3/po/)). When you click there on a file, there's a "history" link (e.g. [https://github.com/Warzone2100/warzone2100/commits/2.3/po/de.po](https://github.com/Warzone2100/warzone2100/commits/2.3/po/de.po)) that shows its updates.
+The original strings in the source code change with time, which requires updating the translations. From time to time we commit updated translation files to the repository (usually as "Updated translations"). On Linux, you can do the update yourself by running "make -Cpo update-po", else redownload the translation file ([https://github.com/Warzone2100/warzone2100/tree/3.1/po/](https://github.com/Warzone2100/warzone2100/tree/3.1/po/)). When you click there on a file, there's a "history" link (e.g. [https://github.com/Warzone2100/warzone2100/commits/3.1/po/de.po](https://github.com/Warzone2100/warzone2100/commits/3.1/po/de.po)) that shows its updates.
 
-In the updated translations strings may be marked as fuzzy ("#,fuzzy"). That means the original string changed and the translation needs to be checked, it keeps the old translations for reference. Strings marked as fuzzy are not used in the game, you need to fix the translation, or at least remove the fuzzy attribute if the change didn't change the meaning (typo fixes etc.).
+## Updating translations in other branches
+With the above procedure, you'll have the current stable branch (3.1) translated. The development branch will probably have some more strings that need to be translated as well, though most are the same as in 3.1. When you're finished with the 3.1 translation, you can download the po file from [https://github.com/Warzone2100/warzone2100/tree/master/po/](https://github.com/Warzone2100/warzone2100/tree/master/po/) and translate the remaining strings, then post it in a ticket, with a note that it is for master.
 
 [Category:Development](https://github.com/Warzone2100/old-trac-import/wiki/Category:Development#)# Attachments
 
