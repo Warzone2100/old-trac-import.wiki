@@ -55,7 +55,7 @@ If "General_Patton" would transfer technology documents to someone, a german pla
 
 ## Getting your changes published
 When you are finished, or when you have made some progress and wish to stop for the time being, send the po file back to be included in the game (patches or mo files are both more work to apply, please don't use those). This can be done in a few ways:
- * Preferred: Open a [/newticket?component=Data%3A+Translation&type=patch ticket] and attach it to that
+ * Preferred: Open a [/newticket?component=Translation&type=patch ticket] and attach it to that
  * Post it in the forums as an attachment
  * email it to warzone-dev at gna dot org
 For a new language, please include the translated language name for the options menu in your message.
