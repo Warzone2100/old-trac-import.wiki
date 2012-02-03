@@ -23,6 +23,8 @@ If you have it through [MacPorts](http://www.macports.org/install.php) or [fink]
 -->
 
 ## Get Git
+**Note:** Xcode 4.0+ comes with git though you may still want to install a more recent version through other means.
+
 The easiest way to get Git is through [MacPorts](http://www.macports.org/install.php). (If you have [fink](http://www.finkproject.org/download/) you can use it instead.)  Once MacPorts is installed open `Terminal.app` and run:
 
 ```
