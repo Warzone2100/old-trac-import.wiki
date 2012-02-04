@@ -1,5 +1,8 @@
 # Git How to
 [[TOC]]
+
+This is only a very short introduction to a few git commands, you'll probably also want to read some proper documentation like http://schacon.github.com/git/gittutorial.html or one or more from this list: http://sixrevisions.com/resources/git-tutorials-beginners/
+
 ## Check Your Version
 Before you start check the version of git:
 
@@ -53,7 +56,7 @@ git pull --rebase
 
 to put them on top of the current revision instead of the one you started from. If you do not rebase, you will create two branches which have to be merged together again. You can make the --rebase option default for new branches with `git config branch.autosetuprebase always`.
 
-Caution: ONLY rebase local commits! If you have already pushed them to a public repo, use merge instead.
+Caution: ONLY rebase commits that are not in the main repository (local or pushed only to your own clone on e.g. Github)! If you have already pushed them to the main repository, use merge instead.
 
 ## Making Your Local Changes Public
 See [CommitGuidelines](https://github.com/Warzone2100/old-trac-import/wiki/CommitGuidelines) for more information
