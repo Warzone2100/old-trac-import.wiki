@@ -1,7 +1,7 @@
 # Git How to
 [[TOC]]
 
-This is only a very short introduction to a few git commands, you'll probably also want to read some proper documentation like http://schacon.github.com/git/gittutorial.html or one or more from this list: http://sixrevisions.com/resources/git-tutorials-beginners/
+This is only a very short introduction to a few git commands, you'll probably also want to read some proper documentation like http://schacon.github.com/git/gittutorial.html, the [Github documentation](http://help.github.com/), or one or more from this list: http://sixrevisions.com/resources/git-tutorials-beginners/
 
 ## Check Your Version
 Before you start check the version of git:
