@@ -1,6 +1,6 @@
 Please make sure to **[/search?ticket=on search for existing tickets]** before reporting a new one!
 
-**Feature requests belong in the [forums](http://forums.wz2100.net/), not here! **
+**Tickets are only for bugs, please use the forum for [feature requests](http://forums.wz2100.net/viewforum.php?f=30) and [troubleshooting](http://forums.wz2100.net/viewforum.php?f=4).**
 
 ***Provide an email address (will not be publicly visible) in the `Reporter` field or [register](http://forums.wz2100.net/ucp.php?mode=register) an account (uses your [forum account](http://forums.wz2100.net/ucp.php?mode=login)).***
 
