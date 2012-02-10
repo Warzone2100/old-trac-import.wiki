@@ -89,7 +89,7 @@
     | Sherrie Thai                     |  Terrain textures |
     | Tristan Bethe                    |  Terrain textures |
      
-    | **Pumpkin** | |
+    | **Pumpkin--Original developers of the game** | |
 | --- | --- |
     | ============================================ |
     | Jim Bambra  |  Director of Projects |
