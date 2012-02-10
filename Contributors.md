@@ -47,8 +47,8 @@
 | Angus Lees                       |  Debian Packaging |  |
 | Ari Johnson **iamtheari**          |  Programming and MacOSX Packaging + original MacOSX port |  |
 | Ben Russon **grizzly**             |  Support |  |
-| Berg (Mr.Marney)                 |  Models, textures |  |
-| BlueMaxima (Ben Latimore)        |  guide/manual |  |
+| Mr.Marney  **Berg**                 |  Models, textures |  |
+| Ben Latimore **BlueMaxima**        |  guide/manual |  |
 | Bruce V. Edwards **cathuria**      |  2D/3D Graphics |  |
 | Carl Hee **Watermelon**            |  Programming + Multiturrets |  |
 | Denis Dupeyron **charun**          |  Programming |  |
