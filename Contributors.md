@@ -1,36 +1,38 @@
 # NOT A COMPLETE LIST YET
 
-    | **Contributors** | **Helpers** | **Reviewer** | **Translators**|
+| **Contributors** | **Helpers** | **Reviewer** | **Translators**|
 | --- | --- | --- | --- |
-    | BlueMaxima | effigy | Black Project | adimosh |
-    | bornemix | Germanium | duckblaster | mecatxis |
-    | cathuria | Jorzi | effigy | Rimbok |
-    | DylanDog | | Iluvalar | Tucalipe |
-    | Flail13 | | Mats | mtomi78 |
-    | littlepig | | Merowingg | Romano FC |
-    | MaNGusT | | Rman Virgil | mtomi78 |
-    | NanoTech | | | olexandr1986 |
-    | Neuralize | | | Alpha93 |
-    | Olrox | | | Saberuneko |
-    | stwf | | | urgood2 |
-    | themousemaster | | | |
-    | Watermelon | | | |
-    | Zerovirus | | | |
-    | Berg | | | |
+| BlueMaxima | effigy | Black Project | adimosh |
+| bornemix | Germanium | duckblaster | mecatxis |
+| cathuria | Jorzi | effigy | Rimbok |
+| DylanDog | | Iluvalar | Tucalipe |
+| Flail13 | | Mats | mtomi78 |
+| littlepig | | Merowingg | Romano FC |
+| MaNGusT | | Rman Virgil | mtomi78 |
+| NanoTech | | | olexandr1986 |
+| Neuralize | | | Alpha93 |
+| Olrox | | | Saberuneko |
+| stwf | | | urgood2 |
+| themousemaster | | | |
+| Watermelon | | | |
+| Zerovirus | | | |
+| Berg | | | |
 
 
 
 
 
- |**The Warzone 2100 Project core programmers**| |
+|**The Warzone 2100 Project core programmers**| Warzone2100 |
 | --- | --- |
 |||
-|- **Cyp**|
-|- **Safety0ff**|
-||- **vexed**
-|Christian Ohm **cybersphinx**|
-| --- |
-|Per I. Mathisen **per / sendai**|
+|- **Cyp**| |
+|- **Safety0ff**| |
+|- **vexed** | |
+|Christian Ohm **cybersphinx**| |
+|Per I. Mathisen **per / sendai**| |
+
+
+
 
 
 |**Current or former contributors to the GPL version**| |
@@ -94,6 +96,7 @@
 
 | **Pumpkin--Original authors of Warzone 2100** | |
 | --- | --- |
+|||
 | Jim Bambra  |  Director of Projects |  |
 | Nick Cook  |  Director of Development |  |
 | Alex McLean  |  Head of Software Engineering |  |
