@@ -36,8 +36,6 @@ effigy
 
 Germanium
 
-Iluvalar
-
 Jorzi
 
 
@@ -49,10 +47,35 @@ duckblaster
 
 effigy
 
+Iluvalar
+
 Mats
 
 Merowingg
 
 Rman Virgil
 
+
+# Translators
+adimosh 
+
+mecatxis 
+
+Rimbok 
+
+Tucalipe 
+
+mtomi78 
+
+Romano FC 
+
+mtomi78 
+
+olexandr1986 
+
+Alpha93 
+
+Saberuneko 
+
+urgood2 
 
