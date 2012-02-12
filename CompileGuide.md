@@ -6,7 +6,7 @@ We are now using Git. The source as we are working on it can be obtained from ou
 git clone git://github.com/Warzone2100/warzone2100.git
 ```
 
-Useful links: [[GitHowto]] • [Repository Structure](https://github.com/Warzone2100/old-trac-import/wiki/Coding/RepositoryStructure#)
+Useful links: [[GitHowto]] • [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) • [Repository Structure](https://github.com/Warzone2100/old-trac-import/wiki/Coding/RepositoryStructure#)
 
 ## Compile Guides
 Different operating systems have different compile guides:
