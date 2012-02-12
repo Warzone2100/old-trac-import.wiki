@@ -38,7 +38,7 @@ If you want to improve the AI, it is best to start with the [AiTutorial](https:/
 
 ## Programming
 
-See [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#).
+Check out [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) page and learn [Repository Structure](https://github.com/Warzone2100/old-trac-import/wiki/Coding/RepositoryStructure#).
 ```
 ```
 #!div style="clear:both"
