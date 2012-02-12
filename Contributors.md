@@ -41,7 +41,7 @@
 | - **Hatsjoe**                      |  2D Graphics |  |
 | - **Pseudonym404**                 |  Programming + original 64bit support |  |
 | - **dak180**                       |  MacOSX Packaging |  |
-| - **i-Nod**                        |  Programming |  |
+| - **i-NoD**                        |  Programming |  |
 | - **vs2k5**                        |  Programming |  |
 | Adam Holland  |  |  |
 | Angus Lees                       |  Debian Packaging |  |
