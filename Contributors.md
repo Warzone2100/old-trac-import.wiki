@@ -22,14 +22,16 @@
 
 
 
-|**The Warzone 2100 Project core programmers**| Warzone2100 |
+|**The Warzone 2100 Project team**| |
 | --- | --- |
+|- **Cyp**| programmer |
+|- **Safety0ff**| programmer |
+|- **vexed** | programmer |
+|Christian Ohm **cybersphinx**| programmer |
+|Per I. Mathisen **per / sendai**| programmer |
+| - **dak180**  |  MacOSX Packaging |  |
 |||
-|- **Cyp**| |
-|- **Safety0ff**| |
-|- **vexed** | |
-|Christian Ohm **cybersphinx**| |
-|Per I. Mathisen **per / sendai**| |
+
 
 
 
@@ -40,7 +42,6 @@
 |||
 | - **Hatsjoe**                      |  2D Graphics |  |
 | - **Pseudonym404**                 |  Programming + original 64bit support |  |
-| - **dak180**                       |  MacOSX Packaging |  |
 | - **i-NoD**                        |  Programming |  |
 | - **vs2k5**                        |  Programming |  |
 | Adam Holland  |  |  |
