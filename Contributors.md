@@ -22,33 +22,33 @@
 
 
 
-|**The Warzone 2100 Project team**| |
+||=**The Warzone 2100 Project team**=|
 | --- | --- |
-|- **Cyp**| programmer |
-|- **Safety0ff**| programmer |
-|- **vexed** | programmer |
-|Christian Ohm **cybersphinx**| programmer |
-|Per I. Mathisen **per / sendai**| programmer |
-| - **dak180**  |  MacOSX Packaging |  |
 |||
+|Christian Ohm **cybersphinx**   | programmer |
+|Per I. Mathisen **per / sendai**| programmer |
+|- **Cyp**                       | programmer |
+|- **dak180**                    | MacOSX Packaging |
+|- **Safety0ff**                 | programmer |
+|- **vexed**                     | programmer |
 
 
 
 
 
 
-|**Current or former contributors to the GPL version**| |
+||=**Current or former contributors to the GPL version**=|
 | --- | --- |
 |||
 | - **Hatsjoe**                      |  2D Graphics |  |
 | - **Pseudonym404**                 |  Programming + original 64bit support |  |
 | - **i-NoD**                        |  Programming |  |
 | - **vs2k5**                        |  Programming |  |
-| Adam Holland  |  |  |
-| Angus Lees                       |  Debian Packaging |  |
+| Adam Holland                         |  |  |
+| Angus Lees                           |  Debian Packaging |  |
 | Ari Johnson **iamtheari**          |  Programming and MacOSX Packaging + original MacOSX port |  |
 | Ben Russon **grizzly**             |  Support |  |
-| Mr.Marney  **Berg**                 |  Models, textures |  |
+| Mr.Marney  **Berg**                |  Models, textures |  |
 | Ben Latimore **BlueMaxima**        |  guide/manual |  |
 | Bruce V. Edwards **cathuria**      |  2D/3D Graphics |  |
 | Carl Hee **Watermelon**            |  Programming + Multiturrets |  |
@@ -57,7 +57,7 @@
 | Dennis Schridde **devurandom**     |  Programming and general Linux and Windows Packaging |  |
 | Dion Mendel **noid**               |  Programming, original Linux port |  |
 | Dmitri Shuralyov **shurcool**      |  Programming |  |
-| Don Edwards                      |  2D Graphics support |  |
+| Don Edwards                          |  2D Graphics support |  |
 | Elio Gubser **elio, ohyeh**        |  2D Graphics |
 | Freddie Witherden **EvilGuru**     |  Programming and MacOSX Packaging |  |
 | Gerard Krol **gerard_**            |  Programming, Textures |  |
@@ -70,7 +70,7 @@
 | Martin Koller **mkoller**          |  Programming |  |
 | Mike Gilmore **Chojun**            |  Programming |  |
 | Phil Procario **GrimMoroe, grimandmandy**  |  3D Graphics |  |
-| Rene Jochum **fastdeath / pcdummy**  |  Webmaster, Programming |  |
+| Rene Jochum **fastdeath / pcdummy**|  Webmaster, Programming |  |
 | Rodolphe Suescun **rodzilla**      |  Programming |  |
 | Roman C. **troman**                |  Programming |  |
 | Scott Balneaves **sbalneav**       |  Programming |  |
@@ -80,7 +80,11 @@
 | Tim Perrei **kamaze**              |  Webmaster, Programming |  |
 | Victor Qamly **vqamly**            |  Programming |
 
-| **Non-project members whose content has been used in Warzone** | |
+
+
+
+
+||= **Non-project members whose content has been used in Warzone**=|
 | --- | --- |
 |||  |
 | Bart Everson                     |  Terrain textures |  |
@@ -95,7 +99,8 @@
 
 
 
-| **Pumpkin--Original authors of Warzone 2100** | |
+
+||=**Pumpkin--Original authors of Warzone 2100**=|
 | --- | --- |
 |||
 | Jim Bambra  |  Director of Projects |  |
