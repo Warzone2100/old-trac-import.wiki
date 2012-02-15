@@ -1,6 +1,6 @@
 # NOT A COMPLETE LIST YET
 
-| **Contributors** | **Helpers** | **Reviewer** | **Translators**|
+| **Contributors** | **Helpers** | **Reviewer** | **Translators** |
 | --- | --- | --- | --- |
 | BlueMaxima | effigy | Black Project | adimosh |
 | bornemix | Germanium | duckblaster | mecatxis |
