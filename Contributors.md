@@ -70,7 +70,7 @@
 | Martin Koller **mkoller**          |  Programming |  |
 | Mike Gilmore **Chojun**            |  Programming |  |
 | Phil Procario **GrimMoroe, grimandmandy**  |  3D Graphics |  |
-| Rene Jochum **fastdeath / pcdummy**|  Webmaster, Programming |  |
+| Rene Jochum **fastdeath / pcdummy** |  Webmaster, Programming |  |
 | Rodolphe Suescun **rodzilla**      |  Programming |  |
 | Roman C. **troman**                |  Programming |  |
 | Scott Balneaves **sbalneav**       |  Programming |  |
