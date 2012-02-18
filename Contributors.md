@@ -44,8 +44,8 @@
 | - **Pseudonym404**                 |  Programming + original 64bit support |  |
 | - **i-NoD**                        |  Programming |  |
 | - **vs2k5**                        |  Programming |  |
-| Adam Holland                         |  |  |
-| Angus Lees                           |  Debian Packaging |  |
+| Adam Holland **coppercore**        |  Testing |  |
+| Angus Lees **gus**                 |  Debian Packaging |  |
 | Ari Johnson **iamtheari**          |  Programming and MacOSX Packaging + original MacOSX port |  |
 | Ben Russon **grizzly**             |  Support |  |
 | Mr.Marney  **Berg**                |  Models, textures |  |
