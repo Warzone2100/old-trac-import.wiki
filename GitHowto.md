@@ -43,7 +43,11 @@ git checkout master
 git pull
 ```
 
-will update the currently checked out branch to what is on the server.
+will update the currently checked out branch to what is on the server. To get all release tags, do
+
+```
+git fetch --tags
+```
 
 ### Managing Local Changes
 If you have uncommitted local changes, you can "`git stash`" them, and "`git stash pop`" after the pull, or do "`git checkout -f`" to get rid of them.
@@ -60,3 +64,6 @@ Caution: ONLY rebase commits that are not in the main repository (local or pushe
 
 ## Making Your Local Changes Public
 See [CommitGuidelines](https://github.com/Warzone2100/old-trac-import/wiki/CommitGuidelines) for more information
+
+## Bisecting: Finding Bugs
+If you know a revision that works, and a revision that's broken, you can find the commit that introduced a problem by bisecting it. See http://book.git-scm.com/5_finding_issues_-_git_bisect.html for details.
