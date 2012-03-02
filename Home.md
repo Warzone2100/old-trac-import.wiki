@@ -8,9 +8,9 @@ Useful links: [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki
 #!div style="float:left;width:45%"
 ## Communication
 
-Most developer communication happens in the [/report/1 issue tracker], on IRC and on the [forums](http://forums.wz2100.net/). There is also a [low-volume email list](https://mail.gna.org/listinfo/warzone-dev) that is used for important communications. All new tickets in the issue tracker are also sent to the email list.
+Most developer communication happens on IRC and in the [/report/1 issue tracker]. There is also a [low-volume email list](https://lists.sourceforge.net/lists/listinfo/warzone2100-project) that is used for important communications. All new tickets in the issue tracker are also sent to the email list.
 
-We use the Freenode IRC network. The IRC channel to frequent for gamers is `#warzone2100`, while the developer talk happens on `#warzone2100-dev`
+We use the [Freenode IRC network](http://freenode.net). The IRC channel to frequent for gamers is `#warzone2100-games`, developer talk happens on `#warzone2100-dev`, and `#warzone2100` is for general discussions, tech support and small talk.
 
 ## Feature Requests and Bug Reports
 
