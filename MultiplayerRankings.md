@@ -77,6 +77,9 @@ A ranking service could probably be useful for a lot of FLOSS games (for instanc
 
 *TODO: Insert packet formats and detailed ranking protocol here*
 
+# Further notes
+
+Haha, just noticed that actually Xonotic, a GPL'ed first person shooter, already has an Elo rating system. That definitely seems worthy to check out and look at to determine how they prevent cheating. [http://stats.xonotic.org/](http://stats.xonotic.org/)
 
 # Further Readings:
 
