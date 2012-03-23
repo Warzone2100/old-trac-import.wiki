@@ -64,6 +64,11 @@ With the first suggestion, the dedicated game hosting servers, this is easy to d
 
 For the on-demand proxy service suggestion this is a little bit more difficult: Players could use public-private key pairs to acknowledge and sign a common game state periodically (e.g. a signature of a hash of all changes within the last x game steps). If an inconsistency between the game states occures (due to cheating/bugs/syncing issues/...) and one or all of the parties therefore refuse to sign the game state then the game state could be reset to the last uniformly signed game state - which shouldn't be an issue if signatures are made about every 3 seconds or so. However, if a player refuses to accept any new game state updates (e.g. because a player noticed that he's going to lose) then some mechanism would be needed to detect and prove that a player is blocking game updates or that a player is sending invalid game updates... (how does the current network and game state code work like in WZ2100? If it is kind of turn-based, then it should be relatively easy. Otherwise... not).
 
+### Authentication
+
+There should be some (unfinished) patches somewhere which allow authentication via the Warzone2100 forum accounts. Should these accounts be used for the whole authentication or would some automatically generated public-private key pairs make sense to allow portability/decentralization and unregistered, though still ranked games?
+
+
 ### Generic vs. Specific
 
 A ranking service could probably be useful for a lot of FLOSS games (for instance The Battle for Wesnoth, Warmux, Xonotic, Open Arena, 7 Kingdoms Ancient Adversaries, ...) and a combined ranking platform could be useful to additionally increase publicity through each other to multiply each others user base. However coming up with a generic architecture is probably not easy to do, as judging will probably need some neutral entity which knows each specific game protocol.
