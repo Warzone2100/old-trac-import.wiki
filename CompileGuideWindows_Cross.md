@@ -1,71 +1,50 @@
 ## Steps for using Mingw-cross-env
-1.  Install Mingw cross-env requirements: http://mingw-cross-env.nongnu.org/#requirements
-2.  Download/extract mingw-cross-env rev. 4e72bd7824b6
-
+1.  Install the mingw-cross-env requirements: http://mingw-cross-env.nongnu.org/#requirements
+2.  Download mingw-cross-env:
     ```
-    hg clone http://hg.savannah.nongnu.org/hgweb/mingw-cross-env -b stable
-    hg revert --all --rev 4e72bd7824b6
-    cd pkg
-    curl http://downloads.sourceforge.net/project/libpng/libpng15/older-releases/1.5.1/libpng-1.5.1.tar.xz?r=&ts=1310970622&use_mirror=mesh -o libpng-1.5.1.tar.xz
-    cd ..
+    hg clone http://hg.savannah.nongnu.org/hgweb/mingw-cross-env
     ```
-    **Note:** In the commands below, I've written /mingw-cross-env-dir for the directory, substitute this for whichever directory you've chosen. For example, I'm using /opt/mingw for my directory.
+    **Note:** The commands below use `mingw-cross-env/` as the base directory where mingw-cross-env resides. Replace this with the path you actually use, e.g. `/opt/mingw/`.
 
-    **Second note:** The install step includes setting your PATH variable to include /mingw-cross-env-dir/usr/bin.
-
+    **Second note:** The install step includes setting your PATH variable to include `mingw-cross-env/usr/bin`.
     
-3. Build gcc and Warzone requirements.
-    For example from /mingw-cross-env-dir:
-
+3. Build gcc and Warzone requirements (in `mingw-cross-env/`):
     ```
-    make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt sdl physfs glew freetype fontconfig
+    make gcc JOBS=4 zlib bfd gettext jpeg libpng ogg vorbis openal theora qt sdl physfs glew freetype fontconfig fribidi libiberty
     ```
-    For multiprocessors, specifying JOBS can (potentially) increase build speed.
+    `JOBS=X` specifies how many processes to run concurrently, corresponding to `-jX` in normal make runs. `-jX` will build X packages in parallel, this is much less useful.
 
-    e.g.
+    Add `mingw-cross-env/usr/bin` to the PATH, e.g.
     ```
-    make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt sdl physfs glew freetype fontconfig JOBS=8
-    ```
-    Note: Using make -jN will increase the amount of these packages that might be build concurrently, but due to dependencies it is almost always better to specify JOBS rather than -jN.
-
-
-
-    Add mingw-cross-env-dir/usr/bin to the PATH.
-
-    e.g.
-    ```
-    export PATH=/your/path/to/mingw-cross-env-dir/usr/bin:$PATH
+    export PATH=/opt/mingw/usr/bin:$PATH
     ```
 
-5. Copy:
+5. Add some additionally needed files:
 
-    **from http://download.gna.org/warzone/development/devpkg/2.3-cross/20100127-devpkg_tarbomb-2.3.tar.bz2**
+    From http://download.gna.org/warzone/development/devpkg/2.3-cross/20100127-devpkg_tarbomb-2.3.tar.bz2
     ```
     bin/dbghelp.dll.license.txt 
     bin/dbghelp.dll
     bin/oalinst.exe
 
     lib/libdbghelp.a
-    lib/dbghelp.dll
     
     include/dbghelp.h 
     ```        
-    to **to /mingw-cross-env-dir/usr/i686-pc-mingw32/<dir>/<file>**
+    to `mingw-cross-env/usr/i686-pc-mingw32/<dir>/<file>`
     
-    
-    **From your warzone clone:**
+    From your Warzone clone:
     ```    
     pkg/nsis/fonts.conf.wd_*
     ```
-     
-    **From your system:**
+    and from your system:
     ```
     /usr/share/fonts/truetype/ttf-dejavu/DejaVuSans.ttf 
     /usr/share/fonts/truetype/ttf-dejavu/DejaVuSans-Bold.ttf
     ```
-    to **/mingw-cross-env-dir/usr/i686-pc-mingw32/etc/fonts/**
+    to `mingw-cross-env/usr/i686-pc-mingw32/etc/fonts/`
 
-6. Execute autogen.sh then configure like so (in the build directory / warzone directory for in-tree builds):
+6. Execute `autogen.sh` then configure like so (in the build directory / warzone directory for in-tree builds):
     ```
     ./configure --host=i686-pc-mingw32 --enable-static PKG_CONFIG=i686-pc-mingw32-pkg-config \
             CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++" \
@@ -78,8 +57,6 @@
     ```
     make
     ```
-    after.
-
-    **Note:** To build the installer you'll have to copy other files (fonts, etc) to the /mingwdirectory/usr/i686-pc-mingw32/* directories.# Attachments
+    after.# Attachments
 
 - [mxe_files.tar.xz](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/CompileGuideWindows/Cross/mxe_files.tar.xz)
