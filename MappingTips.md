@@ -18,7 +18,7 @@ For a few hints on designing maps that are interesting and fun to play, see
 
 [WarzoneForum:5309 FlaME] seems to be the easiest choice so far; this guide is mostly FlaME-specific. You may also consider using [EditWorld](https://github.com/Warzone2100/old-trac-import/wiki/EditWorld#). 
 
-Unfortunately, both of them run only on Windows. FlaME can be run in VirtualBox or Wine (reported on version 1.5.1 with Arch Linux), but no success of running it under mono is reported yet. There [WarzoneForum:4630&start=292 was] an earlier version of FlaME that worked on linux and MacOS via mono, but it's outdated and has several bad bugs; the current state of using FlaME in mono is monitored in [WarzoneForum:7761 this forum thread]. There is also an [unfinished project](http://sourceforge.net/projects/wz2100mapeditor/) of a cross-platform map editor in Qt.
+FlaME can be run on windows via .NET, on linux/mac via Wine+.NET (reported on version 1.5.1 with Arch Linux), and even more-or-less natively via mono + mono-vb. 
 
 This document is rather advanced; to learn the basics of using FlaME, you should probably start with [this guide by BlueMaxima](http://forums.wz2100.net/download/file.php?id=6186).
 
