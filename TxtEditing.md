@@ -209,7 +209,7 @@ WeaponName, techLevel, buildPower, buildPoints, weight, hitPoints, systemPoints,
 |# Value|# Description|
 | --- | --- |
 | templateName | Internal name of the template. |
-| templateID | Template ID, only used by specific scripting functions it seems. Needs to be unique? |
+| templateID | Template ID, only used by specific scripting functions it seems. Should be unique. |
 | compBody | The internal name of body used by this template. |
 | compBrain | The internal name of the commander turret used by this template. NULL if not commander template. |
 | compConstruct | The internal name of the truck turret used by this template. NULL if not truck template. |
