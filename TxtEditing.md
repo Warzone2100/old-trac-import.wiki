@@ -16,7 +16,19 @@ All .txt files are in CSV format. This means that you can (and *should*) rename 
 
 If you are using Open Office, you can open the *.txt files directly in the Calc spreadsheet by choosing **Text CSV** in the Filter setting (scroll down) in the Open dialog.
 
-## Body.txt
+## assignweapons.txt
+
+This file contains a list of unit templates to assign various weapons to. (See templates.txt below for more information on unit templates.)
+
+|# Value|# Description|
+| --- | --- |
+| TemplateName | The internal name of template to assign weapon(s) to. The template must exist in templates.txt. |
+| Weapon1Name | The internal name of the 1st weapon. |
+| Weapon2Name | The internal name of the 2nd weapon. |
+| Weapon3Name | The internal name of the 3rd weapon. |
+| player | The player/faction id of the template (same as in templates.txt), but it's obsolete in MP/Skirmish. |
+
+## body.txt
 
 Fields, from left to right in comma separated file:
 ```
@@ -49,7 +61,304 @@ BodyName, techLevel, size, buildPower, buildPoints, weight, bodyPoints, gfxFile,
 ||||||||# Super-Heavy|
 || Wyvern || Body13SUP || Dragon || Body14SUP |
 
-## Weapons.txt
+## bodypropulsionimd.txt
+
+This file matches bodies to propulsion graphics. This is important because bodies of different sizes need different propulsion graphics.
+
+|# Value|# Description|
+| --- | --- |
+| Body name | From body.txt |
+| Propulsion name | From propulsion.txt |
+| Left IMD | IMD of left side |
+| Right IMD | Optional; if not present, left is used instead. |
+| Ignored | *unused* |
+
+## brain.txt (needs work)
+
+|# Value|# Description|
+| --- | --- |
+| ? | Internal name of commander brain. |
+| ? | Level (presumably unused) |
+| ? | ? |
+| ? | ? |
+| ? | ? |
+| ? | ? |
+| ? | ? |
+| ? | Internal name of command turret to assign for this brain? |
+| ? | ? |
+
+## construction.txt
+
+|# Value|# Description|
+| --- | --- |
+| Name | Internal name of turret |
+| Level | *unused* |
+| Cost | Cost of turret |
+| Build points (BP) | BP of turret. Affects time to build unit. |
+| Weight | Weight of turret |
+| ? | ? |
+| ? | ? |
+| Hit Points (HP) | HP of turret. Affects vechile HP. |
+| Turret GFX | Pie file of turret graphics |
+| ? GFX | ? |
+| Build points (BP) | Build points of a turret. Affects time to build structures. Build time = Structure BP / Truck BP |
+| Designable | Is turret designable |
+
+## ecm.txt (needs work)
+
+Information about different kinds of ECM turrets (which supposedly jam enemy sensors).
+
+| ? | Internal name of ECM? |
+| --- | --- |
+| ? | *unused* |
+| ? | ? |
+| ? | ? |
+| ? | ? |
+| ? | ? |
+| ? | ? |
+| ? | ? |
+| ? | .pie graphics to use? |
+| ? | ? |
+| ? | ? |
+| ? | ECM power, or ECM range? |
+| ? | Designable? |
+
+
+## features.txt
+
+|# Value|# Description|
+| --- | --- |
+| Internal Name | Internal name of the feature |
+| Width | Width of the feature (x-axis) |
+| Breadth | Breadth/length of the feature (z-axis) |
+| Damagable | Whether or not the feature is damagable, if set to 0, the 'x' cursor will appear instead of the 'attack' cursor. |
+| Armour | Armour of the feature, similar to armour used on buildings. |
+| Body Points | HP of feature |
+| Gfx File | 
+Name of feature graphics file |
+| Type | Type of feature (can be: GENERIC ARTEFACT, OIL RESOURCE, BOULDER, VEHICLE, BUILDING, OIL DRUM, TREE or SKYSCRAPER (all other types are unused)) |
+| --- | --- |
+| TileDraw | *unused* |
+| AllowLOS | (LOS=Line Of Sight) Whether of not units and structures can see through them and shoot at objects behind them |
+| VisibleAtStart | Whether or not the feature is visible even if you haven't explored that area of terrain yet |
+
+## functions.txt (needs work)
+
+This is a list of various functionalities that are applied to various units, structures, and research items.
+
+| ? | Type of function |
+| --- | --- |
+| ? | Internal name of structure, feature, structure function (see structurefunctions.txt), or research function (see researchfunctions.txt) to apply function to. |
+
+The following function types are present:
+
+### Power Generator
+
+### Power Upgrade
+
+### Production
+
+### Production Upgrade
+
+### ReArm
+
+### ReArm Upgrade
+
+### Repair Droid
+
+### Repair Upgrade
+
+### Research
+
+### Research Upgrade
+
+### Resource
+
+### Structure Upgrade
+
+### VehicleBody Upgrade
+
+### VehicleConst Upgrade
+
+### VehicleECM Upgrade
+
+### VehicleRepair Upgrade
+
+### VehicleSensor Upgrade
+
+### WallDefence Upgrade
+
+### Wall Function
+
+### Weapon Upgrade
+
+## propulsion.txt
+
+|# Value|# Description|
+| --- | --- |
+| Propulsion name | Internal name |
+| Ignored | *unused* |
+| Build power | Price of propulsion. |
+| Build points | Affects time to build. Build time = build points / factory build points per second |
+| Weight | Affects speed |
+| Ignored | *unused* |
+| Ignored | *unused* |
+| Body points | Percentage of body HP added to droid HP |
+| IMD name | IMD in design/research list |
+| Propulsion type | One of Half-Tracked, Hover, Wheeled, Tracked, Legged, Lift, or Jump |
+| Max speed | Maximum speed |
+| Designable | Can it be designed. |
+
+## propulsionsounds.txt (needs work)
+
+| ? | Internal name of propulsion type |
+| --- | --- |
+| ? | sound to play when unit starts moving |
+| ? | ? |
+| ? | ? |
+| ? | sound to play while unit is moving |
+| ? | ? |
+| ? | sound to play when unit stops moving |
+| ? | ? |
+
+## propulsiontype.txt (needs work)
+
+## repair.txt
+
+|# Value|# Description|
+| --- | --- |
+| Name | Internal name of turret |
+| Level | *unused* |
+| Cost | Cost of turret |
+| Build points (BP) | BP of turret. Affects time to build unit. |
+| Weight | Weight of turret |
+| ? | ? |
+| ? | ? |
+| ? | ? |
+| Type |  Type of repair. Can be DEFAULT(Internal- f.e.Auto Repair) or TURRET(External-f.e. Heavy Repair Turret). |
+| Turret GFX | Pie file of turret graphics |
+| Mount GFX | Pie file of mount graphics |
+| Build points (BP) | BP per second. Affects time to repair. 1 BP = 1 HP |
+| RepairSpeed | How fast it repairs; time = 1/10 seconds |
+| Designable | Is turret designable |
+
+## sensor.txt
+
+|# Value|# Description|
+| --- | --- |
+| sensor name | Internal name |
+| Ignored | *unused* |
+| build power | Price of sensor |
+| build points | Time to build/manufacture |
+| weight | Affects speed |
+| Ignored | *unused* |
+| Ignored | *unused* |
+| body points | HP of sensor |
+| model graphics file | Graphics |
+| mount graphics file | Graphics |
+| range | View range (1/128 tiles) |
+| location | one of TURRET (add-on) or DEFAULT (built-in) |
+| type | one of STANDARD, INDIRECT CB, VTOL CB, VTOL INTERCEPT, or SUPER |
+| Ignored | *unused* |
+| sensor power | Sensor power. How much ECM power it can overcome. |
+| designable? | Can it be designed. |
+
+## structurefunctions.txt (needs work)
+
+| ? | Internal name of structure to assign function to |
+| --- | --- |
+| ? | Internal name of function (from functions.txt) to assign to structure |
+| ? | ? (possibly unused) |
+
+## structuremodifier.txt (needs work)
+
+| ? | Internal name of weapon multiplier (which is used for *weaponEffect* on weapons.txt) |
+| --- | --- |
+| ? | Internal name of structure armor type (which is used for *strength* in structures.txt) |
+| ? | multiplicative value to assign when weapon does damage to target structure |
+
+## structures.txt
+
+Fields, from left to right in comma separated file:
+```
+StructureName, type, techLevel, strength, terrainType, baseWidth, baseBreadth, foundation, buildPoints, height, armourValue, bodyPoints, repairSystem, powerToBuild, dummyVal1, resistance, dummyVal2, sizeModifier, ecmType, sensorType, weapSlots, GfxFile, baseIMD, numFuncs, numWeaps
+```
+
+|# Value|# Description|
+| --- | --- |
+| StructureName | The internal name of the structure. |
+| type | Type of the structure: DEFEND, FACTORY, POWER GENERATOR, WALL, CORNER, DOOR etc. |
+| techLevel | *unused* |
+| strength | Armor type of the structure, SOFT, MEDIUM, HARD, BUNKER. Controls which weapon types it's effective against. |
+| terrainType | ??? |
+| baseWidth | Number of Y tiles used by this structure. Size on map = baseWidth * baseHeight |
+| baseBreadth | Number of X tiles used by this structure. Size on map = baseWidth * baseHeight |
+| foundation | *unused* |
+| buildPoints | The build points of a structure; affects time to build. Buildtime = buildpoints/truck buildpoints per second |
+| height | The height of the structure. Affects whether or not it can fire over walls. |
+| armourValue | Armor against both kinetic and thermal weapons. |
+| bodyPoints | HP of the structure. |
+| repairSystem | The internal name of repair turret. NULL if not repair facility. |
+| powerToBuild | Price of this structure. |
+| dummyVal1 | *unused* |
+| resistance | Resistance points to NEXUS convert/capture weapons. |
+| dummyVal2 | *unused* |
+| sizeModifier | *unused* |
+| ecmType | The internal name of ECM turret. NULL if not ECM tower. |
+| sensorType | The internal name of sensor component. Affects visibility range; can be sensor turret. |
+| weapSlots | The number of weapons that can be installed on this structure, current MAX is 4. Might be obsoleted by numWeaps. |
+| GfxFile | The pie model name used by this structure. |
+| baseIMD | The base pie/texture below the structure. |
+| numFuncs | The number of functionalities of a structure. |
+| numWeaps | The number of weapons that can be installed on this structure, current MAX is 4. |
+
+## structureweapons.txt
+
+This file contains a list of structures to assign various weapons to.
+
+|# Value|# Description|
+| --- | --- |
+| StructureName | The internal name of structure to assign weapon(s) to. The structure must exist in structures.txt. |
+| Weapon1Name | The internal name of the 1st weapon. |
+| Weapon2Name | The internal name of the 2nd weapon. |
+| Weapon3Name | The internal name of the 3rd weapon. |
+| Weapon4Name | The internal name of the 4th weapon. |
+| dummyValue | *unused* |
+
+## templates.txt
+
+This file contains a list of unit templates that the AI and FlaME maps may use to create certain units. This list also contains a number of non-designable, but sometimes buildable, unit templates, including Cyborgs, various Scavenger units, and the Cyborg Transport to name a few.
+
+|# Value|# Description|
+| --- | --- |
+| templateName | Internal name of the template. |
+| templateID | Template ID, only used by specific scripting functions it seems. Note: Needs to be unique. Otherwise, strange glitches (such as creating the wrong unit template) may happen. |
+| compBody | The internal name of body used by this template. |
+| compBrain | The internal name of the commander turret used by this template. NULL if not commander template. |
+| compConstruct | The internal name of the truck turret used by this template. NULL if not truck template. |
+| compECM | The internal name of the ECM turret used by this template. NULL if not ECM. |
+| Available | YES/NO ,defines whether the template can be built by human player. |
+| compPropulsion | The internal name of propulsion used by this template. |
+| compRepair | The internal name of the repair turret used by this template. NULL if not repair template. |
+| type | Type of the template, DROID, CYBORG, TRANSPORTER or PERSON (tank, cyborg, transport or scavenger) |
+| compSensor | The internal name of the sensor used by this template. Controls visibility radius for non-sensor-turret units. |
+| numWeapons | The number of weapons of this template, needs to correspond assignweapons.txt's weapon assignments. |
+
+## terraintable.txt (needs work)
+
+| ? | ? |
+| --- | --- |
+| ? | ? |
+| ? | ? |
+
+## weaponmodifier.txt (needs work)
+
+| ? | Internal name of weapon multiplier (which is used for *weaponEffect* on weapons.txt) |
+| --- | --- |
+| ? | Internal name of propulsion armor type (which is used for *Propulsion type* in propulsion.txt) |
+| ? | multiplicative value to assign when weapon does damage to target unit |
+
+## weapons.txt
 
 Fields, from left to right in comma separated file:
 ```
@@ -204,86 +513,42 @@ WeaponName, techLevel, buildPower, buildPoints, weight, hitPoints, systemPoints,
 | Command Turret III | CommandTurret3 |
 | Command Turret IV | CommandTurret4 |
 
-## Templates.txt
+## weaponsounds.txt (needs work)
 
-|# Value|# Description|
+| ? | Internal name of weapon turret |
 | --- | --- |
-| templateName | Internal name of the template. |
-| templateID | Template ID, only used by specific scripting functions it seems. Should be unique. |
-| compBody | The internal name of body used by this template. |
-| compBrain | The internal name of the commander turret used by this template. NULL if not commander template. |
-| compConstruct | The internal name of the truck turret used by this template. NULL if not truck template. |
-| compECM | The internal name of the ECM turret used by this template. NULL if not ECM. |
-| Available | YES/NO ,defines whether the template can be built by human player. |
-| compPropulsion | The internal name of propulsion used by this template. |
-| compRepair | The internal name of the repair turret used by this template. NULL if not repair template. |
-| type | Type of the template, DROID, CYBORG, TRANSPORTER or PERSON (tank, cyborg, transport or scavenger) |
-| compSensor | The internal name of the sensor used by this template. Controls visibility radius for non-sensor-turret units. |
-| numWeapons | The number of weapons of this template, needs to correspond assignweapons.txt's weapon assignments. |
+| ? | sound to use when weapon is fired |
+| ? | impact sound to use |
+| ? | ? (possibly unused) |
 
+## Research Stats
 
-## Assignweapons.txt
+Inside the stats folder is another folder titled "research". In that folder should be another folder titled "multiplayer" (for multiplayer/skirmish matches), where the following stat files can be found:
 
-This file contains weapons to be placed on template units.
+### prresearch.txt (needs work)
 
-|# Value|# Description|
+| ? | Internal name of research item |
 | --- | --- |
-| TemplateName | The internal name of template to assign weapon(s) to. The template must exist in templates.txt. |
-| Weapon1Name | The internal name of the 1st weapon. |
-| Weapon2Name | The internal name of the 2nd weapon. |
-| Weapon3Name | The internal name of the 3rd weapon. |
-| player | The player/faction id of the template (same as in templates.txt), but it's obsolete in MP/Skirmish. |
+| ? | Internal name of prerequisite research item |
+| ? | ? (possibly unused) |
 
-## Structures.txt
+### redcomponents.txt (needs work)
 
-Fields, from left to right in comma separated file:
-```
-StructureName, type, techLevel, strength, terrainType, baseWidth, baseBreadth, foundation, buildPoints, height, armourValue, bodyPoints, repairSystem, powerToBuild, dummyVal1, resistance, dummyVal2, sizeModifier, ecmType, sensorType, weapSlots, GfxFile, baseIMD, numFuncs, numWeaps
-```
-
-|# Value|# Description|
+| Research ID | Internal name of research item |
 | --- | --- |
-| StructureName | The internal name of the structure. |
-| type | Type of the structure: DEFEND, FACTORY, POWER GENERATOR, WALL, CORNER, DOOR etc. |
-| techLevel | *unused* |
-| strength | Armor type of the structure, SOFT, MEDIUM, HARD, BUNKER. Controls which weapon types it's effective against. |
-| terrainType | ??? |
-| baseWidth | Number of Y tiles used by this structure. Size on map = baseWidth * baseHeight |
-| baseBreadth | Number of X tiles used by this structure. Size on map = baseWidth * baseHeight |
-| foundation | *unused* |
-| buildPoints | The build points of a structure; affects time to build. Buildtime = buildpoints/truck buildpoints per second |
-| height | The height of the structure. Affects whether or not it can fire over walls. |
-| armourValue | Armor against both kinetic and thermal weapons. |
-| bodyPoints | HP of the structure. |
-| repairSystem | The internal name of repair turret. NULL if not repair facility. |
-| powerToBuild | Price of this structure. |
-| dummyVal1 | *unused* |
-| resistance | Resistance points to NEXUS convert/capture weapons. |
-| dummyVal2 | *unused* |
-| sizeModifier | *unused* |
-| ecmType | The internal name of ECM turret. NULL if not ECM tower. |
-| sensorType | The internal name of sensor component. Affects visibility range; can be sensor turret. |
-| weapSlots | The number of weapons that can be installed on this structure, current MAX is 4. Might be obsoleted by numWeaps. |
-| GfxFile | The pie model name used by this structure. |
-| baseIMD | The base pie/texture below the structure. |
-| numFuncs | The number of functionalities of a structure. |
-| numWeaps | The number of weapons that can be installed on this structure, current MAX is 4. |
+| Component ID | Internal name of component to make obsolete once the research is complete |
+| ? | Type of Component ID |
+| unused | *unused* |
 
+### redstructure.txt (needs work)
 
-## structureweapons.txt
-
-This file contains weapons to be placed on structures.
-
-|# Value|# Description|
+| Research ID | Internal name of research item |
 | --- | --- |
-| StructureName | The internal name of structure to assign weapon(s) to. The structure must exist in structures.txt. |
-| Weapon1Name | The internal name of the 1st weapon. |
-| Weapon2Name | The internal name of the 2nd weapon. |
-| Weapon3Name | The internal name of the 3rd weapon. |
-| Weapon4Name | The internal name of the 4th weapon. |
-| dummyValue | *unused* |
+| Structure ID | Internal name of structure to make obsolete once the research is complete |
+| ? | ? |
+| ? | ? |
 
-## research.txt
+### research.txt
 
 |# Value|# Description|
 | --- | --- |
@@ -308,106 +573,34 @@ This file contains weapons to be placed on structures.
 | Redundant components | Numbber of components that are made redundant as a result |
 | Components results | Number of components that are made available for design as a result |
 
-## propulsion.txt
+### researchfunctions.txt (needs verification)
 
-|# Value|# Description|
+| Research ID | Internal name of research item |
 | --- | --- |
-| Propulsion name | Internal name |
-| Ignored | *unused* |
-| Build power | Price of propulsion. |
-| Build points | Affects time to build. Build time = build points / factory build points per second |
-| Weight | Affects speed |
-| Ignored | *unused* |
-| Ignored | *unused* |
-| Body points | Percentage of body HP added to droid HP |
-| IMD name | IMD in design/research list |
-| Propulsion type | One of Half-Tracked, Hover, Wheeled, Tracked, Legged, Lift, or Jump |
-| Max speed | Maximum speed |
-| Designable | Can it be designed. |
+| Function ID | Internal name of function (from functions.txt) to apply when the research is completed |
+| unused | *unused* |
 
-## bodypropulsionimd.txt
+### researchstruct.txt (needs verification)
 
-This file matches bodies to propulsion graphics. This is important because some bodies need diffrent propulsion graphics.
-
-|# Value|# Description|
+| Research ID | Internal name of research item |
 | --- | --- |
-| Body name | From body.txt |
-| Propulsion name | From propulsion.txt |
-| Left IMD | IMD of left side |
-| Right IMD | Optional; if not present, left is used instead. |
-| Ignored | *unused* |
+| Structure ID | Internal name of structure that needs to be present on the field in order to be able to research the item |
+| unused | *unused* |
 
-## sensors.txt
+### resultcomponent.txt (needs verification)
 
-|# Value|# Description|
+| Research ID | Internal name of research item |
 | --- | --- |
-| sensor name | Internal name |
-| Ignored | *unused* |
-| build power | Price of sensor |
-| build points | Time to build/manufacture |
-| weight | Affects speed |
-| Ignored | *unused* |
-| Ignored | *unused* |
-| body points | HP of sensor |
-| model graphics file | Graphics |
-| mount graphics file | Graphics |
-| range | View range (1/128 tiles) |
-| location | one of TURRET (add-on) or DEFAULT (built-in) |
-| type | one of STANDARD, INDIRECT CB, VTOL CB, VTOL INTERCEPT, or SUPER |
-| Ignored | *unused* |
-| sensor power | Sensor power. How much ECM power it can overcome. |
-| designable? | Can it be designed. |
+| Component ID | Internal name of component that is made available when the item is researched |
+| Type | Component's type (BODY, PROPULSION, WEAPON, etc.) |
+| Replaced Component | When the item is researched, all units with this component will have that component replaced with the component mentioned in *Component ID* |
+| Replaced Type | Replaced component's type |
+| unused | *unused* |
 
-## features.txt
+### resultstructure.txt (needs verification)
 
-|# Value|# Description|
+| Research ID | Internal name of research item |
 | --- | --- |
-| Internal Name | Internal name of the feature |
-| Width | Width of the feature (x-axis) |
-| Breadth | Breadth/length of the feature (z-axis) |
-| Damagable | Whether or not the feature is damagable, if set to 0, the 'x' cursor will appear instead of the 'attack' cursor. |
-| Armour | Armour of the feature, similar to armour used on buildings. |
-| Body Points | HP of feature |
-| Gfx File | 
-Name of feature graphics file |
-| Type | Type of feature (can be: GENERIC ARTEFACT, OIL RESOURCE, BOULDER, VEHICLE, BUILDING, OIL DRUM, TREE or SKYSCRAPER (all other types are unused)) |
-| --- | --- |
-| TileDraw | *unused* |
-| AllowLOS | (LOS=Line Of Sight) Whether of not units and structures can see through them and shoot at objects behind them |
-| VisibleAtStart | Whether or not the feature is visible even if you haven't explored that area of terrain yet |
-
-## construct.txt
-
-|# Value|# Description|
-| --- | --- |
-| Name | Internal name of turret |
-| Level | *unused* |
-| Cost | Cost of turret |
-| Build points (BP) | BP of turret. Affects time to build unit. |
-| Weight | Weight of turret |
-| ? | ? |
-| ? | ? |
-| Hit Points (HP) | HP of turret. Affects vechile HP. |
-| Turret GFX | Pie file of turret graphics |
-| ? GFX | ? |
-| Build points (BP) | Build points of a turret. Affects time to build structures. Build time = Structure BP / Truck BP |
-| Designable | Is turret designable |
-
-## repair.txt
-
-|# Value|# Description|
-| --- | --- |
-| Name | Internal name of turret |
-| Level | *unused* |
-| Cost | Cost of turret |
-| Build points (BP) | BP of turret. Affects time to build unit. |
-| Weight | Weight of turret |
-| ? | ? |
-| ? | ? |
-| ? | ? |
-| Type |  Type of repair. Can be DEFAULT(Internal- f.e.Auto Repair) or TURRET(External-f.e. Heavy Repair Turret). |
-| Turret GFX | Pie file of turret graphics |
-| Mount GFX | Pie file of mount graphics |
-| Build points (BP) | BP per second. Affects time to repair. 1 BP = 1 HP |
-| RepairSpeed | How fast it repairs; time = 1/10 seconds |
-| Designable | Is turret designable |
+| Structure ID | Internal name of structure that's made available when the item is researched |
+| unused | *unused* |
+| unused | *unused* |
