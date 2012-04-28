@@ -399,7 +399,7 @@ StructureName, type, techLevel, strength, terrainType, baseWidth, baseBreadth, f
 | weapSlots | The number of weapons that can be installed on this structure, current MAX is 4. Might be obsoleted by numWeaps. |
 | GfxFile | The pie model name used by this structure. |
 | baseIMD | The base pie/texture below the structure. |
-| numFuncs | The number of functionalities of a structure. |
+| numFuncs | The number of functionalities of a structure. Note: if the structure has no entries in structurefunctions.txt, then this NEEDS to be set to 0. Otherwise, the game may crash. |
 | numWeaps | The number of weapons that can be installed on this structure, current MAX is 4. |
 --------------------
 ## structureweapons.txt
