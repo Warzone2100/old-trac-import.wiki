@@ -12,9 +12,9 @@ base.wz = Campaign
 
 mp.wz = Multiplayer
 
-All .txt files are in CSV format. This means that you can (and *should*) rename them to .csv files, then open them with a spreadsheet application such as Excel. Remember to rename them back to .txt when you are done.
+All .txt files are in CSV (Comma Separated Values) format. This means that you can (and *should*) rename them to .csv files, then open them with a spreadsheet application such as Excel. Remember to rename them back to .txt when you are done.
 
-If you are using Open Office, you can open the *.txt files directly in the Calc spreadsheet by choosing **Text CSV** in the Filter setting (scroll down) in the Open dialog.
+Note: If you are using Open Office, you can open the *.txt files directly in the Calc spreadsheet by choosing **Text CSV** in the Filter setting (scroll down) in the Open dialog.
 
 ## assignweapons.txt
 
@@ -49,7 +49,7 @@ BodyName, techLevel, size, buildPower, buildPoints, weight, bodyPoints, gfxFile,
 | [direction*]_thermal_armor | the thermal armor of [direction]. |
 | designable | 1 # Body appears in design screen. 0 It doesn't. |
 
-** The vechile can be hit from 6 diffrent directions(front, rear, left, right, top, bottom), and each of them can have separate armor values.*
+** The vehicle can be hit from 6 different directions(front, rear, left, right, top, bottom), and each of them can have separate armor values.*
 
 ### Body ID's
 
@@ -214,7 +214,7 @@ The following function types are present:
 
 ### Resource
 
-| 3 | ? | Unknown. Might've been used for setting a limit on how much oil was present on a resource, but seems to be unused now. |
+| 3 | ? | Unknown. Might have been used for setting a limit on how much oil was present on a resource, but seems to be unused now. |
 | --- | --- | --- |
 
 ### Structure Upgrade
