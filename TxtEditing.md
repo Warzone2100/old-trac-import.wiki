@@ -27,7 +27,7 @@ This file contains a list of unit templates to assign various weapons to. (See t
 | Weapon2Name | The internal name of the 2nd weapon. |
 | Weapon3Name | The internal name of the 3rd weapon. |
 | player | The player/faction id of the template (same as in templates.txt), but it's obsolete in MP/Skirmish. |
-
+--------------------
 ## body.txt
 
 Fields, from left to right in comma separated file:
@@ -60,7 +60,7 @@ BodyName, techLevel, size, buildPower, buildPoints, weight, bodyPoints, gfxFile,
 | Python | Body11ABT | Mantis | Body12SUP | Tiger | Body9REC | Vengeance | Body10MBT |  |
 ||||||||# Super-Heavy|
 || Wyvern || Body13SUP || Dragon || Body14SUP |
-
+--------------------
 ## bodypropulsionimd.txt
 
 This file matches bodies to propulsion graphics. This is important because bodies of different sizes need different propulsion graphics.
@@ -72,8 +72,8 @@ This file matches bodies to propulsion graphics. This is important because bodie
 | Left IMD | IMD of left side |
 | Right IMD | Optional; if not present, left is used instead. |
 | Ignored | *unused* |
-
-## brain.txt (needs work)
+--------------------
+## brain.txt (needs help)
 
 |# Value|# Description|
 | --- | --- |
@@ -86,8 +86,8 @@ This file matches bodies to propulsion graphics. This is important because bodie
 | ? | ? |
 | ? | Internal name of command turret to assign for this brain? |
 | ? | ? |
-
-## construction.txt
+--------------------
+## construction.txt (needs help)
 
 |# Value|# Description|
 | --- | --- |
@@ -103,8 +103,8 @@ This file matches bodies to propulsion graphics. This is important because bodie
 | ? GFX | ? |
 | Build points (BP) | Build points of a turret. Affects time to build structures. Build time = Structure BP / Truck BP |
 | Designable | Is turret designable |
-
-## ecm.txt (needs work)
+--------------------
+## ecm.txt (needs help)
 
 Information about different kinds of ECM turrets (which supposedly jam enemy sensors).
 
@@ -123,7 +123,7 @@ Information about different kinds of ECM turrets (which supposedly jam enemy sen
 | ? | ECM power, or ECM range? |
 | ? | Designable? |
 
-
+--------------------
 ## features.txt
 
 |# Value|# Description|
@@ -141,57 +141,142 @@ Name of feature graphics file |
 | TileDraw | *unused* |
 | AllowLOS | (LOS=Line Of Sight) Whether of not units and structures can see through them and shoot at objects behind them |
 | VisibleAtStart | Whether or not the feature is visible even if you haven't explored that area of terrain yet |
-
-## functions.txt (needs work)
+--------------------
+## functions.txt (needs help)
 
 This is a list of various functionalities that are applied to various units, structures, and research items.
 
-| ? | Type of function |
-| --- | --- |
-| ? | Internal name of structure, feature, structure function (see structurefunctions.txt), or research function (see researchfunctions.txt) to apply function to. |
+|# Column|# Value|# Description|
+| --- | --- | --- |
+| 1 | ? | Type of function |
+| 2 | ? | Internal name of structure, feature, structure function (see structurefunctions.txt), or research function (see researchfunctions.txt) to apply function to. |
 
 The following function types are present:
 
 ### Power Generator
 
+| 3 | ? | ? |
+| --- | --- | --- |
+| 4 | ? | Amount of power generated |
+| 5 | ? | ? |
+| 6 | ? | ? |
+| 7 | ? | ? |
+| 8 | ? | ? |
+
 ### Power Upgrade
+
+| 3 | ? | Multiplier (100% + this%) to apply to power generation rates |
+| --- | --- | --- |
 
 ### Production
 
+| 3 | ? | ? |
+| --- | --- | --- |
+| 4 | ? | Rate at which factory produces units (in build points per second) |
+
 ### Production Upgrade
+
+| 3 | ? | Applies to tank factories? |
+| --- | --- | --- |
+| 4 | ? | Applies to cyborg factories? |
+| 5 | ? | Applies to VTOL factories? |
+| 6 | ? | Multiplier to apply to production rates |
 
 ### ReArm
 
+| 3 | ? | VTOL rearming speed (build points per second) |
+| --- | --- | --- |
+
 ### ReArm Upgrade
+
+| 3 | ? | Multiplier to apply to rearming rates |
+| --- | --- | --- |
 
 ### Repair Droid
 
+| 3 | ? | Rate at which the structure repairs damaged units |
+| --- | --- | --- |
+
 ### Repair Upgrade
+
+| 3 | ? | Multiplier to apply to repair rates (might only affect Repair Facilities) |
+| --- | --- | --- |
 
 ### Research
 
+| 3 | ? | Rate at which research is done (research points per second) |
+| --- | --- | --- |
+
 ### Research Upgrade
+
+| 3 | ? | Multiplier to apply to research rates |
+| --- | --- | --- |
 
 ### Resource
 
+| 3 | ? | Unknown. Might've been used for setting a limit on how much oil was present on a resource, but seems to be unused now. |
+| --- | --- | --- |
+
 ### Structure Upgrade
+
+| 3 | ? | Multiplier to apply to base structures' kinetic and thermal armor |
+| --- | --- | --- |
+| 4 | ? | Multiplier to apply to base structures' HP |
+| 5 | ? | Multiplier to apply to base structures' resistance towards NEXUS absorption |
 
 ### VehicleBody Upgrade
 
+| 3 | ? | Multiplier to apply to droid engine power |
+| --- | --- | --- |
+| 4 | ? | Multiplier to apply to droid HP |
+| 5 | ? | Multiplier to apply to droid kinetic armor |
+| 6 | ? | Multiplier to apply to droid thermal armor |
+| 7 | ? | Applies to vehicles? |
+| 8 | ? | Applies to Cyborgs? |
+
 ### VehicleConst Upgrade
+
+| 3 | ? | Multiplier to apply to building construction rates |
+| --- | --- | --- |
 
 ### VehicleECM Upgrade
 
+| 3 | ? | Unknown. May be either an increase in ECM power, or ECM range. |
+| --- | --- | --- |
+
 ### VehicleRepair Upgrade
+
+| 3 | ? | May be an increase in auto-repair (and/or possibly droid repair) rates. |
+| --- | --- | --- |
 
 ### VehicleSensor Upgrade
 
+| 3 | ? | Multiplier to apply to sensor ranges |
+| --- | --- | --- |
+
 ### WallDefence Upgrade
+
+| 3 | ? | Multiplier to apply to defenses' kinetic and thermal armor |
+| --- | --- | --- |
+| 4 | ? | Multiplier to apply to defenses' HP |
 
 ### Wall Function
 
+| 3 | ? | Internal name of structure to turn certain other structures into, when they're adjacent to a structure with the *Basic Wall Function* (See structurefunctions.txt) |
+| --- | --- | --- |
+
 ### Weapon Upgrade
 
+| 3 | ? | Weapon line to apply upgrade to (See weaponSubClass in weapons.txt) |
+| --- | --- | --- |
+| 4 | ? | Multiplier to apply to weapons' rate-of-fire (The weapon's reload value is equal to its base value X (100 - upgrade)% ) |
+| 5 | ? | Multiplier to apply to weapons' short-range accuracy? |
+| 6 | ? | Multiplier to apply to weapons' long-range accuracy? |
+| 7 | ? | Multiplier to apply to weapon damage |
+| 8 | ? | Multiplier to apply to splash damage |
+| 9 | ? | Multiplier to apply to burn damage |
+| 10 | ? | ? |
+--------------------
 ## propulsion.txt
 
 |# Value|# Description|
@@ -208,8 +293,8 @@ The following function types are present:
 | Propulsion type | One of Half-Tracked, Hover, Wheeled, Tracked, Legged, Lift, or Jump |
 | Max speed | Maximum speed |
 | Designable | Can it be designed. |
-
-## propulsionsounds.txt (needs work)
+--------------------
+## propulsionsounds.txt (needs help)
 
 | ? | Internal name of propulsion type |
 | --- | --- |
@@ -220,10 +305,15 @@ The following function types are present:
 | ? | ? |
 | ? | sound to play when unit stops moving |
 | ? | ? |
+--------------------
+## propulsiontype.txt (needs help)
 
-## propulsiontype.txt (needs work)
-
-## repair.txt
+| ? | Internal name of propulsion type |
+| --- | --- |
+| ? | Whether the propulsion is GROUND or AIR |
+| ? | Some sort of multiplier for engine power? |
+--------------------
+## repair.txt (needs help)
 
 |# Value|# Description|
 | --- | --- |
@@ -240,8 +330,8 @@ The following function types are present:
 | Mount GFX | Pie file of mount graphics |
 | Build points (BP) | BP per second. Affects time to repair. 1 BP = 1 HP |
 | RepairSpeed | How fast it repairs; time = 1/10 seconds |
-| Designable | Is turret designable |
-
+| Designable | Is turret designable? |
+--------------------
 ## sensor.txt
 
 |# Value|# Description|
@@ -261,22 +351,22 @@ The following function types are present:
 | type | one of STANDARD, INDIRECT CB, VTOL CB, VTOL INTERCEPT, or SUPER |
 | Ignored | *unused* |
 | sensor power | Sensor power. How much ECM power it can overcome. |
-| designable? | Can it be designed. |
-
-## structurefunctions.txt (needs work)
+| designable? | Can it be designed? |
+--------------------
+## structurefunctions.txt (needs help)
 
 | ? | Internal name of structure to assign function to |
 | --- | --- |
 | ? | Internal name of function (from functions.txt) to assign to structure |
 | ? | ? (possibly unused) |
-
-## structuremodifier.txt (needs work)
+--------------------
+## structuremodifier.txt (needs help)
 
 | ? | Internal name of weapon multiplier (which is used for *weaponEffect* on weapons.txt) |
 | --- | --- |
 | ? | Internal name of structure armor type (which is used for *strength* in structures.txt) |
 | ? | multiplicative value to assign when weapon does damage to target structure |
-
+--------------------
 ## structures.txt
 
 Fields, from left to right in comma separated file:
@@ -311,7 +401,7 @@ StructureName, type, techLevel, strength, terrainType, baseWidth, baseBreadth, f
 | baseIMD | The base pie/texture below the structure. |
 | numFuncs | The number of functionalities of a structure. |
 | numWeaps | The number of weapons that can be installed on this structure, current MAX is 4. |
-
+--------------------
 ## structureweapons.txt
 
 This file contains a list of structures to assign various weapons to.
@@ -324,7 +414,7 @@ This file contains a list of structures to assign various weapons to.
 | Weapon3Name | The internal name of the 3rd weapon. |
 | Weapon4Name | The internal name of the 4th weapon. |
 | dummyValue | *unused* |
-
+--------------------
 ## templates.txt
 
 This file contains a list of unit templates that the AI and FlaME maps may use to create certain units. This list also contains a number of non-designable, but sometimes buildable, unit templates, including Cyborgs, various Scavenger units, and the Cyborg Transport to name a few.
@@ -343,21 +433,39 @@ This file contains a list of unit templates that the AI and FlaME maps may use t
 | type | Type of the template, DROID, CYBORG, TRANSPORTER or PERSON (tank, cyborg, transport or scavenger) |
 | compSensor | The internal name of the sensor used by this template. Controls visibility radius for non-sensor-turret units. |
 | numWeapons | The number of weapons of this template, needs to correspond assignweapons.txt's weapon assignments. |
+--------------------
+## terraintable.txt (needs help)
 
-## terraintable.txt (needs work)
-
-| ? | ? |
-| --- | --- |
-| ? | ? |
-| ? | ? |
-
-## weaponmodifier.txt (needs work)
+| 1 | ? | ID of terrain. |
+| --- | --- | --- |
+| 0 for TER_SAND |
+| 1 for TER_SANDYBRUSH |
+| 2 for TER_BAKEDEARTH |
+| 3 for TER_GREENMUD |
+| 4 for TER_REDBRUSH |
+| 5 for TER_PINKROCK |
+| 6 for TER_ROAD |
+| 7 for TER_WATER |
+| 8 for TER_CLIFFFACE |
+| 9 for TER_RUBBLE |
+| 10 for TER_SHEETICE |
+| 11 for TER_SLUSH |
+| 2 | ? | ID of propulsion type |
+| 0 for Wheeled |
+| 1 for Tracked |
+| 2 for Legged |
+| 3 for Lift |
+| 5 for Hover |
+| 7 for Half-Tracked |
+| 3 | ? | Multiplier to apply to engine power when propulsion type moves across terrain |
+--------------------
+## weaponmodifier.txt (needs help)
 
 | ? | Internal name of weapon multiplier (which is used for *weaponEffect* on weapons.txt) |
 | --- | --- |
 | ? | Internal name of propulsion armor type (which is used for *Propulsion type* in propulsion.txt) |
 | ? | multiplicative value to assign when weapon does damage to target unit |
-
+--------------------
 ## weapons.txt
 
 Fields, from left to right in comma separated file:
@@ -512,27 +620,27 @@ WeaponName, techLevel, buildPower, buildPoints, weight, hitPoints, systemPoints,
 | Command Turret II | CommandTurret2 |
 | Command Turret III | CommandTurret3 |
 | Command Turret IV | CommandTurret4 |
-
-## weaponsounds.txt (needs work)
+--------------------
+## weaponsounds.txt (needs help)
 
 | ? | Internal name of weapon turret |
 | --- | --- |
 | ? | sound to use when weapon is fired |
 | ? | impact sound to use |
 | ? | ? (possibly unused) |
-
+--------------------
 ## Research Stats
 
 Inside the stats folder is another folder titled "research". In that folder should be another folder titled "multiplayer" (for multiplayer/skirmish matches), where the following stat files can be found:
 
-### prresearch.txt (needs work)
+### prresearch.txt (needs help)
 
 | ? | Internal name of research item |
 | --- | --- |
 | ? | Internal name of prerequisite research item |
 | ? | ? (possibly unused) |
 
-### redcomponents.txt (needs work)
+### redcomponents.txt (needs help)
 
 | Research ID | Internal name of research item |
 | --- | --- |
@@ -540,7 +648,7 @@ Inside the stats folder is another folder titled "research". In that folder shou
 | ? | Type of Component ID |
 | unused | *unused* |
 
-### redstructure.txt (needs work)
+### redstructure.txt (needs help)
 
 | Research ID | Internal name of research item |
 | --- | --- |
