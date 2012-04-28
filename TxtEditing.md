@@ -438,25 +438,25 @@ This file contains a list of unit templates that the AI and FlaME maps may use t
 
 | 1 | ? | ID of terrain. |
 | --- | --- | --- |
-| 0 for TER_SAND |
-| 1 for TER_SANDYBRUSH |
-| 2 for TER_BAKEDEARTH |
-| 3 for TER_GREENMUD |
-| 4 for TER_REDBRUSH |
-| 5 for TER_PINKROCK |
-| 6 for TER_ROAD |
-| 7 for TER_WATER |
-| 8 for TER_CLIFFFACE |
-| 9 for TER_RUBBLE |
-| 10 for TER_SHEETICE |
-| 11 for TER_SLUSH |
+| | | 0 for TER_SAND |
+| | | 1 for TER_SANDYBRUSH |
+| | | 2 for TER_BAKEDEARTH |
+| | | 3 for TER_GREENMUD |
+| | | 4 for TER_REDBRUSH |
+| | | 5 for TER_PINKROCK |
+| | | 6 for TER_ROAD |
+| | | 7 for TER_WATER |
+| | | 8 for TER_CLIFFFACE |
+| | | 9 for TER_RUBBLE |
+| | | 10 for TER_SHEETICE |
+| | | 11 for TER_SLUSH |
 | 2 | ? | ID of propulsion type |
-| 0 for Wheeled |
-| 1 for Tracked |
-| 2 for Legged |
-| 3 for Lift |
-| 5 for Hover |
-| 7 for Half-Tracked |
+| | | 0 for Wheeled |
+| | | 1 for Tracked |
+| | | 2 for Legged |
+| | | 3 for Hover |
+| | | 5 for Lift |
+| | | 7 for Half-Tracked |
 | 3 | ? | Multiplier to apply to engine power when propulsion type moves across terrain |
 --------------------
 ## weaponmodifier.txt (needs help)
@@ -678,7 +678,7 @@ Inside the stats folder is another folder titled "research". In that folder shou
 | Structures | Number of structures that are prerequisites for this tech |
 | Redundant structures | Number of structures that are made redundant as a result |
 | Structure results | Number of structures that are made available to build as a result |
-| Redundant components | Numbber of components that are made redundant as a result |
+| Redundant components | Number of components that are made redundant as a result |
 | Components results | Number of components that are made available for design as a result |
 
 ### researchfunctions.txt (needs verification)
