@@ -1,45 +1,51 @@
 # Download
 
-## Latest testing releases
+## Latest releases
 
-### Beta / 3.0 / 2010-11-07 
+### Beta / 3.1 / 2012-04-29 
 
-| [[soon] Windows Installer]^[1]^  | ~138 MB |
+| [Windows Installer | Mac Downloads | Source code Tarball](http://sourceforge.net/projects/warzone2100/files/releases/3.1_beta9/)  |
+| --- | --- | --- |
+
+
+
+
+
+
+### Last "stable" release / (Unsupported! Try the Beta builds instead) / 2011-10-23 October 23rd, 2011
+
+| [Windows Installer & Mac Downloads](http://sourceforge.net/projects/warzone2100/)^[1]^  | ~60 MB |
 | --- | --- |
-| [[soon] Mac OS X Universal Binary (no videos)] | ~138 MB |  |
-| [[soon] Source code] | ~138 MB |
+| [Source code tarball](http://sourceforge.net/projects/warzone2100/files/releases/2.3.9/warzone2100-2.3.9.tar.gz/download) | ~138 MB |
+
+^[1]^ The Windows installer will download the higher or standard or low quality or German video files if you choose that option when you run it.
+The Mac has three versions, novideo, LQvideo, and HQvideo.
 
 
-### Testing / master / 2010-11-07 
-
-| [[soon] Windows Installer]^[1]^  | ~138 MB |
-| --- | --- |
-| [[soon] Mac OS X Universal Binary (no videos)] | ~138 MB |  |
-| [[soon] Source code] | ~138 MB |
-
-
-
-^[1]^ The Windows installer will download the high or low quality or German video files if you choose that option when you run it.
 
 
 
 ### Videos (all versions)
 
-| [sequences.wz (low quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/2.2/low-quality-en/sequences.wz/download)^[2]^ | ~162 MB |
+| [sequences.wz (higher quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/high-quality-en/sequences.wz/download)^[2]^ | ~945 MB |
 | --- | --- |
-| [sequences.wz (standard quality videos)](https://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/2.2/high-quality-en/sequences.wz/download) ^[2]^ | ~545 MB |
+| [sequences.wz (standard quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/standard-quality-en/sequences.wz/download) ^[2]^ | ~545 MB |
+| [sequences.wz (low quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/low-quality-en/sequences.wz/download)^[2]^ | 169 MB |
 
 ^[2]^ Place `sequences.wz`  in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.3/sequences.wz` in Mac OS X, or `~/.warzone2100-2.3/sequences.wz` in Linux.
+
+The difference between them isn't that great, the source material is only 320x160, and the higher quality versions are upscaled, and filtered.
+
 
 There's also an [older releases page](https://github.com/Warzone2100/old-trac-import/wiki/Releases#) in need of some updates.
 
 ## System requirements
 
 Recommended minimum hardware:
- * ~1 GHz CPU
- * 64 MB graphics card with good OpenGL support (make sure you have the newest drivers installed)
- * ~ 100 MB free RAM for the game
- * ~ 100 MB HD space for the game, up to ~ 600 MB extra for the large videos
+ * ~2 GHz CPU
+ * 128 MB graphics card with good OpenGL support (make sure you have the newest drivers installed)
+ * ~ 200 MB free RAM for the game
+ * ~ 100 MB HD space for the game, up to ~ 1100 MB extra for the large videos
 
 Operating system - one of:
 
@@ -48,6 +54,11 @@ Operating system - one of:
  * Linux or BSD
 
 You will most likely need the latest version of the drivers for your video card.
+
+### Note for Intel Graphics chipset people
+**Upgrade your video drivers!** or Warzone will crash.  The fault is with Intel and their terrible video drivers.
+
+
 
 ### Note for OS X
 
@@ -66,13 +77,10 @@ Then run the game with "src/warzone2100" from the source tree. For more detailed
 
 ## For developers
 
- * [SVN Repository](https://sourceforge.net/scm/?type=svn&group_id=142032)
- * [Browse SVN Repository (HTTP)](https://github.com/Warzone2100/warzone2100/tree/master)
- * [Current Trunk Snapshoot](http://warzone2100.svn.sourceforge.net/viewvc/warzone2100/trunk.tar.gz?view=tar)
+ * [Commit timeline](https://github.com/Warzone2100/warzone2100/commits/3.1)
+ * [Git Repository](https://github.com/Warzone2100/warzone2100.git)
 
-Developers may also interested in our
 
- * [Developer Packages](http://download.gna.org/warzone/development/devpkg/)
 # Attachments
 
 - [warzone2100a.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Download/warzone2100a.png)
