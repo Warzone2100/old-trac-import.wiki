@@ -58,7 +58,7 @@ Operating system - one of:
 You will most likely need the latest version of the drivers for your video card.
 
 ### Note for Intel Graphics chipset people
-**Upgrade your video drivers!** or Warzone will crash.  The fault is with Intel and their terrible video drivers.
+'''Upgrade your video drivers or Warzone will crash.  The fault is with Intel and their terrible video drivers.
 
 
 
