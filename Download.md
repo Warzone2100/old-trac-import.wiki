@@ -36,9 +36,15 @@ The Mac has three versions, novideo, LQvideo, and HQvideo.
 | [sequences.wz (standard quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/standard-quality-en/sequences.wz/download) ^[2]^ | ~545 MB |
 | [sequences.wz (low quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/low-quality-en/sequences.wz/download)^[2]^ | 169 MB |
 
-^[2]^ Place `sequences.wz`  in `Program Files/Warzone 2100/sequences.wz` in Windows, `~/Library/Application Support/Warzone 2100 2.3/sequences.wz` in Mac OS X, or `~/.warzone2100-2.3/sequences.wz` in Linux.
+^[2]^ Place `sequences.wz`  in
+<username> is your login name, `<version>` is the version of Warzone, e.g. "2.3" or "3.1".
+ * Windows XP and lower: `C:\Documents and Settings\<username>\My Documents\Warzone 2100 <version>\`
+ * Windows Vista and higher: `C:\Users\<username>\Documents\Warzone 2100 <version>\`
+ * Linux: `~/.warzone2100-<version>` (~ is `/home/<username>`)
+ * Mac OS X: `~/Library/Application Support/Warzone 2100 <version>/` (~ is `/Users/<username>`)
 
 The difference between them isn't that great, the source material is only 320x160, and the higher quality versions are upscaled, and filtered.
+
 
 
 ## System requirements
