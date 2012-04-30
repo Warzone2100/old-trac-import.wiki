@@ -5,7 +5,7 @@
 	![warzone2100a.png](/Download/warzone2100a.png)
 
 ### Beta / 3.1 / 2012-04-29 
-^this is our active, and soon to be "stable" release^
+^This is our active, and soon to be "stable" release^
 
 | [Windows Installer | Mac Downloads | Source code Tarball](http://sourceforge.net/projects/warzone2100/files/releases/3.1_beta9/)  |
 | --- | --- | --- |
@@ -40,8 +40,6 @@ The Mac has three versions, novideo, LQvideo, and HQvideo.
 
 The difference between them isn't that great, the source material is only 320x160, and the higher quality versions are upscaled, and filtered.
 
-
-There's also an [older releases page](https://github.com/Warzone2100/old-trac-import/wiki/Releases#) in need of some updates.
 
 ## System requirements
 
