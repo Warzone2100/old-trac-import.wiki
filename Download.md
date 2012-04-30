@@ -4,10 +4,10 @@
 
 	![warzone2100a.png](/Download/warzone2100a.png)
 
-### Beta / 3.1 / 2012-04-29 
+### Beta 8 / 3.1 / 2012-04-22 
 ^This is our active, and soon to be "stable" release^
 
-| [Windows Installer | Mac Downloads | Source code Tarball](http://sourceforge.net/projects/warzone2100/files/releases/3.1_beta9/)  |
+| [Windows Installer | Mac Downloads | Source code Tarball](http://sourceforge.net/projects/warzone2100/files/releases/3.1_beta8/)  |
 | --- | --- | --- |
 
 
@@ -15,7 +15,7 @@
 
 
 
-### Last "stable" release 2.3.9/ (Unsupported! Try the Beta builds instead) / 2011-10-23
+### Last "stable" release 2.3.9 / (Unsupported! Try the Beta builds instead) / 2011-10-23
 ^This is the last in this series, we will **not** provide support or any updates for this version.^
 
 | [Windows Installer & Mac Downloads](http://sourceforge.net/projects/warzone2100/)^[1]^  | ~62 MB |
