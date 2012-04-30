@@ -2,6 +2,8 @@
 
 ## Latest releases
 
+	![warzone2100a.png](/Download/warzone2100a.png)
+
 ### Beta / 3.1 / 2012-04-29 
 
 | [Windows Installer | Mac Downloads | Source code Tarball](http://sourceforge.net/projects/warzone2100/files/releases/3.1_beta9/)  |
@@ -14,9 +16,9 @@
 
 ### Last "stable" release / (Unsupported! Try the Beta builds instead) / 2011-10-23 October 23rd, 2011
 
-| [Windows Installer & Mac Downloads](http://sourceforge.net/projects/warzone2100/)^[1]^  | ~60 MB |
+| [Windows Installer & Mac Downloads](http://sourceforge.net/projects/warzone2100/)^[1]^  | ~62 MB |
 | --- | --- |
-| [Source code tarball](http://sourceforge.net/projects/warzone2100/files/releases/2.3.9/warzone2100-2.3.9.tar.gz/download) | ~138 MB |
+| [Source code tarball](http://sourceforge.net/projects/warzone2100/files/releases/2.3.9/warzone2100-2.3.9.tar.gz/download) | ~62 MB |
 
 ^[1]^ The Windows installer will download the higher or standard or low quality or German video files if you choose that option when you run it.
 The Mac has three versions, novideo, LQvideo, and HQvideo.
