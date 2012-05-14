@@ -4,10 +4,10 @@
 
 	![warzone2100a.png](/Download/warzone2100a.png)
 
-### 3.1 Beta 9 / 2012-05-04 
+### 3.1 Beta 10 / 2012-05-13 
 ^This is our active, and soon to be "stable" release.  Please test this version to make the game more stable.^
 
-| [Windows Installer | Mac Downloads | Source code Tarball](http://sourceforge.net/projects/warzone2100/files/releases/3.1_beta9/)  |
+| [Windows installer | Mac downloads (not yet available) | Source code tarball](http://sourceforge.net/projects/warzone2100/files/releases/3.1_beta10/)  |
 | --- | --- | --- |
 
 
