@@ -16,7 +16,7 @@ This is a guide to adding maps and mods to the addons list please try and stay i
 |**5**|Define the version number your map or mod is for without a version number it will be rejected|
 |**6**|Define the license you wish your work to be published under.|
 |**#**|links to licenses CC [http://creativecommons.org/licenses/by/2.0/](http://creativecommons.org/licenses/by/2.0/) or [http://creativecommons.org/licenses/by/3.0/us/](http://creativecommons.org/licenses/by/3.0/us/) also see [http://creativecommons.org/licenses/](http://creativecommons.org/licenses/)|
-|**7**| Clearly name you maps and mods do not create maps with the same name but different player counts as this can sometimes confuse users.|
+|**7**|Clearly name you maps and mods do not create maps with the same name but different player counts as this can sometimes confuse users.|
 |**8**|Do not upload multiple versions of the same map or mod if you wish to update a map or mod with a better improved version replace the one already there and upload your new version.|
 |**9**|  |
 
