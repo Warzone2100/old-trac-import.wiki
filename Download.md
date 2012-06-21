@@ -23,7 +23,7 @@ Useful link: [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/
 
 | [Windows Installer & Mac Downloads](http://sourceforge.net/projects/warzone2100/)^[1]^  | ~62 MB |
 | --- | --- |
-| [Source code tarball](http://sourceforge.net/projects/warzone2100/files/releases/2.3.9/warzone2100-2.3.9.tar.gz/download) | ~62 MB |
+| [Source code tarball](http://sourceforge.net/projects/warzone2100/files/archive/2.3.9/warzone2100-2.3.9.tar.gz/download) | ~62 MB |
 
 ^[1]^ The Windows installer will download the higher or standard or low quality or German video files if you choose that option when you run it.
 The Mac has three versions, novideo, LQvideo, and HQvideo.
