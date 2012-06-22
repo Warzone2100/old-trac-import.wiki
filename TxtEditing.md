@@ -369,6 +369,8 @@ The following function types are present:
 --------------------
 ## structures.txt
 
+Note: if your mod has too many structures, some of them may fail to show up in the build menu when using the "give all" cheat. Also, if some of the structures in such a list are meant to have limits, then these limits might not be applied properly, UNLESS the structures were located close to the top of the list.
+
 Fields, from left to right in comma separated file:
 ```
 StructureName, type, techLevel, strength, terrainType, baseWidth, baseBreadth, foundation, buildPoints, height, armourValue, bodyPoints, repairSystem, powerToBuild, dummyVal1, resistance, dummyVal2, sizeModifier, ecmType, sensorType, weapSlots, GfxFile, baseIMD, numFuncs, numWeaps
