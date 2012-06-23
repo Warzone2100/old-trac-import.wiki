@@ -49,33 +49,40 @@ This starts a list of polygon faces. As above, each line should be indented with
 
 ** Flags **
 The flags are in hexadecimal notation.
- * +200 means the polygon is textured. You will want to set this.
+ * +200 means the polygon is textured. If this is set (and it almost ALWAYS is) you must include a texture data block.
+ * +800 means that the polygon's texture is not filtered (i.e. will pixelate).  It was supposedly used to indicate that the polygon's texturemapping includes transparent areas, but it's unclear what the reason for this was.
  * +2000 means that the polygon is not to be culled on its back side. (Should work for 2.3 and prior, but is obsolete for trunk. Use 'simplipie' ([source:tools/conversion/simplipie.c@master) tool to fix any issues that are caused by this change).
- * +4000 means the polygon has a team colour or is animated. If this is set, you must fill out the animation data block. Otherwise this block is empty.
- * There are other flags (TODO: list them here) but they are obsolete and unused.
+ * +4000 means the polygon's texture has a team colour or animation frames available. If this is set, you must include an animation data block as described below.
+ * There are other flags defined in the original Warzone source code, but many of them are obsolete and unused.
+
 Other flags:
- * +600 means the polygon's texture is not filtered.
 
 ** Points **
- * First add the number of points for this polygon. For all new models, this should be a triangle, so 3.
- * Then follows a list of indexes to the points list above.
+ * First add the number of points for this polygon. For all new models, this should be a triangle (3).
+ * Then follows a list of indexes to the points list above; the indexing starts at zero.
 
 ** Texture animation **
- * If the +4000 flag is set, provide the following sequence of information.
+ * If the +4000 flag is set, provide the following sequence of information:
  * First add the number of texture animation or team colour images provided. For team colour, it is always 8.
- * Second add the playback rate. The units are game ticks per frame (effectively millisecond per frame), currently this appears to be used exclusively for muzzle effects, and is almost always '1'.
- * Third add the x and y size of each texture animation or team colour image.
+ * Second add the playback rate. The units are game ticks per frame (effectively millisecond per frame), and appear to be used exclusively for animating muzzle-flash effects.  Unfortunately, the default value is typically '1' which is far too rapid to actually see the muzzle-flash animating. :(
+ * Third add the x and y size (width and height) of the animation frame.  **The x value cannot be zero** - if you want a texture animation to scroll vertically instead of horizontally, specify a width of 256.
 
 ** Texture coordinates **
- * Give texture coordinates for each point. There are two texture coordinates for each point, hence this list should be twice as long as the number of points. The coordinate is given in a 0...256 range, for legacy reasons.
+ * If the +200 flag is set (and it almost always is), provide two texture coordinates (u and v) for each point.  Thus, the list will be twice as long as the number of points in the polygon. The coordinate is given in a 0...256 range (for legacy reasons).
 
 ### CONNECTORS
 
   CONNECTORS n
 
-This starts a list of connectors for the model. These are used to place other components against this one. For each line following this, you should indent by a tab, then give the x, y, and z coordinates of a connector. Z denotes "up." The meaning of each connector is special and hard-coded. Some models do not need connectors.
+This starts a list of connectors for the model. These are used to place and orient other components with this one. For each line following this, you should indent by a tab, then give the x, y, and z coordinates of a connector. Note that unlike point coordinates, here Z denotes "up."
 
-The exact purpose of each connector is hard-coded for each model type. TODO: List these purposes here.
+Not every model requires a connector; the meaning of each connector is special and hardcoded, but generally speaking:
+
+* PIE models representing vehicle chassis should have two connectors: Connector #1 identifies the turret location for ground vehicles, while connector #2 identifies the turret location for VTOL weaponry.  (Note that VTOL weapon turrets are oriented upside-down with respect to ground turrets; this is part of the rendering process and is not actual model geometry.)
+* Likewise, PIE models representing structures may have one connector indicating where to place a sensor or weapon turret.
+* Turrets themselves, weapon or otherwise, are actually assembled from two separate PIE files - one represents the base mount and one represents the muzzle.  Of these two:
+** The turret base mount may have one connector indicating where the turret muzzle is located, however this appears to be respected only for cyborg weaponry (where the "turret base" is the cyborg torso graphic, and the "turret muzzle" is the side-mounted weapon graphic).  Turret muzzles on vehicles and structures are both located with respect to the chassis/structure connector, ignoring any connectors present on the base mount.
+** Turret muzzles should have one connector on their business end to indicate where the muzzle-flash graphic is displayed while the weapon is firing.
 
 
 # PIE 3
