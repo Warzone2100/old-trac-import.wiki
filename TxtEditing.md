@@ -75,6 +75,8 @@ This file matches bodies to propulsion graphics. This is important because bodie
 --------------------
 ## brain.txt (needs help)
 
+Note: Each Command Turret NEEDS to be assigned a unique brain. Otherwise, they may not appear, even when they're made available via research or scripting.
+
 |# Value|# Description|
 | --- | --- |
 | ? | Internal name of commander brain. |
