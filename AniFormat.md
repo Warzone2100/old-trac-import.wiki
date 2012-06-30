@@ -323,6 +323,13 @@ Note the three levels sections
 
 
 ### Texture Animation
+**Rexture animation only uses the piue file**
+
+This is defined in Pie format and animation section but I will attempt to explane it again.
+
+Using the flag 4000 on each of the polygons that are to be animated we scroll frame by frame across a texture.
+
+ 
 
 ### Model Animation
 
