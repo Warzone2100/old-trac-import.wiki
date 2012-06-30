@@ -330,8 +330,61 @@ This is defined in Pie format and animation section but I will attempt to explan
 Using the flag 4000 on each of the polygons that are to be animated we scroll frame by frame across a texture.
 
  ![http://developer.wz2100.net/raw-attachment/wiki/AniFormat/page-50-chopperblades.png](http://developer.wz2100.net/raw-attachment/wiki/AniFormat/page-50-chopperblades.png)
+Note the three chopper blade images these are separate frames for each blade position (there is enough room on the texture for 4 frames only 3 used) as it is in pie 3 format the texture moves 128 pixels each frame so in floating point it = 0.5 on a 256 x 256 texture.
+
+
+```
+PIE 3
+
+TYPE 200
+
+TEXTURE 0 page-50-chopperblades.png 256 256
+
+LEVELS 1
+
+LEVEL 1
+
+POINTS 8
+
+	-84.5526 56 -84.5526
+
+	84.5526 56 84.5526
+
+	84.5526 56 -84.5526
+
+	-84.5526 56 84.5526
+
+	0.899306 39.7183 98.3913
+
+	-0.89931 66.0267 124.701
+
+	-0.899314 66.0267 98.3913
+
+	0.89931 39.7183 124.701
+
+POLYGONS 6
+
+	4200 3 0 1 2 3 300 0.5 0.5 0 0.5 0.5 0 0 0 
+
+	4200 3 1 0 3 3 300 0.5 0.5 0.5 0 0 0.5 0.5 0.5 
+
+	4200 3 4 5 6 3 300 0.5 0.5 0 0.5 0.5 0 0 0 
+
+	4200 3 5 4 7 3 300 0.5 0.5 0.5 0 0 0.5 0.5 0.5 
+
+	4200 3 6 5 4 3 300 0.5 0.5 0 0 0.5 0 0 0.5 
+
+	4200 3 7 4 5 3 300 0.5 0.5 0.5 0.5 0 0.5 0.5 0 
+```
+If you look at the pie3 file that assosiates with the texture you will see every polygon has animation.
+|the flag|points count|point1|point2|point3|num-frames|rate|x|y|texture co-ords|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|4200|3|0|1|2|3|300|0.5|0.5|0 0.5 0.5 0 0 0|
+
 
 ### Model Animation
+
+WE DONT USE THIS AS YET
 
 # See also
 [PIE format ](https://github.com/Warzone2100/old-trac-import/wiki/PIE_format#)# Attachments
