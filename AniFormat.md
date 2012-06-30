@@ -323,7 +323,7 @@ Note the three levels sections
 
 
 ### Texture Animation
-**Rexture animation only uses the piue file**
+**Texture animation only uses the pie file**
 
 This is defined in Pie format and animation section but I will attempt to explane it again.
 
