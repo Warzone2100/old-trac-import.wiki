@@ -329,7 +329,7 @@ This is defined in Pie format and animation section but I will attempt to explan
 
 Using the flag 4000 on each of the polygons that are to be animated we scroll frame by frame across a texture.
 
- 
+ ![http://developer.wz2100.net/attachment/wiki/AniFormat/page-50-chopperblades.png](http://developer.wz2100.net/attachment/wiki/AniFormat/page-50-chopperblades.png)
 
 ### Model Animation
 
