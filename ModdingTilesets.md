@@ -212,3 +212,6 @@ The complete list of files in a mod that adds new hellokitty terrain type and te
 /wrf/vidmem.wrf
 ```
 
+### Radar Colors
+
+If you changed a lot in tileset, and especially if you added new tile numbers, they may fail to look right on the minimap. To fix that, use the corresponding /texpages/tertilesc*hw.radar file.
