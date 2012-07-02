@@ -108,7 +108,7 @@ The complete list of files in a mod that replaces rocky mountains skybox may loo
 
 If you want to replace the urban skybox without touching the rockies skybox, you can't unfortunately call it "page-25-sky-urban.png" because it is the texture that will still be used by the rockies skybox. You'd need to pick a different name and adjust the vidmem2.wrf file accordingly.
 
-### Replacing Water=
+### Replacing Water
 
 You can replace page-80-water-1.png and page-80-water-2.png to change the color of water. This affects all tilesets. To change only one tileset, use the same trick with wrf files that we used with the skyboxes: just make different filenames with the same page number and update vidmem*.wrf files to use the new texture.
 
