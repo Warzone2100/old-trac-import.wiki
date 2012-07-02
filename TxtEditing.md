@@ -75,20 +75,23 @@ This file matches bodies to propulsion graphics. This is important because bodie
 --------------------
 ## brain.txt (needs help)
 
-Note: Each Command Turret NEEDS to be assigned a unique brain. Otherwise, they may not appear, even when they're made available via research or scripting.
+This is distinct from *weapons* named "Command Turret" - ONLY the entries shown here will be recognized as actual commander brains able to lead units in groups.  Otherwise, even if the assigned weapon is made available through scripting or research, it will only be a weapon turret, not a commander.
 
 |# Value|# Description|
 | --- | --- |
-| ? | Internal name of commander brain. |
+| Brain name | Internal name of commander brain. |
 | ? | Level (presumably unused) |
+| Cost | Power required to build this component |
+| Build points | Time required to build this component |
+| Weight | Weight of this component |
 | ? | ? |
 | ? | ? |
+| ? | Internal name of weapon (e.g. command turret) assigned to this brain. |
 | ? | ? |
-| ? | ? |
-| ? | ? |
-| ? | Internal name of command turret to assign for this brain? |
-| ? | ? |
+
+Commander brains can in fact utilize any type of ground weapon, not just designated Command Turrets.  Also note that build power/time/weight are *in addition to* the stats of the weapon; for this reason they are usually zero, but can be adjusted nonetheless.
 --------------------
+
 ## construction.txt (needs help)
 
 |# Value|# Description|
@@ -96,19 +99,19 @@ Note: Each Command Turret NEEDS to be assigned a unique brain. Otherwise, they m
 | Name | Internal name of turret |
 | Level | *unused* |
 | Cost | Cost of turret |
-| Build points (BP) | BP of turret. Affects time to build unit. |
+| Build points (BP) | Time required to manufacture this component. |
 | Weight | Weight of turret |
 | ? | ? |
 | ? | ? |
 | Hit Points (HP) | HP of turret. Affects vechile HP. |
 | Turret GFX | Pie file of turret graphics |
-| ? GFX | ? |
-| Build points (BP) | Build points of a turret. Affects time to build structures. Build time = Structure BP / Truck BP |
-| Designable | Is turret designable |
+| ? GFX | Secondary Pie file of turret graphics? |
+| Build points (BP) | Truck Build Points, aka how quickly the truck can build structures. (Total time required = Structure BP / Truck BP)|
+| Designable | Whether it appears on the Design Screen; if so, it must be enabled through research. |
 --------------------
 ## ecm.txt (needs help)
 
-Information about different kinds of ECM turrets (which supposedly jam enemy sensors).
+Information about different kinds of ECM turrets.  These suppsedly jam enemy sensors, but so far the only turret defined here is the Repair Station turret, because structures cannot actually equip repair turrets.
 
 | ? | Internal name of ECM? |
 | --- | --- |
@@ -330,7 +333,7 @@ The following function types are present:
 | Type |  Type of repair. Can be DEFAULT(Internal- f.e.Auto Repair) or TURRET(External-f.e. Heavy Repair Turret). |
 | Turret GFX | Pie file of turret graphics |
 | Mount GFX | Pie file of mount graphics |
-| Build points (BP) | BP per second. Affects time to repair. 1 BP = 1 HP |
+| Build Points (BP) | How quickly the turret repairs fellow units. 1 BP = 1 HP |
 | RepairSpeed | How fast it repairs; time = 1/10 seconds |
 | Designable | Is turret designable? |
 --------------------
