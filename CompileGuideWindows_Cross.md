@@ -2,7 +2,7 @@
 1.  Install the mingw-cross-env requirements: http://mingw-cross-env.nongnu.org/#requirements
 2.  Download mingw-cross-env:
     ```
-    hg clone http://hg.savannah.nongnu.org/hgweb/mingw-cross-env
+    git clone -b stable https://github.com/mxe/mxe.git
     ```
     **Note:** The commands below use `mingw-cross-env/` as the base directory where mingw-cross-env resides. Replace this with the path you actually use, e.g. `/opt/mingw/`.
 
