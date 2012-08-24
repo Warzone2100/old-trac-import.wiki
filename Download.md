@@ -29,6 +29,35 @@ Useful link: [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/
 The Mac has three versions, novideo, LQvideo, and HQvideo.
 
 
+----
+
+### RC2 release Test
+For Windows XP, Vista, or 7
+
+
+Test the RC Warzone 2100 3.1 RC 2 for Windows XP+ 73 MB
+[Windows RC2 exe](http://sourceforge.net/projects/warzone2100/files/releases/3.1_rc2/warzone2100-3.1_rc2.exe/download)
+
+Mac OS X
+
+
+For Mac OS X 10.5+
+Test the RC Warzone 2100 3.1 RC 2 with standard quality videos for Mac OS X 10.5+ 624 MB
+[Mac with vids](http://sourceforge.net/projects/warzone2100/files/releases/3.1_rc2/warzone2100-v3.1_rc2_%5Ba8d00ed%5D-lqvideo.dmg/download)
+
+Test the RC Warzone 2100 3.1 RC 2 with no videos for Mac OS X 10.5+78 MB
+[Mac No Vids](http://sourceforge.net/projects/warzone2100/files/releases/3.1_rc2/warzone2100-v3.1_rc2_%5Ba8d00ed%5D-novideo.dmg/download)
+
+Linux and other
+
+
+For Linux, BSD, or other operating systems
+Test the RC Warzone 2100 3.1 RC 2 Source code tarball 63 MB
+[Linux and others](http://sourceforge.net/projects/warzone2100/files/releases/3.1_rc2/warzone2100-3.1_rc2.tar.xz/download)
+
+
+
+
 
 
 
