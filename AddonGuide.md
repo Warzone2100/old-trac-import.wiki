@@ -20,11 +20,14 @@
 
 
 ## Oil
-
+ * How much oil is available
 
 ## Bases
+ * If there is support for full (Advanced), normal (default), or none base type.
+
 
 ## Player Count
+  * How many players are supported.
 
 ## Mod Type
 
