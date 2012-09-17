@@ -1,4 +1,3 @@
-
 # Modding Tutorial
 
 
@@ -10,7 +9,7 @@ This page is here to help you learn it.
 ## WZ Files
 All WZ mods are in WZ files (Before they used to be WDG). WZ files are ZIP archives with extension WZ. They contain game files. That can be TXT files(Actually CSV...),PIE models and much more. Files in WZ file of your mod will be loaded instead of original game files.
 
-I recommend you to use archiver app like WinRar and to directly open and edit files from archivers window.
+I recommend you to use archiver app like [WinRar](http://www.win-rar.com/) (commercial) or [7-zip](http://www.7-zip.org/) (freeware) and to directly open and edit files from archivers window.
 
 ----
 ## TXT Editing
