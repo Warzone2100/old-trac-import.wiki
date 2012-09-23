@@ -6,8 +6,7 @@
     ```
     **Note:** The commands below use `mingw-cross-env/` as the base directory where mingw-cross-env resides. Replace this with the path you actually use, e.g. `/opt/mingw/`.
 
-    **Second note:** The install step includes setting your PATH variable to include `mingw-cross-env/usr/bin`.
-    
+    **Second note:** The install step includes setting your PATH variable to include `mingw-cross-env/usr/bin`.    
 3. Build gcc and Warzone requirements (in `mingw-cross-env/`):
     ```
     make gcc JOBS=4 zlib bfd gettext jpeg libpng ogg vorbis openal theora qt sdl physfs glew freetype fontconfig fribidi libiberty
@@ -19,7 +18,7 @@
     export PATH=/opt/mingw/usr/bin:$PATH
     ```
 
-5. Add some additionally needed files:
+4. Add some additionally needed files:
 
     From http://download.gna.org/warzone/development/devpkg/2.3-cross/20100127-devpkg_tarbomb-2.3.tar.bz2
     ```
@@ -44,7 +43,7 @@
     ```
     to `mingw-cross-env/usr/i686-pc-mingw32/etc/fonts/`
 
-6. Execute `autogen.sh` then configure like so (in the build directory / warzone directory for in-tree builds):
+5. Execute `autogen.sh` then configure like so (in the build directory / warzone directory for in-tree builds):
     ```
     ./configure --host=i686-pc-mingw32 --enable-static PKG_CONFIG=i686-pc-mingw32-pkg-config \
             CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++" \
