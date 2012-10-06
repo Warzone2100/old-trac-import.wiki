@@ -17,7 +17,7 @@ Mods come in .wz-files, but which files are contained in the .wz-file is highly 
  * Research Topics
  * Game Play
 
-Also see [Modding Tutorial](http://developer.wz2100.net/wiki/ModdingTutorial#/)
+Also see [ModdingTutorial](https://github.com/Warzone2100/old-trac-import/wiki/ModdingTutorial#)
 
 Making a mod often involves [TxtEditing](https://github.com/Warzone2100/old-trac-import/wiki/TxtEditing) (using the CSV format) and [scripting](https://github.com/Warzone2100/old-trac-import/wiki/ScriptingIntroduction#) (using a custom C-like language called WZScript, soon to be replaced with JavaScript).
 
