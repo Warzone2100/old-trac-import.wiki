@@ -6,10 +6,10 @@
 
 	![warzone2100a.png](/Download/warzone2100a.png)
 
-### 3.1 RC 2 / 2012-08-20 
+### 3.1 rc 3 / 2012-08-20 
 ^This is our active, and soon to be "stable" release.  Please test this version to make the game more stable.^
 
-| [Windows installer | Mac downloads  | Source code tarball](http://sourceforge.net/projects/warzone2100/files/releases/3.1_rc2/)  |
+| [Windows installer | Mac downloads  | Source code tarball](http://sourceforge.net/projects/warzone2100/files/releases/3.1_rc3/)  |
 | --- | --- | --- |
 
 
