@@ -51,7 +51,7 @@ Blender has some excellent features for this. I mostly use 'Project From View' s
 ### Bake ambient occlusion
 [Blender Documentation about Ambient Occlusion](http://wiki.blender.org/index.php/Doc:Manual/Lighting/Ambient_Occlusion)
 
-Take also a look at [Blender Documentation about Baking](http://wiki.blender.org/index.php/Doc:Manual/Render/Bake)
+Also take look at [Blender Documentation about Baking](http://wiki.blender.org/index.php/Doc:Manual/Render/Bake)
 
 ![ambient.png](/Creating3DContent/ambient.png)
 
