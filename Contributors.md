@@ -31,6 +31,7 @@
 |- **dak180**                    | MacOSX Packaging |
 |- **Safety0ff**                 | programmer |
 |- **vexed**                     | programmer |
+| Rene Jochum **fastdeath / pcdummy** |  hoster, programmer |
 
 
 
@@ -70,7 +71,6 @@
 | Martin Koller **mkoller**          |  Programming |  |
 | Mike Gilmore **Chojun**            |  Programming |  |
 | Phil Procario **GrimMoroe, grimandmandy**  |  3D Graphics |  |
-| Rene Jochum **fastdeath / pcdummy** |  Webmaster, Programming |  |
 | Rodolphe Suescun **rodzilla**      |  Programming |  |
 | Roman C. **troman**                |  Programming |  |
 | Scott Balneaves **sbalneav**       |  Programming |  |
