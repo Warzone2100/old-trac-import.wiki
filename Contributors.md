@@ -31,7 +31,7 @@
 |- **dak180**                    | MacOSX Packaging |
 |- **Safety0ff**                 | programmer |
 |- **vexed**                     | programmer |
-| Rene Jochum **fastdeath / pcdummy** |  hoster, programmer |
+| Rene Jochum **fastdeath / pcdummy** |  Webmaster/Hosting, programmer |
 
 
 
@@ -77,7 +77,7 @@
 | Stefan Huehner **shuehner**        |  Programming + original 64bit support |  |
 | Steven Koenig **kreuvf**           |  Documentation, translation |  |
 | Thomas Barlow **Mysteryem**        |  3D Graphics |  |
-| Tim Perrei **kamaze**              |  Webmaster, Programming |  |
+| Tim Perrei **kamaze**              |  Webmaster/Hosting, Programming |  |
 | Victor Qamly **vqamly**            |  Programming |
 
 
