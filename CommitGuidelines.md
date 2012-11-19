@@ -22,22 +22,24 @@ git remote add --mirror <name> <ssh-url-to-your-fork>
 ```
  4. Create a [local branch](https://github.com/Warzone2100/old-trac-import/wiki/GitHowto#creatinga-local-branch) to hold your changes.
   * If your commits address a existing ticket add a line at the end of your commit messages that says: `Refs #1234` or `Fixes #1234` (for #1234) as appropriate (see [command guidelines](http://pastebin.com/mQwGgeDR) for more details).
+  * For a more general guide to writing really good commit messages, please read [this guide](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
 
- 5. On your local branch do ` git rebase -i HEAD~x ` where x is how many commits in your patch.
+ 6. On your local branch do `git rebase -i HEAD~x` where x is how many commits in your patch.
   * This allows you to squish (merge) all **related** commits into one commit, so you can squish your bug fix commit that was found a bit later into the main commit, and fix your commit descriptions as well.
   * This is not meant to squish unrelated things together, in fact, **don't do that! **  We want one commit for each fix. We don't want multiple unrelated commits merged into one commit!
 
- 6. Now, you should do a `git pull origin master ` (or whatever branch you are working on) to keep it up to date.
-  * Once you have done this, do a `git rebase origin/master` so it will reapply your patches on TOP of the branch you are working on.  Hopefully, you didn't get conflicts.  If you did, fix them.
+ 7. Now, you should do a `git fetch origin` so you stay up to date on all the happenings in the main repo.
+  * Once you have done this, do a `git rebase origin/master` (or `origin/bugfixes` if that is the branch you want your work added to) so it will reapply your patches on TOP of the branch you are working on.  Hopefully, you didn't get conflicts.  If you did, fix them.
 
- 7. Push your commits to your fork.
+ 8. Push your commits to your fork.
 ```
 git push <name>
 ```
- 8. **Make a [/newticket?type=patch ticket] that gives a high level overview of your changes.**
+ 9. **Make a [/newticket?type=patch ticket] that gives a high level overview of your changes.**
   * Or add it to an existing ticket as appropriate.
   * Create and attach your patch as either a diff or a patch serial to the ticket.
-  * Include a descriptive summary of the changes, and also a short sentence that can be used in the changelog.
+  * Include a descriptive summary of the changes, and also a short sentence that can be used in the changelog (see [this guide](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html) for formatting help).
+  * If any of this seems difficult `git request-pull` is a great starting point for what you should put in the ticket.
 
 
 Once you have done this your changes will be reviewed; they may be accepted as is or modification and/or clarification may be requested before they are merged in.
