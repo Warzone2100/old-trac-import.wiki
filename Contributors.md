@@ -1,22 +1,22 @@
 # NOT A COMPLETE LIST YET
 
-| **Contributors** | **Helpers** | **Reviewer** | **Translators** |
+|	**Contributors**	|	**Helpers**	|	**Reviewer**	|	**Translators**	|
 | --- | --- | --- | --- |
-| BlueMaxima | effigy | Black Project | adimosh |
-| bornemix | Germanium | duckblaster | mecatxis |
-| cathuria | Jorzi | effigy | Rimbok |
-| DylanDog | ODDity | Iluvalar | Tucalipe |
-| Flail13 | Berg | Mats | mtomi78 |
-| littlepig | NoQ | Merowingg | Romano FC |
-| MaNGusT | | Rman Virgil | mtomi78 |
-| NanoTech | | | olexandr1986 |
-| Neuralize | | | Alpha93 |
-| Olrox | | | Saberuneko |
-| stwf | | | urgood2 |
-| themousemaster | | | Amiral JCDG |
-| Watermelon | | | Emdek |
-| Zerovirus | | | Kreuvf |
-| Berg | | | |
+|	BlueMaxima		|	effigy		|	Black Project	|	adimosh			|
+|	bornemix		|	Germanium	|	duckblaster	|	mecatxis		|
+|	cathuria		|	Jorzi		|	effigy		|	Rimbok			|
+|	DylanDog		|	ODDity		|	Iluvalar	|	Tucalipe		|
+|	Flail13			|	Berg		|	Mats		|	mtomi78			|
+|	littlepig		|	NoQ		|	Merowingg	|	Romano FC		|
+|	MaNGusT			|			|	Rman Virgil	|	mtomi78			|
+|	NanoTech		|			|			|	olexandr1986		|
+|	Neuralize		|			|			|	Alpha93			|
+|	Olrox			|			|			|	Saberuneko		|
+|	stwf			|			|			|	urgood2			|
+|	themousemaster		|			|			|	Amiral JCDG		|
+|	Watermelon		|			|			|	Emdek			|
+|	Zerovirus		|			|			|	Kreuvf			|
+|	Berg			|			|			|				|
 
 
 
@@ -103,21 +103,21 @@
 ||=**Pumpkin--Original authors of Warzone 2100**=|
 | --- | --- |
 |||
-| Jim Bambra  |  Director of Projects |  |
-| Nick Cook  |  Director of Development |  |
-| Alex McLean  |  Head of Software Engineering |  |
-| Annette Bell  |  Software Engineer |  |
-| Tim Cannell  |  Software Engineer |  |
-| Paul Dunning  |  Software Engineer |  |
-| John Elliot  |  Software Engineer |  |
-| Gareth Jones  |  Software Engineer |  |
-| Alex Lee  |  Software Engineer |  |
-| Jeremy Sallis  |  Software Engineer |  |
-| Louise Anderson  |  Project Coordinator |  |
-| Pete Ball  |  Systems Manager |  |
-| Keith Ledger  |  Designer |  |
-| Pete Johnson  |  Graphic Artist |  |
-| Errol Kentli  |  Graphic Artist |  |
-| Kevin Wick  |  Graphic Artist |  |
-| Kevin Ayre  |  Graphic Artist /Mission Designer |  |
-| Martin Severn  |  Graphic Artist/Musician |
+| Jim Bambra | Director of Projects |
+| Nick Cook | Director of Development |
+| Alex McLean | Head of Software Engineering |
+| Annette Bell | Software Engineer |
+| Tim Cannell | Software Engineer |
+| Paul Dunning | Software Engineer |
+| John Elliot | Software Engineer |
+| Gareth Jones | Software Engineer |
+| Alex Lee | Software Engineer |
+| Jeremy Sallis | Software Engineer |
+| Pete Johnson | Graphic Artist |
+| Errol Kentli | Graphic Artist |
+| Kevin Wick | Graphic Artist |
+| Kevin Ayre | Graphic Artist / Mission Designer |
+| Martin Severn | Graphic Artist / Musician |
+| Keith Ledger | Designer |
+| Pete Ball | Systems Manager |
+| Louise Anderson | Project Coordinator |
