@@ -24,7 +24,7 @@ You will get the whole repo with all branches with that.
 When you've cloned the repo, do:
 
 ```
-git checkout -b --track master origin/master
+git checkout --track -b master origin/master
 ```
 
 That will make a local branch for master (you can do the same for qt or any of the others). The --track option might be the default, if not, you can make it default with `git config branch.autosetupmerge true`.
