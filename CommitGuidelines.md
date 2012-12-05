@@ -18,7 +18,7 @@
   4. [Fork](http://help.github.com/forking) the [Warzone Repo](https://github.com/Warzone2100/warzone2100) on github.
   5. Set up your personal fork to mirror your local repo.
 ```
-git remote add --mirror <name> <ssh-url-to-your-fork>
+git remote add --mirror=push <name> <ssh-url-to-your-fork>
 ```
  4. Create a [local branch](https://github.com/Warzone2100/old-trac-import/wiki/GitHowto#creatinga-local-branch) to hold your changes.
   * If your commits address a existing ticket add a line at the end of your commit messages that says: `Refs #1234` or `Fixes #1234` (for #1234) as appropriate (see [command guidelines](http://pastebin.com/mQwGgeDR) for more details).
