@@ -37,6 +37,6 @@ What aspects of the game this mod addon (or mod inside a map-mod) gets applied t
 An image giving an idea of what this addon is about. Should be a map preview for a map, and an in-game screenshot for a mod, if possible.
 
 ## Description
-Anything else you want people to know about your addon, in a free form. What did you intend to achieve with this addon, what sort of players will like it. What exactly your mod does, what player layout and game setting your map was designed for.
+Anything else you want people to know about your addon, in a free form: What did you intend to achieve with this addon? What sort of players will like it? What exactly does your mod do? What player layout and game setting was your map designed for?
 
 ## Game Version
