@@ -30,8 +30,10 @@
   * How many players are supported.
 
 ## Mod Type
+ * What aspects of the game this mod addon (or mod inside a map-mod) gets applied to.
 
 ## ScreenShot
+ * An image giving an idea of what this addon is about. Should be a map preview for a map, and an in-game screenshot for a mod.
 
 ## Description
 
