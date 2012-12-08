@@ -1,12 +1,11 @@
 [[TOC]]
 
 ## Title
- * Pick a title for your addon.
 
-
+Pick a title for your addon. It must not necessarily match the filename.
 
 ## License
- The license types can be:
+The license types can be:
 
   *  Public Domain or CC-0: Users can do whatever they want with your work.
   *  CC-BY-3.0 + GPLv2: As above, but users must attribute you when modifying/redistributing your work.
@@ -16,25 +15,28 @@
 
 
 ## Addon Type
- *  What kind of a addon is this, a map, a mod, a map-mod, or other (utility or something like that)
-
+What kind of a addon is this, a map, a mod, a map-mod, or other (utility or something like that)?
 
 ## Oil
- * How much oil is available
+How much oil is available on your map? 
 
 ## Bases
- * If there is support for full (Advanced), normal (default), or none base type.
+Select whether or not your map has base structures pre-placed:
 
+  *  'Advanced Bases' (bases include defensive structures), 
+  *  'Bases' (only some base structures are placed on the map)
+  *  'No Bases' (you start with, at most, a command center)
 
 ## Player Count
-  * How many players are supported.
+How many players are supported by your map?
 
 ## Mod Type
- * What aspects of the game this mod addon (or mod inside a map-mod) gets applied to.
+What aspects of the game this mod addon (or mod inside a map-mod) gets applied to.
 
 ## ScreenShot
- * An image giving an idea of what this addon is about. Should be a map preview for a map, and an in-game screenshot for a mod.
+An image giving an idea of what this addon is about. Should be a map preview for a map, and an in-game screenshot for a mod, if possible.
 
 ## Description
+Anything else you want people to know about your addon, in a free form. What did you intend to achieve with this addon, what sort of players will like it. What exactly your mod does, what player layout and game setting your map was designed for.
 
 ## Game Version
