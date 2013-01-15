@@ -6,10 +6,10 @@
 
 	![warzone2100a.png](/Download/warzone2100a.png)
 
-### 3.1 rc 3 / 2012-08-20 
-^This is our active, and soon to be "stable" release.  Please test this version to make the game more stable.^
+### 3.1.0 / 2012-12-09 
+^This is our active, "stable" release.^
 
-| [Windows installer | Mac downloads  | Source code tarball](http://sourceforge.net/projects/warzone2100/files/releases/3.1_rc3/)  |
+| [Windows installer | Mac downloads  | Source code tarball](http://sourceforge.net/projects/warzone2100/files/releases/3.1.0/)  |
 | --- | --- | --- |
 
 
@@ -18,7 +18,7 @@ Useful link: [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/
 
 
 
-### Last "stable" release 2.3.9 / (Unsupported! Try the Beta builds instead) / 2011-10-23
+### Last "stable" release 2.3.9 / (Unsupported! Try 3.1.0 instead!) / 2011-10-23
 ^This is the last in this series, we will **not** provide support or any updates for this version.^
 
 | [Windows installer | Mac downloads | Source code](http://sourceforge.net/projects/warzone2100/files/archive/2.3.9/)^[1]^  | ~62 MB |
