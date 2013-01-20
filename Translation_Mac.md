@@ -42,7 +42,7 @@ The part before the '=' is the key, do not change this; the part after that is w
 
 ## Getting your changes published
 
-When you are finished open a [/newticket?operating_system=Mac+OS&component=Data%3A+Translation&type=patch new ticket] (if you do not use this link be sure to set the type to 'patch', the OS to 'Mac 'and the component to 'Data: Translation').  Make sure you mention the language code the .strings file is for.
+When you are finished open a [/newticket?operating_system=Mac+OS+10.8&component=Translation&type=patch new ticket] (if you do not use this link be sure to set the type to 'patch', the OS to 'Mac 'and the component to 'Data: Translation').  Make sure you mention the language code the .strings file is for.
 
 Make sure you are adding to the latest translation file, so that you aren't duplicating work that other people have already done.
 
