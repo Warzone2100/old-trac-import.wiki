@@ -41,6 +41,7 @@ The Mac has three versions, novideo, LQvideo, and HQvideo.
 | [sequences.wz (higher quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/high-quality-en/sequences.wz/download)^[2]^ | ~945 MB |
 | --- | --- |
 | [sequences.wz (standard quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/standard-quality-en/sequences.wz/download) ^[2]^ | ~545 MB |
+| [sequences.wz (standard quality videos in German)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/standard-quality-de/sequences.wz/downloadd) ^[2]^ | ~500 MB |
 | [sequences.wz (low quality videos)](http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/low-quality-en/sequences.wz/download)^[2]^ | 169 MB |
 
 ^[2]^ Place `sequences.wz`  in
@@ -65,7 +66,7 @@ Recommended minimum hardware:
 Operating system - one of:
 
  * Windows 2000 or higher
- * Mac OS X 10.4 or higher
+ * Mac OS X 10.5 or higher
  * Linux or BSD
 
 You will most likely need the latest version of the drivers for your video card.
@@ -77,8 +78,7 @@ You will most likely need the latest version of the drivers for your video card.
 
 ### Note for OS X
 
- 1. You need X11 installed (should come by default since 10.5), which can be found on the install DVD .
- 2. If you have a Nvidia based Mac on 10.5.6-10.5.9, there is a bug that makes the game look wrong. To fix, upgrade to 10.6 or higher, or use [these custom Nvidia drivers](http://www.insanelymac.com/forum/lofiversion/index.php/t132089.html).
+If you have a Nvidia based Mac on 10.5.6-10.5.9, there is a bug that makes the game look wrong. To fix, upgrade to 10.6 or higher, or use [these custom Nvidia drivers](http://www.insanelymac.com/forum/lofiversion/index.php/t132089.html).
 
 ### Warzone on Linux
 
