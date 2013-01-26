@@ -15,7 +15,7 @@ You always start the file with
   PIE 2
 TYPE 200
 
-This indicates the version number (2) and type (200 - textured model) of the file. Right now, you do not want to change these. The type is not used, but should be 200 for backwards compatibility.
+This indicates the version number (2) and type (200 - textured model) of the file. The type should be 200 for textured models, and 10200 for texture models with a team colour mask texture. In this case, there should be a 'page-N_tcmask.png' texture to go with the model's ordinary texture.
 
 ### TEXTURE
 
@@ -49,11 +49,10 @@ This starts a list of polygon faces. As above, each line should be indented with
 
 ** Flags **
 The flags are in hexadecimal notation.
- * +200 means the polygon is textured. If this is set (and it almost ALWAYS is) you must include a texture data block.
- * +800 means that the polygon's texture is not filtered (i.e. will pixelate).  It was supposedly used to indicate that the polygon's texturemapping includes transparent areas, but it's unclear what the reason for this was.
- * +2000 means that the polygon is not to be culled on its back side. (Should work for 2.3 and prior, but is obsolete for trunk. Use 'simplipie' ([source:tools/conversion/simplipie.c@master) tool to fix any issues that are caused by this change).
+ * +200 means the polygon is textured. If this is set (and it usually is) you must include a texture data block.
+ * +2000 means that the polygon is not to be culled on its back side. (Should work for 2.3 and prior, but is obsolete for 3.1. Use 'simplipie' ([source:tools/conversion/simplipie.c@master) tool to fix any issues that are caused by this change).
  * +4000 means the polygon's texture has a team colour or animation frames available. If this is set, you must include an animation data block as described below.
- * There are other flags defined in the original Warzone source code, but many of them are obsolete and unused.
+ * There are other flags defined in the original Warzone source code, but they are obsolete and unused.
 
 Other flags:
 
