@@ -47,7 +47,7 @@
 
 5. In the build directory/warzone directory for in-tree builds execute `autogen.sh`.
 
-6. Run configure (in the build directory/warzone directory for in-tree builds). In `--with-installer-extdir="/mingw-cross/usr/i686-pc-mingw32` replace `mingw-cross-env-dir` with the one you are using:
+6. Run configure (in the build directory/warzone directory for in-tree builds). In `--with-installer-extdir="/mingw-cross-env/usr/i686-pc-mingw32` replace `mingw-cross-env` with the one you are using:
     ```
     ./configure --host=i686-pc-mingw32 --enable-static PKG_CONFIG=i686-pc-mingw32-pkg-config \
             CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++" \
