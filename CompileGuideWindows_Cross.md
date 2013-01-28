@@ -1,12 +1,14 @@
 ## Steps for using Mingw-cross-env
 1.  Install the mingw-cross-env requirements: http://mingw-cross-env.nongnu.org/#requirements
+
 2.  Download mingw-cross-env:
     ```
     git clone -b stable https://github.com/mxe/mxe.git
     ```
     **Note:** The commands below use `mingw-cross-env/` as the base directory where mingw-cross-env resides. Replace this with the path you actually use, e.g. `/opt/mingw/`.
 
-    **Second note:** The install step includes setting your PATH variable to include `mingw-cross-env/usr/bin`.    
+    **Second note:** The install step includes setting your PATH variable to include `mingw-cross-env/usr/bin`.
+
 3. Build gcc and Warzone requirements (in `mingw-cross-env/`):
     ```
     make gcc JOBS=4 zlib bfd gettext jpeg libpng ogg vorbis openal theora qt sdl physfs glew freetype fontconfig fribidi libiberty
@@ -43,19 +45,21 @@
     ```
     to `mingw-cross-env/usr/i686-pc-mingw32/etc/fonts/`
 
-5. Execute `autogen.sh` then configure like so (in the build directory / warzone directory for in-tree builds):
+5. In the build directory/warzone directory for in-tree builds execute `autogen.sh`.
+
+6. Run configure (in the build directory/warzone directory for in-tree builds). In `--with-installer-extdir="/mingw-cross-env/usr/i686-pc-mingw32` replace `mingw-cross-env-dir` with the one you are using:
     ```
     ./configure --host=i686-pc-mingw32 --enable-static PKG_CONFIG=i686-pc-mingw32-pkg-config \
             CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++" \
             CFLAGS="-pipe -m32 -march=i686 -O2 -g -gstabs -g3" \
             CXXFLAGS="-pipe -m32 -march=i686 -O2 -g -gstabs -g3 -fno-exceptions" \
-            --enable-installer --with-installer-extdir="/mingw-cross-env-dir/usr/i686-pc-mingw32" \
+            --enable-installer --with-installer-extdir="/mingw-cross-env/usr/i686-pc-mingw32" \
             --with-installer-version="2.46.0.0" --disable-debug
     ```
-    And run 
+
+7. Build using `make`:
     ```
     make
-    ```
-    after.# Attachments
+    ```# Attachments
 
 - [mxe_files.tar.xz](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/CompileGuideWindows/Cross/mxe_files.tar.xz)
