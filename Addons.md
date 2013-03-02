@@ -12,7 +12,8 @@ Note, respect other people's license!
 
 * You must give credit to the original author if you based your work off their work, and they allow changes to their work.
 
-* Do not upload anything that can be considered offensive.
+* Do not upload anything that can be considered offensive. You will be warned on the first occasion, and banned on the next.
+* Do not use profanities in the addon description, title, or content.
 * Do not upload old maps unless you are the author.  (We need a license for everything!)
 
 
@@ -31,6 +32,7 @@ Once your addon has been approved, you will see it in the main list, where peopl
 * Don't try to vote stuff.  You will get banned for attempting to do this.
 * Don't argue with the moderator, if you have a issue that can't be solved, then go back to your thread that you started in [Addon discussions](http://forums.wz2100.net/viewforum.php?f=49) and politely engage in conversation there. 
 * Don't upload indiscriminately, this isn't a contest to see who can upload the most things.  We want quality addons.
- 
+* Staff members can and will pull questionable content.
+
 
 
