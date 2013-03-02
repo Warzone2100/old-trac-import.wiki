@@ -5,7 +5,7 @@ Now that you have made a addon, and you wish to share with the rest of the commu
 In [Addon discussions](http://forums.wz2100.net/viewforum.php?f=49), you ask people to test your addon, and give you feedback.
 Once all the issues have been ironed out, and it works, **and you don't get any warnings/errors messages** in your [log files](http://developer.wz2100.net/wiki/FileLocations), then it is time to upload your creation to [Addons](http://addons.wz2100.net).
 
-Note, respect other peoples license!
+Note, respect other people's license!
 
 
 * You are **not** allowed to upload addons that are not made by yourself.
