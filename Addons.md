@@ -29,7 +29,7 @@ Once your addon has been approved, you will see it in the main list, where peopl
 **Note:**
 
 * Don't try to vote stuff.  You will get banned for attempting to do this.
-* Don't argue with the moderator, if you have a issue that you can't be solved, then go back to your thread that you started in [Addon discussions](http://forums.wz2100.net/viewforum.php?f=49) and politely engage in conversation there. 
+* Don't argue with the moderator, if you have a issue that can't be solved, then go back to your thread that you started in [Addon discussions](http://forums.wz2100.net/viewforum.php?f=49) and politely engage in conversation there. 
 * Don't upload indiscriminately, this isn't a contest to see who can upload the most things.  We want quality addons.
  
 
