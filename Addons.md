@@ -8,14 +8,13 @@ Once all the issues have been ironed out, and it works, **and you don't get any 
 Note, respect other people's license!
 
 
-* You are **not** allowed to upload addons that are not made by yourself.
-
+* You are **not** allowed to upload addons that are not made by yourself. If this is a team effort, note that in the appropriate field.
 * You must give credit to the original author if you based your work off their work, and they allow changes to their work.
 
 * Do not upload anything that can be considered offensive. You will be warned on the first occasion, and banned on the next.
 * Do not use profanities in the addon description, title, or content.
 * Do not upload old maps unless you are the author.  (We need a license for everything!)
-
+* All forum/IRC rules still apply as well.
 
 
 Once you have uploaded your addon, it will be put in a **moderation queue**.
