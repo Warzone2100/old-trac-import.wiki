@@ -63,9 +63,9 @@ Another thing you should definitely consider using is snowy huts aka log cabins.
 
 ## Making maps for v3.0+
 
-Current v3.0 texture set is extremely beautiful, but suffers a few playability problems. The similarity between gravel and cliff is especially painful. [This map](http://addons.wz2100.net/map/milkyway) is a good example of what you should **not** do, even though it looks well in v2.3.
+Current v3.0 texture set is extremely beautiful, but suffers a few playability problems. The similarity between gravel and cliff is especially painful. [Broken link] is a good example of what you should **not** do, even though it looks well in v2.3.
 
-[Here](http://addons.wz2100.net/map/starfish) is an example of a map created specially for the new renderer. It makes use of direct grass-to-cliff transitions and avoids the use of gravel as much as possible. Also, with the new renderer, you loose your [icecaps](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#icecaps) painting capabilities, but you can still freely mix snow and snowy cliffs into the mountains.
+[broken link] is an example of a map created specially for the new renderer. It makes use of direct grass-to-cliff transitions and avoids the use of gravel as much as possible. Also, with the new renderer, you loose your [icecaps](https://github.com/Warzone2100/old-trac-import/wiki/MappingTipsRockies#icecaps) painting capabilities, but you can still freely mix snow and snowy cliffs into the mountains.
 
 Another nice example is given [WarzoneForum:7687#p78850 here]. This time, the map consists only of snow and water, which turns it into a beautiful winter landscape.
 
