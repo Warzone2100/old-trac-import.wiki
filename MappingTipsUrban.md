@@ -60,7 +60,7 @@ First of all: Urban tileset looks extremely beautiful in v3.0+. Even if you simp
 
 ### Twilight tileset
 
-This is a rather curious tile type remix. Blue ground is [used as cliffs](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#reassigningtiletypes), and cliff texture can is painted as one of the different ground types. Its cliffs still suffer from [v3.0+ off-by-one problems](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#off-by-oneproblems), but blue looks pretty crisp anyway. [This map](http://addons.wz2100.net/map/monocot) serves as an example:
+This is a rather curious tile type remix. Blue ground is [used as cliffs](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#reassigningtiletypes), and cliff texture can is painted as one of the different ground types. Its cliffs still suffer from [v3.0+ off-by-one problems](https://github.com/Warzone2100/old-trac-import/wiki/MappingTips#off-by-oneproblems), but blue looks pretty crisp anyway. [Broken Link] serves as an example:
 
 ![twilight.jpg](/MappingTipsUrban/twilight.jpg)# Attachments
 
