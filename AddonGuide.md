@@ -39,4 +39,7 @@ An image giving an idea of what this addon is about. Should be a map preview for
 ## Description
 Anything else you want people to know about your addon, in a free form: What did you intend to achieve with this addon? What sort of players will like it? What exactly does your mod do? What player layout and game setting was your map designed for?
 
+## Forum thread
+It is strongly encouraged to have a forum link about your addon so people can give you feedback.
+
 ## Game Version
