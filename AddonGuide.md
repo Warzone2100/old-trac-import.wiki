@@ -19,6 +19,10 @@ What kind of a addon is this, a map, a mod, a map-mod, or other (utility or some
 
 ## Oil
 How much oil is available on your map? 
+  *  Low: 0 to 8 oils per player.
+  *  Medium: 9 to 15 oils per player.
+  *  High: 16 to 24 oils per player.
+  *  Extreme: 25 or more oils per player.
 
 ## Bases
 Select whether or not your map has base structures pre-placed:
