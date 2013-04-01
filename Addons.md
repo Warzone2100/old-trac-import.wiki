@@ -33,5 +33,9 @@ Once your addon has been approved, you will see it in the main list, where peopl
 * Don't upload indiscriminately, this isn't a contest to see who can upload the most things.  We want quality addons.
 * Staff members can and will pull questionable content.
 
-
+**Oil Definitions**
+* 8 and under low per base
+* 9-15 med per base
+* 16-24 high per base
+* 25+ extreme per base
 
