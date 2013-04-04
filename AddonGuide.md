@@ -24,12 +24,14 @@ How much oil is available on your map?
   *  High: 16 to 24 oils per player.
   *  Extreme: 25 or more oils per player.
 
-## Bases
-Select whether or not your map has base structures pre-placed:
+This includes not only the oil players have in their bases, but also oils they can capture. That is, you simply divide the total amount of oils on the map by the amount of players. For example, Sk-Startup default map has 9.5 oils per player, which makes it a medium-oil map.
 
-  *  'Advanced Bases' (bases include defensive structures), 
-  *  'Bases' (only some base structures are placed on the map)
-  *  'No Bases' (you start with, at most, a command center)
+## Bases
+Does your map have many different structures and units pre-placed for the players?
+
+  *  No Bases: only trucks and command center, which are required anyway.
+  *  Bases: some base structures are pre-built, like factories, labs, or power generators.
+  *  Advanced Bases: bases include defensive structures, such as towers or bunkers.
 
 ## Player Count
 How many players are supported by your map?
@@ -47,3 +49,4 @@ Anything else you want people to know about your addon, in a free form: What did
 It is strongly encouraged to have a forum link about your addon so people can give you feedback.
 
 ## Game Version
+The latest version of Warzone 2100 your addon works with. 
