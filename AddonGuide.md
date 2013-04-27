@@ -20,9 +20,9 @@ What kind of a addon is this, a map, a mod, a map-mod, or other (utility or some
 ## Oil
 How much oil is available on your map? 
   *  Low: 0 to 8 oils per player.
-  *  Medium: 9 to 15 oils per player.
-  *  High: 16 to 24 oils per player.
-  *  Extreme: 25 or more oils per player.
+  *  Medium: over 8 to 15 oils per player.
+  *  High: over 15 to 24 oils per player.
+  *  Extreme: over 24 oils per player.
 
 This includes not only the oil players have in their bases, but also oils they can capture. That is, you simply divide the total amount of oils on the map by the amount of players. For example, Sk-Startup default map has 9.5 oils per player, which makes it a medium-oil map.
 
