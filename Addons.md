@@ -35,7 +35,7 @@ Once your addon has been approved, you will see it in the main list, where peopl
 
 **Oil Definitions**
 * 8 and under low per base
-* 9-15 med per base
-* 16-24 high per base
-* 25+ extreme per base
+* over 8-15 med per base
+* over 15-24 high per base
+* over 24 extreme per base
 
