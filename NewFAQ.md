@@ -1,6 +1,6 @@
 [[TOC]]
 
-## Installation
+## Installation issues
 
 ### Why does my antivirus program say the installer has a virus...?
 
@@ -20,7 +20,7 @@ As the licensing regarding translated videos is a bit unclear, we currently only
 
 Since manual conversion is complicated, we recommend using our already converted files. If you really want to do it yourself, you need to compile rpl2avi, convert the original RPL files into the AVI format, then encode those to Ogg/Theora/Vorbis. Music is also in Ogg/Vorbis format.
 
-## Troubleshooting
+## General troubleshooting
 
 ### Help! Warzone will not launch on my Mac.
 
@@ -68,4 +68,43 @@ If you experience "stuttering" during the game, when the game halts for fraction
 
 ### Help! My game is crashing every time after 5 minutes.
 
-There is a known issue in Intel graphics drivers on windows that causes that. If your [crash dump](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#crashdumps) (Warzone2100.RPT file) mentions **ig4icd32.dll**, then please try turning off shaders. There is nothing else that we can do to fix it for Intel people, so please report all bugs to Intel so they can fix their problems! 
+There is a known bug in Intel graphics drivers on windows that causes that. If your [crash dump](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#crashdumps) (Warzone2100.RPT file) mentions **ig4icd32.dll**, then please try turning off shaders or updating the drivers to the latest version. If you believe this is not the case, please report a bug.
+
+### How do I enable cheats?
+
+If you are stuck, and need an extra edge in the singleplayer campaign, take a look at [Cheats](http://guide.wz2100.net/cheats).
+
+## Installing addons
+
+### How do I install a map?
+
+After downloading a map from a website, put it into the **maps** folder inside your config folder. 
+
+The location of the config folder depends on your operating system, see [File Locations](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#maps) for more details.
+
+Another way to get more maps is to participate in online games. Whenever you enter a game that is played on a map that you do not have, the map is automatically downloaded and stored in the same folder.
+
+### Why do some maps have some weird digits and letters in their file name?
+
+When you are downloading a map upon joining a multiplayer game, its [SHA-256 checksum](http://en.wikipedia.org/wiki/SHA-2) is appended to the file name. It allows supporting multiple maps with the same in-game name, without forcing them to have the same file name or overwriting each other. You also see this checksum for all maps you installed, so that it were easier to distinguish between them. 
+
+### What is a "mod" and how do I install it?
+
+A mod is a modification to the game data, packed into a single file you can download and install. Once you install it, it changes some aspects of the game, such as graphics, weapon strength, campaign difficulty or skirmish computer player behaviour. If you want to play a multiplayer game with some mod installed, all players need to have the same mod installed: unlike maps, mods are not auto-downloaded.
+
+There are two ways of installing a mod; you can choose the one that seems easier or more convenient for you. 
+
+* One is to put the mod .wz file into the **mods/autoload** folder inside your config folder. To remove the mod you would need to delete the file. You will not be able to join regular multiplayer games until you remove it!
+
+* Another way is to put the mod into one of the following folders: **mods/global** for the mods that affect everything, **mods/campaign** for mods that only affect campaign, or **mods/multiplay** for mods that affect only skirmish or multiplayer games; mods from these folders are not auto-loaded, and you would need to specify them on the [command line](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#data) to make sure they are enabled. 
+
+The location of the config folder depends on your operating system, see [File Locations](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#mods) for more details.
+
+### I have installed a mod, but the game is not working!
+
+Unlike maps, compatibility of different game versions with different user-made mods is not guaranteed. You need to ask the person who made the mod to update it to the recent version.
+
+### What is a "map-mod" and how do I install it?
+
+A map-mod is a map with a mod packed inside it. For instance, maps with custom terrain textures are made that way. The mod packed inside the map affects only games on this map. It also gets downloaded when you join the multiplayer game. Essentially, you can always use a map-mod as a regular map with certain customizations applied to it. The only difference is that it is not guaranteed that the mod inside a map-mod will be compatible with the current version of the game.
+
