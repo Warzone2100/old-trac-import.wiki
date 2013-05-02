@@ -32,7 +32,7 @@ If you are getting an error like:
      Reason: image not found 
 ```
 
-This means that you do not have X11 properly installed; to fix this (re)install X11 from your system disk.
+This means that you do not have X11 properly installed; to fix this (re)install X11 from your system disk. If you are running 10.5 you may instead download and install XQuartz.
 
 ### How do I change my screen resolution?
 
@@ -90,13 +90,15 @@ When you are downloading a map upon joining a multiplayer game, its [SHA-256 che
 
 ### What is a "mod" and how do I install it?
 
-A mod is a modification to the game data, packed into a single file you can download and install. Once you install it, it changes some aspects of the game, such as graphics, weapon strength, campaign difficulty or skirmish computer player behaviour. If you want to play a multiplayer game with some mod installed, all players need to have the same mod installed: unlike maps, mods are not auto-downloaded.
+A mod is a modification to the game data, packed into a single file you can download and install. Once you install it, it changes some aspects of the game, such as graphics, weapon strength, campaign difficulty or skirmish computer player behaviour. 
+
+If you want to play a multiplayer game with some mod installed, all players need to have the same mod installed: unlike maps, mods are not auto-downloaded. All mods that are currently installed are listed in the top left corner of the screen.
 
 There are two ways of installing a mod; you can choose the one that seems easier or more convenient for you. 
 
-* One is to put the mod .wz file into the **mods/autoload** folder inside your config folder. To remove the mod you would need to delete the file. You will not be able to join regular multiplayer games until you remove it!
+   * One is to put the mod .wz file into the **mods/autoload** folder inside your config folder. To remove the mod you would need to delete the file. You will not be able to join regular multiplayer games until you remove it!
 
-* Another way is to put the mod into one of the following folders: **mods/global** for the mods that affect everything, **mods/campaign** for mods that only affect campaign, or **mods/multiplay** for mods that affect only skirmish or multiplayer games; mods from these folders are not auto-loaded, and you would need to specify them on the [command line](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#data) to make sure they are enabled. 
+   * Another way is to put the mod into one of the following folders: **mods/global** for the mods that affect everything, **mods/campaign** for mods that only affect campaign, or **mods/multiplay** for mods that affect only skirmish or multiplayer games; mods from these folders are not auto-loaded, and you would need to specify them on the [command line](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#data) to make sure they are enabled. With this method you can create multiple desktop shortcuts for running Warzone 2100 with different mods.
 
 The location of the config folder depends on your operating system, see [File Locations](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#mods) for more details.
 
@@ -107,4 +109,8 @@ Unlike maps, compatibility of different game versions with different user-made m
 ### What is a "map-mod" and how do I install it?
 
 A map-mod is a map with a mod packed inside it. For instance, maps with custom terrain textures are made that way. The mod packed inside the map affects only games on this map. It also gets downloaded when you join the multiplayer game. Essentially, you can always use a map-mod as a regular map with certain customizations applied to it. The only difference is that it is not guaranteed that the mod inside a map-mod will be compatible with the current version of the game.
+
+### I have a map (mod) in .wdg format, will it work?
+
+Maps and mods must be in .wz files; the old .wdg addon format of the original game is incompatible with the current version of Warzone 2100. Please ask on [the forum](http://forums.wz2100.net/viewforum.php?f=5) if you need to convert an old .wdg map or mod to the new format.
 
