@@ -20,6 +20,8 @@ As the licensing regarding translated videos is a bit unclear, we currently only
 
 Since manual conversion is complicated, we recommend using our already converted files. If you really want to do it yourself, you need to compile rpl2avi, convert the original RPL files into the AVI format, then encode those to Ogg/Theora/Vorbis. Music is also in Ogg/Vorbis format.
 
+----
+
 ## General troubleshooting
 
 ### How do I change my screen resolution?
@@ -61,6 +63,8 @@ There is a known bug in Intel graphics drivers on windows that causes that. If y
 ### How do I enable cheats?
 
 If you are stuck, and need an extra edge in the singleplayer campaign, take a look at [Cheats](http://guide.wz2100.net/cheats).
+
+----
 
 ## Installing addons
 
