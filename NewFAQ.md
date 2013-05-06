@@ -22,18 +22,6 @@ Since manual conversion is complicated, we recommend using our already converted
 
 ## General troubleshooting
 
-### Help! Warzone will not launch on my Mac.
-
-If you are getting an error like:
-
-```
-    dyld: Library not loaded: /usr/X11R6/lib/libfontconfig.1.dylib
-     Referenced from: Warzone.app/Contents/MacOS/../Frameworks/QuesoGLC.framework/Versions/A/QuesoGLC
-     Reason: image not found 
-```
-
-This means that you do not have X11 properly installed; to fix this (re)install X11 from your system disk. If you are running 10.5 you may instead download and install XQuartz.
-
 ### How do I change my screen resolution?
 
 The resolution can be changed in game by using the options menu:
