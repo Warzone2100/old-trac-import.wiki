@@ -1,6 +1,6 @@
 Warzone 2100 Hints & Tips:
 
-
+------
 
 "Right-click on factories to set defaults for the units they produce, such as how low the units' health needs to be before they'll retreat for repairs."
 
