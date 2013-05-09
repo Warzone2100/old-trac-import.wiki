@@ -2,62 +2,73 @@
 
 ------
 [[TOC]]
-## "Right Click" menus
+## Interface
 
-Right-click on factories to set defaults for the units they produce, such as how low the units' health needs to be before they'll retreat for repairs. This can also be done by right clicking unit(s).
+Right-click on factories to set defaults for the units they produce, such as how low the units' health needs to be before they'll retreat for repairs. This can also be done by right clicking individual units.
 
-## Minimize Losses
+## Minimizing Losses
 
 Units that are set to retreat at medium or heavy damage will automatically go to the nearest Repair Facility for repairs. If no Repair Facilities are present, then they'll return to your Command Center instead.
 
-Set units to auto-retreat at medium damage to reduce losses in the early game.
+Set units to auto-retreat at medium damage to minimize losses in the early game.
 
 If you can't repair them, recycle badly damaged units to get half of the power used in producing them back.
 
 When recycling units, keep in mind that their experience levels are transferred to newer units that are produced from the Factory.
 
-## Campaign
+## Experience
+
+As your units kill enemy units and structures, they gain experience. More experienced units are faster, more accurate, take less damage, and are more likely to evade enemy projectiles, than less experienced units.
+
+## Singleplayer Campaign
 
 During the singleplayer campaign, try to keep your units, especially your more experienced ones, alive. The bonuses provided by highly experienced units (such as Elite, Special, and Hero rank) can really help you out as you start to go up against more advanced enemies later on.
 
 ## Construction Droids
 
-Your trucks/combat engineers can not only build new structures, but they can also repair them.
+Your trucks/combat engineers can not only build new structures, but they can repair them as well.
 
 Structures that are demolished by a truck will give you half of the power used to build them back.
 
+Assign additional trucks and combat engineers to building a structure that's already under construction to speed up the construction process.
+
 ## Unit Design
 
-When designing units, be mindful of how heavy your units's components are. If your unit's engine power can't handle the extra weight, then the unit will move slower than usual.
+When designing units, be mindful of how heavy their components are. If your unit's engine power can't handle the extra weight, then the unit will move slower than usual.
 
-Researching engine upgrades doesn't necessarily increase the unit's speed. Rather, they increase engine power, allowing them to carry heavier components without slowing down the unit my making it overweight.
+Researching engine upgrades doesn't necessarily increase the unit's speed. Rather, they increase engine power, allowing them to carry heavier components without slowing down the unit by making it overweight.
 
-Cannons grant additional HP to vehicles, but they are heavy turrets, and will create a slow moving units.
+## Weapons
 
-## Damage Modifiers
 Machineguns are especially effective against cyborgs, but they deal little damage against tracked vehicles.
 
-Rockets and Missiles are ineffective against cyborgs, unless they're Mini-Rocket Arrays or Seraph Missile Arrays.
+Cannons grant additional HP to vehicles, but they are heavy turrets, meaning that vehicles that mount cannons will require strong engines to support them without slowing them down.
 
-Flamers are powerful early-game weapons, but they have shorter range than most other weapons, and deal very little damage towards Hardpoints.
+Most rockets and missiles are strong against tanks, but weak against cyborgs. However, the Mini-Rocket Array and Seraph Missile Array are strong against cyborgs, but weak against tanks.
+
+Flamers are powerful early-game weapons, dealing heavy damage towards cyborgs and vehicles alike, but they have shorter range than most other weapons, and deal very little damage towards Hardpoints.
 
 Flamers and Bunker Busters deal massive damage against Bunkers.
 
 ## Artillery Control
 
-Sensor units and commanders can be used to designate targets for artillery structures. You'll need to assign artillery units to enable them to attack what the sensor or commander is targeting. Emplacements will attack on the sensor or commander units target.
+Sensor units and commanders can be used to designate targets for artillery units and structures. While artillery "structures" will automatically fire at any enemies detected by your sensors or commanders, you'll need to assign artillery "units" to the sensor or commander.
 
-If enemy artillery is harassing you, then consider building Counter-Battery (CB) Radars. Any artillery units assigned to the CB Radar will automatically target enemy artillery that fire at units and structures near the CB Radar. 
-
-Unlike artillery units, artillery structures will automatically fire at enemies (within their range) that are spotted by any of your sensors, CB Radars, or commanders."
+If enemy artillery is harassing you, then consider building counter-battery (CB) radars. Any artillery structures, as well as artillery units that are assigned to the CB radar, will automatically target enemy artillery that fire at units and structures near the CB radar.
 
 ## Commanders
 
 Assigning direct-fire units to commanders will cause them to operate as if they were the same experience level as the commander, or one experience level higher if already of a higher rank than the commander.
 
-Units assigned to a commander that is set to retreat at medium or heavy damage will return to the battle after they have been repaired.
+Units that are assigned to a commander, that is set to retreat at medium or heavy damage, will automatically return to the battle after they have been repaired.
 
-A commander must gain experience to increase the number of direct fire units that can be assigned to it. Indirect fire units are limited only by the maximum number of units allowed to be produced (150).
+Although commanders can be assigned as many indirect fire units as they like, they must gain experience to increase the number of direct fire units that can be assigned to them.
+
+Commanders and sensors can gain experience whenever units assigned to them kill enemy units or structures.
+
+You can assign factories to commanders through the orders menu (right click on the commander). Units produced from factories that are assigned to commanders will automatically be assigned to these commanders, and factories assigned to commanders will halt production when the commander is at its command limit.
+
+You can assign commanders to the "fire support" role through the orders menu (right click on the commander). All artillery structures will automatically fire on whatever the commander is targeting.
 
 ## Build Modules
 
@@ -75,10 +86,18 @@ VTOLs and Transports cannot be built in a regular Factory. Instead, they can onl
 
 VTOLs have limited ammo capacities, so you'll need to build VTOL Rearming Pads to allow them to replenish their ammo supplies.
 
-Like ground units, VTOL units can be designed with turrets that are effective to combat against tanks, other VTOL, or both.
+Like ground units, VTOL units can be designed with turrets that are effective against tanks, cyborgs, structures, and/or other VTOLs.
 
 ## Strategy
 
 Oil Derricks cost power to build, so you'll need to think carefully about whether or not to build them on contested territory away from your main base.
 
 While hunkering down in your base (aka turtling) may provide yourself with optimal defense against an imminent attack, you risk letting your opponents claim derricks outside of your territory, which would allow them to use the extra oil to outclass you in production. Over time, they'll gradually wear down your defenses through sheer numbers.
+
+Build at least one factory and research facility before building your command center. This will allow you to produce some trucks, and research Machineguns, before your command center is built.
+
+Never start a match by building a power generator or oil derricks! You start with enough power to build at least one factory and research facility, a command center, and a few trucks, before you'll need to build a power generator and at least 4 derricks.
+
+Starting the match by building a factory, then a research facility, then a command center, will allow you to get Machinegun Viper Wheels out as early as possible.
+
+Starting the match by building a research facility, then a factory, then a command center, will give you an early lead in terms of research.
