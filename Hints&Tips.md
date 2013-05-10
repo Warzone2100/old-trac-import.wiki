@@ -4,7 +4,7 @@
 [[TOC]]
 ## Interface
 
-Right-click on factories to set defaults for the units they produce, such as how low the units' health needs to be before they'll retreat for repairs. This can also be done by right clicking individual units.
+Right-click on factories to set defaults for the units they produce, such as how low the unit's health needs to be before they'll retreat for repairs. This can also be done by right clicking individual units.
 
 ## Minimizing Losses
 
@@ -62,7 +62,7 @@ Assigning direct-fire units to commanders will cause them to operate as if they 
 
 Units that are assigned to a commander, that is set to retreat at medium or heavy damage, will automatically return to the battle after they have been repaired.
 
-Although commanders can be assigned as many indirect fire units as they like, they must gain experience to increase the number of direct fire units that can be assigned to them.
+Although commanders can have as many indirect fire units as can be produced assigned, they must gain experience to increase the number of direct fire units that can be assigned to them.
 
 Commanders and sensors can gain experience whenever units assigned to them kill enemy units or structures.
 
