@@ -101,3 +101,12 @@ Never start a match by building a power generator or oil derricks! You start wit
 Starting the match by building a factory, then a research facility, then a command center, will allow you to get Machinegun Viper Wheels out as early as possible.
 
 Starting the match by building a research facility, then a factory, then a command center, will give you an early lead in terms of research.
+
+## Iluvalar (to be sorted ?)
+A unit that don't shoot is a bit like shooting on yourself.
+
+Research what you use, use what you research. 
+
+Mortars are no walls.
+
+Defences walls are meant to be between you and your opponent. Not between you are your team mates.
