@@ -80,9 +80,13 @@ Alternatively:
 | --datadir=DIR | Set default datadir to DIR |
 | --- | --- |
 | --configdir=DIR | Set the location of game settings and save games to DIR |
-| --mod=MOD | Enable global modification MOD |
-| --mod_ca=MOD | Enable campaign only modification MOD |
-| --mod_mp=MOD | Enable multiplay only modification MOD |
+
+### Installing Mods
+
+| --mod MOD | Enable global modification MOD |
+| --- | --- |
+| --mod_ca MOD | Enable campaign only modification MOD |
+| --mod_mp MOD | Enable multiplay only modification MOD |
 
 
 ## Specifying mods
