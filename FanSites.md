@@ -3,6 +3,9 @@
 
 If you wish to have your language fan site included please message the [Staff](http://forums.wz2100.net/memberlist.php?mode=viewprofile&u=7070) account in forum.
 
+|French Forum|http://warzone2100.fr/|
+| --- | --- |
+
 
 # Attachments
 
