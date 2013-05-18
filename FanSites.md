@@ -6,7 +6,7 @@ If you wish to have your language fan site included please message the [Staff](h
 |![http://developer.wz2100.net/raw-attachment/wiki/FanSites/french.png](http://developer.wz2100.net/raw-attachment/wiki/FanSites/french.png)|French Forum|http://warzone2100.fr/|
 | --- | --- | --- |
 |![http://developer.wz2100.net/raw-attachment/wiki/FanSites/german.png](http://developer.wz2100.net/raw-attachment/wiki/FanSites/german.png)|German|http://warzone2100.de|
-|Russian|http://wz2100.info/|
+|![http://developer.wz2100.net/raw-attachment/wiki/FanSites/russian.png](http://developer.wz2100.net/raw-attachment/wiki/FanSites/russian.png)|Russian|http://wz2100.info/|
 |Polish|http://wz2100.blogspot.com|
 # Attachments
 
