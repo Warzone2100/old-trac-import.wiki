@@ -3,8 +3,8 @@
 
 If you wish to have your language fan site included please message the [Staff](http://forums.wz2100.net/memberlist.php?mode=viewprofile&u=7070) account in forum.
 
-|French Forum|http://warzone2100.fr/|
-| --- | --- |
+|![http://developer.wz2100.net/raw-attachment/wiki/FanSites/french.png](http://developer.wz2100.net/raw-attachment/wiki/FanSites/french.png)|French Forum|http://warzone2100.fr/|
+| --- | --- | --- |
 |German|http://warzone2100.de|
 |Russian|http://wz2100.info/|
 |Polish|http://wz2100.blogspot.com|
