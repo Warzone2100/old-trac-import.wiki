@@ -32,6 +32,8 @@ Structures that are demolished by a truck will give you half of the power used t
 
 Assign additional trucks and combat engineers to building a structure that's already under construction to speed up the construction process.
 
+You don't need to demolish walls to build defence structures - just build the defence structure on top of them.
+
 ## Unit Design
 
 When designing units, be mindful of how heavy their components are. If your unit's engine power can't handle the extra weight, then the unit will move slower than usual.
