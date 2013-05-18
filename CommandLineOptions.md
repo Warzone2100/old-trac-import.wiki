@@ -83,10 +83,10 @@ Alternatively:
 
 ### Installing Mods
 
-| --mod MOD | Enable global modification MOD |
+| --mod=MOD | Enable global modification MOD |
 | --- | --- |
-| --mod_ca MOD | Enable campaign only modification MOD |
-| --mod_mp MOD | Enable multiplay only modification MOD |
+| --mod_ca=MOD | Enable campaign only modification MOD |
+| --mod_mp=MOD | Enable multiplay only modification MOD |
 
 
 ## Specifying mods
