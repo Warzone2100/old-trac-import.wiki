@@ -55,7 +55,7 @@ Alternatively:
 | --help | Show the help and exit (output to commandline, won't help Windows users much) |
 | --- | --- |
 | --version | Output version info and exit |
-| --savegame NAME | Load a saved game NAME |
+| --savegame=NAME | Load a saved game NAME |
 
 
 ### Configuration
@@ -63,7 +63,7 @@ Alternatively:
 | --fullscreen | Play in fullscreen mode |
 | --- | --- |
 | --window | Play in windowed mode |
-| --resolution WIDTHxHEIGHT | Set the dimensions of the viewport (screen or window) |
+| --resolution=WIDTHxHEIGHT | Set the dimensions of the viewport (screen or window) |
 | --shadows/noshadows | Toggle shadows |
 | --sound/nosound | Toggle sound |
 
@@ -72,20 +72,20 @@ Alternatively:
 
 | --cheat | Run in cheat mode |
 | --- | --- |
-| --debug FLAG | Show debug for FLAG (Valid flags are: "all", "main", "sound", "video", "wz", "3d", "texture", "net", "memory", "error", "script"). Every flag must be preceded by a new --debug. "all" includes every other option. |
-| --debugfile FILE | Log debug output in FILE |
+| --debug=FLAG | Show debug for FLAG (Valid flags are: "all", "main", "sound", "video", "wz", "3d", "texture", "net", "memory", "error", "script"). Every flag must be preceded by a new --debug. "all" includes every other option. |
+| --debugfile=FILE | Log debug output in FILE |
 
 ### Data
 
-| --datadir DIR | Set default datadir to DIR |
+| --datadir=DIR | Set default datadir to DIR |
 | --- | --- |
-| --configdir DIR | Set the location of game settings and save games to DIR |
-| --mod MOD | Enable global modification MOD |
-| --mod_ca MOD | Enable campaign only modification MOD |
-| --mod_mp MOD | Enable multiplay only modification MOD |
+| --configdir=DIR | Set the location of game settings and save games to DIR |
+| --mod=MOD | Enable global modification MOD |
+| --mod_ca=MOD | Enable campaign only modification MOD |
+| --mod_mp=MOD | Enable multiplay only modification MOD |
 
 
-## Specifying modules
+## Specifying mods
 
 With `--mod` you can specify a mod to be loaded for all games. It may be a directory or a zipfile (maybe more, depending on what [PhysFS](http://icculus.org/physfs/) supports on your system). You have to specify the file extension, i.e. *.wz*.
 
@@ -100,7 +100,7 @@ Where '.' represents the location of the binary and **not** the current working 
 
 ### Example for NTW Mod v1.6.5 (Windows)
  * NTW_Mod_v1.6.5.wz has to placed in: `\Warzone 2100\mods\multiplay\`
- * Add *--mod_mp NTW_Mod_v1.6.5.wz* to the target of a shortcut to the warzone2100.exe.
+ * Add *--mod_mp=NTW_Mod_v1.6.5.wz* to the target of a shortcut to the warzone2100.exe.
 ![Help.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/Image/Help.jpg/Help.jpg)# Attachments
 
 - [Help.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/CommandLineOptions/Help.jpg)
