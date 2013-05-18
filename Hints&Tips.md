@@ -26,6 +26,8 @@ During the singleplayer campaign, try to keep your units, especially your more e
 
 ## Construction Droids
 
+Before you can design new droids, you need to build a HQ and research the desired droid components.
+
 Your trucks/combat engineers can not only build new structures, but they can repair them as well.
 
 Structures that are demolished by a truck will give you half of the power used to build them back.
