@@ -7,7 +7,7 @@ If you wish to have your language fan site included please message the [Staff](h
 | --- | --- | --- |
 |![http://developer.wz2100.net/raw-attachment/wiki/FanSites/german.png](http://developer.wz2100.net/raw-attachment/wiki/FanSites/german.png)|German|http://warzone2100.de|
 |![http://developer.wz2100.net/raw-attachment/wiki/FanSites/russian.png](http://developer.wz2100.net/raw-attachment/wiki/FanSites/russian.png)|Polish|http://wz2100.info/|
-|[[Image()]]|Russian|http://wz2100.blogspot.com|
+|[[Image()]]|Russian|http://warzone2100.org.ua|
 # Attachments
 
 - [french.png](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/FanSites/french.png)
