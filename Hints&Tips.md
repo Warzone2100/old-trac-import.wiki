@@ -38,7 +38,13 @@ You don't need to demolish walls to build defence structures - just build the de
 
 When designing units, be mindful of how heavy their components are. If your unit's engine power can't handle the extra weight, then the unit will move slower than usual.
 
+>Could above tip be simplified to:
+Bigger droid engines (bodies) allow you to use heavier turrets and propulsions without sacrificing speed.
+
 Researching engine upgrades doesn't necessarily increase the unit's speed. Rather, they increase engine power, allowing them to carry heavier components without slowing down the unit by making it overweight.
+
+>Could above tip be simplified to:
+Research engine upgrades so you can put heavier turrets on droids without slowing them down.
 
 ## Weapons
 
@@ -56,7 +62,14 @@ Flamers and Bunker Busters deal massive damage against Bunkers.
 
 Sensor units and commanders can be used to designate targets for artillery units and structures. While artillery "structures" will automatically fire at any enemies detected by your sensors or commanders, you'll need to assign artillery "units" to the sensor or commander.
 
+> Would it be better to split above tip in to 2 separate tips?
+Sensor droids can be used to remotely designate targets for any defence structures in range of the target.
+Select artillery droids and then click a sensor droid to assign them to it, allowing you to control the artillery via the sensor droid.
+
 If enemy artillery is harassing you, then consider building counter-battery (CB) radars. Any artillery structures, as well as artillery units that are assigned to the CB radar, will automatically target enemy artillery that fire at units and structures near the CB radar.
+
+>Simplify to:
+A Counter Battery (CB) radar will detect incoming artillery, work out where it came from, and then instruct your own artillery to return fire.
 
 ## Commanders
 
@@ -76,11 +89,17 @@ You can assign commanders to the "fire support" role through the orders menu (ri
 
 Factories must be upgraded with 1 Factory Module before they can build vehicles that possess a medium-sized body, such as a Cobra or Scorpion. 2 modules are needed for heavy-bodied vehicles such as a Python or Mantis.
 
+>Would tip above be better (shorter) as:
+Upgrade tank and VTOL factories with Factory Modules to enable them to make bigger droids.
+
 Building Factory Modules on factories will reduce the amount of time that they take to produce vehicles.
 
 Building a Power Module on a Power Generator will cause it to generate more power.
 
 Building a Research Module on a Research Facility will reduce the amount of time that it takes to research new technologies.
+
+>Could above 3 tips be consolidated in to:
+Building Modules on Research Facilities, Factories and Power Generators will make them work faster.
 
 ## VTOL
 
