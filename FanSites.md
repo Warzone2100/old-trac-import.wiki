@@ -1,7 +1,7 @@
 **Here are some fan sites.**
 
 
-If you wish to have your language fan site included please message the [Staff](http://forums.wz2100.net/memberlist.php?mode=viewprofile&u=7070) account in forum.
+If you wish to have your non-English fan site included please message the [Staff](http://forums.wz2100.net/memberlist.php?mode=viewprofile&u=7070) account in forum.
 
 |![http://developer.wz2100.net/raw-attachment/wiki/FanSites/french.png, nolink](http://developer.wz2100.net/raw-attachment/wiki/FanSites/french.png, nolink)|French |http://warzone2100.fr/|
 | --- | --- | --- |
