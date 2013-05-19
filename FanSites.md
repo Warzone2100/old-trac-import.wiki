@@ -3,7 +3,7 @@
 
 If you wish to have your language fan site included please message the [Staff](http://forums.wz2100.net/memberlist.php?mode=viewprofile&u=7070) account in forum.
 
-|![http://developer.wz2100.net/raw-attachment/wiki/FanSites/french.png, nolink](http://developer.wz2100.net/raw-attachment/wiki/FanSites/french.png, nolink)|French Forum|http://warzone2100.fr/|
+|![http://developer.wz2100.net/raw-attachment/wiki/FanSites/french.png, nolink](http://developer.wz2100.net/raw-attachment/wiki/FanSites/french.png, nolink)|French |http://warzone2100.fr/|
 | --- | --- | --- |
 |![http://developer.wz2100.net/raw-attachment/wiki/FanSites/german.png, nolink](http://developer.wz2100.net/raw-attachment/wiki/FanSites/german.png, nolink)|German|http://warzone2100.de|
 |![http://developer.wz2100.net/raw-attachment/wiki/FanSites/polish.png, nolink](http://developer.wz2100.net/raw-attachment/wiki/FanSites/polish.png, nolink)|Polish|http://wz2100.info/|
