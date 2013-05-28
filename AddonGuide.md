@@ -2,13 +2,24 @@
 
 ## Title
 
-Pick a title for your addon. It must not necessarily match the filename.
+Pick a title for your addon. It does not necessarily have to match the filename.
+
+
 
 
 **NOTE** The game has a hard limit of 12 characters that it can display!
 
 
-Use this space wisely!
+Use this space wisely, don't go wasting space with worthless identifiers/tags.
+
+
+For example, if you name your map ThePass, then the game will see it as ThePass-T1, ThePass-T2, and ThePass-T3 depending on the tech level.
+If you name the map The_super_duper_pass, then the game will only see The_super_du.
+
+
+Think of the people using your maps.
+
+
 
 ## License
 The license types can be:
