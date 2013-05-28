@@ -4,6 +4,12 @@
 
 Pick a title for your addon. It must not necessarily match the filename.
 
+
+**NOTE** The game has a hard limit of 12 characters that it can display!
+
+
+Use this space wisely!
+
 ## License
 The license types can be:
 
