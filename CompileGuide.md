@@ -17,7 +17,6 @@ Different operating systems have different compile guides:
  * [Mac OS X Compile Guide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideMac#)
 
  * [Windows Cross-Compile Guide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideWindows/Cross#)
- * [Cross-Compile Guide for using mingw-cross-env (needed for 3.1+)](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideWindows/MingwCrossEnv#)
 
 ## Runtime Dependencies
 You might also need these:
