@@ -3,11 +3,16 @@
 [[TOC]]
 
 ## Config folder
-`<username>` is your login name, `<version>` is the version of Warzone, e.g. `3.1` or `master`.
+
+It is a folder that stores all the user data, such as downloaded maps or mods, player profiles, or game settings. When you install or uninstall the game this folder remains untouched. The name and location of the config folder is different on different systems:
+
  * Windows XP and lower: `C:\Documents and Settings\<username>\My Documents\Warzone 2100 <version>\`
  * Windows Vista and higher: `C:\Users\<username>\Documents\Warzone 2100 <version>\`
  * Linux: `~/.warzone2100-<version>` (`~` is `/home/<username>`)
  * Mac OS X: `~/Library/Application Support/Warzone 2100 <version>/` (`~` is `/Users/<username>`)
+
+`<username>` is your login name, `<version>` is the version of Warzone, e.g. `3.1` or `master`.
+
 The following are all directories/files in the config folder, the same on all systems:
 
 ### Config file
