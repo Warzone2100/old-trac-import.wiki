@@ -106,3 +106,27 @@ A map-mod is a map with a mod packed inside it. For instance, maps with custom t
 
 Maps and mods must be in .wz files; the old .wdg addon format of the original game is incompatible with the current version of Warzone 2100. Please ask on [the forum](http://forums.wz2100.net/viewforum.php?f=5) if you need to convert an old .wdg map or mod to the new format.
 
+----
+
+## Online multiplayer games
+
+### What it takes to join an online game?
+
+Joining existing games is usually easy. Start the game, click Multi Player -> Join Game -> Lobby. If any games are available, you will be able to click and join. Then tick the "ready" box. When everybody ticks them, the game starts. Don't forget to choose your name by clicking on the name box on the left. If it you can't click the game you see, check the following:
+
+   * You need to have exactly same version of the game to join. You shouldn't have a problem if you are using the latest stable version, or probably the latest development version if it's currently officially available.
+
+   * You need to have no mods installed, unless you are joining a modded game. Map-mods are usually ok to have.
+
+   * Some games are protected with a password. You will not be able to join them unless you are invited.
+
+The game uses outgoing port 2100 to connect the host and outgoing port 9990 to retrieve the list of games.
+
+### How to create an online game?
+
+To create ("host") online games, click Multi Player -> Host Game, set up the game and click the host button. Then wait for players to join. Don't forget to set the game name by clicking on it. 
+
+The host is responsible for the game. If the host quits, the game ends for everyone. So please estimate whether you will be able to play till the end before you host.
+
+But hosting games is a bit more tricky when it comes to setting up networking. You need to allow the game to open port 2100 for incoming connections. For this, your ISP needs to provide you with a globally visible ("external") IP address, to which other players will connect, and if this address is assigned to another hardware such as router, you need to set up port forwarding on it: either enable UPNP or forward the port manually. Specific instructions are different for different routers.
+
