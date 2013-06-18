@@ -47,7 +47,7 @@ As mentioned, Warzone needs the various autotools to compile, as well as Flex, B
 
 #### Getting The Source From A Tarball
 
-Go to http://wz2100.net/download or http://sourceforge.net/projects/warzone2100/files/ to download it, then running "`tar xfz warzone2100-<version>.tar.gz`" will create a subfolder "`warzone2100-<version>`" in the current folder. Run "`cd warzone2100-<version>`" to change to that folder, unless stated otherwise, all following commands have to be run from there.
+Go to http://wz2100.net/download or http://sourceforge.net/projects/warzone2100/files/ to download it, then running "`tar xfJ warzone2100-<version>.tar.gz`" will create a subfolder "`warzone2100-<version>`" in the current folder. Run "`cd warzone2100-<version>`" to change to that folder, unless stated otherwise, all following commands have to be run from there.
 
 #### Getting The Source From Git
 
