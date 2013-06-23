@@ -110,7 +110,7 @@ Maps and mods must be in .wz files; the old .wdg addon format of the original ga
 
 ## Online multiplayer games
 
-### What it takes to join an online game?
+### How to join an online game?
 
 Joining existing games is usually easy. Start the game, click Multi Player -> Join Game -> Lobby. If any games are available, you will be able to click and join. Then tick the "ready" box. When everybody ticks them, the game starts. Don't forget to choose your name by clicking on the name box on the left. If it you can't click the game you see, check the following:
 
@@ -122,11 +122,21 @@ Joining existing games is usually easy. Start the game, click Multi Player -> Jo
 
 The game uses outgoing port 2100 to connect the host and outgoing port 9990 to retrieve the list of games.
 
-### How to create an online game?
+### What it takes to create an online game?
 
 To create ("host") online games, click Multi Player -> Host Game, set up the game and click the host button. Then wait for players to join. Don't forget to set the game name by clicking on it. 
 
 The host is responsible for the game. If the host quits, the game ends for everyone. So please estimate whether you will be able to play till the end before you host.
 
 But hosting games is a bit more tricky when it comes to setting up networking. You need to allow the game to open port 2100 for incoming connections. For this, your ISP needs to provide you with a globally visible ("external") IP address, to which other players will connect, and if this address is assigned to another hardware such as router, you need to set up port forwarding on it: either enable UPNP or forward the port manually. Specific instructions are different for different routers.
+
+### How to play with my friend at home via LAN?
+
+Connect two computers into a local network, host game on one of them and join by IP on the other: Multi Player -> Join Game -> IP. Then enter the IP address of the host.
+
+When you host the game, the game will appear on the global lobby (or an error message will be thrown, if the lobby is unreachable). If you'd like to prevent the game from communicating with the lobby at all, you can change masterserver_name to 127.0.0.1 in your [config file](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#configfile).
+
+### Where do I find people to play with?
+
+While hosting games or joining games in the lobby is an easy way to play online, you may find that it has some limitations, mostly on the GUI side, such as lack of global chat or register-able nicknames. If you are looking for more convenient means of conversation, check out our freenode chat channel at http://webchat.freenode.net/?channels=warzone2100-games
 
