@@ -105,12 +105,29 @@ This indicates the type of the file through a hexadecimal combination of flags. 
  * 0x01000  - Specifies that the model should not be stretched to fit terrain. For defensive buildings that have a deep foundation.
  * 0x10000  - Specifies the usage of TCMask feature (Replacement for the old team coloration methods. Check ticket #851).
 
-
 ### TEXTURE
 
   TEXTURE 0 page-7-barbarians-arizona.png 0 0
 
 This sets the texture page for the model. The second value gives you the filename of the texture page, which must end with ".png". The PIE file MUST contain exactly one TEXTURE line. The filename MUST only contain [a-zA-Z0-9._\-]. The file name SHOULD start with "page-NN-" for correct handling of dynamic texture replacement. The first, third and fourth values are ignored, and should be zero.
+
+### NORMALMAP
+
+  NORMALMAP 0 page-7-barbarians-arizona_normal.png 0 0
+
+Optional. As above, but this sets the normal map texture page for the model.
+
+### SPECULARMAP
+
+  SPECULARMAP 0 page-7-barbarians-arizona.png 0 0
+
+Optional. As above, but this sets the specular map texture page for the model.
+
+### SHADERS
+
+  SHADERS 2 vertex.vert fragment.vert
+
+Optional. Create a specific shader program for this model. The number '2' is not parsed but should always be '2'.
 
 ### LEVELS
 
