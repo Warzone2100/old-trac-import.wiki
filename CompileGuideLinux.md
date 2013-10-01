@@ -80,3 +80,9 @@ To build the packages themselves, run "`dpkg-buildpackage -uc -b`" (you need to 
 If you want to have videos as well, you can use http://sourceforge.net/projects/warzone2100/files/warzone2100/Videos/warzone2100-video_2.3-1_all.deb/download for the good English videos. Or download the `sequences.wz` you want to use (low-quality English and German are the two other options at the moment), put it into "`pkg/dpkg/videos`" and run "`dpkg-buildpackage -uc -b`" from there. Then, once again, go to the parent folder and install the package with "`dpkg -i warzone2100-video*.deb`". The videos probably won't change in the foreseeable future, so you won't have to update that package for newer versions of the game.
 
 To launch the game, simply type `warzone2100` in the command line.
+
+### libcrypto error during build on ubuntu
+
+I got the error during ./configure step saying libcrypto was not found. This one can be resolved by
+
+sudo apt-get install libssl-dev
