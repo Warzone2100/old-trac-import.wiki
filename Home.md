@@ -43,3 +43,9 @@ Check out [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) 
 ```
 #!div style="clear:both"
 ```
+
+
+
+
+== **Note:** You must have a [forum account](http://forums.wz2100.net/ucp.php?mode=login) and [login](http://developer.wz2100.net/login) to this site to be able to post new bug reports, or comment on existing bug reports, or edit the wiki.
+ ==
