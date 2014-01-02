@@ -5,27 +5,9 @@
 ## Latest releases
 
 	![warzone2100a.png](/Download/warzone2100a.png)
+----
 
-### 3.1.0 / 2012-12-09 
-^This is our active, "stable" release.^
-
-| [Windows installer | Mac downloads  | Source code tarball](http://sourceforge.net/projects/warzone2100/files/releases/3.1.0/)  |
-| --- | --- | --- |
-
-
-
-Useful link: [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide)
-
-
-
-### Last "stable" release 2.3.9 / (Unsupported! Try 3.1.0 instead!) / 2011-10-23
-^This is the last in this series, we will **not** provide support or any updates for this version.^
-
-| [Windows installer | Mac downloads | Source code](http://sourceforge.net/projects/warzone2100/files/archive/2.3.9/)^[1]^  | ~62 MB |
-| --- | --- | --- | --- |
-
-^[1]^ The Windows installer will download the higher or standard or low quality or German video files if you choose that option when you run it.
-The Mac has three versions, novideo, LQvideo, and HQvideo.
+The latest release is always available on our SourceForge Host: http://sourceforge.net/projects/warzone2100/
 
 
 ----
