@@ -19,7 +19,7 @@ The following are all directories/files in the config folder, the same on all sy
 It is called "`config`".
 
 ### Screenshots
-Saved in "`screenshots`".
+When you press F10, screenshot images are saved in "`screenshots`".
 
 ### Logs
 Saved in "`logs`".
