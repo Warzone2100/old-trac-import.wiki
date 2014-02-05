@@ -84,3 +84,13 @@ To launch the game, simply type `warzone2100` in the command line.
 I got the error during ./configure step saying libcrypto was not found. This one can be resolved by
 
 sudo apt-get install libssl-dev
+
+### Alternate Install Dependencies Ubuntu
+
+Installed dependencies with:
+
+sudo apt-get build-dep warzone2100
+
+then:
+
+./autogen.sh && ./configure && make
