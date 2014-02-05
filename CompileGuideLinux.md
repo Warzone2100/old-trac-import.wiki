@@ -1,8 +1,6 @@
 # Linux Compile Guide
 
-[[TOC]]
-## NOTE
-Building with automake 1.12 or newer is broken at the moment (see http://developer.wz2100.net/ticket/3538), please use 1.11 instead.
+
 
 ## In Short
 1. Install all the libraries you might need:
