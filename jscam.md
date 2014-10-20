@@ -51,6 +51,10 @@ Bugs in campaign that are in the game executable rather than in the scripts, and
 
 * Templates are currently messed up.
 
+* Command center destruction or rebuilding does not cause minimap to appear or disappear, beyond the first level. Not sure if external, actually.
+
+* Cheat mode on/off is not saved across levels. To enable debug features of the scripts after reaching the next level, disable and re-enable cheats. Need extra API to fix that, as `eventCheatMode()` is not enough.
+
 ### Explicit Differences Between **wzcam** and **jscam**
 
 * Early finish bonus: At the end of each level, for every second of remaining mission time, you receive 1.25x power you would have obtained by waiting till the end of the mission. This fixes the annoying necessity to wait till the end of every level.
