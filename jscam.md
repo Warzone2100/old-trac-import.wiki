@@ -90,10 +90,14 @@ Most of the mission code can be written in one pass by reading WZScript code and
 
 Try to clean up unused labels once the level is ready and working. There is a lot of dead code in **wzcam**.
 
+Use `camTrace()` whenever you need to know what your scenario is doing, and leave `camDebug()` around only when you need to assert that something shouldn't happen. You'd love the backtraces provided by `camDebug()`, they make things so much easier to investigate.
+
 ### Hacking **libcampaign.js**
 
-Whenever you find that some scenario code is duplicated in multiple scenarios, try to find a way of moving it to **libcampaign.js**. Of course, try to make this code as generic and universally useful as possible.
+Whenever you find that some scenario code is duplicated in multiple scenarios, try to find a way of moving it to `libcampaign.js`. Of course, try to make this code as generic and universally useful as possible.
 
-Whenever you change the public API, it's up to you to keep the old levels working!# Attachments
+Whenever you change the existing public API, it's up to you to keep the old levels working!
+
+Good use of `camDebug()` is essential in **libcampaign.js**, because it would make it easier to detect errors of API usage in the new code. For example, supplying a label instead of a group in a function argument should cause a debug warning.# Attachments
 
 - [wz2100-20141021_110350-CAM_1A.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/jscam/wz2100-20141021_110350-CAM_1A.jpg)
