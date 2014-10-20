@@ -4,10 +4,6 @@
 
 An ongoing project of converting the classic campaign scenario scripts into our new scripting language, which is *JavaScript*, from the old scripting language used by the original game and usually referred to as *WZScript*. For short, we shall refer to the campaign written in the new language as **jscam**, and to the campaign written in the old language as **wzcam**.
 
-### Communication
-
-Everything is being discussed on the forums (http://forums.wz2100.net/viewtopic.php?f=35&t=11872). We may stay in the IRC from time to time (http://wz2100.net/webchat/).
-
 ### **jscam** Purposes
 
  * JavaScript is highly superior to WZScript. It allows reducing code duplication, according to the "Don't Repeat Yourself" principle, currently giving ~5 times reduction in scenario code size, with the same functionality. For example, it took around 900 lines of WZScript code and 200 lines of WZScript data to describe `CAM1B` in **wzcam**, which was reduced to 120 lines of JavaScript and 130 lines of INI map labels in **jscam**.
@@ -25,6 +21,21 @@ Everything is being discussed on the forums (http://forums.wz2100.net/viewtopic.
  * Any bugs found in **wzcam** would be fixed though. This includes AI misbehavior, broken victory conditions, certain cheat-like exploits. In case when it is unobvious whether a certain behavior of **wzcam** is a bug or a feature, and it ends up fixed/changed, it is announced on this page.
 
  * Extremely minor changes are allowed. For example, we cannot guarantee that each tiny enemy unit would move exactly like in the original campaign. It should just move roughly in the right direction, in terms of "attack the enemy", "run away", "protect a location". Any improvements in this field are, of course, accepted if a good implementation is proposed. But mostly such issues would be left to "if nobody cares, why fix, close enough anyway".
+
+## Communication
+
+Everything is being discussed on the forums (http://forums.wz2100.net/viewtopic.php?f=35&t=11872). We may stay in the IRC from time to time (http://wz2100.net/webchat/).
+
+## Level Status
+
+The person in bold does most of the stuff on the level, blame him.
+
+`CAM1A` - done, by **NoQ**.
+
+`CAM1B` - done, by **NoQ**.
+
+`CAM1-1S` - in progress, by **Goth Zagog-Thou**.
+
 
 ## Known Bugs
 
