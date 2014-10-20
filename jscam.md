@@ -4,10 +4,9 @@
 
 An ongoing project of converting the classic campaign scenario scripts into our new scripting language, which is *JavaScript*, from the old scripting language used by the original game and usually referred to as *WZScript*. For short, we shall refer to the campaign written in the new language as **jscam**, and to the campaign written in the old language as **wzcam**.
 
-
 ### Communication
 
-Everything is being discussed on the forums (http://forums.wz2100.net/viewtopic.php?f=35&t=11872).
+Everything is being discussed on the forums (http://forums.wz2100.net/viewtopic.php?f=35&t=11872). We may stay in the IRC from time to time (http://wz2100.net/webchat/).
 
 ### **jscam** Purposes
 
@@ -94,10 +93,14 @@ Use `camTrace()` whenever you need to know what your scenario is doing, and leav
 
 ### Hacking **libcampaign.js**
 
-Whenever you find that some scenario code is duplicated in multiple scenarios, try to find a way of moving it to `libcampaign.js`. Of course, try to make this code as generic and universally useful as possible.
+Whenever you find that some scenario code is duplicated in multiple scenarios, try to find a way of moving it to **libcampaign.js**. Of course, try to make this code as generic and universally useful as possible.
 
 Whenever you change the existing public API, it's up to you to keep the old levels working!
 
-Good use of `camDebug()` is essential in **libcampaign.js**, because it would make it easier to detect errors of API usage in the new code. For example, supplying a label instead of a group in a function argument should cause a debug warning.# Attachments
+Good use of `camDebug()` is essential in **libcampaign.js**, because it would make it easier to detect errors of API usage in the new code. For example, supplying a label instead of a group in a function argument should cause a debug warning.
+
+### Sharing Changes
+
+If you want to share the whole files, it's ok to share the whole files. If you changed existing files, it's a good idea to share a patch instead (along the lines of `git commit -am "Description"` and `git format-patch -1`).# Attachments
 
 - [wz2100-20141021_110350-CAM_1A.jpg](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/jscam/wz2100-20141021_110350-CAM_1A.jpg)
