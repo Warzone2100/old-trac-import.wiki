@@ -231,7 +231,9 @@ event raiderAttack(structureBeingBuilt(derek, player) and
 	setEventTrigger(raiderAttack, inactive);
 }
 ```
-  It mentions an AREA of droids and a POSITION to raid into.
+  It mentions an AREA of droids and a POSITION to raid into. You can see the AREA highlighted inside the game in debug mode:
+
+  ![ wz2100-20141021_110350-CAM_1A.jpg](/jscam/ wz2100-20141021_110350-CAM_1A.jpg)
 
 * Group of enemies. If a certain attack trigger triggers a group of enemies to attack, we need to label the group of enemies it triggers to attack. Usually an AREA. Here is an example of such group in **wzcam** `.slo` script, which is worth labeling:
 ```
