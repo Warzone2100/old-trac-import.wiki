@@ -28,7 +28,7 @@ An ongoing project of converting the classic campaign scenario scripts into our 
 
 Everything is being discussed on the forums (http://forums.wz2100.net/viewtopic.php?f=35&t=11872). We may stay in the IRC from time to time (http://wz2100.net/webchat/).
 
-If you have some code you propose for inclusion, please upload it to http://developer.wz2100.net/ticket/4234 . If you want to share the whole files, it's ok to share the whole files through forum attachments. If you changed existing files, it's a good idea to share a patch instead (along the lines of `git commit -am "Description"` and `git format-patch -1`).
+If you have some code you propose for inclusion, please upload it to http://developer.wz2100.net/ticket/4234 . If you want to share the whole files, it's ok to attach whole files. If you changed existing files, it's a good idea to share a patch instead (along the lines of `git commit -am "Description"` and `git format-patch -1`).
 
 ### Level Status
 
