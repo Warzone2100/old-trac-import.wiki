@@ -30,6 +30,16 @@ Everything is being discussed on the forums (http://forums.wz2100.net/viewtopic.
 
 If you have some code you propose for inclusion, please upload it to http://developer.wz2100.net/ticket/4234 . If you want to share the whole files, it's ok to attach whole files. If you changed existing files, it's a good idea to share a patch instead (along the lines of `git commit -am "Description"` and `git format-patch -1`).
 
+### Testing and Reporting Bugs
+
+Every time a level is committed to **master** branch, it should already be working, and by downloading the latest buildbot snapshot (http://buildbot.wz2100.net/files/), you can run the campaign to test it.
+
+If you encounter a crash (either a program crash, or a script crash, indicated by unwanted messages in log), please report it on the forums and attach the log (FileLocations).
+
+If you encounter a misbehavior, try to explain it as clearly as possible.
+
+You may want to try investigating the problem deeper yourself, which may also be helpful. In this case, enabling cheat mode (cheats) would give you an extra information in the command line, like "the factory starts producing units", "an enemy base has been eliminated", etc, to let you understand the sequence of events which caused the problem.
+
 ### Level Status
 
 The person in bold does most of the stuff on the level, blame him.
@@ -46,15 +56,11 @@ The person in bold does most of the stuff on the level, blame him.
 
 Bugs in the newly written scripts, which need to be fixed:
 
-* Proximity beacons in `CAM1B` might not be working properly.
-
 * Static droids should attack the human once all enemy factories are down, to make sure player notices them at all. Some mechanisms for that were found in **wzcam**.
 
 ### External Bugs
 
 Bugs in campaign that are in the game executable rather than in the scripts, and thus beyond the scope of **jscam**, but are still causing us troubles.
-
-* Mission timers are currently messed up.
 
 * Templates are currently messed up.
 
@@ -67,17 +73,6 @@ Bugs in campaign that are in the game executable rather than in the scripts, and
 * Early finish bonus: At the end of each level, for every second of remaining mission time, you receive 1.25x power you would have obtained by waiting till the end of the mission. This fixes the annoying necessity to wait till the end of every level.
 
 * First level mission timer: unlimited in **wzcam**, set to 1 hour after power income becomes positive in **jscam**. The unlimited timer in **wzcam** allowed obtaining unlimited amounts of power or droid experience by simply leaving the game running over night, which was decided to be a cheat-like exploit. 
-
-### Testing and Reporting Bugs
-
-Every time a level is committed to **master** branch, it should already be working, and by downloading the latest buildbot snapshot (http://buildbot.wz2100.net/files/), you can run the campaign to test it.
-
-If you encounter a crash (either a program crash, or a yellow error message on top of the screen), please report it on the forums and attach the stderr log (FileLocations).
-
-If you encounter a misbehavior, try to explain it as clearly as possible.
-
-You may want to try investigating the problem deeper yourself, which may also be helpful. In this case, enabling cheat mode (cheats) would give you an extra information in the command line, like "the factory starts producing units", "an enemy base has been eliminated", etc, to let you understand the sequence of events which caused the problem.
-
 
 ----
 
@@ -115,24 +110,37 @@ Labels are put in a special file called labels.ini in the campaign map directory
 
 You can help porting any scenario by listing all important areas, positions, objects and groups originally placed on the mission map, in labels.ini. You need to be reading the original WZScript data and code to understand what stuff it considers important.
 
-**Obtaining IDs and coordinates:**
+While labelling, you don't really care what version of the game you are running. In fact, it would be nice if somebody runs the original 1.x release to see if anything got broken by 3.1.
+
+**Obtaining IDs and coordinates by clicking in-game:**
 
 When you have a campaign level running, enable cheat mode and click on stuff. When you click on an object, its ID is displayed in a console message. When you click on terrain, its point coordinates are displayed - both tile coordinates and "world" coordinates (tile coordinates x128). Labels are defined in terms of world coordinates.
 
-**A few examples of useful labels:**
+**A few examples of useful labels from the wzcam source:**
 
 * Enemy bases. To define an enemy base, we need a GROUP of structures this base consists of - factories, generators, towers - anything the player needs to destroy before he hears "Enemy base eliminated" message.
 
-  Then we also need a list of dummy objects - eg. walls and huts - to "cleanup" once the base is destroyed, which is usually labeled as AREA, because there are much more dummy objects than critical objects. Cleanup areas are usually coded in **wzcam** by `.slo` lines like:
+  Then we also need a list of dummy objects - eg. walls and huts - to "cleanup" once the base is destroyed, which is usually labeled as AREA, because there are much more dummy objects than critical objects.
+
+  In fact, either GROUP or AREA is usually enough, no need to define both: by AREA we easily see what sensible objects are in the AREA, and by GROUP we can find the smallest AREA that surrounds all objects in the group. AREA is almost always more convenient (shorter to describe).
+
+  Cleanup areas are usually coded in **wzcam** by `.slo` lines like:
   ```
   trigger obj1DeadTrig((numStructsButNotWallsInArea(enemy2, 2368, 10688, 4416, 12224) == 0), 20);
   ```
   This line probably describes an enemy base area, and should be transformed into an area label like:
   ```
-  [area_1]
-  pos1 = 2368, 10688
-  pos2 = 4416, 12224
-  label = "EnemyBaseCleanupArea"
+    "area_6": {
+        "label": "ScavengerBaseCleanupArea",
+        "pos1": [
+            2368,
+            10688
+        ],
+        "pos2": [
+            4416,
+            12224
+        ]
+    },
   ```
 
 * Enemy factories require a special attention. First, the factory itself needs an OBJECT label. Then, its assembly point (rally point - where units produced in this factory gather) needs a POSITION label.
@@ -179,11 +187,12 @@ enm2ID		STRUCTUREID	97
 ```
   Finally, we can write out an OBJECT label for our factory:
 ```
-[object_2]
-id = 97
-type = 1
-player = 7
-label = "base4factory"
+    "object_2": {
+        "id": 97,
+        "label": "base4factory",
+        "player": 7,
+        "type": 1
+    },
 ```
   Assembly points are usually defined in **wzcam** as:
 ```
@@ -196,9 +205,13 @@ enm2Ass1Y	int		13760
 ```
   Then we can add a POSITION label for the assembly point:
 ```
-[position_13]
-pos = 3904, 13760
-label = "assembly4"
+    "position_13": {
+        "label": "assembly4",
+        "pos": [
+            3904,
+            13760
+        ]
+    },
 ```
 
   Additionally, `trike`, `bloke`, `buggy`, `jeep` is the list of droid templates this factory produces. You may also search for `enm2Fact1Evnt` to find production rate:
@@ -209,15 +222,16 @@ label = "assembly4"
 ```
 trigger enm2Fact1Trig(every,400);	//40 second build rate
 ```
-  Even though this goes beyond the information required to create in the label, this information is still useful for the script writer. You can add it to the labels file as freehand comments:
+  Even though this goes beyond the information required to create in the label, this information is still useful for the script writer. You can add it to the labels file as freehand `/* comment */` comments:
 ```
-# Factory produces trike->bloke->buggy->jeep,
-# one droid every 40 seconds.
-[object_2]
-id = 97
-type = 1
-player = 7
-label = "base4factory"
+/* Factory produces trike->bloke->buggy->jeep,
+one droid every 40 seconds. */
+    "object_2": {
+        "id": 97,
+        "label": "base4factory",
+        "player": 7,
+        "type": 1
+    },
 ```
 
 * Tactical triggers. For example, if entering a certain area triggers a scavenger attack, then this area deserves an AREA label. Such labels should usually span across a chokepoint on the map, so that player couldn't avoid triggering the attack. Here is the **wzcam** code that triggers the very first scavenger raid in the first mission:
