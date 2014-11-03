@@ -50,13 +50,31 @@ The person in bold does most of the stuff on the level, blame him.
 
 `CAM1-1S` - in progress, by **Goth Zagog-Thou**.
 
+`CAM1-2S` - in progress, by **NoQ**.
+
+----
+
+## Cheats and debugging tricks
+
+When running **jscam** levels in the debug (aka 'cheat') mode, 
+
+### Scripted cheat codes
+
+The following extra cheat codes, in addition to the standard cheats, were scripted up in **libcampaign.js** and are available in all converted levels.
+
+* `let me win` - picks up all artifacts managed by **libcampaign.js** (even if they were not dropped yet) and causes victory.
+
+* `win info` - displays victory condition status of **libcampaign.js**: how many artifacts were picked up / total, how many enemy bases were destroyed / total.
+
+* `ascend LEVEL` - brings you straight to LEVEL. Causes `let me win` on the current level, but skips other intermediate levels completely. Auto-capitalizes LEVEL and replaces `-` with `_` in LEVEL. Example: `ascend sub-1-2s`.
+
 ----
 
 ## Known Bugs
 
 Bugs in the newly written scripts, which need to be fixed:
 
-* Static droids should attack the human once all enemy factories are down, to make sure player notices them at all. Some mechanisms for that were found in **wzcam**.
+* None yet!
 
 ### External Bugs
 
@@ -64,9 +82,7 @@ Bugs in campaign that are in the game executable rather than in the scripts, and
 
 * Templates are currently messed up.
 
-* Command center destruction or rebuilding does not cause minimap to appear or disappear, beyond the first level. Not sure if external, actually.
-
-* Cheat mode on/off is not saved across levels. To enable debug features of the scripts after reaching the next level, disable and re-enable cheats. Need extra API to fix that, as `eventCheatMode()` is not enough.
+* Reinforcement time limit displays minutes instead of seconds.
 
 ### Explicit Differences Between **wzcam** and **jscam**
 
@@ -222,17 +238,7 @@ enm2Ass1Y	int		13760
 ```
 trigger enm2Fact1Trig(every,400);	//40 second build rate
 ```
-  Even though this goes beyond the information required to create in the label, this information is still useful for the script writer. You can add it to the labels file as freehand `/* comment */` comments:
-```
-/* Factory produces trike->bloke->buggy->jeep,
-one droid every 40 seconds. */
-    "object_2": {
-        "id": 97,
-        "label": "base4factory",
-        "player": 7,
-        "type": 1
-    },
-```
+  Even though this goes beyond the information required to create in the label, this information is still useful for the script writer.
 
 * Tactical triggers. For example, if entering a certain area triggers a scavenger attack, then this area deserves an AREA label. Such labels should usually span across a chokepoint on the map, so that player couldn't avoid triggering the attack. Here is the **wzcam** code that triggers the very first scavenger raid in the first mission:
 ```
