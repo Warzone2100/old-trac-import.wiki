@@ -44,13 +44,15 @@ You may want to try investigating the problem deeper yourself, which may also be
 
 The person in bold does most of the stuff on the level, blame him.
 
-`CAM1A` - done, by **NoQ**.
+`CAM_1A` - done, by **NoQ**.
 
-`CAM1B` - done, by **NoQ**.
+`CAM_1B` - done, by **NoQ**.
 
-`CAM1-1S` - in progress, by **Goth Zagog-Thou**.
+`SUB_1_1S` - in progress, by **Goth Zagog-Thou**.
 
-`CAM1-2S` - in progress, by **NoQ**.
+`SUB_1_2S`, `CAM_2` - done, by **NoQ**.
+
+`SUB_1_3S`, `CAM_3` - in progress, by **NoQ**.
 
 ----
 
@@ -66,7 +68,7 @@ The following extra cheat codes, in addition to the standard cheats, were script
 
 * `win info` - displays victory condition status of **libcampaign.js**: how many artifacts were picked up / total, how many enemy bases were destroyed / total.
 
-* `ascend LEVEL` - brings you straight to LEVEL. Causes `let me win` on the current level, but skips other intermediate levels completely. Auto-capitalizes LEVEL and replaces `-` with `_` in LEVEL. Example: `ascend sub-1-2s`.
+* `ascend LEVEL` - brings you straight to LEVEL. Causes `let me win` on the current level, but skips other intermediate levels completely: does not unlock technologies, does not move scroll limits, etc., so it's dirty but still often effective. Auto-capitalizes LEVEL and replaces `-` with `_` in LEVEL. Example: `ascend sub-1-2s`.
 
 ----
 
@@ -82,7 +84,7 @@ Bugs in campaign that are in the game executable rather than in the scripts, and
 
 * Templates are currently messed up.
 
-* Reinforcement time limit displays minutes instead of seconds.
+* Some upgrades do not work.
 
 ### Explicit Differences Between **wzcam** and **jscam**
 
