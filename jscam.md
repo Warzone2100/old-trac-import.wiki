@@ -22,6 +22,8 @@ An ongoing project of converting the classic campaign scenario scripts into our 
 
  * Extremely minor changes are allowed. For example, we cannot guarantee that each tiny enemy unit would move exactly like in the original campaign. It should just move roughly in the right direction, in terms of "attack the enemy", "run away", "protect a location". Any improvements in this field are, of course, accepted if a good implementation is proposed. But mostly such issues would be left to "if nobody cares, why fix, close enough anyway".
 
+* Whenever different versions of **wzcam** are found to behave differently (say, 3.x is found to be different from 1.x), **jscam** attempts to mimic the older version.
+
 ----
 
 ## Communication and coordination
@@ -48,11 +50,11 @@ The person in bold does most of the stuff on the level, blame him.
 
 `CAM_1B` - done, by **NoQ**.
 
-`SUB_1_1S` - in progress, by **Goth Zagog-Thou**.
+`SUB_1_1S`, `SUB_1_1` - in progress, by **Goth Zagog-Thou**.
 
-`SUB_1_2S`, `CAM_2` - done, by **NoQ**.
+`SUB_1_2S`, `SUB_1_2` - done, by **NoQ**.
 
-`SUB_1_3S`, `CAM_3` - in progress, by **NoQ**.
+`SUB_1_3S`, `SUB_1_3` - done, by **NoQ**.
 
 ----
 
@@ -84,13 +86,15 @@ Bugs in campaign that are in the game executable rather than in the scripts, and
 
 * Templates are currently messed up.
 
-* Some upgrades do not work.
-
 ### Explicit Differences Between **wzcam** and **jscam**
 
 * Early finish bonus: At the end of each level, for every second of remaining mission time, you receive 1.25x power you would have obtained by waiting till the end of the mission. This fixes the annoying necessity to wait till the end of every level.
 
 * First level mission timer: unlimited in **wzcam**, set to 1 hour after power income becomes positive in **jscam**. The unlimited timer in **wzcam** allowed obtaining unlimited amounts of power or droid experience by simply leaving the game running over night, which was decided to be a cheat-like exploit. 
+
+### Regressions found and fixed in **wzcam**
+
+* It was noticed that since the removal of formation movement in 2.x, AI droid movement has been simplified significantly, which made most of the levels easier. **jscam** tries to emulate formation movement and behave more like the original game.
 
 ----
 
