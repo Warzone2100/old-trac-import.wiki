@@ -28,28 +28,22 @@ Indentation for scope should use tabs, while indentation for lining up wrapped l
 \t\t       "some more text on the next line");
 ```
 
-We follow the C++ standard since we want the code to be compilable with C++ compilers:
+Remember:
 
-```
-#!c
-  #define VARIADIC_PRINT(...) do { printf(__VA_ARGS__); } while(0)
-  // I'm a C99 comment! I'm lucky to be in Warzone 2100!
-  /* I'm an old fashioned C89 comment, still pretty useful.. */
-```
-
-More things to do:
-
- * Avoid some reserved C++ keywords:
-  - try, catch, throw
-  - typeid
-  - and, and_eq, bitand, bitor, compl, not, not_eq, or, or_eq, xor, xor_eq
  * Comment always why you do something if this is not obvious.
  * Comment how you do it if it may be difficult to follow.
- * Do not comment out code you want to remove (just remove it, Subversion can always get it back).
+ * Do not comment out code you want to remove. Just remove it, Git can always get it back.
  * Always add braces following conditionals (if).
  * Put curly braces on lines of their own
  * Use C99 fixed size types (uint32_t etc.) only where necessary. Otherwise use usual C types (int etc.).
- * Don't use Pumpkin's legacy types (UDWORD etc.) in new code!
+ * Don't use Pumpkin's legacy types (UDWORD etc.) in new code.
+ * Try to avoid changing a ton of code when porting something C-ish to something more c++-ish
+ * Do not rewrite code to C++ just to rewrite stuff to C++
+ * Avoid templates unless they have clear benefit.
+ * We do not use exceptions.
+ * Inheritance is nice, but try to avoid unnecessary levels of abstraction.
+ * Debugging code is harder than writing code. So if you are writing code as cleverly as possible, you are by definition too stupid to debug it. Avoid this.
+ * Read http://qt.gitorious.org/qt/pages/CodingConventions as most of this applies to us as well
 
 Make sure your patch does not add any new compiler warnings.
 
@@ -150,19 +144,3 @@ and call astyle like:
 #!sh
 astyle --options=astyle <files>
 ```
-
-## C++
-
-For C++ code, keep the following in mind:
- * Try to follow http://doc.trolltech.com/qq/qq13-apis.html when designing interfaces
- * Try to avoid changing a ton of code when porting something to c++
- * Do not rewrite code to C++ just to rewrite stuff to C++
- * Avoid templates like the plague. Unless to avoid a worse plague.
- * Avoid exceptions at all costs. No exceptions.
- * Avoid redundant inheritance redundancy. Abstract classes and pure virtuals are best abstracted away.
- * Debugging code is harder than writing code. So if you are writing code as cleverly as possible, you are by definition too stupid to debug it. Avoid this. (This is easier with C++ code, but also holds for C.)
-
-Discussion points:
- * Read http://qt.gitorious.org/qt/pages/CodingConventions as most of this applies to us as well
- * Once Qt branch is merged: Use Qt classes instead of std:: classes whenever possible.
- * Use smart pointers smart. That means do not overuse them. They are no substitute for thinking.
