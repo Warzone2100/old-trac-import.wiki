@@ -43,7 +43,6 @@ Remember:
  * We do not use exceptions.
  * Inheritance is nice, but try to avoid unnecessary levels of abstraction.
  * Debugging code is harder than writing code. So if you are writing code as cleverly as possible, you are by definition too stupid to debug it. Avoid this.
- * Read http://qt.gitorious.org/qt/pages/CodingConventions as most of this applies to us as well
 
 Make sure your patch does not add any new compiler warnings.
 
