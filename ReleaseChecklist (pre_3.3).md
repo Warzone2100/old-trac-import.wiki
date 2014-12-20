@@ -1,36 +1,39 @@
 # Release Checklist
 [[TOC]]
 
-## First Steps
-The first thing to do is make a temporary branch to hold your changes:
+## Preliminary Testing
+While `buildbot` can be used to check that it compiles fine on both Linux & Windows (cross-compiler), it can't actually tell you if it works.
+You should locally test whether the game actually runs, in both single & skirmish and multiplayer!
+Of course, it is always nice to gather up enough volunteers to test before you actually make releases.
 
+
+## Starting off
+The first thing to do is make sure you are up to date, and then create a temporary branch to hold the changes needed for this release.
+
+In this case, we are going to make a release from branch `3.1` and we want to make a release called `3.1.2`
 ```
-git checkout -b todo/3.0_beta2
-git push {YourPersonalFork} todo/3.0_beta2
+git checkout 3.1
+git pull origin 3.1
+git checkout -b releasebranch/3.1.2
 ```
-Where `3.0_beta2` is the name of the tag you want to make.
+**NOTE:** *This is a local branch only.  Obviously, if more people are going to contribute to this branch then, you need to push this branch upstream, so they can contribute as well in case they have specific changes that need to be done for this release, that you can't do.*
 
-**NOTE:** *The temporary branch is formatted the way it is for a reason, scripts depend and expect it to be this way! *
-
-## Testing
-Make sure Windows, Linux and Mac OSX versions can be created.
-Test whether the game actually works on these platforms. In both single- and multiplayer!
-
-Have a look at the [Testing](https://github.com/Warzone2100/old-trac-import/wiki/Testing#) page for a detailed rundown.
-
-**Note:** It is recommended you do a **make -Cpo update-po** to fix the issue of windows releases having the (modified locally) qualifier on releases.
 
 ## Bump version numbers
-The following files need editing to have the correct version.
+The following files **need editing** to have the *'correct version*.
 
 ### ChangeLog
-Edit the ChangeLog to be in sync with the latest changes. Also make sure to put the correct date and version there (the date that you make the release of course).
+ * Edit the ChangeLog to be in sync with the latest changes. Also make sure to put the correct date and version there (the date that you make the release of course).
 
-### [configure.ac](https://github.com/Warzone2100/warzone2100/tree/configure.ac)
-Make sure to put the correct version number in the second parameter of AC_INIT. The AC_INIT directive should be somewhere at the top of the file.
+### [configure.ac]
+Make sure to put the correct version number in the second parameter of AC_INIT.
+
+The AC_INIT directive should be somewhere at the top of the file.
+
+In this case, we use `3.1.2` for this release. It can be `4.3_beta 1` or whatever.
 
 ```
-AC_INIT([Warzone 2100],[2.3_beta1],[http://wz2100.net/](http://wz2100.net/),[warzone2100])
+AC_INIT([Warzone 2100],[3.1.2],[http://wz2100.net/](http://wz2100.net/),[warzone2100])
 ```
 
 ### Make it default to __release__ builds.
@@ -50,157 +53,126 @@ AC_MSG_RESULT([${enable_debug}])
 ```
  
 
-### dpkg changelog
-```
-cd pkg/dpkg
-./editchangelog -v 9:X.Y.Z
-```
-will add a new entry for version X.Y.Z with the correct date and email address. For the text, just the version number should be enough.
 
-
-### [autorevision.conf](https://github.com/Warzone2100/warzone2100/tree/autorevision.conf)
+### [win32/warzone2100.rc   and   win32/warzone2100_portable.rc]
+Put the correct version number after the FILEVERSION and PRODUCTVERSION directives. This *must* be four numbers separated by commas, it would look like:
 ```
-wc_uri=tags/<tagname>
+FILEVERSION 3,1,2,0
+PRODUCTVERSION 3,1,2,0
 ```
-
-Here <tagname> should be the name of the branch in Git, for example, 3.0_beta3
-
-
-
-### [win32/warzone2100.rc](https://github.com/Warzone2100/warzone2100/tree/win32/warzone2100.rc)
-Put the correct version number after the FILEVERSION and PRODUCTVERSION directives. This *must* be four numbers separated by commas, for example, for 2.0.8 this would be:
+**and** update the text & year (if needed) as well, again, for `3.1.2` it would be:
 ```
-FILEVERSION 2,0,8,0
-PRODUCTVERSION 2,0,8,0
-```
-
-Then secondly in the version table modify the "FileVersion" and "ProductVersion" values. These are strings (you can use similar syntax as in C to put a string there). For version 2.0.8 this would look like this:
-```
-			VALUE "FileVersion", "2.0.8"
-			// ...
-			VALUE "ProductVersion", "2.0.8"
+...
+BEGIN
+	BLOCK "StringFileInfo"
+	BEGIN
+		BLOCK "040904b0"
+		BEGIN
+			VALUE "CompanyName", "Warzone 2100 Project"
+			VALUE "FileDescription", "Warzone 2100 portable"
+			VALUE "FileVersion", "3.1.2"
+			VALUE "InternalName", "Warzone 2100"
+			VALUE "LegalCopyright", "Copyright (C) 2005-2014 Warzone 2100 Project"
+			VALUE "OriginalFilename", "warzone2100_portable.exe"
+			VALUE "ProductName", "Warzone 2100 portable"
+			VALUE "ProductVersion", "3.1.2"
+		END
+...
 ```
 
+### [lib/netplay/netplay.cpp]
+ * Every release should increment at least __NETCODE_VERSION_MINOR__ by 1, to prevent any issues with data or code changes.
 
-### [lib/framework/config-macosx.h](https://github.com/Warzone2100/warzone2100/tree/lib/framework/config-macosx.h)
-Modify the PACKAGE_STRING macro to "Warzone 2100 <version>", the PACKAGE_VERSION macro to "<version>" and the VERSION macro to "<version>". E.g. for 2.0.8 this would be:
+**It is very important that this number is in sequential order from the last release, as the lobby server needs sane data to identify versions.**
+
+**NETCODE_VERSION_MAJOR** is used the following way.
+
+ * master will have this set to __0x1000__
+ * bugfixes will have this set to __0xB00__
+ * 3.1 will have this set to __0x2000__
+ * releases based off branch master will be __0x10A0__
+ * releases based off branch bugfixes will be __0xBA0__
+ * releases based off branch 3.1 will be __0x20A0__
+ * new branches will be +0x1000 higher than the original value.
 ```
-#!c
-#define PACKAGE_STRING "Warzone 2100 2.0.8"
-#define PACKAGE_VERSION "2.0.8"
-#define VERSION "2.0.8"
+static int NETCODE_VERSION_MAJOR = 6;                // major netcode version, used for compatibility check
+static int NETCODE_VERSION_MINOR = 0x22;             // minor netcode version, used for compatibility check
 ```
 
-### [lib/netplay/netplay.cpp](https://github.com/Warzone2100/warzone2100/tree/lib/netplay/netplay.cpp)
- * if the network protocol has changed, do not forget to bump the NETCODE_VERSION_* version(s).
- * the VersionString is used for lobby display only.
-```
-char VersionString[VersionStringSize] = "2.2";
-static int NETCODE_VERSION_MAJOR = 2;                // major netcode version, used for compatibility check
-static int NETCODE_VERSION_MINOR = 68;               // minor netcode version, used for compatibility check
-```
-
-
-
-## Mac Builds
-
-Mac builds are run from the [wz2100Release.sh](http://bitbucket.org/dak180/wzxcodescripts/src/tip/%20Helper%20Scripts/wz2100Release.sh) script.
-
-Before building the [Make DMGs for Release](https://github.com/Warzone2100/warzone2100/tree/macosx/configs/mkdmgs.sh) script needs to have the proper sections (un)commented.
-
- * The "high qual seq" section should be uncommented for stable releases
- * The "low qual seq" should be commented out for special builds
-
-
-
-## Add new version to the Bug Tracker
-Make sure to create a new version in the Bug Tracker so people can submit bug-reports for it.
-
-
-## Sync trunk
-
-### Update trunk ChangeLog
-Copy the newly created ChangeLog entry over to the trunk's ChangeLog (other branches don't matter, but trunk does). (svn merge helps)
-
-### Update trunk Debian ChangeLog
-Copy the newly created changelog section over to trunk's Debian changelog. Make sure to keep the correct order of versions though (i.e. the "highest" version number needs to be on top). (svn merge helps)
+## Done with editing!
+* Now to create the actual builds.
 
 
 ## Create a source tarball
- * Check out the branch.
- * Run "./autogen.sh" on exported sources
- * Run "git commit configure Makefile.in <whichever-files-autogen.sh-creates> -m autogen.sh"
- * Run "git archive --prefix=warzone2100-3.X.Y/ HEAD | tar -x"
- * Run "cd warzone2100-3.X.Y/ ; ./autogen.sh ; cd .." on exported sources
- * Create tarball with "tar --numeric-owner -cjvf warzone2100-3.X.Y.tar.bz2 warzone2100-3.X.Y"
- * Sign the tarball with "gpg --detach warzone2100-3.X.Y.tar.bz2"
- * Copy to sf.net download area.
+Do the following in your local branch that you have been using.
 
-** NOTE:** You can do the above or :
+
  * **./autogen.sh**
  * ** ./configure --with-distributor="wz2100.net"**
  * **make**
  * **make dist**
- * then you will have a tarball created for you.
+Then you will have a tarball created for you.
 
-## Create binary packages
- * Use the just created source tarball to test whether it actually works!
- * Use **--with-distributor="wz2100.net"** to configure!
+In this case, it would have made a tarball called `Warzone2100-3.1.2.tar.xz`
+
+Copy `Warzone2100-3.1.2.tar.xz` to some temporary directory you will be using to make the Windows builds.
+
+Now, in that directory, untar it, and this time you need to do:
+
+ * export PATH=/path/to/cross_compiler/mxe/usr/bin:$PATH
+This is to set up the cross compiler.
+
+ * ./configure --host=i686-w64-mingw32.static --enable-static PKG_CONFIG=i686-w64-mingw32.static-pkg-config CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++" CFLAGS="-pipe -m32 -march=i686 -O2 -Os -g -gstabs -g3" CXXFLAGS="-pipe -m32 -march=i686 -O2 -Os -g -gstabs -g3 -fno-exceptions" --enable-installer --with-installer-extdir="/path/to/cross_compiler/mxe/usr/i686-w64-mingw32.static" --with-installer-version="3.1.2.0" --disable-debug --with-distributor="Warzone 2100 Project" --with-backend=sdl
+ * **make**
+And you just made the __first__ Windows build (assuming everything went smoothly).
+
+Now, issue this command for the __portable__ version of the build:
+
+ * ./configure --host=i686-w64-mingw32.static --enable-static PKG_CONFIG=i686-w64-mingw32.static-pkg-config CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++" CFLAGS="-pipe -m32 -march=i686 -O2 -Os -g -gstabs -g3" CXXFLAGS="-pipe -m32 -march=i686 -O2 -Os -g -gstabs -g3 -fno-exceptions" --enable-installer --with-installer-extdir="/path/to/cross_compiler/mxe/usr/i686-w64-mingw32.static" --with-installer-version="3.1.2.0" --disable-debug --with-distributor="Warzone 2100 Project" --with-backend=sdl --enable-portable
+ * **make**
+And you just made the __final__ Windows build (assuming everything went smoothly).
+
+They can be found in this directory: `warzone2100-3.1.2/pkg/nsis` with the file names `warzone2100-3.1.2R_portable.exe` and `warzone2100-3.1.2RC_portable.exe`
 
 
+## Testing
+You should locally test whether the game actually runs, in both single & skirmish and multiplayer.
 
+On both Linux & Windows, you can also test the crash handler now.
 
-### Create an NSIS installer 
- * The !__BUILD_SCRIPT will auto-download all the packages you need.
-
-Installer is easiest created using the [__BUILD_SCRIPT](https://github.com/Warzone2100/warzone2100/tree/__BUILD_SCRIPT) via
- * **./!__BUILD_SCRIPT** **--enable-installer** **--with-distributor="wz2100.net"** in win32 directory
-
-
-
-
-## Do a crash handler test!
  * Test the installer (windows only)  Test the .dmg (mac only)
+Note, it is better to test the portable version on windows, since then you will always be starting with a virgin config directory.
  * Test the crash handler via the --crash command line option, to make sure it produces a good dump file!
  * You will see a assert() in debug builds, and we do NOT want to release debug builds.
  * If you are testing the crash handler in debug builds, use --noassert to skip it.
+ * **The Crash dumps it produces should be sane.**
 
+Have a look at the [Testing](https://github.com/Warzone2100/old-trac-import/wiki/Testing#) page for a detailed rundown.
 
-
-
-
-## Wait
-Wait a few days between making the temporary branch and actually tagging and announcing the release publicly, because nearly always some mistakes creep in, and it is troublesome to sort them out after people started installing/downloading broken versions.
-
-By waiting a bit you increase the chances that someone (you, another dev, a quick user, ...) notices your mistakes and you are able to correct them before the actual release.
-
-While waiting, the items on the [Testing](https://github.com/Warzone2100/old-trac-import/wiki/Testing#) page should be repeated.
-
-
-
-
-## Finalise the Tag
-First make sure that you are on the tip of temp branch you have made and that no one has any more commits to make to it.  Once that is done make the final tag:
-
-**NOTE:** Use of the `-v` option instead of `-a` is preferred (it requires gpg to be installed), but use of at least `-a` if `-v` cannot be used is ***required***.
+## Done with the builds!
+ * Since everything works (since you tested it), it is time to make the tag.
 
 ```
-git tag -a v3.0_beta2
+git tag -a 3.1.2
 ```
-Where `3.0_beta2` is the name of the tag.
+Where `3.1.2` is the name of the tag.
 
-**NOTE:** *Again, the name of the tag matters; be extra certain that the tag starts with a `v` so it can be distinguished from branches with similar names.*
+Once that is done, you can delete your temporary branch that you made.
 
-Once the final tag has been made and pushed the temp branch should be deleted.
+## Time to publish the release!
+ * Add new version to the Bug Tracker, just in case people find bugs and want to report them.
+ * Upload the tarball and both windows builds to our host.
+ * Update the lobby server for the new release.
+ * Tell everyone about it in the forums.
+ * Send mail about it on the developer mailing list.
+ * Change the title on our IRC channels about the new release.
+ * Ask for a raise for doing all this work that nobody else wanted to do, and you got suckered into doing it.
 
-
-## Wiki: Releases-article and front page
- * Make sure to list the new release in the [Releases](https://github.com/Warzone2100/old-trac-import/wiki/Releases#)-article.
- * Update the current stable/testing release on the [front page](https://github.com/Warzone2100/old-trac-import/wiki/Start#).
-
-
-## Announce the release
- * Forum
- * dev mailinglist
- * IRC channel
+And, I am sure that people will spread the word about this new release at the following sites & others.
  * http://linuxgames.com, http://happypenguin.org/, http://linux-gamers.net, [freshmeat](http://freshmeat.net/projects/warzone2100/), [ModDB](http://www.moddb.com/games/275/warzone-2100), [softonic](http://warzone-2100.en.softonic.com/), [gamershell](http://www.gamershell.com/news/), [GameDev.net forums](http://www.gamedev.net/community/forums/forum.asp?forum_id=6)
+
+
+## Mac Builds
+ None of the developers have macs, we can't test, build or do anything with them, see [mac_builds](http://developer.wz2100.net/wiki/mac_builds) for more information.
+
+
