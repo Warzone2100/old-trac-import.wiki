@@ -56,6 +56,10 @@ The person in bold does most of the stuff on the level, blame him.
 
 `SUB_1_3S`, `SUB_1_3` - done, by **NoQ**.
 
+`CAM_1C` - done, by **NoQ**.
+
+`CAM_1CA` - in progress, by **NoQ**.
+
 ----
 
 ## Cheats and debugging tricks
@@ -71,6 +75,8 @@ The following extra cheat codes, in addition to the standard cheats, were script
 * `win info` - displays victory condition status of **libcampaign.js**: how many artifacts were picked up / total, how many enemy bases were destroyed / total.
 
 * `ascend LEVEL` - brings you straight to LEVEL. Causes `let me win` on the current level, but skips other intermediate levels completely: does not unlock technologies, does not move scroll limits, etc., so it's dirty but still often effective. Auto-capitalizes LEVEL and replaces `-` with `_` in LEVEL. Example: `ascend sub-1-2s`.
+
+* `make cc` - enable command center functions (droid template design and minimap radar). Works even on offworld missions, where command center is not available.
 
 ----
 
@@ -90,7 +96,9 @@ Bugs in campaign that are in the game executable rather than in the scripts, and
 
 * Early finish bonus: At the end of each level, for every second of remaining mission time, you receive 1.25x power you would have obtained by waiting till the end of the mission. This fixes the annoying necessity to wait till the end of every level.
 
-* First level mission timer: unlimited in **wzcam**, set to 1 hour after power income becomes positive in **jscam**. The unlimited timer in **wzcam** allowed obtaining unlimited amounts of power or droid experience by simply leaving the game running over night, which was decided to be a cheat-like exploit. 
+* First level mission timer: unlimited in **wzcam**, set to 1 hour after power income becomes positive in **jscam**. The unlimited timer in **wzcam** allowed obtaining unlimited amounts of power or droid experience by simply leaving the game running over night, which was decided to be a cheat-like exploit.
+
+* AI no longer produces unlimited number of trucks. He merely rebuilds trucks given at start of the level.
 
 ### Regressions found and fixed in **wzcam**
 
