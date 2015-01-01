@@ -21,7 +21,7 @@
 git remote add --mirror=push <name> <ssh-url-to-your-fork>
 ```
  4. Create a [local branch](https://github.com/Warzone2100/old-trac-import/wiki/GitHowto#creatinga-local-branch) to hold your changes.
-  * If your commits address a existing ticket add a line at the end of your commit messages that says: `Refs #1234` or `Fixes #1234` (for #1234) as appropriate (see [command guidelines](http://pastebin.com/mQwGgeDR) for more details).
+  * If your commits address a existing ticket add a line at the end of your commit messages that says: `Refs:1234` or `Fixes:1234` (for #1234) as appropriate (see [command guidelines](http://pastebin.com/mQwGgeDR) for more details).
   * For a more general guide to writing really good commit messages, please read [this guide](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
 
  6. On your local branch do `git rebase -i HEAD~x` where x is how many commits in your patch.
@@ -37,21 +37,12 @@ git push <name>
 ```
  9. **Make a [/newticket?type=patch ticket] that gives a high level overview of your changes.**
   * Or add it to an existing ticket as appropriate.
-  * Create and attach your patch as either a diff or a patch serial to the ticket.
+  * Create and attach your patch as either a diff or a **patch serial** (preferred) to the ticket.
   * Include a descriptive summary of the changes, and also a short sentence that can be used in the changelog (see [this guide](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html) for formatting help).
   * If any of this seems difficult `git request-pull` is a great starting point for what you should put in the ticket.
 
 
 Once you have done this your changes will be reviewed; they may be accepted as is or modification and/or clarification may be requested before they are merged in.
 
-If you think your changes may be controversial ask for a Project Member's opinion first. 
+If you think your changes may be controversial make a forum thread about it, so you can get some feedback.
 
-
-## Guidelines for Project Members
- * Patches as a rule go into trac. Give a quick run down of what it does and what it changes.
- * ~~If a subsystem of the code has its own maintainer, that person is free to make commits to this code without posting to the list first.~~
- * Patches that only fix bugs (no rewrites which fix bugs...) or build errors can go in at once.
- * Patches that alter documentation can go in at once.
- * Patches that have been reviewed (signed-off) by another developer can go in at once. Put the name of the reviewer in the commit message.
- * After a patch has been put into the patch tracker, give the development list 48 hours to comment on it.
- * Update the changelog when the patch is integrated.
