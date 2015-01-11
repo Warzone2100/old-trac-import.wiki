@@ -58,7 +58,7 @@ The person in bold does most of the stuff on the level, blame him.
 
 `CAM_1C` - done, by **NoQ**.
 
-`CAM_1CA` - in progress, by **NoQ**.
+`CAM_1CA` - done, by **NoQ**.
 
 ----
 
