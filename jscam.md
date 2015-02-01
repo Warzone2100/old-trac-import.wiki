@@ -60,6 +60,8 @@ The person in bold does most of the stuff on the level, blame him.
 
 `CAM_1CA` - done, by **NoQ**.
 
+`SUB_1_4AS`, `SUB_1_4A` - in progress, by **NoQ**.
+
 ----
 
 ## Cheats and debugging tricks
@@ -84,13 +86,15 @@ The following extra cheat codes, in addition to the standard cheats, were script
 
 Bugs in the newly written scripts, which need to be fixed:
 
-* None yet!
+* Harass from highground on `CAM_1B` is not reinforced from the highground factory after the recent changes in group management.
 
 ### External Bugs
 
 Bugs in campaign that are in the game executable rather than in the scripts, and thus beyond the scope of **jscam**, but are still causing us troubles.
 
 * Templates are currently messed up.
+
+* Sensor tower is not flashed in `CAM_1B` because seen-events need further fixing in case an object and a group of the object are both subscribed for.
 
 ### Explicit Differences Between **wzcam** and **jscam**
 
