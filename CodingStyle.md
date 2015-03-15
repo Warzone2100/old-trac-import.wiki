@@ -134,7 +134,6 @@ min-conditional-indent=0
 mode=c
 indent-preprocessor
 one-line=keep-statements
-max-instatement-indent=8
 ```
 
 and call astyle like:
