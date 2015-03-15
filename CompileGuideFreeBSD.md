@@ -1,13 +1,12 @@
+**NOTE: This is most likely out of date!  Someone needs to fix this!
 ## Installation of necessary ports
 ```
 cd /usr/ports/audio/openal && make install clean &&
-cd /usr/ports/devel/bison2 && make install clean &&
-cd /usr/ports/devel/sdl12 && make install clean &&
-cd /usr/ports/net/sdl_net && make install clean &&
+cd /usr/ports/devel/sdl2 && make install clean &&
 cd /usr/ports/x11/xorg && make install clean
 ```
  * Note 1: Don't forget OpenGL-Support for SDL
- * Note 2: Maybe bison < 2 is already installed, you need to 'cd /usr/ports/devel/bison && make deinstall' it
+
 
 ## Compilation of Warzone 2100
 ```
