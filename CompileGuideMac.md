@@ -1,3 +1,5 @@
+**NOTE, this is most likely out of date, FIXME!
+
 # Mac OS X Compile Guide
 [[TOC]]
 This guide is for compiling the current [master](https://github.com/Warzone2100/warzone2100/tree/) for earlier versions see:
