@@ -11,11 +11,9 @@ Useful links: [[GitHowto]] • [Coding](https://github.com/Warzone2100/old-trac-
 ## Compile Guides
 Different operating systems have different compile guides:
  * [Windows Compile Guide (MSVC) ](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideWindows/MSVC#)
- * [Windows Compile Guide (MinGW) ](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideWindows/MinGW#)
  * [Linux Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideLinux#)
  * [FreeBSD Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideFreeBSD#)
  * [Mac OS X Compile Guide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideMac#)
-
  * [Windows Cross-Compile Guide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideWindows/Cross#)
 
 ## Runtime Dependencies
@@ -26,8 +24,3 @@ You might also need these:
  * [DejaVu Fonts](http://dejavu.sourceforge.net/)
  * [PhysicsFS](http://icculus.org/physfs/)
  * [Qt](http://qt.nokia.com/)
-
-## Buildtime Dependencies
-As above, and these in addition:
- * [Bison](http://gnu.org/software/bison/)
- * [Flex](http://gnu.org/software/flex/)
