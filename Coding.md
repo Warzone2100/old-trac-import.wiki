@@ -1,8 +1,8 @@
 [[TOC]]
 
-Warzone 2100 is written in C++ and uses the SDL (input and graphics context), OpenGL (graphics), OpenAL (sound) and PhysicsFS (filesystem) libraries.
+Warzone 2100 is written in C++ and uses the SDL 2 (input and graphics context), OpenGL (graphics), OpenAL (sound) and PhysicsFS (filesystem) libraries.
 
-Development activity is quite distributed, we have a [mailing list](https://mail.gna.org/listinfo/warzone-dev/) at Gna.org, bug tracker on [http://developer.wz2100.net](http://developer.wz2100.net), and an IRC channel on [freenode](http://freenode.org/), [irc://irc.freenode.org/warzone2100-dev #warzone2100-dev]. That channel is only for development-related discussion, to talk about other things (problems with the game...) use [irc://irc.freenode.org/warzone2100 #warzone2100].
+Development activity is quite distributed, we have a [mailing list](http://sourceforge.net/p/warzone2100/mailman/) at SourceForge.net, bug tracker on [http://developer.wz2100.net](http://developer.wz2100.net), and an IRC channel on [freenode](http://freenode.org/), [irc://irc.freenode.org/warzone2100-dev #warzone2100-dev]. That channel is only for development-related discussion, to talk about other things (problems with the game...) use [irc://irc.freenode.org/warzone2100 #warzone2100].
 
 For instructions on how to compile the game, and other coding documentation, see the following links:
 
