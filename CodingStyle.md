@@ -110,14 +110,6 @@ bool validOrderForLoc(DROID_ORDER order)
 * don't doxygen document comments about specific code inside the implementation, as they are to be read along with code.
 
 You can find documentation examples on order.h, order.cpp and orderdef.h.
-## GNU Indent
-
-For gnu indent, you can use the following switches:
-
-```
-#!sh
-indent --dont-break-procedure-type --no-space-after-function-call-names --use-tabs --tab-size4 -i4 --brace-indent0 --line-length120 <files>
-```
 
 ## Artistic Style
 
