@@ -106,6 +106,10 @@ The location of the config folder depends on your operating system, see [File Lo
 
 Unlike maps, compatibility of different game versions with different user-made mods is not guaranteed. You need to ask the person who made the mod to update it to the recent version.
 
+### I have installed several mods, but the game is not working, even though each mod works separately!
+
+Yes, some mods conflict and cannot be used simultaneously. Whenever they try to change same things to different values, problems are inevitable. The only way to solve this is to carefully merge them into a single mod, manually resolving all the conflicts.
+
 ### What is a "map-mod" and how do I install it?
 
 A map-mod is a map with a mod packed inside it. For instance, maps with custom terrain textures are made that way. The mod packed inside the map affects only games on this map. It also gets downloaded when you join the multiplayer game. Essentially, you can always use a map-mod as a regular map with certain customizations applied to it. The only difference is that it is not guaranteed that the mod inside a map-mod will be compatible with the current version of the game.
