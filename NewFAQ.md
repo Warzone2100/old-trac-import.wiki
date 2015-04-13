@@ -24,7 +24,7 @@ Since manual conversion is complicated, we recommend using our already converted
 
 ## General troubleshooting
 ### Where do I install the videos in?
-Place sequences.wz in <username> is your login name, <version> is the version of Warzone, e.g. "2.3" or "3.1".
+Place sequences.wz in your configdir, where <username> is your login name, <version> is the version of Warzone, e.g. "2.3" or "3.1".
 
     * Windows XP and lower: C:\Documents and Settings\<username>\My Documents\Warzone 2100 <version>\
     * Windows Vista and higher: C:\Users\<username>\Documents\Warzone 2100 <version>\
