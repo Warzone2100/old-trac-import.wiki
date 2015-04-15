@@ -6,7 +6,7 @@ Ask your question and be patient. You do not need permission to ask a question. 
 
 ## Be civil and positive.
 
-Be civil and respect other people's opinions, whether you agree or not. Please do not be rude, judgmental or belittling. Respond to incivility with greater civility and respect. Please do not accuse others or request kicks or bans in public, engage in personal attacks, intentionally offend or provoke others. Do not discuss or taunt users who have been removed, kicked, banned, quieted or devoiced. Be positive.
+Be civil and respect other people's opinions, whether you agree or not. Please do not be rude, judgmental or belittling. Respond to incivility with greater civility and respect. Please do not accuse others or request kicks or bans in public, engage in personal attacks, intentionally **offend or provoke others**. Do not discuss or taunt users who have been removed, kicked, banned, quieted or devoiced. Be positive. **Do not swear.** 
 
 ## Be considerate.
 
