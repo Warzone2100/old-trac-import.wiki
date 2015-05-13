@@ -23,6 +23,14 @@ Since manual conversion is complicated, we recommend using our already converted
 ----
 
 ## General troubleshooting
+### Where is my configuration information stored?
+The location of the config folder depends on your operating system, see [File Locations](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#maps) for more details.
+
+### I made an invalid selection of my resolution, and my game won't start anymore!
+You need to edit the config file in your configuration directory to fix it manually.
+
+The location of the config folder depends on your operating system, see [File Locations](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#maps) for more details.
+
 ### Where do I install the videos in?
 Place sequences.wz in your configdir, where <username> is your login name, <version> is the version of Warzone, e.g. "2.3" or "3.1".
 
