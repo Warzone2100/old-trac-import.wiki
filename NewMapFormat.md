@@ -1,4 +1,7 @@
 [[TOC]]
+
+# New Map Format
+
 This page is here to discuss and develop a new terrain and tileset format for Warzone 2100.
 
 ## Motivation
@@ -45,10 +48,17 @@ Also, height of each tile's middle point is currently calculated as average of v
 ### tileset.json
 
 A JSON object determining:
-- A mapping from decal identifiers (ranging from `00` to `99`, and mapping into the renderer's texture ids) into decal textures.
-- A mapping from ground identifiers (one-ascii-character ids, mapping into the renderer's ground ids) into ground textures, with customizable scale.
-- The two textures blended to produce water.
-- The skybox texture.
+- A mapping from decal identifiers (ranging from `00` to `99`, and mapping into the renderer's texture ids) into decal textures;
+- A mapping from ground identifiers (one-ascii-character ids, mapping into the renderer's ground ids) into ground textures, with customizable scale;
+- Radar (minimap) palette;
+- Texture replacements*;
+- Fog colour*;
+- Skybox properties*;
+- Weather*.
+
+Properties marked with '*' are read and handled by scripts rather than by the game engine. Scripts may either trust these values, or variate on top of them (eg., implementing a day-night cycle, changing weather), and behavior of scripts goes beyond map format specification.
+
+Texture replacements allow using different object textures for different tilesets (the base game uses that to set different base structure and scavenger textures in the three basic tilesets), also useful for replacing water textures. Sky texture is implemented differently because otherwise it does not make sense without scale and wind parameters.
 
 All texture paths start at the PhysFS root, and can be either paths in the game base.wz data (for default textures), or paths inside the map archive (for custom textures).
 
@@ -58,10 +68,10 @@ Example:
 {
     "decals": {
         "49": {
-            "texture": "multiplay/maps/4c-Mansion/decals/tile-49.png"
+            "texture": "texpages/tertilesc3hw-128/tile-49.png"
         },
         "50": {
-            "texture": "multiplay/maps/4c-Mansion/decals/tile-50.png"
+            "texture": "texpages/tertilesc3hw-128/tile-50.png"
         },
         /* ... */
     },
@@ -76,15 +86,53 @@ Example:
         },
         /* ... */
     },
-    "sky_texture": "texpages/page-25-sky-urban.png",
-    "water_mask": "texpages/page-81-water-2.png",
-    "water_texture": "texpages/page-80-water-1.png"
+    "radar": {
+        "cliff": {
+            "red": 255,
+            "green": 255,
+            "blue": 255
+        },
+        "ground": {
+            "red": 0,
+            "green": 64,
+            "blue": 0
+        },
+        "road": {
+            "red": 64,
+            "green": 64,
+            "blue": 64
+        },
+        "water": {
+            "red": 0,
+            "green": 0,
+            "blue": 255
+        }
+    },
+    "replace_texture": {
+        "page-8-player-buildings-bases.png": "texpages/page-8-player-buildings-bases-rockies.png",
+        "page-9-player-buildings-bases.png": "texpages/page-9-player-buildings-bases-rockies.png"
+    },
+    "sky": {
+        "fog": {
+            "red": 0,
+            "green": 0,
+            "blue": 0
+        },
+        "scale": "10000.0",
+        "texture": "multiplay/maps/5c-Starfish-1-01/misc/page-25-sky-urban.png",
+        "wind": "0.0",
+        "weather": "SNOW"
+    }
 }
 ```
 
-The format doesn't specify where to put in-map textures, as long as they stay in the map's private directory (in the example above it is `multiplay/maps/4c-Mansion/...`).
+The format doesn't specify where to put in-map textures, as long as they stay in the map's private directory (in the example above it is `multiplay/maps/5c-Starfish-1-01/misc/...`).
 
 Decal textures are 128x128 png images. Downscaled decals are not needed. Ground textures may have arbitrary size, but they need to tile seamlessly.
+
+Default values for scale and wind found in the original tilesets are **10000.0** and **0.5** respectively. In the example above, wind speed is set to **0.0**, because on this map the skybox shows stars rather than clouds, and stars shouldn't move very fast.
+
+Tileset is now responsible for the radar colors. They are simplified to stay based on tile types rather than on tile texture numbers.
 
 ### game.json
 
@@ -92,9 +140,9 @@ This is a replacement for the `game.map` file. Note that in campaign savegames o
 
 For a map of W x H tiles (and thus (W + 1) x (H + 1) vertices), `game.json` is a JSON object containing the following information:
 
-- Decal ids and rotation/flip for every tile - three bytes per tile:
-  - Two bytes for the decal ID.
-  - One byte for rotation-flip mask, as hexademical (0..f): 
+- Decal ids and rotation/flip for every tile - three characters per tile:
+  - Two characters for the decal ID.
+  - One character for rotation-flip mask, as hexademical (0..f): 
     - 0x8 mask for xflip,
     - 0x4 for yflip,
     - 0x3 for rotation (four values - 0, 90, 180. 270).
