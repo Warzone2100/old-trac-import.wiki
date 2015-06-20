@@ -118,14 +118,12 @@ For astyle, save the following as "astyle":
 ```
 suffix=none
 indent=tab
-brackets=break
 indent-switches
-pad=oper
-unpad=paren
+pad-oper
+unpad-paren
 min-conditional-indent=0
 mode=c
 indent-preprocessor
-one-line=keep-statements
 ```
 
 and call astyle like:
