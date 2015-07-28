@@ -4,6 +4,6 @@ Installing Warzone 2100 using the provided installers should be trivial. If this
 
 # Building from source
 
-For building from source, consult the [Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/Compile_Guide#).
+For building from source, consult the [Compile Guide ](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide#).
 
 [Category:Manual ](https://github.com/Warzone2100/old-trac-import/wiki/Category:Manual#)
