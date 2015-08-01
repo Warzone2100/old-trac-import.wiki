@@ -10,8 +10,6 @@ If you downloaded Warzone from our website, it is very unlikely for it to have a
 
 If you didn't download Warzone from our website, well, then, don't do that. ;)
 
-We also recommend a better antivirus program. Microsoft Security Essentials is free, and is as good as or better than all other antivirus programs, including paid ones, according to independent studies by AV-Comparatives. 
-
 ### Can I play the cutscenes from the CDs?
 
 You cannot play the videos/music from the CDs directly, since we use different (crossplatform) codecs in this version. But we provide both music and videos in a format suitable for the game. The video files can be downloaded by the Windows installer or separately from our download page (see the instructions there where to put the file).
