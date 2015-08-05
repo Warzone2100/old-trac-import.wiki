@@ -1,14 +1,34 @@
-## Future Future
+## Future Future - The Roadmap Resurrected
+What we are planning for and discussion about it.
+
 ### Targets for Next Release
+None yet
+
+
 ### Lobby
+One of the missing parts of the on-line Warzone ecosystem is some sort of player identification.  Currently your ID and rank depend only on locally editable files.  A combination Lobby + Database would enable registered player names and provide a way to gather game statistics to generate player ranks.  Tournaments become a possibility.
+
+
 ### Graphics
+
+
 ### Scripting
+Currently migrating from Pumpkin's homegrown WZScript to Javascript.
+
+Our current javascript engine (Qt) appears to be deprecated (corrections welcome!)  No idea what possible candidates are.  Anyone?
+
+
 ### Path Finding
+
+
 ### Templates
+
+
 ### Crash Dump Reporter
 
 
 ## Past Future
+Stuff from the old Roadmap page is here:
 
  * [2.1 - The multiplayer release](https://github.com/Warzone2100/old-trac-import/wiki/Milestone_2.1#)
  * [2.2 - The campaign restoration release](https://github.com/Warzone2100/old-trac-import/wiki/Milestone_2.2#)
