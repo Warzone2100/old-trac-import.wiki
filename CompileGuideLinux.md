@@ -3,14 +3,21 @@
 
 
 ## In Short
+**Note about library versions:**
+* master branch uses Qt 5 and SDL 2: **this is the development branch**
+* the 3.1 branch uses Qt4 and SDL 1.2: ** this is the release branch**
+
+
 1. Install all the libraries you might need:
+
 ```
-sudo apt-get install build-essential automake flex bison libpng12-dev libsdl2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev libglew1.5-dev libxrandr-dev zip unzip libqt5opengl5-dev libqt5network5 libqjson-dev libssl-dev qtscript5-dev qt5-default
+sudo apt-get install build-essential automake libpng12-dev libsdl1.2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev libglew1.5-dev libxrandr-dev zip unzip libqt4-opengl-dev libssl-dev
 ```
 
-**Note about library versions:**
-* master branch uses Qt 5 and SDL 2
-* the 3.1 branch uses Qt4 and SDL 1.2
+```
+sudo apt-get install build-essential automake libpng12-dev libsdl2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev libglew1.5-dev libxrandr-dev zip unzip libqt5opengl5-dev libssl-dev qtscript5-dev qt5-default
+```
+
 
 2. Extract the downloaded file and enter the main folder (see below for options).
 
@@ -43,7 +50,7 @@ You need to get the source for Warzone, either from a release tarball or Git. Yo
 
 #### Getting The Dependencies
 
-As mentioned, Warzone needs the various autotools to compile, as well as Flex, Bison, and various libraries. On a current Debian/Ubuntu system, you can install the needed packages with "`apt-get build-dep warzone2100`". That should install all needed packages, to do that manually, run **`apt-get install build-essential automake flex bison libpng12-dev libsdl2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev libglew1.5-dev libxrandr-dev zip unzip libqt5opengl5-dev libqt5network5 libqjson-dev libssl-dev qtscript5-dev qt5-default`"**, plus the OpenGL development packages for your graphics driver (`libgl1-mesa-dev` for the open source drivers, `nvidia-glx-dev` for the binary Nvidia driver). For 2.3, you also need the `libpopt-dev` package, and `bisonc++` on Ubuntu.
+As mentioned, Warzone needs the various autotools to compile, as well as Flex, Bison, and various libraries. On a current Debian/Ubuntu system, you can install the needed packages with "`apt-get build-dep warzone2100`". That should install all needed packages, to do that manually, run **`apt-get install build-essential automake libpng12-dev libsdl2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev libglew1.5-dev libxrandr-dev zip unzip libqt5opengl5-dev  libssl-dev qtscript5-dev qt5-default`"**, plus the OpenGL development packages for your graphics driver (`libgl1-mesa-dev` for the open source drivers, `nvidia-glx-dev` for the binary Nvidia driver). For 2.3, you also need the `libpopt-dev` package, and `bisonc++` on Ubuntu.
 
 #### Getting The Source From A Tarball
 
