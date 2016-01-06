@@ -8,7 +8,9 @@
 sudo apt-get install build-essential automake flex bison libpng12-dev libsdl2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev libglew1.5-dev libxrandr-dev zip unzip libqt5opengl5-dev libqt5network5 libqjson-dev libssl-dev qtscript5-dev qt5-default
 ```
 
-
+**Note about library versions:**
+* master branch uses Qt 5 and SDL 2
+* the 3.1 branch uses Qt4 and SDL 1.2
 
 2. Extract the downloaded file and enter the main folder (see below for options).
 
