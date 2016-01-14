@@ -60,7 +60,7 @@ Go to http://wz2100.net/download or http://sourceforge.net/projects/warzone2100/
 
 #### Getting The Source From Git
 
-Our base repository is at `git://github.com/Warzone2100/warzone2100.git`, with the usual Git branch master and several others. The most important two branches at the moment are `master` (main development branch) and `2.3` (more or less stable release branch). For example, "`git clone git://github.com/Warzone2100/warzone2100.git warzone`" will check out the current master into a subdirectory "`warzone`" (then use `git checkout origin/2.3 -b 2.3`, if you want the 2.3 branch). If you want to use Git to access the repository, then you're in luck, since we just switched to Git, see [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide#). As for the tarball, change into the source folder, since all following commands have to be run from there.
+Our base repository is at `git://github.com/Warzone2100/warzone2100.git`, with the usual Git branch master and several others. The most important two branches at the moment are `master` (main development branch) and `3.1` (more or less stable release branch). For example, "`git clone git://github.com/Warzone2100/warzone2100.git warzone`" will check out the current master into a subdirectory "`warzone`" (then use `git checkout origin/3.1`, if you want the 3.1 branch). If you want to use Git to access the repository, then you're in luck, since we just switched to Git, see [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide#). As for the tarball, change into the source folder, since all following commands have to be run from there.
 
 ### Configuring
 
@@ -82,7 +82,7 @@ If you want to install a new version into the same prefix as an older one, make 
 
 This is another way of compiling the game from the source code, based on the Debian packages.
 
-Current master and 2.3 have dpkg scripts to build .debs of Warzone. To begin with, get the source and dependencies as above, and if you're building from git run "`./autogen.sh`". Then run "`ln -s pkg/dpkg debian`", this will create a symbolic link between the two directories, so dpkg can find the files (having them in `debian` directly makes life for the packagers harder). Since the package version number isn't kept up to date, you need to adjust debian/changelog, the easiest way is to run e.g. "dch -v 2.3.6" for version 2.3.6.
+Current master and 3.1 have dpkg scripts to build .debs of Warzone. To begin with, get the source and dependencies as above, and if you're building from git run "`./autogen.sh`". Then run "`ln -s pkg/dpkg debian`", this will create a symbolic link between the two directories, so dpkg can find the files (having them in `debian` directly makes life for the packagers harder). Since the package version number isn't kept up to date, you need to adjust debian/changelog, the easiest way is to run e.g. "dch -v 3.1.2" for version 3.1.2.
 
 To build the packages themselves, run "`dpkg-buildpackage -uc -b`" (you need to have the abovementioned dependencies installed, but if something is missing, it'll tell you the package names). This will create three packages : `warzone2100`, `warzone2100-data` and `warzone2100-music` that will be located in the parent folder. Go to this folder, then install these three packages using the command "`dpkg -i warzone2100*.deb`" (warzone2100-music is optional).
 
