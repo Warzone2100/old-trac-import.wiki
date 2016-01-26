@@ -64,6 +64,8 @@ Our base repository is at `git://github.com/Warzone2100/warzone2100.git`, with t
 
 ### Configuring
 
+For the 3.1.3 release please use this instead of ./configure --> ( ./configure --disable-debug CFLAGS="-O2 -gstabs -g -g3" CXXFLAGS="-O2 -gstabs -g -g3" )
+
 Now comes the time for the configure script. If you got the source from Git, run "`./autogen.sh`" to create the script, tarballs already include it (but if it is too old, you might have to run `autogen.sh` to recreate a working version). As mentioned above, it is recommended to use a custom prefix (or run the game directly from the source tree, if you don't need translations), e.g. "`./configure --prefix=/opt/warzone2100-master`". You can install different versions into different prefixes, if you want to run e.g. both master and 2.3. If you want to make packages to distribute, please use the "`--with-distributor=<your name/distro name/website here>`" option, so if it crashes, we know who made the build.
 
 ### Compiling
