@@ -8,10 +8,10 @@ Warzone supports several command line options. Some of them are currently the on
 
 Some options can be set by editing the config file, located in:
 
-| Windows | `My Documents\Warzone 2100\config` |
+| Windows | `%userprofile%\Documents\3.1\3.1.3\onfig` |
 | --- | --- |
-| Linux | `~/.warzone2100/config` |
-| Mac OS X | `~/Library/Application Support/Warzone 2100/config` |
+| Linux | `~/.warzone2100-3.1/3.1.3/config` |
+| Mac OS X | `~/Library/Application Support/Warzone 2100/config` |FIXME |
 
 ## Using command line options
 
@@ -32,7 +32,7 @@ Start Warzone2100 with
 
 The target could look like
 ```
-"C:\Program Files\Warzone 2100\warzone2100.exe" [flags]
+"C:\Program Files\Warzone 2100\warzone2100.exe" [flags] FIXME
 ```
 
 Alternatively:
@@ -44,7 +44,7 @@ Alternatively:
  * Open a new Terminal window and start Warzone 2100 with
 
 ```
-/Applications/Warzone.app/Contents/MacOS/Warzone [flags]
+/Applications/Warzone.app/Contents/MacOS/Warzone [flags]FIXME
 ```
 
 ## Supported Flags
