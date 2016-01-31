@@ -3,7 +3,7 @@
 
 2.  Download mingw-cross-env:
     ```
-    git clone -b stable https://github.com/mxe/mxe.git
+    git clone https://github.com/mxe/mxe.git
     ```
     **Note:** The commands below use `mingw-cross-env/` as the base directory where mingw-cross-env resides. Replace this with the path you actually use, e.g. `/opt/mingw/`.
 
