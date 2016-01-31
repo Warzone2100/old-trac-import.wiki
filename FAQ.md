@@ -10,12 +10,12 @@ First, make sure you are running the latest version of Warzone 2100. You can dow
 
 To install a map, move it into:
 
-| Windows: | `My Documents/Warzone 2100 2.2/maps/` |
-| --- | --- |
-| Mac OS X: | `~/Library/Application Support/Warzone 2100 2.2/maps/` |
-| Linux: | `~/.warzone2100-2.2/maps/` |
+| Windows: | `%userprofile%\Documents\3.1\3.1.3\` | #Do note that the 3.1.3 folder is inside this folder. |
+| --- | --- | --- |
+| Mac OS X: | `~/Library/Application Support/Warzone 2100 2.2/maps/` | FIXME |
+| Linux: | `HOME/.warzone2100-3.1/3.1.3/` |
 
-Maps can be downloaded from [the Showcase forum](http://forums.wz2100.net/viewforum.php?f=10).
+Maps can be downloaded from [the Showcase forum](http://forums.wz2100.net/viewforum.php?f=10).FIXME
 
 NOTE: Maps must be in .wz files. If they are .wdg files, they are incompatible with this version of Warzone and must be [converted manually](https://github.com/Warzone2100/old-trac-import/wiki/ConvertingOldMaps#).
 
@@ -25,19 +25,19 @@ There is no longer an easy way to install a mod. In the future, there will be.
 
 For now, mods have to be installed using a relatively complicated sequence, starting with moving the mod to:
 
-| Windows: | `C:/Program Files/Warzone 2100/mods/global/` |
+| Windows: | `%userprofile%\Documents\3.1\3.1.3\mods\global\` |
 | --- | --- |
-| Mac OS X: | `~/Library/Application Support/Warzone 2100 2.2/mods/global/` |
-| Linux: | `~/.warzone2100-2.2/mods/global/` |
+| Mac OS X: | `~/Library/Application Support/Warzone 2100 2.2/mods/global/` |FIXME |
+| Linux: | `HOME/.warzone2100-3.1/3.1.3//mods/global/` |
 
 (Create the directory if it does not exist.)
 
 Then you **must alter your shortcut, or use the command line (terminal)**:
 
-| Windows: | `"C:/Program Files/Warzone 2100/warzone2100.exe" --mod whatevermod.wz` | (alter the shortcut) |
-| --- | --- | --- |
-| Mac OS X: | `/Applications/Warzone.app/Contents/MacOS/Warzone --mod whatevermod.wz` | (enter this in Terminal.app) |
-| Linux: | `./warzone2100 --mod whatevermod.wz` | (enter this in the console) |
+| Windows: | `"C:/Program Files/Warzone 2100/warzone2100.exe" --mod=whatevermod.wz` | (alter the shortcut) |FIXME |
+| --- | --- | --- | --- |
+| Mac OS X: | `/Applications/Warzone.app/Contents/MacOS/Warzone --mod=whatevermod.wz` | (enter this in Terminal.app) |FIXME |
+| Linux: | `./warzone2100 --mod=whatevermod.wz` | (enter this in the console) |
 
 (Replace `whatevermod.wz` with the name of your mod)
 
