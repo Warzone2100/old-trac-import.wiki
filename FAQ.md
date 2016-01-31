@@ -13,7 +13,7 @@ To install a map, move it into:
 | Windows: | `%userprofile%\Documents\3.1\3.1.3\` | #Do note that the 3.1.3 folder is inside this folder. |
 | --- | --- | --- |
 | Mac OS X: | `~/Library/Application Support/Warzone 2100 2.2/maps/` | FIXME |
-| Linux: | `HOME/.warzone2100-3.1/3.1.3/` |
+| Linux: | `$HOME/.warzone2100-3.1/3.1.3/` |
 
 Maps can be downloaded from [the Showcase forum](http://forums.wz2100.net/viewforum.php?f=10).FIXME
 
@@ -28,7 +28,7 @@ For now, mods have to be installed using a relatively complicated sequence, star
 | Windows: | `%userprofile%\Documents\3.1\3.1.3\mods\global\` |
 | --- | --- |
 | Mac OS X: | `~/Library/Application Support/Warzone 2100 2.2/mods/global/` |FIXME |
-| Linux: | `HOME/.warzone2100-3.1/3.1.3//mods/global/` |
+| Linux: | `$HOME/.warzone2100-3.1/3.1.3//mods/global/` |
 
 (Create the directory if it does not exist.)
 
