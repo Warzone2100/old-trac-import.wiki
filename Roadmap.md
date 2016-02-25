@@ -17,6 +17,12 @@ Currently migrating from Pumpkin's homegrown WZScript to Javascript.
 
 Our current javascript engine (Qt) appears to be deprecated (corrections welcome!)  No idea what possible candidates are.  Anyone?
 
+### Orders
+
+Per has done some work on simplifying orders in his personal Github branch (need description and link)
+
+General [OrdersDiscussion](https://github.com/Warzone2100/old-trac-import/wiki/OrdersDiscussion#)
+
 
 ### Path Finding
 
