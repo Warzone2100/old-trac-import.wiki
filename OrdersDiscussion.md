@@ -1,7 +1,11 @@
 ## Orders Discussion 
 Work in Progress
 
-Focusing on combat orders pr behaviors, there are two parts - movement (stop/go) and rules of engagement (fire/don't fire/return fire).
+Focusing on combat orders pr behaviors, there are four parts
+* movement (hold position / guard position / pursue / stop)
+* rules of engagement (fire at will / hold fire/return fire)
+* damage status ( do or die / retreat at heavy damage / retreat at medium damage)
+* range (optimum range / short range / long range)
 
 Here are some Use Cases.  ROE is firing behavior:
 
