@@ -12,6 +12,7 @@ For instructions on how to compile the game, and other coding documentation, see
  * [The ".wz" files ](https://github.com/Warzone2100/old-trac-import/wiki/.WZ_Files#)
  * [Code Documentation ](https://github.com/Warzone2100/old-trac-import/wiki/CodeDocumentation#)
  * [Repository Structure ](https://github.com/Warzone2100/old-trac-import/wiki/Coding/RepositoryStructure#)
+ * [How to debug desynch logs (2+2=5 icon)](https://github.com/Warzone2100/old-trac-import/wiki/Desynch#)
 
 ## Directory structure
 The source is structure as follows:
@@ -42,7 +43,7 @@ If you want to get a feel of how Warzone works, you may want to start looking at
 
 ### Network
 
-The network code had a major overhaul.
+The network code had a major overhaul. See [How to debug desynch logs (2+2=5 icon)](https://github.com/Warzone2100/old-trac-import/wiki/Desynch#).
 
 ## Todo
 See the [ToDoList Todo list]. Warzone is a complete and mature game, but it still has great potential for improvement.
