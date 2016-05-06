@@ -94,6 +94,20 @@ static int NETCODE_VERSION_MAJOR = 6;                // major netcode version, u
 static int NETCODE_VERSION_MINOR = 0x22;             // minor netcode version, used for compatibility check
 ```
 
+## Change write dir
+
+In lib/framework/frame.h, change WZ_WRITEDIR for each platform to point to the correct release number, eg for 3.2 it should be
+
+```
+#if defined(WZ_OS_WIN)
+# define WZ_WRITEDIR "Warzone 2100 3.2"
+#elif defined(WZ_OS_MAC)
+# define WZ_WRITEDIR "Warzone 2100 3.2"
+#else
+# define WZ_WRITEDIR ".warzone2100-3.2"
+#endif
+```
+
 ## Done with editing!
 * Now to create the actual builds.
 
