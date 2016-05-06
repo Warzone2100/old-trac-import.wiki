@@ -8,15 +8,10 @@ Of course, it is always nice to gather up enough volunteers to test before you a
 
 
 ## Starting off
-The first thing to do is make sure you are up to date, and then create a temporary branch to hold the changes needed for this release.
-
-In this case, we are going to make a release from branch `3.1` and we want to make a release called `3.1.2`
+We currently do releases off git master.
 ```
-git checkout 3.1
-git pull origin 3.1
-git checkout -b releasebranch/3.1.2
+git pull origin master
 ```
-**NOTE:** *This is a local branch only.  Obviously, if more people are going to contribute to this branch then, you need to push this branch upstream, so they can contribute as well in case they have specific changes that need to be done for this release, that you can't do.*
 
 
 ## Bump version numbers
@@ -150,20 +145,26 @@ Note, it is better to test the portable version on windows, since then you will 
 Have a look at the [Testing](https://github.com/Warzone2100/old-trac-import/wiki/Testing#) page for a detailed rundown.
 
 ## Done with the builds!
- * Since everything works (since you tested it), it is time to make the tag.
+ * Since everything works (since you tested it), it is time to make the tag. First commit everything for posterity, then tag it:
 
 ```
+git commit -p
 git tag -a 3.1.2
 ```
 Where `3.1.2` is the name of the tag.
 
-Once that is done, you can delete your temporary branch that you made.
+Once that is done, you should revert most of the changes you have done, so that git master again becomes git master.
+
+```
+git show | patch -p1 -R
+git commit -p
+```
 
 ## Time to publish the release!
  * Add new version to the Bug Tracker, just in case people find bugs and want to report them.
  * Upload the tarball and both windows builds to our host.
  * Update the lobby server for the new release.
- * Tell everyone about it in the forums.
+ * Tell everyone about it in the forums. You can use the build_tools/changelog2bbcode.sh script to massage the changelog into BBCode.
  * Send mail about it on the developer mailing list.
  * Change the title on our IRC channels about the new release.
  * Ask for a raise for doing all this work that nobody else wanted to do, and you got suckered into doing it.
