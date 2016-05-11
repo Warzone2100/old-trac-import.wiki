@@ -178,6 +178,7 @@ git commit -p
  * Add new version to the Bug Tracker, just in case people find bugs and want to report them.
  * Upload the tarball and both windows builds to our host.
  * Update the lobby server for the new release.
+ * Update /home/lobby/gamecheck.wz2100.net/gamechecker/bottle/app.py -- the game version checker -- to include the version you have just created.
  * Tell everyone about it in the forums. You can use the build_tools/changelog2bbcode.sh script to massage the changelog into BBCode.
  * Send mail about it on the developer mailing list.
  * Change the title on our IRC channels about the new release.
