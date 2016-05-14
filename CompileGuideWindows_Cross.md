@@ -20,6 +20,10 @@
     export PATH=/opt/mingw/usr/bin:$PATH
     ```
 
+    ```
+    make nsis
+    ```
+
 4. Add some additionally needed files:
 
     From http://download.gna.org/warzone/development/devpkg/2.3-cross/20100127-devpkg_tarbomb-2.3.tar.bz2
@@ -32,7 +36,7 @@
     
     include/dbghelp.h 
     ```        
-    to `mingw-cross-env/usr/i686-pc-mingw32/<dir>/<file>`
+    to `mingw-cross-env/usr/i686-w64-mingw32.static/<dir>/<file>`
     
     From your Warzone clone:
     ```    
@@ -43,17 +47,17 @@
     /usr/share/fonts/truetype/ttf-dejavu/DejaVuSans.ttf 
     /usr/share/fonts/truetype/ttf-dejavu/DejaVuSans-Bold.ttf
     ```
-    to `mingw-cross-env/usr/i686-pc-mingw32/etc/fonts/`
+    to `mingw-cross-env/usr/i686-w64-mingw32.static/etc/fonts/`
 
 5. In the build directory/warzone directory for in-tree builds execute `autogen.sh`.
 
-6. Run configure (in the build directory/warzone directory for in-tree builds). In `--with-installer-extdir="/mingw-cross-env/usr/i686-pc-mingw32` replace `mingw-cross-env` with the one you are using:
+6. Run configure (in the build directory/warzone directory for in-tree builds). In `--with-installer-extdir="/mingw-cross-env/usr/i686-w64-mingw32.static` replace `mingw-cross-env` with the one you are using:
     ```
-    ./configure --host=i686-pc-mingw32 --enable-static PKG_CONFIG=i686-pc-mingw32-pkg-config \
+    ./configure --host=i686-w64-mingw32.static --enable-static \
             CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++" \
             CFLAGS="-pipe -m32 -march=i686 -O2 -g -gstabs -g3" \
             CXXFLAGS="-pipe -m32 -march=i686 -O2 -g -gstabs -g3 -fno-exceptions" \
-            --enable-installer --with-installer-extdir="/mingw-cross-env/usr/i686-pc-mingw32" \
+            --enable-installer --with-installer-extdir="/mingw-cross-env/usr/i686-w64-mingw32.static" \
             --with-installer-version="2.46.0.0" --disable-debug
     ```
 
