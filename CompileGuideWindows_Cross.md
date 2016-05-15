@@ -11,7 +11,7 @@
 
 3. Build gcc and Warzone requirements (in `mingw-cross-env/`):
     ```
-    make gcc JOBS=4 zlib bfd gettext jpeg libpng ogg vorbis openal theora qt sdl physfs glew freetype fontconfig fribidi libiberty
+    make gcc JOBS=4 zlib bfd gettext jpeg libpng ogg vorbis openal theora qt sdl physfs glew freetype fontconfig fribidi libiberty nsis
     ```
     `JOBS=X` specifies how many processes to run concurrently, corresponding to `-jX` in normal make runs. `-jX` will build X packages in parallel, this is much less useful.
 
@@ -20,9 +20,7 @@
     export PATH=/opt/mingw/usr/bin:$PATH
     ```
 
-    ```
-    make nsis
-    ```
+  
 
 4. Add some additionally needed files:
 
