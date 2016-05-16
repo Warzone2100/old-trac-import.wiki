@@ -179,7 +179,7 @@ git push origin --tags
 ```
 Where `3.1.2` is the name of the tag.
 
-Once that is done, let the build bot generate your binaries and tarballs. Upload them to sourceforge. Then you should revert most of the changes you have done, so that git master again becomes git master.
+Once that is done, let the build bot generate your binaries and tarballs. Download the buildbot results from [http://buildbot.wz2100.net/files/](http://buildbot.wz2100.net/files/) and upload them to [https://sourceforge.net/projects/warzone2100/files/releases/](https://sourceforge.net/projects/warzone2100/files/releases/). Then you should revert most of the changes you have done, so that git master again becomes git master.
 
 ```
 git show | patch -p1 -R
@@ -203,5 +203,4 @@ And, I am sure that people will spread the word about this new release at the fo
 
 ## Mac Builds
  None of the developers have macs, we can't test, build or do anything with them, see [mac_builds](http://developer.wz2100.net/wiki/mac_builds) for more information.
-
 
