@@ -174,15 +174,17 @@ Have a look at the [Testing](https://github.com/Warzone2100/old-trac-import/wiki
 ```
 git commit -p
 git tag -a 3.1.2
+git push
 git push origin --tags
 ```
 Where `3.1.2` is the name of the tag.
 
-Once that is done, you should revert most of the changes you have done, so that git master again becomes git master.
+Once that is done, let the build bot generate your binaries and tarballs. Upload them to sourceforge. Then you should revert most of the changes you have done, so that git master again becomes git master.
 
 ```
 git show | patch -p1 -R
 git commit -p
+git push
 ```
 
 ## Time to publish the release!
