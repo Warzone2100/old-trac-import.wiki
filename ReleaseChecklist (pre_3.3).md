@@ -174,6 +174,7 @@ Have a look at the [Testing](https://github.com/Warzone2100/old-trac-import/wiki
 ```
 git commit -p
 git tag -a 3.1.2
+git push origin --tags
 ```
 Where `3.1.2` is the name of the tag.
 
