@@ -75,6 +75,16 @@ BEGIN
 ...
 ```
 
+### [src/version.cpp]
+
+Set the version number in version_getVersionString().
+
+```
+const char *version_getVersionString()
+{
+    static const char *version_string = "3.2.0 beta2";
+```
+
 ### [lib/netplay/netplay.cpp]
  * Every release should increment at least __NETCODE_VERSION_MINOR__ by 1, to prevent any issues with data or code changes.
 
