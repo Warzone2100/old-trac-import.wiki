@@ -76,7 +76,9 @@ Compiling is done with a simple "`make`", maybe using the `-jX` option to run X 
 
 ### Installing / Running
 
-If you want to install the game and gave configure a custom prefix, run "`make install`" now. For translations to work, "make -Cpo install" is enough. For the videos, put them into `~/.warzone-<version>` (created automatically after running the game once) as usual. If you want to make a launcher in your desktop enviroment, point it at `<prefix>/bin/warzone2100` or `<source-tree>/src/warzone2100` as target, or run it from the command line.
+If you want to install the game and gave configure a custom prefix, run "`make install`" now. For translations to work, "`make -Cpo install`" is enough. For the videos, put them into `~/.warzone-<version>` (created automatically after running the game once) as usual. If you want to make a launcher in your desktop enviroment, point it at `<prefix>/bin/warzone2100` or `<source-tree>/src/warzone2100` as target, or run it from the command line.
+
+If you just run "`make -Cpo install`", this will only create `<prefix>/share/...` directories. For `<prefix>/bin/...` you need to run "`make install`" first, and then "`make -Cpo install`" for translations to work.
 
 ### Updating
 
