@@ -10,7 +10,7 @@ First, make sure you are running the latest version of Warzone 2100. You can dow
 
 To install a map, move it into:
 
-| Windows: | `%userprofile%\Documents\3.1\3.1.5\` | #Do note that the 3.1.3 folder is inside this folder. |
+| Windows: | `%userprofile%\Documents\3.1\3.1.5\` | #Do note that the 3.1.5 folder is inside this folder. |
 | --- | --- | --- |
 | Mac OS X: | `~/Library/Application Support/Warzone 2100 2.2/maps/` | FIXME |
 | Linux: | `$HOME/.warzone2100-3.1/3.1.5/` |
