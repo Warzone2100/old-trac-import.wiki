@@ -28,7 +28,7 @@ For now, mods have to be installed using a relatively complicated sequence, star
 | Windows: | `%userprofile%\Documents\3.1\3.1.5\mods\global\` |
 | --- | --- |
 | Mac OS X: | `~/Library/Application Support/Warzone 2100 2.2/mods/global/` |FIXME |
-| Linux: | `$HOME/.warzone2100-3.1/3.1.5//mods/global/` |
+| Linux: | `$HOME/.warzone2100-3.1/3.1.5/mods/global/` |
 
 (Create the directory if it does not exist.)
 
