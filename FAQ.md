@@ -25,7 +25,7 @@ There is no longer an easy way to install a mod. In the future, there will be.
 
 For now, mods have to be installed using a relatively complicated sequence, starting with moving the mod to:
 
-| Windows: | `%userprofile%\Documents\3.1\3.1.5\mods\global\` |
+| Windows: | `%userprofile%\Documents\Warzone 2100 3.1\3.1.5\mods\global\` |
 | --- | --- |
 | Mac OS X: | `~/Library/Application Support/Warzone 2100 2.2/mods/global/` |FIXME |
 | Linux: | `$HOME/.warzone2100-3.1/3.1.5/mods/global/` |
