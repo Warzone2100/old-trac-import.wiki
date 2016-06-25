@@ -103,7 +103,7 @@ If even the main menu is running slow, OpenGL is probably running in software mo
 
 ### How do I enable Cheats?
 
-If you are stuck, and need an extra edge in the singleplayer campaign, take a look at [Cheats](https://github.com/Warzone2100/old-trac-import/wiki/Cheats#).
+If you are stuck, and need an extra edge in the singleplayer campaign, take a look at [cheats](https://github.com/Warzone2100/old-trac-import/wiki/cheats#).
 
 ## Multiplayer
 
