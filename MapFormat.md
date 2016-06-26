@@ -34,6 +34,8 @@ This file contains the map's tile information ( height map, texture numbers, etc
 The structure is the following:
 | **Type** | **Field** | **Description** |
 | --- | --- | --- |
+| 32 bit integer | char[4] | Char array containing word "map " 8-bit per character (for 3.1.x+ versions) |
+| 32 bit integer | version | Map structure version (for 3.1.x+ versions) |
 | 32 bit integer | Width |  |
 | 32 bit integer | Height |  |
 | Array of maptile structures | Tiles[Width][Height] | See maptile structure below |
