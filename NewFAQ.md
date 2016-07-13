@@ -76,7 +76,7 @@ There is a known bug in Intel graphics drivers on windows that causes that. If y
 
 ### How do I enable cheats?
 
-If you are stuck, and need an extra edge in the singleplayer campaign, take a look at [Cheats](http://guide.wz2100.net/cheats).
+If you are stuck, and need an extra edge in the singleplayer campaign, take a look at [Cheats](http://developer.wz2100.net/wiki/cheats).
 
 ----
 
