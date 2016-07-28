@@ -193,6 +193,8 @@ git commit -p
 git push
 ```
 
+Go to [http://developer.wz2100.net/admin/ticket/versions](http://developer.wz2100.net/admin/ticket/versions) to add the new version to the bug tracker.
+
 ## Time to publish the release!
  * Add new version to the Bug Tracker, just in case people find bugs and want to report them.
  * Upload the tarball and both windows builds to our host.
