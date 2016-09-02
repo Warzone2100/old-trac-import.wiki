@@ -23,7 +23,7 @@
 
     Add `mingw-cross-env/usr/i686-w64-mingw32.static/lib/pkgconfig` to PKG_CONFIG_PATH, e.g.
     ```
-    export CONFIG=/opt/mingw/usr/i686-w64-mingw32.static/lib/pkgconfig
+    export PKG_CONFIG_PATH=/opt/mingw/usr/i686-w64-mingw32.static/lib/pkgconfig
     ```
 
   
