@@ -11,13 +11,19 @@
 
 3. Build gcc and Warzone requirements (in `mingw-cross-env/`):
     ```
-    make gcc JOBS=4 zlib bfd gettext jpeg libpng ogg vorbis openal theora qt sdl physfs glew freetype fontconfig fribidi libiberty nsis
+    make gcc JOBS=4 zlib bfd gettext jpeg libpng ogg vorbis openal theora qt5 sdl2 physfs glew freetype fontconfig fribidi libiberty nsis
     ```
     `JOBS=X` specifies how many processes to run concurrently, corresponding to `-jX` in normal make runs. `-jX` will build X packages in parallel, this is much less useful.
 
     Add `mingw-cross-env/usr/bin` to the PATH, e.g.
     ```
     export PATH=/opt/mingw/usr/bin:$PATH
+    ```
+
+
+    Add `mingw-cross-env/usr/i686-w64-mingw32.static/lib/pkgconfig` to PKG_CONFIG_PATH, e.g.
+    ```
+    export CONFIG=/opt/mingw/usr/i686-w64-mingw32.static/lib/pkgconfig
     ```
 
   
