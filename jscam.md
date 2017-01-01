@@ -50,7 +50,7 @@ The person in bold does most of the stuff on the level, blame him.
 
 `CAM_1B` - done, by **NoQ**.
 
-`SUB_1_1S`, `SUB_1_1` - in progress, by **Goth Zagog-Thou**.
+`SUB_1_1S`, `SUB_1_1` - done, by **Berserk Cyborg**.
 
 `SUB_1_2S`, `SUB_1_2` - done, by **NoQ**.
 
@@ -61,6 +61,24 @@ The person in bold does most of the stuff on the level, blame him.
 `CAM_1CA` - done, by **NoQ**.
 
 `SUB_1_4AS`, `SUB_1_4A` - in progress, by **NoQ**.
+
+`CAM_1_5S`, `SUB_1_5` - done, by **Berserk Cyborg**.
+
+`CAM_1_AC` - done, by **Berserk Cyborg**.
+
+`CAM_1_7S`, `SUB_1_7` - done, by **Berserk Cyborg**.
+
+`CAM_1_DS`, `SUB_1_D` - done, by **Berserk Cyborg**.
+
+`CAM_1_END` - done, by **Berserk Cyborg**.
+
+`CAM_2_A` - in progress, by **Berserk Cyborg**.
+
+`CAM_2_1S`, `CAM_2_1` - in progress, by **Alpha993**.
+
+`CAM_2_B` - in progress, by **Alpha993**.
+
+`CAM_2_2S`, `CAM_2_2` - in progress, by **Berserk Cyborg**.
 
 ----
 
