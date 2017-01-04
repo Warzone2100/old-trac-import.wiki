@@ -3,7 +3,15 @@
 
 
 ## In Short
-
+ Note about library versions:
+'''
+The 3.1 branch uses Qt4 and SDL 1.2: this is the release branch''' 
+''
+Install all the libraries you might need'': 
+```
+sudo apt-get install --yes build-essential automake xz-utils g++ libqt4-dev libsdl-dev libtheora-dev libfribidi-dev libopenal-dev libvorbis-dev libxrandr-dev libfontconfig-dev wget cmake wkhtmltopdf libglew-dev libphysfs-dev 
+```
+**These Libs are for 3.2 versions**
 ```
 sudo apt-get install build-essential automake libpng12-dev libsdl2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev libglew1.5-dev libxrandr-dev zip unzip libqt5opengl5-dev libssl-dev qtscript5-dev qt5-default libharfbuzz-dev
 ```
