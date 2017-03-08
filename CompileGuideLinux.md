@@ -20,7 +20,7 @@ sudo apt-get install build-essential automake libpng12-dev libsdl2-dev libopenal
 2. Extract the downloaded file and enter the main folder (see below for options).
 
 3. Compile:
-|For the 3.1 release use| ./autogen.sh && ./configure --disable-debug CFLAGS="-O2 -gstabs -g -g3" CXXFLAGS="-O2 -gstabs -g -g3" && make | This will build without Debug output |
+|For the 3.1 release use| ./autogen.sh && ./configure --disable-debug CFLAGS="-O2 -gstabs -g -g3 -pipe" CXXFLAGS="-O2 -gstabs -g -g3 -pipe" && make | This will build without Debug output |
 | --- | --- | --- |
 ```
 ./autogen.sh && ./configure && make
