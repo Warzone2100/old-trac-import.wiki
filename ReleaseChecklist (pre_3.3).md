@@ -212,6 +212,19 @@ And, I am sure that people will spread the word about this new release at the fo
  * http://linuxgames.com, http://happypenguin.org/, http://linux-gamers.net, [freshmeat](http://freshmeat.net/projects/warzone2100/), [ModDB](http://www.moddb.com/games/275/warzone-2100), [softonic](http://warzone-2100.en.softonic.com/), [gamershell](http://www.gamershell.com/news/), [GameDev.net forums](http://www.gamedev.net/community/forums/forum.asp?forum_id=6)
 
 
+
+## Updating the version numbers on the server
+```
+sudo su - lobby
+workon wzlobby
+cd ~
+nano -w wzlobbyserver-ng/wzlobby/protocol/protocol3.py
+nano -w wzlobbyserver-ng/wzlobby/settings.py
+nano -w gamecheck.wz2100.net/gamechecker/bottle/app.py
+./restart_lobby-ng.sh
+./restart_wzbot.sh
+```
+
 ## Mac Builds
  None of the developers have macs, we can't test, build or do anything with them, see [mac_builds](http://developer.wz2100.net/wiki/mac_builds) for more information.
 
