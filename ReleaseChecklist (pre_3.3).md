@@ -179,10 +179,13 @@ git push origin --tags
 ```
 Where `3.1.2` is the name of the tag.
 
+
 Once that is done, log on to the server to make the build bot generate your binaries and tarballs.
 
 ```
-sudo su buildbot ; cd /home/wz2100 ; ./makeRelease_v3 3.2.0_beta2 3.2.0.2
+sudo su buildbot
+cd /home/wz2100
+./makeRelease_v3 3.2.0_beta2 3.2.0.2
 ```
 
 Download the buildbot results from [http://buildbot.wz2100.net/files/](http://buildbot.wz2100.net/files/) and upload them to [https://sourceforge.net/projects/warzone2100/files/releases/](https://sourceforge.net/projects/warzone2100/files/releases/). Then you should revert most of the changes you have done, so that git master again becomes git master.
