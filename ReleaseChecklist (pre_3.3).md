@@ -201,8 +201,8 @@ Go to [http://developer.wz2100.net/admin/ticket/versions](http://developer.wz210
 ## Time to publish the release!
  * Add new version to the Bug Tracker, just in case people find bugs and want to report them.
  * Upload the tarball and both windows builds to our host.
- * Update the lobby server for the new release. See ~lobby/wzlobbyserver-ng/wzlobby/protocol/protocol3.py and ~lobby/wzlobbyserver-ng/wzlobby/settings.py and ~lobby/wzlobbyserver-ng/wzlobby/gamedb.py and then restart the lobby via  Monit.
- * Update /home/lobby/gamecheck.wz2100.net/gamechecker/bottle/app.py -- the game version checker -- to include the version you have just created. Restart it with «uwsgi --reload /var/run/gamecheck.wz2100.net-master.pid».
+ * (See below for details) Update the lobby server for the new release. See ~lobby/wzlobbyserver-ng/wzlobby/protocol/protocol3.py and ~lobby/wzlobbyserver-ng/wzlobby/settings.py and ~lobby/wzlobbyserver-ng/wzlobby/gamedb.py and then restart the lobby via  Monit.
+ * (See below for details) Update /home/lobby/gamecheck.wz2100.net/gamechecker/bottle/app.py -- the game version checker -- to include the version you have just created. Restart it with «uwsgi --reload /var/run/gamecheck.wz2100.net-master.pid».
  * Tell everyone about it in the forums. You can use the build_tools/changelog2bbcode.sh script to massage the changelog into BBCode.
  * Send mail about it on the developer mailing list.
  * Change the title on our IRC channels about the new release.
@@ -220,9 +220,11 @@ workon wzlobby
 cd ~
 nano -w wzlobbyserver-ng/wzlobby/protocol/protocol3.py
 nano -w wzlobbyserver-ng/wzlobby/settings.py
+nano -w wzlobbyserver-ng/wzlobby/gamedb.py
 nano -w gamecheck.wz2100.net/gamechecker/bottle/app.py
 ./restart_lobby-ng.sh
 ./restart_wzbot.sh
+uwsgi --reload /var/run/gamecheck.wz2100.net-master.pid
 ```
 
 ## Mac Builds
