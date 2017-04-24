@@ -213,6 +213,14 @@ And, I am sure that people will spread the word about this new release at the fo
 
 
 
+## Update version numbers in Trac
+
+Add 3.2.3, mark previous release as "(unsupported)" and update 3.2.3 as latest version in resolution dropdown:
+```
+http://developer.wz2100.net/admin/ticket/versions
+http://developer.wz2100.net/admin/ticket/resolution
+```
+
 ## Updating the version numbers on the server
 ```
 sudo su - lobby
