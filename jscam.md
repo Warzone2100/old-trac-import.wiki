@@ -76,7 +76,7 @@ The person in bold does most of the stuff on the level, blame him.
 
 `CAM_2_1S`, `CAM_2_1` - Done, by **Alpha993** and **Berserk Cyborg**.
 
-`CAM_2_B` - in progress, by **Alpha993**.
+`CAM_2_B` - - Done, by **Alpha993** and **Berserk Cyborg**.
 
 `CAM_2_2S`, `CAM_2_2` - Done, by **Berserk Cyborg**.
 
@@ -88,7 +88,9 @@ The person in bold does most of the stuff on the level, blame him.
 
 `CAM_2_6S`, `CAM_2_6` - Done, by **Berserk Cyborg**.
 
-`CAM_2_7S`, `CAM_2_7` - In progress, by **Berserk Cyborg**.
+`CAM_2_7S`, `CAM_2_7` - Done, by **Berserk Cyborg**.
+
+`CAM_2_8S`, `CAM_2_8` - Done, by **Berserk Cyborg**.
 ----
 
 ## Cheats and debugging tricks
@@ -119,7 +121,6 @@ Bugs in the newly written scripts, which need to be fixed:
 
 * 2-1 transport is missing the sensor lock on animation after rescuing it.
 
-* 1-1S the power module must be built ('let me win' will not work).
 ### External Bugs
 
 Bugs in campaign that are in the game executable rather than in the scripts, and thus beyond the scope of **jscam**, but are still causing us troubles.
