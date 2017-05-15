@@ -143,15 +143,30 @@ This is to set up the cross compiler.
 
  * ./configure --host=i686-w64-mingw32.static --enable-static PKG_CONFIG=i686-w64-mingw32.static-pkg-config CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++" CFLAGS="-pipe -m32 -march=i686 -O2 -Os -g -gstabs -g3" CXXFLAGS="-pipe -m32 -march=i686 -O2 -Os -g -gstabs -g3 -fno-exceptions" --enable-installer --with-installer-extdir="/path/to/cross_compiler/mxe/usr/i686-w64-mingw32.static" --with-installer-version="3.1.2.0" --disable-debug --with-distributor="Warzone 2100 Project" --with-backend=sdl
  * **make**
-And you just made the __first__ Windows build (assuming everything went smoothly).
+And you just made the __first__ Windows build (assuming everything went smoothly).  There are actually 3 or 4 builds that can be generated.
 
-Now, issue this command for the __portable__ version of the build:
+Now, issue this command for the  version of the build:
 
- * ./configure --host=i686-w64-mingw32.static --enable-static PKG_CONFIG=i686-w64-mingw32.static-pkg-config CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++" CFLAGS="-pipe -m32 -march=i686 -O2 -Os -g -gstabs -g3" CXXFLAGS="-pipe -m32 -march=i686 -O2 -Os -g -gstabs -g3 -fno-exceptions" --enable-installer --with-installer-extdir="/path/to/cross_compiler/mxe/usr/i686-w64-mingw32.static" --with-installer-version="3.1.2.0" --disable-debug --with-distributor="Warzone 2100 Project" --with-backend=sdl --enable-portable
+ * ./configure --host=i686-w64-mingw32.static --enable-static PKG_CONFIG=i686-w64-mingw32.static-pkg-config CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++" CFLAGS="-pipe -m32 -march=i686 -O2 -Os -g -gstabs -g3" CXXFLAGS="-pipe -m32 -march=i686 -O2 -Os -g -gstabs -g3 -fno-exceptions" --enable-installer --with-installer-extdir="/path/to/cross_compiler/mxe/usr/i686-w64-mingw32.static" --with-installer-version="3.1.2.0" --disable-debug --with-distributor="Warzone 2100 Project" --with-backend=sdl 
+
+That makes the (normal) Windows installer version.
+
+If you want to add the videos to the (normal) Windows installer, add the flag **--with-videos**
+
+
+For the __portable__ version, you add **--enable-portable** to the flags.
+
+For the __portable__ version **with videos** you add **--enable-portable --with-videos**
+
+(note, there is no need to make clean after doing one of the above switches, you can basically fire them off one after the other to quickly make all the builds needed for releases.  Also note that you will use up lots of disk space generating the video versions, so, you may want to upload when done, then delete it, and then make the other one(s).)
+
+
  * **make**
 And you just made the __final__ Windows build (assuming everything went smoothly).
 
-They can be found in this directory: `warzone2100-3.1.2/pkg/nsis` with the file names `warzone2100-3.1.2R_portable.exe` and `warzone2100-3.1.2RC_portable.exe`
+They can be found in this directory: `warzone2100-3.1.2/pkg/nsis` with the file names based on the above flags that you used, for example, `warzone2100-3.1.2.exe` or `warzone2100-3.1.2_portable.exe`
+
+If you used all of the switches possible, you will end up with 4 files.
 
 
 ## Testing
