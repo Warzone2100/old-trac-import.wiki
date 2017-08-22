@@ -41,9 +41,9 @@ Then you **must alter your shortcut, or use the command line (terminal)**:
 
 (Replace `whatevermod.wz` with the name of your mod)
 
-For skirmish-only mods, move the mod into "`mods/multiplay/`" instead of "`mods/global/`", and use "--`mod_mp=`" in the command line instead of "`--mod=`".
+For skirmish-only mods, move the mod into "`mods/multiplay/`" instead of "`mods/global/`", and use "`--mod_mp=`" in the command line instead of "`--mod=`".
 
-For campaign-only mods, move the mod into "`mods/campaign/`" instead of "`mods/global/`", and use "--`mod_ca=`" in the command line instead of "`--mod=`".
+For campaign-only mods, move the mod into "`mods/campaign/`" instead of "`mods/global/`", and use "`--mod_ca=`" in the command line instead of "`--mod=`".
 
 For more information, see [CommandLineOptions](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions).
 
