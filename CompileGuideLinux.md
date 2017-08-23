@@ -17,6 +17,11 @@ sudo apt-get install --yes build-essential automake xz-utils g++ libqt4-dev libs
 sudo apt-get install build-essential automake libpng12-dev libsdl2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev libglew1.5-dev libxrandr-dev zip unzip libqt5opengl5-dev libssl-dev qtscript5-dev qt5-default libharfbuzz-dev
 ```
 
+**These libs are for 3.2.3 version**
+```
+sudo apt-get install g++ build-essential autoconf libpng-dev libsdl2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglew-dev zip unzip libcrypto++-dev libssl-dev libharfbuzz-dev libcryptsetup-dev libfribidi-dev libfreetype6-dev libfontconfig1-dev
+```
+(please, add if something is missing)
 
 2. Extract the downloaded file and enter the main folder (see below for options).
 
