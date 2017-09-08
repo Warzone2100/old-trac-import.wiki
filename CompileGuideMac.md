@@ -6,6 +6,7 @@ This guide is for compiling the current [master](https://github.com/Warzone2100/
 
  * **[CompileGuideMac/2.1](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideMac/2.1#)**
  * **[CompileGuideMac/2.3](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideMac/2.3#)**
+ * **[CompileGuideMac/3.2](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideMac/3.2#)**
 
 ## Obtain Xcode
 Obtain Xcode from the [Apple developer website](http://developer.apple.com/devcenter/mac/index.action) ([free account](http://developer.apple.com/programs/register/) required).
