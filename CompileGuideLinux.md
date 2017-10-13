@@ -14,12 +14,12 @@ sudo apt-get install --yes build-essential automake xz-utils g++ libqt4-dev libs
 ```
 **These libs are for 3.2 versions**
 ```
-sudo apt-get install build-essential automake libpng12-dev libsdl2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev libglew1.5-dev libxrandr-dev zip unzip libqt5opengl5-dev libssl-dev qtscript5-dev qt5-default libharfbuzz-dev
+sudo apt-get install --yes build-essential automake libpng12-dev libsdl2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglc-dev libglew1.5-dev libxrandr-dev zip unzip libqt5opengl5-dev libssl-dev qtscript5-dev qt5-default libharfbuzz-dev
 ```
 
 **These libs are for 3.2.3 version**
 ```
-sudo apt-get install g++ build-essential autoconf libpng-dev libsdl2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglew-dev zip unzip libcrypto++-dev libssl-dev libharfbuzz-dev libcryptsetup-dev libfribidi-dev libfreetype6-dev libfontconfig1-dev
+sudo apt-get install --yes g++ build-essential autoconf libpng-dev libsdl2-dev libopenal-dev libphysfs-dev libvorbis-dev libtheora-dev libglew-dev zip unzip libcrypto++-dev libssl-dev libharfbuzz-dev libcryptsetup-dev libfribidi-dev libfreetype6-dev libfontconfig1-dev
 ```
 (please, add if something is missing)
 
