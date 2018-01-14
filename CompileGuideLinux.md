@@ -1,3 +1,5 @@
+[[PageOutline(2-4)]]
+
 # Linux Compile Guide for Warzone 2100 3.3+
 
 Compile instructions for 3.1.5 versions of this game and master can be found [here](http://developer.wz2100.net/wiki/CompileGuideLinux?version=80).
