@@ -54,3 +54,13 @@ Compiling with physfs 2.1+ currently leads to warnings/errors. Solutions:
 * downgrade to version 2.0.3.-*. Old packages can either be found in /var/cache/pacman/pkg or [here](https://archive.archlinux.org/packages/p/physfs) in the ArchLinux archive.
 * use [warzone2100-git](https://aur.archlinux.org/packages/warzone2100-git) from the Arch User Repository. This package includes patches for later physfs versions.
 * download and apply patches for later physfs versions from ticket #4693.
+
+## Compilation
+
+Inside your source code directory, run `./autogen.sh && ./configure && make`.
+
+Tarballs already include a configure script, so that `./autogen.sh` can be omitted.
+
+To disable debug output and compile less strictly, use `./configure --disable-debug`.
+
+For faster compilation, use `make -j<n>`, where <n> is the number of jobs run in parallel. The ideal value of <n> depends on your CPU.
