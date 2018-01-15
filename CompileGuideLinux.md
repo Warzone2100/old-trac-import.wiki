@@ -44,7 +44,7 @@ sudo dnf install -y autoconf automake gcc gcc-c++ qt5-qtscript-devel SDL2_net-de
 
 ### Distributions using pacman (Arch, Manjaro)
 
-#### Arch
+#### Arch (tested 2018-01-15)
 
 ```
 sudo pacman -S --noconfirm qt5-script sdl2 libtheora openal libvorbis glew physfs xorg-xrandr fribidi ttf-dejavu gdb asciidoc wkhtmltopdf
