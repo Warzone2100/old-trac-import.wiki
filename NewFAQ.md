@@ -73,6 +73,33 @@ If you experience "stuttering" during the game, when the game halts for fraction
 
 There is a known bug in Intel graphics drivers on windows that causes that. If your [crash dump](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#crashdumps) (Warzone2100.RPT file) mentions **ig4icd32.dll**, then please try turning off shaders or updating the drivers to the latest version. If you believe this is not the case, please report a bug.
 
+### [Linux] Help! My game is slow and I get a dbus warning!
+
+Currently two different dbus problems are known, in one of which the following lines are repeatedly printed:
+
+```
+process 2100: arguments to dbus_connection_unref() were incorrect, assertion "connection->generation == _dbus_current_generation" failed in file ../../dbus/dbus-connection.c line 2822.
+This is normally a bug in some application using the D-Bus library.
+```
+
+This is likely caused by (an unpatched version of) SDL 2.0.6 that containing [this bug](https://bugzilla.libsdl.org/show_bug.cgi?id=3854). Upgrade to version 2.0.7.
+
+Alternatively, some distributions offer patches for versions 2.0.6, e.g. Fedora 27 (update [here](https://bodhi.fedoraproject.org/updates/FEDORA-2017-567bca6531)).
+
+So far the problem been spotted by users of Ubuntu ([forum thread](http://forums.wz2100.net/viewtopic.php?f=6&t=12590), [bug report](https://bugs.launchpad.net/ubuntu/+source/ubuntu-release-upgrader/+bug/1646651)), Debian ([bug report](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=839037)) and Rosa ([bug report](http://bugs.rosalinux.ru/show_bug.cgi?id=8202)).
+
+Another problem occurs with Fedora Workstation 26+ (tested in a QEMU virtual machine):
+
+```
+dbus[2189]: arguments to dbus_connection_unref() were incorrect, assertion "connection->generation == _dbus_current_generation" failed in file ../../dbus/dbus-connection.c line 2822.
+This is normally a bug in some application using the D-Bus library.
+
+  D-Bus not built with -rdynamic so unable to print a backtrace
+No function contains program counter for selected frame.
+```
+
+Currently, the cause of this is not known.
+
 ### I made an invalid selection of my resolution, and my game won't start anymore!
 You need to edit the config file in your configuration directory to fix it manually.
 
