@@ -50,7 +50,7 @@ There are known cases when the game will not start at all because incorrect (too
 
 ### How do I enable cheats?
 
-If you are stuck, and need an extra edge in the singleplayer campaign, take a look at [Cheats](http://developer.wz2100.net/wiki/cheats).
+If you are stuck, take a look at [Cheats](http://developer.wz2100.net/wiki/cheats).
 
 ### Why is Warzone running so slowly?
 
