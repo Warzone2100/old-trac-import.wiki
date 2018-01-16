@@ -70,7 +70,7 @@ If even the main menu is running slow, OpenGL is probably running in software mo
 
 If you experience "stuttering" during the game, when the game halts for fractions of a second every now and then, but still gives a good amount of frames per second between that, it is caused by the NullBot AI which is known to do certain CPU-intensive calculations that slow down the game when many units are present or many instances of the AI are running.
 
-### Help! My game is crashing every time after 5 minutes.
+### [Windows] Help! My game is crashing every time after 5 minutes.
 
 There is a known bug in Intel graphics drivers on windows that causes that. If your [crash dump](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#crashdumps) (Warzone2100.RPT file) mentions **ig4icd32.dll**, then please try turning off shaders or updating the drivers to the latest version. If you believe this is not the case, please report a bug.
 
