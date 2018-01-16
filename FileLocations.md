@@ -1,6 +1,6 @@
-# File Locations
+[[PageOutline(2-4)]]
 
-[[TOC]]
+# File Locations
 
 ## Config folder
 
