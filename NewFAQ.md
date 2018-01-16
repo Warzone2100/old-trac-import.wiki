@@ -24,11 +24,6 @@ Since manual conversion is complicated, we recommend using our already converted
 ### Where is my configuration information stored?
 The location of the config folder depends on your operating system, see [File Locations](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#maps) for more details.
 
-### I made an invalid selection of my resolution, and my game won't start anymore!
-You need to edit the config file in your configuration directory to fix it manually.
-
-The location of the config folder depends on your operating system, see [File Locations](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#maps) for more details.
-
 ### Where do I install the videos in?
 Place sequences.wz in your configdir, where <username> is your login name, <version> is the version of Warzone, e.g. "2.3" or "3.1".
 
@@ -53,6 +48,10 @@ The game can use any resolution that is at least 640x480. If your screen's resol
 
 There are known cases when the game will not start at all because incorrect (too large) resolution was reported by the display driver. In these cases the you can also follow the steps above.
 
+### How do I enable cheats?
+
+If you are stuck, and need an extra edge in the singleplayer campaign, take a look at [Cheats](http://developer.wz2100.net/wiki/cheats).
+
 ### Why is Warzone running so slowly?
 
 First make sure your system is set up correctly for OpenGL games. That means especially to use the most recent drivers for your graphics card (though if you already have those, sometimes those have new bugs, and downgrading to an older version might work), and on Linux perhaps the non-free binary drivers instead of the open-source ones. Make sure you get the newest drivers from the website of your graphics chip's maker (usually AMD, Nvidia or Intel), those from Windows Update might have worse OpenGL support.
@@ -74,9 +73,10 @@ If you experience "stuttering" during the game, when the game halts for fraction
 
 There is a known bug in Intel graphics drivers on windows that causes that. If your [crash dump](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#crashdumps) (Warzone2100.RPT file) mentions **ig4icd32.dll**, then please try turning off shaders or updating the drivers to the latest version. If you believe this is not the case, please report a bug.
 
-### How do I enable cheats?
+### I made an invalid selection of my resolution, and my game won't start anymore!
+You need to edit the config file in your configuration directory to fix it manually.
 
-If you are stuck, and need an extra edge in the singleplayer campaign, take a look at [Cheats](http://developer.wz2100.net/wiki/cheats).
+The location of the config folder depends on your operating system, see [File Locations](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#maps) for more details.
 
 ----
 
