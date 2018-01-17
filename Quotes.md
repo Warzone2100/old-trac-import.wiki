@@ -1,4 +1,4 @@
-= Some wisdom from Warzone 2100 players and developers
+= Some wisdom from Warzone 2100 developers and players
 
 ## Developers
 
