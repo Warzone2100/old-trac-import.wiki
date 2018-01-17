@@ -44,7 +44,7 @@ The resolution can be changed in game by using the options menu:
 
 **Note:** Changing the resolution in game will require you to restart Warzone. 
 
-The game can use any resolution that is at least 640x480. If your screen's resolution doesn't appear in the menu, the problem is your display driver or SDL. As a workaround, you can use the [command line options](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#) **--width** and **--height**, or edit the width/height values in the [config file](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#configfile) to use the resolution you want. 
+The game can use any resolution that is at least 640x480. If your screen's resolution doesn't appear in the menu, the problem is your display driver or SDL. As a workaround, you can use the [command line option](https://github.com/Warzone2100/old-trac-import/wiki/CommandLineOptions#) **--resolution=<width>x<height>** , or edit the width/height values in the [config file](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#configfile) to use the resolution you want. 
 
 There are known cases when the game will not start at all because incorrect (too large) resolution was reported by the display driver. In these cases the you can also follow the steps above.
 
