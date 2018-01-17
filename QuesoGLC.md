@@ -1,3 +1,5 @@
+**Note:** From version 3.2.2 onward, QuesoGLC was replaced by Harfbuzz (read #4507).
+
 QuesoGLC (the OpenGL Character Renderer) allows Warzone 2100 to use TrueType fonts instead of the original bitmapped fonts. Beyond the ease of changing the appearance of text, this further allows for support of languages that utilize many non-ASCII characters.
 
 ## Installation Issues
