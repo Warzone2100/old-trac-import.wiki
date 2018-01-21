@@ -139,6 +139,13 @@ The location of the config folder depends on your operating system, see [File Lo
 
 Unlike maps, compatibility of different game versions with different user-made mods is not guaranteed. You need to ask the person who made the mod to update it to the recent version.
 
+### I have installed a mod, but it doesn't work!
+
+There are mainly three causes to consider:
+* the mod is in a wrong location and therefore not loaded: check whether the main menu displays the name of the mod in the upper left corner of the screen.
+* the configuration directory is polluted by files unrelated to the mod. Test this by creating a new folder with the subdirectory 'mods' and, within it, another directory named 'autoload' (on Linux, simply run `mkdir -p <folder name>/mods/autoload`). Place a copy of the mod there, and execute `warzone2100 --configdir=<folder name>`.
+* the mod is incompatible with the your version of Warzone 2100.
+
 ### I have installed several mods, but the game is not working, even though each mod works separately!
 
 Yes, some mods conflict and cannot be used simultaneously. Whenever they try to change same things to different values, problems are inevitable. The only way to solve this is to carefully merge them into a single mod, manually resolving all the conflicts.
