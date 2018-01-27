@@ -64,3 +64,9 @@ Tarballs already include a configure script, so that `./autogen.sh` can be omitt
 To disable debug output and compile less strictly, use `./configure --disable-debug`.
 
 For faster compilation, use `make -j<n>`, where <n> is the number of jobs run in parallel. The ideal value of <n> depends on your CPU.
+
+## Updating translations
+
+Tools for translations reside inside the './po' subdirectory:
+* use `make -C po update-po` to update translation files
+* use `sudo make -C po install` to install them
