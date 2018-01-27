@@ -26,7 +26,7 @@ git remote add --mirror=push <name> <ssh-url-to-your-fork>
  6. On your local branch do `git rebase -i HEAD~x` where x is how many commits in your patch.
   * This allows you to squish (merge) all **related** commits into one commit, so you can squish your bug fix commit that was found a bit later into the main commit, and fix your commit descriptions as well.
   * This is not meant to squish unrelated things together, in fact, **don't do that! **  We want one commit for each fix. We don't want multiple unrelated commits merged into one commit!
- 7. Run astyle over the source to comply with the [Coding Style](https://github.com/Warzone2100/old-trac-import/wiki/CodingStyle#).
+ 7. Use `git diff --check` before you commit or `git show --check` after you commit to check for whitespace errors. You can also run `astyle` to be compliant with the (slightly outdated) [Coding Style](https://github.com/Warzone2100/old-trac-import/wiki/CodingStyle#).
  8. Now, you should do a `git fetch origin` so you stay up to date on all the happenings in the main repo.
   * Once you have done this, do a `git rebase origin/master` (or `origin/bugfixes` if that is the branch you want your work added to) so it will reapply your patches on TOP of the branch you are working on.  Hopefully, you didn't get conflicts.  If you did, fix them.
 
