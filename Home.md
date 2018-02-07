@@ -98,3 +98,6 @@ New AIs are usually written in JavaScript and presented [here](http://forums.wz2
 
 We use C++ and git. To start, read the [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) page and learn about the [Repository Structure](https://github.com/Warzone2100/old-trac-import/wiki/Coding/RepositoryStructure#).
 ```
+```
+#!div style="clear:both" 
+```
