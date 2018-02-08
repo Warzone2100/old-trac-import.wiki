@@ -14,6 +14,26 @@ More reliable is to clone the official source code repository with
 
 ## Installing dependencies
 
+### General requirements
+* compiling tools like [autoconf](https://www.gnu.org/software/autoconf/autoconf.html), [automake](https://www.gnu.org/software/automake/automake.html) and [gcc](https://gcc.gnu.org)
+* archiving tools: zip, unzip, tar and xz
+* various libraries, most importantly:
+    * [Qt5 Script](https://doc.qt.io/qt-5/qtscript-index.html) >= 5.4 (or 5.6 once ticket #4720 is accepted?),
+    * [SDL](https://www.libsdl.org/download-2.0.php) >= 2.0.5 (avoid version 2.0.6 due to [this bug](https://bugzilla.libsdl.org/show_bug.cgi?id=3854)),
+    * [libpng](https://www.libpng.org/pub/png/libpng.html),
+    * [libtheora](https://theora.org),
+    * [OpenAL Soft](https://kcat.strangesoft.net/openal.html),
+    * [libvorbis](https://xiph.org/vorbis),
+    * [GLEW](https://glew.sourceforge.net),
+    * [PhysicsFS](https://icculus.org/physfs),
+    * [GNU FriBiDi](https://github.com/fribidi/fribidi),
+    * [Freetype](https://www.freetype.org),
+    * [HarfBuzz](https://www.freedesktop.org/wiki/Software/HarfBuzz) (replaced QuesoGLG with ticket #4507),
+    * [Fontconfig](https://www.freedesktop.org/wiki/Software/fontconfig)
+* a display driver with OpenGL support: either Mesa or Nvidia
+* to generate crash dumps: [GDB](https://www.gnu.org/software/gdb)
+* to generate documentation: [AsciiDoc](http://www.methods.co.nz/asciidoc) and [wkhtmltopdf](https://wkhtmltopdf.org)
+
 ### Distributions using dpkg/apt (Debian, Mint, Ubuntu)
 
 #### Debian (tested for version 9.3.0)
