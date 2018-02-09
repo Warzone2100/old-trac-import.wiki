@@ -77,16 +77,47 @@ Compiling with physfs 2.1+ currently leads to warnings/errors. Solutions:
 
 ## Compilation
 
-Inside your source code directory, run `./autogen.sh && ./configure && make`.
+Inside your source code directory, run `./autogen.sh && ./configure && make`, optionally followed by `make install`.
 
 Tarballs already include a configure script, so that `./autogen.sh` can be omitted.
 
 To disable debug output and compile less strictly, use `./configure --disable-debug`.
 
+This creates a "Release" build, the opposite of a "Debug" build.
+
+For shared builds, run `./configure --with-distributor=<distributor name>`, where <distributor name> is typically the name of you or your distribution. It will be printed in your [crashdump](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#crashdumps) headers, which are helpful for developers. If no distributor was given, its name is "UNKNOWN".
+
+For translations, a complete installation is required.
+
+The directory for program files is given with `./configure --prefix=<path>`.
+
+Unlike package managers, do not select '/usr', and neither try '/usr/local' (in which other programs can create disorder). Instead, a good location is '/opt/warzone2100-master'.
+
+Optionally, update system variables: add '<path>' to "$PATH" and '<path>/share/man/man6' to "$MANPATH".
+
 For faster compilation, use `make -j<n>`, where <n> is the number of jobs run in parallel. The ideal value of <n> depends on your CPU.
+
+To launch the game, execute `./src/warzone2100` inside your source code directory.
+
+For a complete installation afterwards run `make install` or `sudo make install`, depending on directory permissions.
+
+This will copy program files into whichever prefix path was set with `./configure`, or, if none was given, '/usr/local'. You can then start the game via `<path>/bin/warzone2100`.
+
+Inspect the contents of your installation with `tree <path>`.
+
+If you like compressed man pages, execute `gzip <path>/share/man/man6/warzone2100*.6`.
+
+### Cleaning up
+
+To avoid old files affecting your program, aim at a clean build. Recommended procedures:
+* `make clean` to remove files built by `make`
+* `make distclean` to additionally remove files built by `./configure`
+* before re-running `make install`, purge your prefix path by executing `rm -r <path>` or `sudo rm -r <path>`, depending on directory permissions.
+* build inside a clean chroot, especially if you are a packager. Commands to be run depend on your distribution.
 
 ## Updating translations
 
 Tools for translations reside inside the './po' subdirectory:
 * use `make -C po update-po` to update translation files
-* use `sudo make -C po install` to install them
+* use `make -C po install` or `sudo make -C po install`, depending on directory permissions, to install them.
+If no prefix path was specified for `./configure`, they will be placed inside '/usr/local'.
