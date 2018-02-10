@@ -8,6 +8,8 @@ Compile instructions for older versions of this game, including 3.1.5, can be fo
 
 The fastest download method is via [buildbot](http://buildbot.wz2100.net/files): Select an archive and extract it by running `tar xvJF warzone2100-<version>.tar.xz`.
 
+** do note the above link is for master it is not the release version. Please use http://sourceforge.net/projects/warzone2100/ for release versions** 
+
 More reliable is to clone the official source code repository with
 * `git clone --depth 1 https://github.com/Warzone2100/warzone2100.git` for the latest snapshot or 
 * `git clone https://github.com/Warzone2100/warzone2100.git` for the entire release history.
