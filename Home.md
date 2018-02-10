@@ -65,6 +65,9 @@ We use the [Freenode IRC network](http://freenode.net). The IRC channel for game
 ## Translations
 
 Warzone can be [translated](https://github.com/Warzone2100/old-trac-import/wiki/Translation#) into other languages. We don't speak all of those, so we need your help.
+
+## Linux compile Guides
+
 For Unix users, the [Linux Compile Guide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuideLinux#) also contains instructions on updating translation files.
 
 ## Maps and Mods
