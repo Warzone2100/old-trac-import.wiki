@@ -48,7 +48,7 @@ make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt5 sdl2 physfs g
     └── libdbghelp.a
 ```
 
-   The easiest procedure is downloading the attached archive 'mxe_files.tar.xz', and extracting it inside the folder.
+   The easiest procedure is downloading the attached archive [raw-attachment:mxe_files.tar.xz], and extracting it inside the folder.
 
    Assuming the archive was put into the '~/Downloads' directory, execute:
 
