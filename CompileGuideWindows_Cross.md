@@ -1,73 +1,85 @@
-## Steps for using Mingw-cross-env
-1.  Install the mingw-cross-env requirements: http://mingw-cross-env.nongnu.org/#requirements
+[[PageOutline(2-4)]]
 
-2.  Download mingw-cross-env:
-    ```
-    git clone https://github.com/mxe/mxe.git
-    ```
-    **Note:** The commands below use `mingw-cross-env/` as the base directory where mingw-cross-env resides. Replace this with the path you actually use, e.g. `/opt/mingw/`.
+# Creating Windows installers by cross-compiling with MXE
 
-    **Second note:** The install step includes setting your PATH variable to include `mingw-cross-env/usr/bin`.
+## Setting up the build environment
 
-3. Build gcc and Warzone requirements (in `mingw-cross-env/`):
-    ```
-    make gcc JOBS=4 zlib bfd gettext jpeg libpng ogg vorbis openal theora qt5 sdl2 physfs glew freetype fontconfig fribidi libiberty nsis
-    ```
-    `JOBS=X` specifies how many processes to run concurrently, corresponding to `-jX` in normal make runs. `-jX` will build X packages in parallel, this is much less useful.
+1. Ensure all [MXE requirements](http://mxe.cc/#requirements) are installed on your system.
 
-    Add `mingw-cross-env/usr/bin` to the PATH, e.g.
-    ```
-    export PATH=/opt/mingw/usr/bin:$PATH
-    ```
+2. Download MXE into the '/opt' directory by opening a terminal and executing
+   `cd /opt; git clone --depth 1 https://github.com/mxe/mxe.git`.
 
+   You can chose an installation directory other than '/opt', but must then adjust several commands of this guide accordingly.
 
-    Add `mingw-cross-env/usr/i686-w64-mingw32.static/lib/pkgconfig` to PKG_CONFIG_PATH, e.g.
-    ```
-    export PKG_CONFIG_PATH=/opt/mingw/usr/i686-w64-mingw32.static/lib/pkgconfig
-    ```
+3. Build gcc and Warzone 2100 requirements:
 
-  
+   Inside your newly created directory '/opt/mxe', run
 
-4. Add some additionally needed files:
+```
+make gcc zlib bfd gettext jpeg libpng ogg vorbis openal theora qt5 sdl2 physfs glew freetype fontconfig fribidi libiberty nsis
+```
 
-    From http://download.gna.org/warzone/development/devpkg/2.3-cross/20100127-devpkg_tarbomb-2.3.tar.bz2
-    ```
-    bin/dbghelp.dll.license.txt 
-    bin/dbghelp.dll
-    bin/oalinst.exe
+   For faster compilation, run `make JOBS=<n> <targets>`, where '<n>' is the number of processes to run concurrently. It defaults to the number of CPUs, up to a maximum value of 6.
 
-    lib/libdbghelp.a
-    
-    include/dbghelp.h 
-    ```        
-    to `mingw-cross-env/usr/i686-w64-mingw32.static/<dir>/<file>`
-    
-    From your Warzone clone:
-    ```    
-    pkg/nsis/fonts.conf.wd_*
-    ```
-    and from your system:
-    ```
-    /usr/share/fonts/truetype/ttf-dejavu/DejaVuSans.ttf 
-    /usr/share/fonts/truetype/ttf-dejavu/DejaVuSans-Bold.ttf
-    ```
-    to `mingw-cross-env/usr/i686-w64-mingw32.static/etc/fonts/`
+   This has the same effect as using the option '-j<n>' during "normal" usage of GNU make, which has a different function in our case: It merely specifies the number of packages to be built in parallel.
 
-5. In the build directory/warzone directory for in-tree builds execute `autogen.sh`.
+4. Update your environment variables:
 
-6. Run configure (in the build directory/warzone directory for in-tree builds). In `--with-installer-extdir="/mingw-cross-env/usr/i686-w64-mingw32.static` replace `mingw-cross-env` with the one you are using:
-    ```
-    ./configure --host=i686-w64-mingw32.static --enable-static \
-            CC_FOR_BUILD="gcc" CXX_FOR_BUILD="g++" \
-            CFLAGS="-pipe -m32 -march=i686 -O2 -g -gstabs -g3" \
-            CXXFLAGS="-pipe -m32 -march=i686 -O2 -g -gstabs -g3 -fno-exceptions" \
-            --enable-installer --with-installer-extdir="/mingw-cross-env/usr/i686-w64-mingw32.static" \
-            --with-installer-version="2.46.0.0" --disable-debug
-    ```
+   * amend $PATH by running `export PATH=/opt/mxe/usr/bin:$PATH`
+   * create $PKG_CONFIG_PATH by running `export PKG_CONFIG_PATH=/opt/mxe/usr/i686-w64-mingw32.static/lib/pkgconfig`
 
-7. Build using `make`:
-    ```
-    make
-    ```# Attachments
+5. The following files must be added in '/opt/mxe/usr/i686-w64-mingw32.static':
+
+```
+.
+├── bin
+│   ├── dbghelp.dll
+│   ├── dbghelp.dll.license.txt
+│   └── oalinst.exe
+├── etc
+│   └── fonts
+│       ├── DejaVuSans-Bold.ttf
+│       ├── DejaVuSans.ttf
+│       ├── fonts.conf.wd_disable
+│       └── fonts.conf.wd_enable
+├── include
+│   └── dbghelp.h
+└── lib
+    └── libdbghelp.a
+```
+
+   The easiest procedure is downloading the attached archive 'mxe_files.tar.xz', and extracting it inside the folder.
+
+   Assuming the archive was put into the '~/Downloads' directory, execute:
+
+```
+cd /opt/mxe/usr/i686-w64-mingw32.static
+tar xvf ~/Downloads/mxe_files.tar.xz
+```
+
+   Alternatively, you can locate and install the files yourself:
+   * './include/dbghelp.h' and './lib/libdghelp.a' likely already exist
+   * 'fonts.conf.wd_enable' and 'fonts.conf.wd_disable' are found inside the 'pkg/nsis' folder of your source code directory.
+   * 'DejaVuSans.ttf' and 'DejaVuSans-Bold.ttf' probably reside in either '/usr/share/fonts/truetype/ttf-dejavu' or '/usr/share/fonts/TTF'.
+   * on Windows, the portable installer creates a directory which contains the files 'dbghelp.dll', 'dbghelp.dll.license.txt' and 'oalinst.exe' (named 'oalinst').
+
+## Compilation
+
+1. Inside your source code directory, execute `autogen.sh`.
+
+2. Afterwards, run:
+
+```
+./configure --host=i686-w64-mingw32.static --enable-static \
+PKG_CONFIG=i686-w64-mingw32.static-pkg-config \
+CC_FOR_BUILD=gcc CXX_FOR_BUILD=g++ \
+CFLAGS='-pipe -m32 -march=i686 -O2 -Os -g -gstabs -g3' \
+CXXFLAGS='-pipe -m32 -march=i686 -O2 -Os -g -gstabs -g3 -fno-exceptions' \
+--enable-installer --with-installer-extdir=/opt/mxe/usr/i686-w64-mingw32.static \
+--with-installer-version=3.1.4.6 --disable-debug \
+--enable-portable
+```
+
+3. Execute `make`, which will create a Windows installer inside './pkg/nsis'.# Attachments
 
 - [mxe_files.tar.xz](https://github.com/Warzone2100/old-trac-wiki-data/raw/main/attachments/wiki/CompileGuideWindows/Cross/mxe_files.tar.xz)
