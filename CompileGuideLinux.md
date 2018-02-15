@@ -138,6 +138,30 @@ Inspect the contents of your installation with `tree <path>`.
 
 If you like compressed man pages, execute `gzip <path>/share/man/man6/warzone2100*.6`.
 
+### Generating tarballs
+
+To generate tarballs for Unix users, follow the compile instructions given above, with two exceptions:
+
+* AsciiDoc and wkhtmltopdf must be installed on your system.
+In contrast, various libraries like Qt and SDL are not required, so that their dependency checks can be skipped as below:
+
+```
+./configure QT5_CFLAGS=' ' QT5_LIBS=' ' \
+SDL_CFLAGS=' ' SDL_LIBS=' ' \
+PNG_CFLAGS=' ' PNG_LIBS=' ' \
+THEORA_CFLAGS=' ' THEORA_LIBS=' ' \
+OPENAL_CFLAGS=' ' OPENAL_LIBS=' ' \
+VORBIS_CFLAGS=' ' VORBIS_LIBS=' ' \
+VORBISFILE_CFLAGS=' ' VORBISFILE_LIBS=' ' \
+GLEW_CFLAGS=' ' GLEW_LIBS=' ' \
+FRIBIDI_CFLAGS=' ' FRIBIDI_LIBS=' ' \
+FREETYPE_CFLAGS=' ' FREETYPE_LIBS=' ' \
+HARFBUZZ_CFLAGS=' ' HARFBUZZ_LIBS=' ' \
+FONTCONFIG_CFLAGS=' ' FONTCONFIG_LIBS=' '
+```
+
+* use `make dist` instead of `make`. This will create a tarball named 'warzone2100-master.tar.xz' inside your source code directory.
+
 ### Cleaning up
 
 To avoid old files affecting your program, aim at a clean build. Recommended procedures:
