@@ -6,7 +6,7 @@ Compile instructions for older versions of this game, including 3.1.5, can be fo
 
 ## Downloading the sourcecode
 
-The fastest download method is via [buildbot](http://buildbot.wz2100.net/files): Select an archive and extract it by running `tar xvJF warzone2100-<version>.tar.xz`.
+The fastest download method is via [buildbot](http://buildbot.wz2100.net/files): Select an archive and extract it by running `tar xvf warzone2100-<version>.tar.xz`.
 
 ** do note the above link is for master it is not the release version. Please use http://sourceforge.net/projects/warzone2100/ for release versions** 
 
@@ -22,11 +22,11 @@ More reliable is to clone the official source code repository with
 * various libraries, most importantly:
     * [Qt5 Script](https://doc.qt.io/qt-5/qtscript-index.html) >= 5.4 (or 5.6 once ticket #4720 is accepted?),
     * [SDL](https://www.libsdl.org/download-2.0.php) >= 2.0.5 (avoid version 2.0.6 due to [this bug](https://bugzilla.libsdl.org/show_bug.cgi?id=3854)),
-    * [libpng](https://www.libpng.org/pub/png/libpng.html),
+    * [libpng](https://www.libpng.org/pub/png/libpng.html) >= 1.4,
     * [libtheora](https://theora.org),
     * [OpenAL Soft](https://kcat.strangesoft.net/openal.html),
     * [libvorbis](https://xiph.org/vorbis),
-    * [GLEW](https://glew.sourceforge.net),
+    * [GLEW](https://glew.sourceforge.net) >= 1.5.2,
     * [PhysicsFS](https://icculus.org/physfs),
     * [GNU FriBiDi](https://github.com/fribidi/fribidi),
     * [Freetype](https://www.freetype.org),
@@ -34,26 +34,55 @@ More reliable is to clone the official source code repository with
     * [Fontconfig](https://www.freedesktop.org/wiki/Software/fontconfig)
 * a display driver with OpenGL support: either Mesa or Nvidia
 * to generate crash dumps: [GDB](https://www.gnu.org/software/gdb)
-* to generate documentation: [AsciiDoc](http://www.methods.co.nz/asciidoc) and [wkhtmltopdf](https://wkhtmltopdf.org)
+* to generate documentation:
+    * [AsciiDoc](http://www.methods.co.nz/asciidoc) for man pages and a HTML version of the Quick Start Guide
+    * [wkhtmltopdf](https://wkhtmltopdf.org) in addition to AsciiDoc for a PDF version of the Quick Start Guide
+    * [HeVeA](http://hevea.inria.fr) for JavaScript scripting API documentation
 
 ### Distributions using dpkg/apt (Debian, Mint, Ubuntu)
 
 #### Debian (tested for version 9.3.0)
 
 ```
-sudo apt-get install -y autoconf build-essential zip pkg-config qtscript5-dev libsdl2-dev libpng-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb asciidoc wkhtmltopdf
+sudo apt-get install -y autoconf build-essential zip pkg-config qtscript5-dev libsdl2-dev libpng-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb asciidoc-base wkhtmltopdf hevea
 ```
 
 #### Mint (tested for version 18.3)
 
 ```
-sudo apt-get install -y autoconf automake build-essential qtscript5-dev libsdl2-dev libpng12-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev libgl1-mesa-dev gdb asciidoc wkhtmltopdf
+sudo apt-get install -y autoconf automake build-essential qtscript5-dev libpng12-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev libgl1-mesa-dev gdb xsltproc asciidoc-base wkhtmltopdf hevea
+```
+
+To satisfy the dependency SDL >= 2.0.5, use one of the following methods:
+* install SDL 2.0.7 manually by following [these instructions](https://wiki.libsdl.org/Installation#Linux.2FUnix)
+* install SDL 2.0.6 from the repositories of Ubuntu 17.10 Artful Aardvark (supported until July 2018):
+
+```
+sudo -i
+printf 'deb http://archive.ubuntu.com/ubuntu artful main restricted universe multiverse\n' >> /etc/apt/sources.list.d/official-package-repositories.list
+printf 'APT::Default-Release "xenial";\n' > /etc/apt/apt.conf.d/00local
+apt-get update
+apt-get install -y -t artful libsdl2-dev
+exit
 ```
 
 #### Ubuntu (tested for version 16.04.3)
 
 ```
-sudo apt-get install -y autoconf automake build-essential qtscript5-dev libsdl2-dev libpng12-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb asciidoc wkhtmltopdf
+sudo apt-get install -y autoconf automake build-essential qtscript5-dev libpng12-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb asciidoc-base wkhtmltopdf hevea
+```
+
+To satisfy the dependency SDL >= 2.0.5, use one of the following methods:
+* install SDL 2.0.7 manually by following [these instructions](https://wiki.libsdl.org/Installation#Linux.2FUnix)
+* install SDL 2.0.6 from the repositories of Ubuntu 17.10 Artful Aardvark (supported until July 2018):
+
+```
+sudo -i
+printf '\ndeb http://archive.ubuntu.com/ubuntu artful main restricted universe multiverse\n' >> /etc/apt/sources.list
+printf 'APT::Default-Release "xenial";\n' > /etc/apt/apt.conf
+apt-get update
+apt-get install -y -t artful libsdl2-dev
+exit
 ```
 
 ### Distributions using dnf (Fedora)
@@ -61,7 +90,7 @@ sudo apt-get install -y autoconf automake build-essential qtscript5-dev libsdl2-
 #### Fedora (tested for version 27.1.6)
 
 ```
-sudo dnf install -y autoconf automake gcc gcc-c++ qt5-qtscript-devel SDL2_net-devel libpng-devel libtheora-devel openal-soft-devel libvorbis-devel glew-devel physfs-devel libXrandr-devel fribidi-devel freetype-devel harfbuzz-devel fontconfig-devel gdb asciidoc wkhtmltopdf
+sudo dnf install -y autoconf automake gcc gcc-c++ qt5-qtscript-devel SDL2_net-devel libpng-devel libtheora-devel openal-soft-devel libvorbis-devel glew-devel physfs-devel libXrandr-devel fribidi-devel freetype-devel harfbuzz-devel fontconfig-devel gdb asciidoc wkhtmltopdf hevea
 ```
 
 ### Distributions using pacman (Arch, Manjaro)
@@ -69,7 +98,7 @@ sudo dnf install -y autoconf automake gcc gcc-c++ qt5-qtscript-devel SDL2_net-de
 #### Arch (tested 2018-01-15)
 
 ```
-sudo pacman -S --noconfirm qt5-script sdl2 libtheora openal libvorbis glew physfs xorg-xrandr fribidi ttf-dejavu gdb asciidoc wkhtmltopdf
+sudo pacman -S --noconfirm qt5-script sdl2 libtheora openal libvorbis glew physfs xorg-xrandr fribidi ttf-dejavu gdb asciidoc wkhtmltopdf hevea
 ```
 
 Compiling with physfs 2.1+ currently leads to warnings/errors. Solutions:
@@ -119,7 +148,18 @@ To avoid old files affecting your program, aim at a clean build. Recommended pro
 
 ## Updating translations
 
-Tools for translations reside inside the './po' subdirectory:
+Tools for translations reside in the './po' subdirectory:
 * use `make -C po update-po` to update translation files
 * use `make -C po install` or `sudo make -C po install`, depending on directory permissions, to install them.
 If no prefix path was specified for `./configure`, they will be placed inside '/usr/local'.
+
+## Generating documentation
+
+Inside the './doc' subdirectory:
+* use `a2x -f manpage <man page name>.6.asciidoc` to generate man pages
+* use `man -l <man page name>.6` to view them
+* use `a2x -f xhtml <man page name>.6.asciidoc` for HTML versions of man pages
+* use `a2x -f xhtml quickstartguide.asciidoc` for an HTML version of the Quick Start Guide
+* afterwards, you can use `wkhtmltopdf quickstartguide.html quickstartguide.pdf` for a PDF version of the Quick Start Guide
+
+Executing `make javascript-doc-html` inside your source code directory generates web pages documenting the JavaScript script API in the './doc' subdirectory.
