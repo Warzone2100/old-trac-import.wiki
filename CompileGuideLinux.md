@@ -50,7 +50,7 @@ sudo apt-get install -y autoconf build-essential zip pkg-config qtscript5-dev li
 #### Mint (tested for version 18.3)
 
 ```
-sudo apt-get install -y autoconf automake build-essential qtscript5-dev libpng12-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev libgl1-mesa-dev gdb xsltproc asciidoc-base wkhtmltopdf hevea
+sudo apt-get install -y autoconf automake build-essential qtscript5-dev libpng12-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev libgl1-mesa-dev gdb docbook-xsl libxml2-utils xsltproc asciidoc wkhtmltopdf hevea
 ```
 
 To satisfy the dependency SDL >= 2.0.5, use one of the following methods:
@@ -69,7 +69,7 @@ exit
 #### Ubuntu (tested for version 16.04.3)
 
 ```
-sudo apt-get install -y autoconf automake build-essential qtscript5-dev libpng12-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb asciidoc-base wkhtmltopdf hevea
+sudo apt-get install -y autoconf automake build-essential qtscript5-dev libpng12-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb docbook-xsl libxml2-utils xsltproc asciidoc wkhtmltopdf hevea
 ```
 
 To satisfy the dependency SDL >= 2.0.5, use one of the following methods:
