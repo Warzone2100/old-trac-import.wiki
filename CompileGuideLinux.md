@@ -37,20 +37,19 @@ More reliable is to clone the official source code repository with
 * to generate documentation:
     * [AsciiDoc](http://www.methods.co.nz/asciidoc) for man pages and a HTML version of the Quick Start Guide
     * [wkhtmltopdf](https://wkhtmltopdf.org) in addition to AsciiDoc for a PDF version of the Quick Start Guide
-    * [HeVeA](http://hevea.inria.fr) for JavaScript scripting API documentation
 
 ### Distributions using dpkg/apt (Debian, Mint, Ubuntu)
 
 #### Debian (tested for version 9.3.0)
 
 ```
-sudo apt-get install -y autoconf build-essential zip pkg-config qtscript5-dev libsdl2-dev libpng-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb asciidoc-base wkhtmltopdf hevea
+sudo apt-get install -y autoconf build-essential zip pkg-config qtscript5-dev libsdl2-dev libpng-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb asciidoc-base wkhtmltopdf
 ```
 
 #### Mint (tested for version 18.3)
 
 ```
-sudo apt-get install -y autoconf automake build-essential qtscript5-dev libpng12-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev libgl1-mesa-dev gdb docbook-xsl libxml2-utils xsltproc asciidoc wkhtmltopdf hevea
+sudo apt-get install -y autoconf automake build-essential qtscript5-dev libpng12-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev libgl1-mesa-dev gdb docbook-xsl libxml2-utils xsltproc asciidoc wkhtmltopdf
 ```
 
 To satisfy the dependency SDL >= 2.0.5, use one of the following methods:
@@ -69,7 +68,7 @@ exit
 #### Ubuntu (tested for version 16.04.3)
 
 ```
-sudo apt-get install -y autoconf automake build-essential qtscript5-dev libpng12-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb docbook-xsl libxml2-utils xsltproc asciidoc wkhtmltopdf hevea
+sudo apt-get install -y autoconf automake build-essential qtscript5-dev libpng12-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb docbook-xsl libxml2-utils xsltproc asciidoc wkhtmltopdf
 ```
 
 To satisfy the dependency SDL >= 2.0.5, use one of the following methods:
@@ -90,7 +89,7 @@ exit
 #### Fedora (tested for version 27.1.6)
 
 ```
-sudo dnf install -y autoconf automake gcc gcc-c++ qt5-qtscript-devel SDL2_net-devel libpng-devel libtheora-devel openal-soft-devel libvorbis-devel glew-devel physfs-devel libXrandr-devel fribidi-devel freetype-devel harfbuzz-devel fontconfig-devel gdb asciidoc wkhtmltopdf hevea
+sudo dnf install -y autoconf automake gcc gcc-c++ qt5-qtscript-devel SDL2_net-devel libpng-devel libtheora-devel openal-soft-devel libvorbis-devel glew-devel physfs-devel libXrandr-devel fribidi-devel freetype-devel harfbuzz-devel fontconfig-devel gdb asciidoc wkhtmltopdf
 ```
 
 ### Distributions using pacman (Arch, Manjaro)
@@ -98,7 +97,7 @@ sudo dnf install -y autoconf automake gcc gcc-c++ qt5-qtscript-devel SDL2_net-de
 #### Arch (tested 2018-01-15)
 
 ```
-sudo pacman -S --noconfirm qt5-script sdl2 libtheora openal libvorbis glew physfs xorg-xrandr fribidi ttf-dejavu gdb asciidoc wkhtmltopdf hevea
+sudo pacman -S --noconfirm qt5-script sdl2 libtheora openal libvorbis glew physfs xorg-xrandr fribidi ttf-dejavu gdb asciidoc wkhtmltopdf
 ```
 
 Compiling with physfs 2.1+ currently leads to warnings/errors. Solutions:
@@ -185,5 +184,3 @@ Inside the './doc' subdirectory:
 * use `a2x -f xhtml <man page name>.6.asciidoc` for HTML versions of man pages
 * use `a2x -f xhtml quickstartguide.asciidoc` for an HTML version of the Quick Start Guide
 * afterwards, you can use `wkhtmltopdf quickstartguide.html quickstartguide.pdf` for a PDF version of the Quick Start Guide
-
-Executing `make javascript-doc-html` inside your source code directory generates web pages documenting the JavaScript script API in the './doc' subdirectory.
