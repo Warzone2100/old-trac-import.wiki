@@ -22,7 +22,7 @@ More reliable is to clone the official source code repository with
 * various libraries, most importantly:
     * [Qt5 Script](https://doc.qt.io/qt-5/qtscript-index.html) >= 5.4 (or 5.6 once ticket #4720 is accepted?),
     * [SDL](https://www.libsdl.org/download-2.0.php) >= 2.0.5 (avoid version 2.0.6 due to [this bug](https://bugzilla.libsdl.org/show_bug.cgi?id=3854)),
-    * [libpng](https://www.libpng.org/pub/png/libpng.html) >= 1.4,
+    * [libpng](https://www.libpng.org/pub/png/libpng.html) >= 1.2,
     * [libtheora](https://theora.org),
     * [OpenAL Soft](https://kcat.strangesoft.net/openal.html),
     * [libvorbis](https://xiph.org/vorbis),
