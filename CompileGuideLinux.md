@@ -33,6 +33,7 @@ More reliable is to clone the official source code repository with
     * [HarfBuzz](https://www.freedesktop.org/wiki/Software/HarfBuzz) (replaced QuesoGLG with ticket #4507),
     * [Fontconfig](https://www.freedesktop.org/wiki/Software/fontconfig)
 * a display driver with OpenGL support: either Mesa or Nvidia
+* for language support: [Gettext](https://www.gnu.org/software/gettext/)
 * to generate crash dumps: [GDB](https://www.gnu.org/software/gdb)
 * to generate documentation:
     * [AsciiDoc](http://www.methods.co.nz/asciidoc) for man pages and a HTML version of the Quick Start Guide
@@ -43,13 +44,13 @@ More reliable is to clone the official source code repository with
 #### Debian (tested for version 9.3.0)
 
 ```
-sudo apt-get install -y autoconf build-essential zip pkg-config qtscript5-dev libsdl2-dev libpng-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb asciidoc-base wkhtmltopdf
+sudo apt-get install -y autoconf build-essential zip pkg-config qtscript5-dev libsdl2-dev libpng-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb asciidoc-base wkhtmltopdf gettext
 ```
 
 #### Mint (tested for version 18.3)
 
 ```
-sudo apt-get install -y autoconf automake build-essential qtscript5-dev libpng12-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev libgl1-mesa-dev gdb docbook-xsl libxml2-utils xsltproc asciidoc wkhtmltopdf
+sudo apt-get install -y autoconf automake build-essential qtscript5-dev libpng12-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev libgl1-mesa-dev gdb docbook-xsl libxml2-utils xsltproc asciidoc wkhtmltopdf gettext
 ```
 
 To satisfy the dependency SDL >= 2.0.5, use one of the following methods:
@@ -68,7 +69,7 @@ exit
 #### Ubuntu (tested for version 16.04.3)
 
 ```
-sudo apt-get install -y autoconf automake build-essential qtscript5-dev libpng12-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb docbook-xsl libxml2-utils xsltproc asciidoc wkhtmltopdf
+sudo apt-get install -y autoconf automake build-essential qtscript5-dev libpng12-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb docbook-xsl libxml2-utils xsltproc asciidoc wkhtmltopdf gettext
 ```
 
 To satisfy the dependency SDL >= 2.0.5, use one of the following methods:
@@ -89,7 +90,7 @@ exit
 #### Fedora (tested for version 27.1.6)
 
 ```
-sudo dnf install -y autoconf automake gcc gcc-c++ qt5-qtscript-devel SDL2_net-devel libpng-devel libtheora-devel openal-soft-devel libvorbis-devel glew-devel physfs-devel libXrandr-devel fribidi-devel freetype-devel harfbuzz-devel fontconfig-devel gdb asciidoc wkhtmltopdf
+sudo dnf install -y autoconf automake gcc gcc-c++ qt5-qtscript-devel SDL2_net-devel libpng-devel libtheora-devel openal-soft-devel libvorbis-devel glew-devel physfs-devel libXrandr-devel fribidi-devel freetype-devel harfbuzz-devel fontconfig-devel gdb asciidoc wkhtmltopdf gettext
 ```
 
 ### Distributions using pacman (Arch, Manjaro)
@@ -97,7 +98,7 @@ sudo dnf install -y autoconf automake gcc gcc-c++ qt5-qtscript-devel SDL2_net-de
 #### Arch (tested 2018-01-15)
 
 ```
-sudo pacman -S --noconfirm qt5-script sdl2 libtheora openal libvorbis glew physfs xorg-xrandr fribidi ttf-dejavu gdb asciidoc wkhtmltopdf
+sudo pacman -S --noconfirm qt5-script sdl2 libtheora openal libvorbis glew physfs xorg-xrandr fribidi ttf-dejavu gdb asciidoc wkhtmltopdf gettext
 ```
 
 Compiling with physfs 2.1+ currently leads to warnings/errors. Solutions:
