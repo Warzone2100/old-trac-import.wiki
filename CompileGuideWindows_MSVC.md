@@ -28,17 +28,23 @@ You can set it temporarily inside PowerShell by executing `[Environment]::SetEnv
 Yet it is preferable to set it system-wide. With Windows 10 the following steps are required:
 
 1. Press "Windows+R" and type "sysdm.cpl" to open the "System Properties" settings window.
+![windows10_environment_variable_setting_0.png](/CompileGuideWindows/MSVC/windows10_environment_variable_setting_0.png)
 
 2. In the new window labelled "Environment Variables", select the tab named "Advanced" and click on its "Environment Variables" button.
+![windows10_environment_variable_setting_1.png](/CompileGuideWindows/MSVC/windows10_environment_variable_setting_1.png)
 
 3. Click the "New..." button for "System Variables".
+![windows10_environment_variable_setting_2.png](/CompileGuideWindows/MSVC/windows10_environment_variable_setting_2.png)
 
 4. In the new popup window, fill the "Variable name" field with "VCPKG_DEFAULT_TRIPLET" and the "Variable value" field with "x64-windows".
 Then press the "OK" button to confirm your entries.
+![windows10_environment_variable_setting_3.png](/CompileGuideWindows/MSVC/windows10_environment_variable_setting_3.png)
 
 5. Close the window named "Environment Variables" by pressing its "OK" button.
+![windows10_environment_variable_setting_4.png](/CompileGuideWindows/MSVC/windows10_environment_variable_setting_4.png)
 
 6. Close the window named "System Properties" by pressing its "OK" button.
+![windows10_environment_variable_setting_5.png](/CompileGuideWindows/MSVC/windows10_environment_variable_setting_5.png)
 
 Afterwards, execute the script `get-dependencies.ps1` in the PowerShell window.
 
