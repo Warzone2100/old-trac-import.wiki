@@ -27,7 +27,7 @@ More reliable is to clone the official source code repository with
     * [OpenAL Soft](https://kcat.strangesoft.net/openal.html),
     * [libvorbis](https://xiph.org/vorbis),
     * [GLEW](https://glew.sourceforge.net) >= 1.5.2,
-    * [PhysicsFS](https://icculus.org/physfs) >= 2.0.3.3,
+    * [PhysicsFS](https://icculus.org/physfs) >= 2.0.3-3,
     * [GNU FriBiDi](https://github.com/fribidi/fribidi),
     * [Freetype](https://www.freetype.org),
     * [HarfBuzz](https://www.freedesktop.org/wiki/Software/HarfBuzz) (replaced QuesoGLG with ticket #4507),
