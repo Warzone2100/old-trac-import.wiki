@@ -42,7 +42,7 @@ Want to see Warzone improved in some way? Discuss it in the [Suggestions forum s
 
 Bug reports are appreciated. If you are unfamiliar with Trac, read our article on [How to report bugs](https://github.com/Warzone2100/old-trac-import/wiki/BugReporting#). To ensure the developers can succeed in finding a solution, it is very important that your problem description is as detailed, precise and specific ([smart!](http://www.catb.org/esr/faqs/smart-questions.html)) as possible. Attached log files, screenshots and perhaps even a video can be essential to understanding a problem.
 
-Please do not add feature requests to the bug tracker unless you have a working patch you want us to consider. Always keep in mind that that our developers work out of their own choice in their spare time and your wish list might differ from theirs. In Open Source there is the exceptation that you will attempt something yourself before expecting others to help you. Rather than making demands, think about what you personally could contribute to the project.
+Please do not add feature requests to the bug tracker unless you have a working patch you want us to consider. Always keep in mind that that our developers work out of their own choice in their spare time and your wish list might differ from theirs. In Open Source there is the expectation that you will attempt something yourself before expecting others to help you. Rather than making demands, think about what you personally could contribute to the project.
 
 ## Improving this Wiki
 
