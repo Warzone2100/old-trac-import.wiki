@@ -216,10 +216,34 @@ It contains the x, y, and z coordinates of a connector. Note that unlike in poin
 ### MATERIALS (PIE 3 only)
 
 ```
-	MATERIALS 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 20
+MATERIALS 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 20
 ```
 
 Optional. Specifies the material properties of a mesh. The nine first values give the RGB values for ambient, diffuse and specular lighting, respectively. The last value sets shininess.
+
+### ANIMOBJECT (PIE 3 only)
+
+```
+ANIMOBJECT time cycles frames
+```
+
+If the mesh is animated, this directive will tell the game how to animate it. The values
+are the total animation time (of all frames), the number of cycles to render the animation,
+where zero is infinitely many, and finally the number of animation frames that follows.
+
+#### Animation frame lines
+
+```
+ 	frame xpos ypos zpos xrot yrot zrot xscale yscale zscale
+```
+
+Each animation line starts with a tab followed by
+
+* the serially increasing frame number
+* three (x, y, z) vectors, one for position, one for rotation, and one for scaling.
+
+If the scaling values are negative, they indicate that the animation is a legacy
+keyframe animation sequence. Do not use this in future content.
 
 # See also
 [WZM format](https://github.com/Warzone2100/old-trac-import/wiki/WZM_format#)
