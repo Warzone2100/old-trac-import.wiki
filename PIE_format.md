@@ -4,14 +4,14 @@
 The PIE format is a custom model format created by Pumpkin.
 
 It has gone through two iterations since the original commercial release:
-* PIE2 was used until version 2.3 and is still supported.
-* PIE3 is the de facto standard now, and newer models should use it.
+* PIE 2 was used until version 2.3 and is still supported.
+* PIE 3 is the de facto standard now, and newer models should use it.
 
-PIE2 uses integer coordinate values ranging from 0 to 256, corresponding to 1024 pixels for texture pages.
+PIE 2 uses integer coordinate values ranging from 0 to 256, corresponding to 1024 pixels for texture pages.
 
 For example, the coordinates 128,256 refer to pixel coordinates 512,1024.
 
-PIE3 uses floating point UV coordinates which range from 0 to 1, usually with six digits.
+PIE 3 uses floating point UV coordinates which range from 0 to 1, usually with six digits.
 
 Thus, the coordinates 0.111111,1.000000 represent offset 113.777777,256 for a picture 1024x1024 pixels large.
 
