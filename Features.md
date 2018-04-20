@@ -1,5 +1,7 @@
 # Features
 
+This article describes features in the general usage of the term. For the decorative objects in the game which are also called features, read the article ["Decorations"](https://github.com/Warzone2100/old-trac-import/wiki/Decorations#).
+
 Warzone 2100 is a 3D realtime strategy game on a future Earth.
 
 Upon entering the game you land from your transport and establish your base. Here you conduct research, design and manufacture vehicles, build new structures and prepare your plans of global conquest. If the game goes badly you'll end up fighting last ditch battles here to defend your base from enemy attacks.
