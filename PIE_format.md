@@ -37,7 +37,7 @@ This indicates the type of the file through a hexadecimal combination of flags. 
 
  * 0x00200 -- Reserved for backward compatibility.
  * 0x01000 -- Specifies that the model should not be stretched to fit terrain. For defensive buildings that have a deep foundation.
- * 0x10000 -- Specifies the usage of the TCMask feature, for which a texture named 'page-N_tcmask.png' should be used together with the model's ordinary texture.
+ * 0x10000 -- Specifies the usage of the TCMask feature, for which a texture named 'page-N_tcmask.png' (N being a number) should be used together with the model's ordinary texture.
 This flag replaced old team coloration methods (read ticket #851).
 
 ### TEXTURE
@@ -52,7 +52,7 @@ Note that the exact texture page file may be modified by WRF files during level 
 
 The first parameter (the zero) is ignored.
 
-The second gives you the filename of the texture page.  which
+The second gives you the filename of the texture page, which
 * must only contain the characters [a-zA-Z0-9._\-] ([a-z] is not meant to include any lowercase character not found in the English alphabet).
 * should start with "page-NN-" for correct handling of dynamic texture replacement.
 * should end with the letters ".png".
@@ -198,9 +198,9 @@ This starts a list of connectors for the model with the number of lines n.
 Connectors are used to place and orient other components with this one.
 Not every model requires them; the meaning of each connector is special and hardcoded, but generally speaking:
 
-* PIE models representing vehicle chassis should have two connectors: Connector 1 identifies the turret location for ground vehicles, while connector 2 identifies the turret location for VTOL weaponry.  (Note that VTOL weapon turrets are oriented upside-down with respect to ground turrets; this is part of the rendering process and is not actual model geometry.)
+* PIE models representing vehicle chassis should have two connectors: Connector 1 identifies the turret location for ground vehicles, while connector 2 identifies the turret location for VTOL weaponry. (Note that VTOL weapon turrets are oriented upside-down with respect to ground turrets; this is part of the rendering process and is not actual model geometry.)
 * Likewise, PIE models representing structures may have one connector indicating where to place a sensor or weapon turret.
-* Turrets themselves, weapon or otherwise, are actually assembled from two separate PIE files -- one represents the base mount and one represents the muzzle.  Of these two:
+* Turrets themselves, weapon or otherwise, are actually assembled from two separate PIE files -- one represents the base mount and one represents the muzzle. Of these two:
 * The turret base mount may have one connector indicating where the turret muzzle is located, however this appears to be respected only for cyborg weaponry (where the "turret base" is the cyborg torso graphic, and the "turret muzzle" is the side-mounted weapon graphic).  Turret muzzles on vehicles and structures are both located with respect to the chassis/structure connector, ignoring any connectors present on the base mount.
 * Turret muzzles should have one connector on their business end to indicate where the muzzle-flash graphic is displayed while the weapon is firing.
 
