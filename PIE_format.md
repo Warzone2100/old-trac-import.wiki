@@ -200,7 +200,7 @@ Not every model requires them; the meaning of each connector is special and hard
 
 * PIE models representing vehicle chassis should have two connectors: Connector 1 identifies the turret location for ground vehicles, while connector 2 identifies the turret location for VTOL weaponry.  (Note that VTOL weapon turrets are oriented upside-down with respect to ground turrets; this is part of the rendering process and is not actual model geometry.)
 * Likewise, PIE models representing structures may have one connector indicating where to place a sensor or weapon turret.
-* Turrets themselves, weapon or otherwise, are actually assembled from two separate PIE files - one represents the base mount and one represents the muzzle.  Of these two:
+* Turrets themselves, weapon or otherwise, are actually assembled from two separate PIE files -- one represents the base mount and one represents the muzzle.  Of these two:
 * The turret base mount may have one connector indicating where the turret muzzle is located, however this appears to be respected only for cyborg weaponry (where the "turret base" is the cyborg torso graphic, and the "turret muzzle" is the side-mounted weapon graphic).  Turret muzzles on vehicles and structures are both located with respect to the chassis/structure connector, ignoring any connectors present on the base mount.
 * Turret muzzles should have one connector on their business end to indicate where the muzzle-flash graphic is displayed while the weapon is firing.
 
