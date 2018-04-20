@@ -78,4 +78,4 @@ Map struture placement data. (TODO)
 ## dinit.bjo
 Map droid placement data. (TODO)
 ## feat.bjo
-Map feature placement data. (TODO)
+Map feature placement data, documented [here](https://github.com/Warzone2100/old-trac-import/wiki/Decorations#feat.bjo).
