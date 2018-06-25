@@ -129,9 +129,9 @@ git push origin --tags
 Where `3.3.0` is the name of the tag.
 
 
-GitHub will then automatically trigger the CI builds via Travis-CI and AppVeyor.
+GitHub will then automatically trigger the CI builds via Travis-CI and AppVeyor. **Wait for the CI builds to complete for the new tag.**
 
-### Download (& verify) the builds
+### Download, verify, & upload the builds
 
 * Download the Windows build results from [AppVeyor](https://ci.appveyor.com/project/Warzone2100/warzone2100/) (see the build artifacts). `Note: Make sure you are viewing the build for the tag you just made.`
    * `warzone2100-<TAG>_x86.DEBUGSYMBOLS.7z`
@@ -139,7 +139,7 @@ GitHub will then automatically trigger the CI builds via Travis-CI and AppVeyor.
    * `warzone2100-<TAG>_x86_portable.zip`
 * Extract the installer `.exe`s from the `.zip` files you downloaded.
 * Verify the SHA512 hashes in the AppVeyor Console (build log) match those of the installer `.exe`s you extracted.
-* Upload the installer `.exe`s (plus the `*.DEBUGSYMBOLS.7z` to [https://sourceforge.net/projects/warzone2100/files/releases/](https://sourceforge.net/projects/warzone2100/files/releases/)
+* Upload the installer `.exe`s (plus the `*.DEBUGSYMBOLS.7z`) to [https://sourceforge.net/projects/warzone2100/files/releases/](https://sourceforge.net/projects/warzone2100/files/releases/)
 * Download the macOS build from [http://buildbot.wz2100.net/files/](http://buildbot.wz2100.net/files/)
    * `warzone2100-<TAG>_macOS.zip`
 * Verify the SHA512 hash towards the end of the Travis-CI build's ("macOS" job) log matches the file you downloaded.
@@ -148,6 +148,13 @@ GitHub will then automatically trigger the CI builds via Travis-CI and AppVeyor.
    * `warzone2100-<TAG>_src.tar.xz`
 * Verify the SHA512 hash towards the end of the Travis-CI build's ("Package Source" job) log matches the file you downloaded.
 * Upload the source tarball to [https://sourceforge.net/projects/warzone2100/files/releases/](https://sourceforge.net/projects/warzone2100/files/releases/)
+
+Additionally:
+* Go to GitHub releases: https://github.com/Warzone2100/warzone2100/releases
+* Click the "Draft a new release" button
+* Select the **existing** tag (the tag that you created above)
+* Enter the version # as the release title.
+* Upload the same files that you uploaded to SourceForge.
 
 ### Revert the changes to configure.ac
 
@@ -192,7 +199,3 @@ nano -w gamecheck.wz2100.net/gamechecker/bottle/app.py
 ./restart_wzbot.sh
 uwsgi --reload /var/run/gamecheck.wz2100.net-master.pid
 ```
-
-## Mac Builds
- None of the developers have macs, we can't test, build or do anything with them, see [mac_builds](http://developer.wz2100.net/wiki/mac_builds) for more information.
-
