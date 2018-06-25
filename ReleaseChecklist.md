@@ -114,6 +114,8 @@ Note, it is better to test the portable version on windows, since then you will 
  * If you are testing the crash handler in debug builds, use --noassert to skip it.
  * **The Crash dumps it produces should be sane.**
 
+### Test the game
+
 Have a look at the [Testing](https://github.com/Warzone2100/old-trac-import/wiki/Testing#) page for a detailed rundown.
 
 ## Done with the builds!
@@ -135,14 +137,15 @@ GitHub will then automatically trigger the CI builds via Travis-CI and AppVeyor.
    * `warzone2100-<TAG>_x86.DEBUGSYMBOLS.7z`
    * `warzone2100-<TAG>_x86_installer.zip`
    * `warzone2100-<TAG>_x86_portable.zip`
-* Verify the SHA512 hashes in the AppVeyor Console (build log) match those of the `.zip` files you downloaded.
-* Unzip the zip files and upload the installer EXEs (plus the `*.DEBUGSYMBOLS.7z` to [https://sourceforge.net/projects/warzone2100/files/releases/](https://sourceforge.net/projects/warzone2100/files/releases/)
+* Extract the installer `.exe`s from the `.zip` files you downloaded.
+* Verify the SHA512 hashes in the AppVeyor Console (build log) match those of the installer `.exe`s you extracted.
+* Upload the installer `.exe`s (plus the `*.DEBUGSYMBOLS.7z` to [https://sourceforge.net/projects/warzone2100/files/releases/](https://sourceforge.net/projects/warzone2100/files/releases/)
 * Download the macOS build from [http://buildbot.wz2100.net/files/](http://buildbot.wz2100.net/files/)
    * `warzone2100-<TAG>_macOS.zip`
 * Verify the SHA512 hash towards the end of the Travis-CI build's ("macOS" job) log matches the file you downloaded.
 * Upload the macOS `.zip` to [https://sourceforge.net/projects/warzone2100/files/releases/](https://sourceforge.net/projects/warzone2100/files/releases/)
 * Download the source tarball from [http://buildbot.wz2100.net/files/](http://buildbot.wz2100.net/files/)
-   * `warzone2100-<TAG>.tar.xz`
+   * `warzone2100-<TAG>_src.tar.xz`
 * Verify the SHA512 hash towards the end of the Travis-CI build's ("Package Source" job) log matches the file you downloaded.
 * Upload the source tarball to [https://sourceforge.net/projects/warzone2100/files/releases/](https://sourceforge.net/projects/warzone2100/files/releases/)
 
