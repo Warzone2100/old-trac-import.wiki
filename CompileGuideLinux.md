@@ -13,6 +13,8 @@ The fastest download method is via [buildbot](http://buildbot.wz2100.net/files):
 More reliable is to clone the official source code repository with
 * `git clone --depth 1 https://github.com/Warzone2100/warzone2100.git` for the latest snapshot or 
 * `git clone https://github.com/Warzone2100/warzone2100.git` for the entire release history.
+* `cd warzone2100`
+* `git submodule update --init --recursive`
 
 ## Installing dependencies
 
