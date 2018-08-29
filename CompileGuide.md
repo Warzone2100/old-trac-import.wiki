@@ -4,6 +4,8 @@
 We are now using Git. The source as we are working on it can be obtained from our official Github repository at https://github.com/Warzone2100 and can be cloned with:
 ```
 git clone git://github.com/Warzone2100/warzone2100.git
+cd warzone2100
+git submodule update --init --recursive
 ```
 
 Useful links: [[GitHowto]] • [Coding](https://github.com/Warzone2100/old-trac-import/wiki/Coding#) • [Repository Structure](https://github.com/Warzone2100/old-trac-import/wiki/Coding/RepositoryStructure#)
