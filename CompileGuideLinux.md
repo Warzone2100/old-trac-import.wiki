@@ -15,6 +15,11 @@ More reliable is to clone the official source code repository with
 * `git clone https://github.com/Warzone2100/warzone2100.git` for the entire release history.
 * `cd warzone2100`
 * `git submodule update --init --recursive`
+==Actual Commands for Cmake==
+* cmake '-H.' -Bbuild -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX:PATH=~/wz/install -G"Ninja"
+* cmake --build build --target install
+That will build and install WZ to:** ~/wz/install**
+
 
 ## Installing dependencies
 
