@@ -1,8 +1,9 @@
 [[PageOutline(2-4)]]
 
+Compile instructions for older versions of this game, including 3.1.5, can be found [here](http://developer.wz2100.net/wiki/CompileGuideLinux?version=80).
+
 # Linux Compile Guide for Warzone 2100 3.3+
 
-Compile instructions for older versions of this game, including 3.1.5, can be found [here](http://developer.wz2100.net/wiki/CompileGuideLinux?version=80).
 
 ## Downloading the sourcecode
 
