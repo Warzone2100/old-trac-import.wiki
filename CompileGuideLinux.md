@@ -176,7 +176,7 @@ To avoid old files affecting your program, aim at a clean build. Recommended pro
 ## Updating translations
 
 Tools for translations reside in the './po' subdirectory:
-* use `make -C po update-po` to update translation files
+* use `cd po; ./update-po.sh; make update-po` to update translation files
 * use `make -C po install` or `sudo make -C po install`, depending on directory permissions, to install them.
 If no prefix path was specified for `./configure`, they will be placed inside '/usr/local'.
 
