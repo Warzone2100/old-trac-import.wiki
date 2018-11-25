@@ -52,6 +52,23 @@ There are known cases when the game will not start at all because incorrect (too
 
 If you are stuck, take a look at [Cheats](http://developer.wz2100.net/wiki/cheats).
 
+### How can I prevent losing unit templates?
+
+The best approach is to create all the templates you want and then modifying the template files to be read-only.
+
+#### [Linux] Version 3.2
+
+Unit template files are found inside the configuration directory at `~/.warzone2100-3.2/`:
+* `./userdata/campaign/templates.json` for campaign games
+* `./userdata/mp/templates.json` for skirmish/multiplayer games
+
+To prevent both files from being overwritten, execute `chmod -w ~/.warzone2100-3.2/userdata/{campaign,mp}/templates.json`.
+
+Note that this trick only works with the release builds, which are used by almost all players.
+Attempting it with a debug build will cause crashes.
+
+To allow template files to be modified again, run `chmod +w ~/.warzone2100-3.2/userdata/{campaign,mp}/templates.json`.
+
 ### Why is Warzone running so slowly?
 
 First make sure your system is set up correctly for OpenGL games. That means especially to use the most recent drivers for your graphics card (though if you already have those, sometimes those have new bugs, and downgrading to an older version might work), and on Linux perhaps the non-free binary drivers instead of the open-source ones. Make sure you get the newest drivers from the website of your graphics chip's maker (usually AMD, Nvidia or Intel), those from Windows Update might have worse OpenGL support.
