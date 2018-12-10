@@ -90,7 +90,7 @@ You should locally test whether the game actually runs, in both single & skirmis
 
 The CI builds may be downloaded from:
 * [AppVeyor](https://ci.appveyor.com/project/Warzone2100/warzone2100/branch/master) (Windows installers - see the build artifacts)
-* http://buildbot.wz2100.net/files/ (for the macOS build & source tarball)
+* http://buildbot.wz2100.net/files/CI/master/ (for the macOS build & source tarball)
 
 ### Test building with the source tarball on Linux
 
@@ -140,11 +140,11 @@ GitHub will then automatically trigger the CI builds via Travis-CI and AppVeyor.
 * Extract the installer `.exe`s from the `.zip` files you downloaded.
 * Verify the SHA512 hashes in the AppVeyor Console (build log) match those of the installer `.exe`s you extracted.
 * Upload the installer `.exe`s (plus the `*.DEBUGSYMBOLS.7z`) to [https://sourceforge.net/projects/warzone2100/files/releases/](https://sourceforge.net/projects/warzone2100/files/releases/)
-* Download the macOS build from [http://buildbot.wz2100.net/files/](http://buildbot.wz2100.net/files/)
+* Download the macOS build from [http://buildbot.wz2100.net/files/CI/<TAG>/macOS/](http://buildbot.wz2100.net/files/CI/<TAG>/macOS/)
    * `warzone2100-<TAG>_macOS.zip`
 * Verify the SHA512 hash towards the end of the Travis-CI build's ("macOS" job) log matches the file you downloaded.
 * Upload the macOS `.zip` to [https://sourceforge.net/projects/warzone2100/files/releases/](https://sourceforge.net/projects/warzone2100/files/releases/)
-* Download the source tarball from [http://buildbot.wz2100.net/files/](http://buildbot.wz2100.net/files/)
+* Download the source tarball from [http://buildbot.wz2100.net/files/CI/<TAG>/src/](http://buildbot.wz2100.net/files/CI/<TAG>/src/)
    * `warzone2100-<TAG>_src.tar.xz`
 * Verify the SHA512 hash towards the end of the Travis-CI build's ("Package Source" job) log matches the file you downloaded.
 * Upload the source tarball to [https://sourceforge.net/projects/warzone2100/files/releases/](https://sourceforge.net/projects/warzone2100/files/releases/)
