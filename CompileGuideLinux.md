@@ -16,14 +16,6 @@ More reliable is to clone the official source code repository with
 * `git clone https://github.com/Warzone2100/warzone2100.git` for the entire release history.
 * `cd warzone2100`
 * `git submodule update --init --recursive`
-==Actual Commands for Cmake==
-
-* `cmake '-H.' -Bbuild -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX:PATH=~/wz/install -G"Ninja"`
-* `cmake --build build --target install`
-
-
-That will build and install WZ to:** ~/wz/install**`
-
 
 ## Installing dependencies
 
@@ -112,7 +104,7 @@ sudo dnf install -y autoconf automake gcc gcc-c++ qt5-qtscript-devel SDL2_net-de
 sudo pacman -S --noconfirm qt5-script sdl2 libtheora openal libvorbis glew physfs xorg-xrandr fribidi ttf-dejavu gdb asciidoc wkhtmltopdf gettext
 ```
 
-## Compilation
+## Compilation with autotools
 
 Inside your source code directory, run `./autogen.sh && ./configure && make`, optionally followed by `make install`.
 
@@ -167,6 +159,13 @@ FONTCONFIG_CFLAGS=' ' FONTCONFIG_LIBS=' '
 ```
 
 * use `make dist` instead of `make`. This will create a tarball named 'warzone2100-master.tar.xz' inside your source code directory.
+
+## Compilation with Cmake
+
+The following commands will build Warzone 2100 and install it inside the directory `~/wz/install`:
+
+* `cmake -H. -Bbuild -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX:PATH=~/wz/install -GNinja`
+* `cmake --build build --target install`
 
 ### Cleaning up
 
