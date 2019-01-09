@@ -195,7 +195,5 @@ nano -w wzlobbyserver-ng/wzlobby/protocol/protocol3.py
 nano -w wzlobbyserver-ng/wzlobby/settings.py
 nano -w wzlobbyserver-ng/wzlobby/gamedb.py
 nano -w gamecheck.wz2100.net/gamechecker/bottle/app.py
-./restart_lobby-ng.sh
-./restart_wzbot.sh
-uwsgi --reload /var/run/gamecheck.wz2100.net-master.pid
 ```
+Then use monit to restart the lobby server.
