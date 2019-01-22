@@ -1,7 +1,7 @@
 # Welcome to the Warzone 2100 Trac and Wiki
 **Note:** You must have a [forum account](http://forums.wz2100.net/ucp.php?mode=login) and [login](http://developer.wz2100.net/login) to this site to be able to post new bug reports, or comment on existing bug reports, or edit the wiki.
 
-	Useful links: [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide) • [/timeline?daysback=5&wiki=on Wiki timeline] • [/timeline?daysback=5&ticket=on&ticket_details=on Ticket timeline] • [/timeline?daysback=5&changeset=on Checkin timeline] • [WikiHelp](https://github.com/Warzone2100/old-trac-import/wiki/WikiHelp#) • [TitleIndex Index of all Wiki pages]
+	Useful links: [CompileGuide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide) • [/timeline?daysback=5&wiki=on Wiki timeline] • [/timeline?daysback=5&ticket=on&ticket_details=on Ticket timeline] • [Commit timeline](https://github.com/Warzone2100/warzone2100/commits/master) • [WikiHelp](https://github.com/Warzone2100/old-trac-import/wiki/WikiHelp#) • [TitleIndex Index of all Wiki pages]
 
 ```
 #!div style="float:left;width:45%"
@@ -27,14 +27,14 @@ Our [Addons](http://addons.wz2100.net) page offers lots of maps and mods, and mu
 
 ## Getting the latest features
 
-Even before a new version is released, you can download it as version "master" [with our buildbot](http://buildbot.wz2100.net/files) to try it.
+Even before a new version is released, you can download it as version "master" from our [latest development builds](https://github.com/Warzone2100/warzone2100/blob/master/README.md#latest-development-builds) to try it.
 Installation instructions are found in our [Compile Guide](https://github.com/Warzone2100/old-trac-import/wiki/CompileGuide#). Be sure to provide feedback!
 
 Recommended links to learn what developers are currently planning:
 * [Development section of the forums](http://forums.wz2100.net/viewforum.php?f=6)
 * [Outstanding tickets](http://developer.wz2100.net/query?status=!closed&max=99999)
 * [/timeline?daysback=90&ticket=on&ticket_details=on Ticket timeline]
-* [/timeline?daysback=90&changeset=on Commit timeline]
+* [Commit timeline](https://github.com/Warzone2100/warzone2100/commits/master)
 
 ## Feature Requests and Bug Reports
 
@@ -60,7 +60,7 @@ Apart from the [forums](http://forums.wz2100.net), there are a few other online 
 
 Most developer communication happens on IRC and in the [/report/1 issue tracker]. There is also a [low-volume email list](https://lists.sourceforge.net/lists/listinfo/warzone2100-project) that is used for important communications. All new tickets in the issue tracker are also sent to the email list.
 
-We use the [Freenode IRC network](http://freenode.net). The IRC channel for gamers is `#warzone2100-games`, developer talk happens on `#warzone2100-dev` (you need a [registered nickname](http://freenode.net/faq.shtml#nicksetup) to join this channel), and `#warzone2100` is for general discussions, tech support and small talk.
+We use the [Freenode IRC network](http://freenode.net). The IRC channel for gamers is `#warzone2100-games`, developer talk happens on `#warzone2100-dev` (you need a [registered nickname](https://freenode.net/kb/answer/registration) to join this channel), and `#warzone2100` is for general discussions, tech support and small talk.
 
 ## Translations
 
