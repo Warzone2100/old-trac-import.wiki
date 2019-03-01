@@ -65,7 +65,7 @@ This JSON file stores each available feature as JavaScript object with the follo
 This JSON file stores each used feature as JavaScript object with the following properties:
 * born
 * health
-* id
+* id (must not be 0)
 * name
 * player, i.e. owner
 * position: given with x, y, and z coordinates
@@ -87,7 +87,7 @@ The first three units contain the header:
 
 Feature entries follow, each consisting of:
 * name, stored as a string in 10 units
-* id, apparently unused
+* id (must not be 0)
 * x coordinate
 * y coordinate
 * z coordinate
