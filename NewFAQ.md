@@ -126,6 +126,10 @@ You need to edit the config file in your configuration directory to fix it manua
 
 The location of the config folder depends on your operating system, see [File Locations](https://github.com/Warzone2100/old-trac-import/wiki/FileLocations#maps) for more details.
 
+### How can I free a unit when it gets stuck?
+Order it back to the HQ by clicking on the "Return to HQ" button in the Unit
+Orders Panel or pressing Shift+H (the default keyboard shortcut for this).
+
 ----
 
 ## Installing addons
