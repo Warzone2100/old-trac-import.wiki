@@ -6,6 +6,10 @@ Maps can be created and edited using [flaME](http://forums.wz2100.net/viewtopic.
 
 There are lots of maps for Warzone 2100 out there. Unfortunately older maps are not compatible with 2.1+ and maps that come in [.wdg-files need to be converted to .wz-files ](https://github.com/Warzone2100/old-trac-import/wiki/ConvertingOldMaps#).
 
+### Working with heightmaps in FlaME
+
+See [working_with_flame_heightmaps_in_gimp](https://github.com/Warzone2100/old-trac-import/wiki/working_with_flame_heightmaps_in_gimp#)
+
 ## Mods
 A mod is just a set of files that will replace the default ones. 
 Mods come in .wz-files, but which files are contained in the .wz-file is highly dependent on what the mod does. With a mod wide areas of the game can be changed:
