@@ -1,9 +1,9 @@
 [[PageOutline(2-3)]]
-= Working with FLaME heightmaps in Gimp
+= Working with FlaME heightmaps in Gimp
 
 == Export
 
-Open a map in FLaME.
+Open a map in FlaME.
 
 Click on the menu item "File->Save->Heightmap Bitmap...".
 
@@ -54,7 +54,7 @@ above the suggested menu item, which leads to the same outcome.
 
 == Import
 
-In FLaME, you can easily apply the heightmap with the menu item
+In FlaME, you can easily apply the heightmap with the menu item
 "File->Import->Heightmap...".
 A pop-up window will ask for your confirmation.
 
