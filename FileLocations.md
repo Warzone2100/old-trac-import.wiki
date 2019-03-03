@@ -9,6 +9,7 @@ It is a folder that stores all the user data, such as downloaded maps or mods, p
  * Windows XP and lower: `C:\Documents and Settings\<username>\My Documents\Warzone 2100 <version>\`
  * Windows Vista and higher: `C:\Users\<username>\Documents\Warzone 2100 <version>\`
  * Linux: `~/.warzone2100-<version>` (`~` is `/home/<username>`)
+ * Linux for version 3.3.0: `~/.local/shared/warzone2100-<version>` (`~` is `/home/<username>`)
  * Mac OS X: `~/Library/Application Support/Warzone 2100 <version>/` (`~` is `/Users/<username>`)
 
 `<username>` is your login name, `<version>` is the version of Warzone, e.g. `3.1` or `master`.
