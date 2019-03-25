@@ -1,6 +1,6 @@
 
-# **Note:** March 24, 2019:  We have moved to https://github.com/Warzone2100/warzone2100/issues All bug reporting should be done on our GitHub site.
-
+# **Note:** March 24, 2019:  We have moved to https://github.com/Warzone2100/warzone2100/issues
+# All bug reporting should be done on our GitHub site.
 
 
 
