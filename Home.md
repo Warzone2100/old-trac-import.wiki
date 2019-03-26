@@ -1,4 +1,4 @@
-```box warn
+```box warn style="background-color:beige; border:2pt inset brown; max-width:700px; border-radius:3; box-shadow:5"
 # **Note:** March 24, 2019:  We have moved to https://github.com/Warzone2100/warzone2100/issues
 # All bug reporting should be done on our GitHub site.
 
