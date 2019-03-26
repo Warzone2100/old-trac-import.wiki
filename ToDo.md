@@ -5,3 +5,9 @@ See [ToDoList](https://github.com/Warzone2100/old-trac-import/wiki/ToDoList).
 = Customizable
 You can also apply some custom styling to text boxes.
 ```
+
+```
+#!box type=warn style="background-color:yellow; border:2pt inset red; max-width:350px; border-radius:2; box-shadow:4"
+= Customizable
+You can also apply some custom styling to text boxes.
+```
