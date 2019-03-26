@@ -1,3 +1,12 @@
+```box warn style="background-color:beige; border:2pt inset brown; max-width:700px; border-radius:3; box-shadow:5"
+# **Note:** March 24, 2019:  We have moved to https://github.com/Warzone2100/warzone2100/issues
+# All bug reporting should be done on our GitHub site.
+
+```
+
+
+
+
 # Bug Reporting
 
 As with any program, not everything can be tested before a release, so we need bug reports to fix those. Please note that we use tickets only to track bugs, for discussions about how features should work and feature requests we have a dedicated forum section: [Ideas and Suggestions](http://forums.wz2100.net/viewforum.php?f=30).
