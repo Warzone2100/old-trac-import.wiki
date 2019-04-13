@@ -2,11 +2,11 @@
 # **Note:** March 24, 2019:  We have moved to https://github.com/Warzone2100/warzone2100/issues/new
 # All bug reporting should be done on our GitHub site.
 
+
 ```
+```box style="background-color:beige; border:2pt inset brown; max-width:300px; border-radius:3; box-shadow:5"  
 
-
-```box home style="background-color:beige; border:2pt inset brown; max-width:250px; border-radius:3; box-shadow:5 (|guide, large|)"
-## Welcome to the Warzone 2100 Trac and Wiki
+## (|home, medium|) Welcome to the Warzone 2100 Trac and Wiki
 
 ```
 
@@ -14,7 +14,7 @@
 
 ```
 #!div style="float:left;width:45%"
-```box home style="background-color:beige; border:2pt inset brown; max-width:150px; border-radius:3; box-shadow:5 (|guide, large|)"
+```box (|home, medium|) style="background-color:beige; border:2pt inset brown; max-width:150px; border-radius:3; box-shadow:5"
 ## Documentation
 
 ```
@@ -104,14 +104,14 @@ Can run on Linux via Mono.
 Read [Mods and Maps](https://github.com/Warzone2100/old-trac-import/wiki/ModsAndMaps#) on how to edit mods and maps. Also make use of these links:
 * [forums section to help create maps/mods](http://forums.wz2100.net/viewforum.php?f=5)
 * [forums section to showcase them](http://forums.wz2100.net/viewforum.php?f=49)
-```box home style="background-color:beige; border:2pt inset brown; max-width:150px; border-radius:3; box-shadow:5 (|guide, large|)"
+```box style="background-color:beige; border:2pt inset brown; max-width:150px; border-radius:3; box-shadow:5 (|guide, large|)"
 ## Artwork/Models
 
 ```
 You should visit the [Artwork](https://github.com/Warzone2100/old-trac-import/wiki/Artwork#) page as well as the [Artwork forums section](http://forums.wz2100.net/viewforum.php?f=33) and view [these artwork galleries](https://warzone.atlassian.net/wiki/spaces/wzpedia/pages/4817093/Artwork).
 
 The leading effort to improve game graphics is made by [Art Revolution](https://sourceforge.net/projects/artrev2100) ([forums thread](http://forums.wz2100.net/viewtopic.php?f=49&t=9921)). Please contribute if you can.
-```box home style="background-color:beige; border:2pt inset brown; max-width:150px; border-radius:3; box-shadow:5 (|guide, large|)"
+```box style="background-color:beige; border:2pt inset brown; max-width:150px; border-radius:3; box-shadow:5 (|guide, large|)"
 ## AI
 
 ```
@@ -122,7 +122,7 @@ Many AIs have been created, and some have been all but forgotten. For an overvie
 Especially important are [NullBot](https://github.com/haoNoQ/nullbot) ([description](https://warzone.atlassian.net/wiki/spaces/wzpedia/pages/7635932/NullBot+AI), [forums thread](http://forums.wz2100.net/viewtopic.php?f=49&t=10619)) and [BoneCrusher](http://forums.wz2100.net/viewtopic.php?f=49&t=12758).
 
 New AIs are usually written in JavaScript and presented [here](http://forums.wz2100.net/viewforum.php?f=49).
-```box home style="background-color:beige; border:2pt inset brown; max-width:150px; border-radius:3; box-shadow:5 (|guide, large|)"
+```box style="background-color:beige; border:2pt inset brown; max-width:150px; border-radius:3; box-shadow:5 (|guide, large|)"
 ## Programming
 
 ```
