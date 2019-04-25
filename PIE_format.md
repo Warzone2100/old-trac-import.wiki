@@ -68,7 +68,7 @@ The third and fourth parameters give the size of the texture, and are also ignor
 
 You may fill them out with the correct values for backward compatibility.
 
-### NORMALMAP (PIE 3 only)
+### NORMALMAP
 
 ```
 NORMALMAP 0 page-7-barbarians-arizona_normal.png 0 0
@@ -76,7 +76,7 @@ NORMALMAP 0 page-7-barbarians-arizona_normal.png 0 0
 
 Optional. As above, but this sets the normal map texture page for the model.
 
-### SPECULARMAP (PIE 3 only)
+### SPECULARMAP
 
 ```
 SPECULARMAP 0 page-7-barbarians-arizona.png 0 0
@@ -84,7 +84,7 @@ SPECULARMAP 0 page-7-barbarians-arizona.png 0 0
 
 Optional. As above, but this sets the specular map texture page for the model.
 
-### EVENT (PIE 3 only)
+### EVENT
 
 ```
 EVENT type filename.pie
@@ -114,7 +114,7 @@ LEVEL 1
 
 This starts the model description for mesh 1. Repeat the below as necessary while incrementing the value above as needed.
 
-### MATERIALS (disabled, PIE 3 only)
+### MATERIALS (disabled)
 
 This feature was removed in commit 823cf08bb18cf24852bac8595b3899aca12d4f7b.
 
@@ -124,7 +124,7 @@ MATERIALS 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 1.0 20
 
 Optional. Specifies the material properties of a mesh. The nine first values give the RGB values for ambient, diffuse and specular lighting, respectively. The last value sets shininess.
 
-### SHADERS (PIE 3 only)
+### SHADERS
 
 ```
 SHADERS 2 vertex.vert fragment.vert
@@ -164,16 +164,6 @@ This starts a list of polygon faces with the number of lines n, which must be le
 ```
 
 Each polygon must be on a separate line and must be indented with a tab.
-
-Its format depends on the PIE version used:
-
-For PIE 2:
-
-```
-	Flags Number_of_points [Optional_animation_block] Point_order Texture_coordinates
-```
-
-For PIE 3:
 
 ```
 	Flags Number_of_points Point_order [Optional_animation_block] Texture_coordinates
@@ -230,7 +220,7 @@ Not every model requires them; the meaning of each connector is special and hard
 Each connector must be on a separate line and must be indented with a tab.
 It contains the x, y, and z coordinates of a connector. Note that unlike in point coordinates, the Z coordinate denotes "up".
 
-### ANIMOBJECT (PIE 3 only)
+### ANIMOBJECT
 
 ```
 ANIMOBJECT time cycles frames
