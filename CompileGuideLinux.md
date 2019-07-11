@@ -69,7 +69,7 @@ apt-get install -y -t artful libsdl2-dev
 exit
 ```
 
-### MX Linux (tested for version 18.3)
+#### MX Linux (tested for version 18.3)
 
 ```
 sudo apt-get install -y autoconf qtscript5-dev libsdl2-dev libpng-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb xsltproc asciidoc-base wkhtmltopdf gettext
