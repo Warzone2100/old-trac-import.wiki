@@ -42,7 +42,7 @@ More reliable is to clone the official source code repository with
     * [AsciiDoc](http://www.methods.co.nz/asciidoc) for man pages and a HTML version of the Quick Start Guide
     * [wkhtmltopdf](https://wkhtmltopdf.org) in addition to AsciiDoc for a PDF version of the Quick Start Guide
 
-### Distributions using dpkg/apt (Debian, Mint, Ubuntu)
+### Distributions using dpkg/apt (Debian, Mint, MX Linux, Ubuntu)
 
 #### Debian (tested for version 9.3.0)
 
@@ -67,6 +67,12 @@ printf 'APT::Default-Release "xenial";\n' > /etc/apt/apt.conf.d/00local
 apt-get update
 apt-get install -y -t artful libsdl2-dev
 exit
+```
+
+### MX Linux (tested for version 18.3)
+
+```
+sudo apt-get install -y autoconf qtscript5-dev libsdl2-dev libpng-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb xsltproc asciidoc-base wkhtmltopdf gettext
 ```
 
 #### Ubuntu (tested for version 16.04.3)
