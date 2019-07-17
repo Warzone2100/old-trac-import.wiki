@@ -13,7 +13,7 @@
 Currently the Protocol is based on a fixed size Big Endian Struct, which is
 defined as "GAMESTRUCT" ingame.
 
-The function **NETsendGAMESTRUCT** in **lib/netplay/netplay.c** defines it as follows:
+The function **NETsendGAMESTRUCT** in **lib/netplay/netplay.cpp** defines it as follows:
 |Type|GAMESTRUCT Var|Description|
 | --- | --- | --- |
 |uint32_t||GAMESTRUCT_VERSION|
