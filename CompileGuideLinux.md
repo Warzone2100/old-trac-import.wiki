@@ -85,6 +85,12 @@ To satisfy the dependency SDL >= 2.0.5, use one of the following methods:
 * install SDL 2.0.7 manually by following [these instructions](https://wiki.libsdl.org/Installation#Linux.2FUnix)
 * install SDL 2.0.6 from the repositories of Ubuntu 17.10 Artful Aardvark (supported until July 2018):
 
+For Version 18.04.2
+
+```
+sudo apt-get install -y autoconf automake build-essential qtscript5-dev libpng-dev libsdl2-dev libtheora-dev libopenal-dev libvorbis-dev libglew-dev libphysfs-dev libfribidi-dev libfreetype6-dev libharfbuzz-dev libfontconfig1-dev gdb docbook-xsl libxml2-utils xsltproc asciidoc wkhtmltopdf gettext
+```
+
 ```
 sudo -i
 printf '\ndeb http://archive.ubuntu.com/ubuntu artful main restricted universe multiverse\n' >> /etc/apt/sources.list
