@@ -1,3 +1,10 @@
+```box warn style="background-color:beige; border:2pt inset brown; max-width:700px; border-radius:3; box-shadow:5"
+# **Note:** A lot of this information is now outdated.
+# Please see the FAQ on the main site: https://wz2100.net/#faq
+
+
+```
+
 [[TOC]]
 
 ## Installation issues
