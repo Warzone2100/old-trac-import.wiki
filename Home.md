@@ -77,7 +77,7 @@ Apart from the [forums](http://forums.wz2100.net), there are a few other online 
 
 Most developer communication happens on IRC and in the [/report/1 issue tracker]. There is also a [low-volume email list](https://lists.sourceforge.net/lists/listinfo/warzone2100-project) that is used for important communications. All new tickets in the issue tracker are also sent to the email list.
 
-We use the [Freenode IRC network](http://freenode.net). The IRC channel for gamers is `#warzone2100-games`, developer talk happens on `#warzone2100-dev` (you need a [registered nickname](https://freenode.net/kb/answer/registration) to join this channel), and `#warzone2100` is for general discussions, tech support and small talk.
+We use the [Libera.chat IRC network](https://libera.chat/). The IRC channel for gamers is `#warzone2100-games`, developer talk happens on `#warzone2100-dev` (you might need a [registered nickname](https://libera.chat/guides/registration) to join this channel), and `#warzone2100` is for general discussions, tech support and small talk.
 
 ```box guide style="background-color:beige; border:2pt inset brown; max-width:150px; border-radius:3; box-shadow:5"
 ## Translations
