@@ -4,6 +4,13 @@
 
 ## Config folder
 
+```box warn style="background-color:beige; border:2pt inset brown; max-width:700px; border-radius:3; box-shadow:5"
+# **Note:** This information is now outdated.
+# Please see the latest config folder location instructions at: https://wz2100.net/#faq-3-0
+
+
+```
+
 It is a folder that stores all the user data, such as downloaded maps or mods, player profiles, or game settings. When you install or uninstall the game this folder remains untouched. The name and location of the config folder is different on different systems:
 
  * Windows XP and lower: `C:\Documents and Settings\<username>\My Documents\Warzone 2100 <version>\`
